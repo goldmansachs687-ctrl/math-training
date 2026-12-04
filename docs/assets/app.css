@@ -575,6 +575,38 @@ main {
   outline: 2px solid #73997d;
 }
 
+.related-panel {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+.related-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.related-header h4 {
+  margin: 0;
+  color: var(--green);
+  font-size: 15px;
+}
+
+.related-panel > .qcard {
+  border: 0;
+  margin: 10px 0;
+  padding: 0;
+}
+
+.related-return {
+  min-height: 44px;
+  padding: 7px 10px;
+  font-size: 13px;
+}
+
 .badges,.tags,.actions {
   display: flex;
   flex-wrap: wrap;

@@ -11,6 +11,7 @@ let manifest, current, launchFocus, toastTimer, renderTicket = 0;
 const hintStages = new Map();
 const hintActions = ['看提示', '看第二条提示', '收起提示'];
 const shownAnswers = new Set();
+const markLabels = {mastered:['标记掌握','已掌握 ✓'], wrong:['加入错题本','移出错题本']};
 const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const keyFor = id => current.volume.id + '/' + current.lecture.id + '/' + id;
 const safeKey = /^[a-z][a-z0-9_-]*\/[a-z][a-z0-9_-]*\/[a-z0-9_-]+$/;
@@ -125,11 +126,11 @@ function answerBlock(q) {
     '</h4><div class="text">' + rich(q.level3_solution) + '</div>';
 }
 
-function questionHelp(q) {
-  const key = keyFor(q.id);
+function questionHelp(q, instanceId) {
+  const key = keyFor(instanceId);
   const stage = hintStages.get(key) || 0;
   const shown = shownAnswers.has(key);
-  const id = esc(q.id);
+  const id = esc(instanceId);
   return '<div class="question-help"><div class="help-controls">' +
     '<button data-act="hint" aria-controls="hints-' + id + '" aria-expanded="' + (stage > 0) + '">' +
     hintActions[stage] + '</button>' +
@@ -140,19 +141,28 @@ function questionHelp(q) {
     '<div id="hints-' + id + '">' + hintBlock(q, stage) + '</div></div>';
 }
 function marks(q) {
-  const key=keyFor(q.id);
-  return ['mastered','wrong'].map((k,i)=>{
-    const on=records[k].includes(key);
-    const names=i?['加入错题本','移出错题本']:['标记掌握','已掌握 ✓'];
-    return '<button aria-pressed="'+on+'" data-act="'+k+'">'+names[+on]+'</button>';
+  const key = keyFor(q.id);
+  return Object.entries(markLabels).map(([field, labels]) => {
+    const on = records[field].includes(key);
+    return '<button aria-pressed="' + on + '" data-act="' + field + '">' + labels[+on] + '</button>';
   }).join('');
 }
 function card(q) {
+  return questionCard(q, 'q-' + q.id);
+}
+
+function questionCard(q, instanceId, supplementary = false) {
   const oi=origins.indexOf(q.origin_tag);
   const {number} = current.questionIndex.get(q.id);
-  return '<article class="qcard" tabindex="-1" id="q-'+esc(q.id)+'" data-q="'+esc(q.id)+'"><div class="badges"><span class="badge o'+oi+'">'+esc(q.origin_tag)+'</span><span class="badge '+q.tier+'">'+q.tier+' '+tiers[q.tier]+'</span></div><h3><span class="question-number">'+number+'</span>'+esc(q.title)+'</h3><div class="tags">'+q.model_tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="problem text">'+rich(q.stem)+'</div>'+
+  const relatedId = !supplementary && q.related_ids.length ? 'related-panel-' + q.id : '';
+  return '<article class="qcard" tabindex="-1" id="'+esc(instanceId)+'" data-q="'+esc(q.id)+'"><div class="badges"><span class="badge o'+oi+'">'+esc(q.origin_tag)+'</span><span class="badge '+q.tier+'">'+q.tier+' '+tiers[q.tier]+'</span></div><h3><span class="question-number">'+number+'</span>'+esc(q.title)+'</h3><div class="tags">'+q.model_tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="problem text">'+rich(q.stem)+'</div>'+
     (q.image_path?'<button class="photo" data-act="zoom"><img loading="lazy" src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'题图"><span>'+esc((q.source_ref||'数轴示意图').replace(/PDF/g,'电子版'))+' · 点击放大 ↗</span></button>':'')+
-    questionHelp(q) + '<div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+(q.related_ids.length?'<button data-act="related">练一道同模型题</button>':'')+'<button class="coach" data-act="coach">复制本题问豆包 / DeepSeek</button></div></article>';
+    questionHelp(q, instanceId) + '<div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+
+    (relatedId ? '<button data-act="related" aria-expanded="false" aria-controls="' +
+      esc(relatedId) + '">练一道同模型题</button>' : '') +
+    '<button class="coach" data-act="coach">复制本题问豆包 / DeepSeek</button></div>' +
+    (relatedId ? '<section class="related-panel" id="' + esc(relatedId) + '" aria-labelledby="related-title-' +
+      esc(q.id) + '" hidden></section>' : '') + '</article>';
 }
 function extensionCard(e) {
   return '<article class="ext" id="ext-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3><div class="text">'+rich(e.motivation)+'</div><details><summary>查看原理推导与示范例题</summary><div class="ext-body"><h4>原理推导</h4><div class="text">'+rich(e.derivation)+'</div><h4>示范例题</h4><div class="text">'+rich(e.example)+'</div></div></details><button class="solid" data-act="practice" data-id="'+esc(e.id)+'">立刻刷这 '+e.practice_ids.length+' 道配套专项练 →</button></article>';
@@ -305,18 +315,27 @@ function practiceToolbar(count) {
     '<select id="practice-tier" data-lesson-control aria-label="难度筛选">' +
     option('', '全部难度', tier) + difficulties.map(([id, label]) => option(id, label, tier)).join('') + '</select>';
   return '<div class="practice-toolbar"><div class="practice-controls">' + typeControl + difficultyControl +
-    '</div><p class="fine">' + count + '</p></div>';
+    '</div><p class="fine" data-practice-count>' + count + '</p></div>';
+}
+
+function practiceRows() {
+  const {data, tab, tier, ext} = current;
+  return data.questions.filter(q => (!tier || q.tier === tier) &&
+    (tab === 'review' ? records.wrong.includes(keyFor(q.id)) : chooseTab(q) === tab) &&
+    (!ext || ext.practice_ids.includes(q.id)));
 }
 
 function lesson() {
   const {data, tab, tier, ext} = current;
-  const rows = data.questions.filter(q => (!tier || q.tier === tier) &&
-    (tab === 'review' ? records.wrong.includes(keyFor(q.id)) : chooseTab(q) === tab) &&
-    (!ext || ext.practice_ids.includes(q.id)));
+  const rows = practiceRows();
   const overview = tab === 'extension' && !ext;
   const count = overview ? data.extensions.length + ' 个专题' : (tab === 'review' ? '待订正 ' : '') + rows.length + ' 道题';
   let body;
-  if (overview) {
+  if (tab === 'review') {
+    body = '<div id="review-questions">' + rows.map(card).join('') +
+      '<div class="empty" id="review-empty" tabindex="-1"' + (rows.length ? ' hidden' : '') + '>' +
+      (tier ? '这个难度暂无题目。' : '做题时点击“加入错题本”，就能在这里复习。') + '</div></div>';
+  } else if (overview) {
     body = data.extensions.map(extensionCard).join('') || '<div class="empty">本讲暂无拓展专题。</div>';
     if (tier) {
       body += '<div class="bar-head"><h2>配套练习 · ' + rows.length + ' 道题</h2></div>';
@@ -325,8 +344,7 @@ function lesson() {
   } else {
     body = ext ? '<div class="bar-head"><h2>' + esc(ext.title) +
       '</h2><button data-act="back-ext">全部专题</button></div>' : '';
-    body += rows.map(card).join('') || '<div class="empty">' +
-      (tab === 'review' && !tier ? '做题时点击“加入错题本”，就能在这里复习。' : '这个难度暂无题目。') + '</div>';
+    body += rows.map(card).join('') || '<div class="empty">这个难度暂无题目。</div>';
   }
   if (tab === 'challenge') body = '<p class="fine">选做题不计入本讲进度。</p>' + body;
   main.innerHTML = '<div class="lesson-body">' + lessonHeading(tab === 'review' ? 'review' : 'practice') +
@@ -435,7 +453,27 @@ function exportRecords() {
   const link=document.createElement('a');link.href=url;link.download='数学训练学习记录.json';
   document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
-function updateMark(q,field,article) {
+function updateReviewList(q) {
+  const rows = practiceRows();
+  const index = rows.findIndex(question => question.id === q.id);
+  const shown = document.getElementById('q-' + q.id);
+  const empty = document.getElementById('review-empty');
+  empty.hidden = rows.length > 0;
+  if (index < 0 && shown) {
+    const hadFocus = shown.contains(document.activeElement);
+    const next = shown.nextElementSibling;
+    const fallback = next === empty && empty.hidden ? shown.previousElementSibling : next;
+    shown.remove();
+    if (hadFocus) fallback?.focus();
+  } else if (index >= 0 && !shown) {
+    const next = rows[index + 1];
+    const before = next ? document.getElementById('q-' + next.id) : empty;
+    before.insertAdjacentHTML('beforebegin', card(q));
+  }
+  document.querySelector('[data-practice-count]').textContent = '待订正 ' + rows.length + ' 道题';
+}
+
+function updateMark(q,field) {
   const k=keyFor(q.id),on=!records[field].includes(k);
   records[field]=records[field].filter(v=>v!==k);
   if(on) {
@@ -444,10 +482,51 @@ function updateMark(q,field,article) {
     records[other]=records[other].filter(v=>v!==k);
   }
   save();
-  if(current.tab==='review') {lesson();return;}
-  article.querySelector('.actions-marks').innerHTML=marks(q);
+  if (current.tab === 'review') updateReviewList(q);
+  for (const button of main.querySelectorAll('.actions-marks button')) {
+    if (button.closest('[data-q]').dataset.q !== q.id) continue;
+    const mark = button.dataset.act;
+    const pressed = records[mark].includes(k);
+    button.setAttribute('aria-pressed', String(pressed));
+    button.textContent = markLabels[mark][+pressed];
+  }
   document.querySelector('#master-count').textContent = regularDoneInLesson();
 }
+
+function closeRelated(panel) {
+  const trigger = panel.parentElement.querySelector(':scope > .actions [data-act="related"]');
+  panel.hidden = true;
+  trigger.textContent = '练一道同模型题';
+  trigger.setAttribute('aria-expanded', 'false');
+  trigger.focus({preventScroll:true});
+  const top = Number(panel.dataset.returnTop);
+  if (top >= 0 && top + trigger.offsetHeight <= window.innerHeight) {
+    window.scrollBy(0, trigger.getBoundingClientRect().top - top);
+  }
+  trigger.scrollIntoView({block:'nearest'});
+}
+
+function toggleRelated(q, trigger) {
+  const panel = document.getElementById(trigger.getAttribute('aria-controls'));
+  if (!panel.hidden) return closeRelated(panel);
+  if (!panel.firstElementChild) {
+    const dest = current.questionIndex.get(q.related_ids[0])?.question;
+    if (!dest) return;
+    const {number} = current.questionIndex.get(q.id);
+    const returnButton = '<button class="neutral related-return" data-act="close-related">返回原题</button>';
+    panel.innerHTML = '<header class="related-header"><h4 id="related-title-' + esc(q.id) + '" tabindex="-1">' +
+      number + '的同模型练习</h4>' + returnButton + '</header>' +
+      questionCard(dest, 'supplement-q-' + q.id, true) + returnButton;
+  }
+  panel.dataset.returnTop = trigger.getBoundingClientRect().top;
+  trigger.textContent = '收起同模型题';
+  trigger.setAttribute('aria-expanded', 'true');
+  panel.hidden = false;
+  const title = panel.querySelector('.related-header h4');
+  title.focus({preventScroll:true});
+  title.scrollIntoView({block:'nearest'});
+}
+
 document.addEventListener('click',event=>{
   const button=event.target.closest('[data-act]');
   if(!button) {if(event.target===overlay) hideOverlay();return;}
@@ -458,6 +537,7 @@ document.addEventListener('click',event=>{
   if(action==='export') return exportRecords();
   if(action==='close') return hideOverlay();
   if(!current) return;
+  if(action==='close-related') return closeRelated(button.closest('.related-panel'));
   if (action === 'book-zoom' || action === 'scan') {
     let src, alt;
     if (action === 'book-zoom') {
@@ -480,14 +560,14 @@ document.addEventListener('click',event=>{
   const q=current.questionIndex.get(article?.dataset.q)?.question;
   if(!q) return;
   if (action === 'hint') {
-    const key = keyFor(q.id);
+    const key = keyFor(article.id);
     const stage = ((hintStages.get(key) || 0) + 1) % hintActions.length;
     hintStages.set(key, stage);
     button.textContent = hintActions[stage];
     button.setAttribute('aria-expanded', String(stage > 0));
     document.getElementById(button.getAttribute('aria-controls')).innerHTML = hintBlock(q, stage);
   } else if (action === 'answer') {
-    const key = keyFor(q.id);
+    const key = keyFor(article.id);
     const shown = !shownAnswers.has(key);
     const panel = document.getElementById(button.getAttribute('aria-controls'));
     if (shown) shownAnswers.add(key);
@@ -496,13 +576,10 @@ document.addEventListener('click',event=>{
     button.setAttribute('aria-expanded', String(shown));
     panel.hidden = !shown;
     panel.innerHTML = shown ? answerBlock(q) : '';
-  } else if(action==='mastered'||action==='wrong') updateMark(q,action,article);
+  } else if(action==='mastered'||action==='wrong') updateMark(q,action);
   else if(action==='coach') coach(q,button);
   else if(action==='zoom') showOverlay('<div class="zoom"><img src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'"></div>',button);
-  else if(action==='related'){
-    const dest=current.questionIndex.get(q.related_ids[0])?.question;
-    if(dest) jump(questionLink(dest));
-  }
+  else if(action==='related') toggleRelated(q,button);
 });
 document.addEventListener('change',async event=>{
   if(event.target.id==='volume') return jump('#map?vol='+event.target.value);
