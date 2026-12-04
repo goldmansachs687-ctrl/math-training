@@ -658,31 +658,47 @@ main {
   border-top: 1px solid #ebece4;
 }
 
-.hints {
+.question-help {
   margin: 14px 0;
 }
 
-.hint-body,.ext-body {
+.help-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.help-controls button {
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.help-controls .answer-toggle {
+  border-color: #b6c9af;
+  background: #edf4e7;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.hint-body,.answer-body,.ext-body {
   margin: 9px 0;
   padding: 12px 14px;
   border-left: 3px solid #95b496;
   background: #f2f5eb;
 }
 
-.hint-body b,.ext-body h4 {
+.hint-body h4,.answer-body h4,.ext-body h4 {
   display: block;
   font-size: 14px;
   color: var(--green);
   margin: 0 0 6px;
 }
 
-.hint-btn {
-  padding: 8px 13px;
-  border: 1px solid #b6c9af;
-  background: #edf4e7;
-  color: #274c38;
-  border-radius: 7px;
-  font-size: 14px;
+.answer-body h4:not(:first-child) {
+  margin-top: 12px;
 }
 
 .actions {
@@ -978,16 +994,21 @@ main {
 
 
 /* 原书导航与阅读 */
-.reader-map, .reader-section {
+.reader-map, .reader-section, .reader-summary {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--panel);
 }
-.reader-map h2, .reader-group h2 {
+.reader-map h2, .reader-group h2, .reader-summary h2 {
   font-family: "Songti SC", "STSong", serif;
   color: var(--ink);
 }
-.reader-map h2, .reader-group h2 {font-size: 21px; margin: 3px 0 8px;}
+.reader-map h2, .reader-group h2, .reader-summary h2 {font-size: 21px; margin: 3px 0 8px;}
+.reader-summary {margin: 16px 0; padding: 17px 20px;}
+.summary-heading {display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between;}
+.summary-heading a {font-size: 14px; color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
+.reader-summary h3 {font-size: 16px; margin: 12px 0 3px;}
+.reader-summary h3:first-of-type {margin-top: 4px;}
 .book-links {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 13px;}
 .book-links a {font-size: 14px;}
 .book-links a:not(.solid):not(.neutral) {color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
@@ -1008,5 +1029,5 @@ main {
 .book-reader > .crumb:last-child {margin: 20px 0 0;}
 .zoom.book-zoom img {min-width: 0; max-width: none; width: auto;}
 @media (max-width: 600px) {
-  .reader-map {padding: 12px 14px;}
+  .reader-map, .reader-summary {padding: 12px 14px;}
 }

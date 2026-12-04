@@ -8,7 +8,9 @@ const difficultyNames = {L1:'L1 基础', L2:'L2 提高', L3:'L3 联赛一试', L
 const storageKey = 'math-training-records-v1';
 const cache = new Map();
 let manifest, current, launchFocus, toastTimer, renderTicket = 0;
-let hintStages = new Map();
+const hintStages = new Map();
+const hintActions = ['看提示', '看第二条提示', '收起提示'];
+const shownAnswers = new Set();
 const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const keyFor = id => current.volume.id + '/' + current.lecture.id + '/' + id;
 const safeKey = /^[a-z][a-z0-9_-]*\/[a-z][a-z0-9_-]*\/[a-z0-9_-]+$/;
@@ -103,15 +105,34 @@ function home(volume) {
   const selector = manifest.volumes.length>1 ? '<select id="volume" aria-label="选择期数">'+manifest.volumes.map(v=>'<option value="'+esc(v.id)+'" '+(v===volume?'selected':'')+'>'+esc(v.title)+'</option>').join('')+'</select>' : '';
   main.innerHTML='<section class="hero"><div class="hero-copy"><div class="overline">初中数学竞赛 · '+esc(volume.title)+'</div><h1>课程地图</h1><p>'+chapters.length+' 个篇章　/　'+volume.lectures.length+' 讲课程　/　已开放 '+ready.length+' 讲</p>'+selector+'</div>'+axisArt()+'</section><div class="layout"><div>'+chapters.map(chapterBlock).join('')+'</div><aside><section class="panel"><h2>本期学习记录</h2><div class="metrics"><div><strong>'+regularDone+'</strong><small>常规已掌握</small></div><div><strong>'+wrongCount+'</strong><small>待订正</small></div></div><div class="track"><i style="width:'+progress+'%"></i></div><p class="fine">常规进度 '+regularDone+' / '+regularTotal+' 道 · 选做已掌握 '+optionalDone+' 道</p>'+backupTools()+'</section><section class="panel aside-nav"><h2>篇章索引</h2>'+chapters.map((c,i)=>'<button class="jump" data-act="chapter" data-id="'+i+'">'+esc(c)+' <span aria-hidden="true">↘</span></button>').join('')+'</section></aside></div>';
 }
-function hintBlock(q) {
-  const n=hintStages.get(keyFor(q.id))||0;
+function hintBlock(q, stage) {
   const labels = q.tier === 'L4'
-    ? ['提示 1 · 破题方向', '提示 2 · 关键一步', '完整分步证明']
-    : ['提示 1 · 核心模型', '提示 2 · 关键第一步', '完整分步解析'];
-  const items=[q.level1_hint,q.level2_hint,q.level3_solution];
-  let html='';
-  for(let i=0;i<n;i++) html+='<section class="hint-body"><b>'+labels[i]+'</b><div class="text">'+rich(items[i])+'</div>'+(i===2?'<p class="text"><b>答案</b>'+rich(q.answer)+'</p>':'')+'</section>';
-  return html+(n<3?'<button class="hint-btn" data-act="hint">查看'+labels[n]+'</button>':'');
+    ? ['提示 1 · 破题方向', '提示 2 · 关键一步']
+    : ['提示 1 · 核心模型', '提示 2 · 关键第一步'];
+  return [q.level1_hint, q.level2_hint].slice(0, stage).map((hint, i) =>
+    '<section class="hint-body"><h4>' + labels[i] + '</h4><div class="text">' + rich(hint) + '</div></section>'
+  ).join('');
+}
+
+function answerBlock(q) {
+  return '<h4>答案</h4><div class="text">' + rich(q.answer) + '</div>' +
+    '<h4>' + (q.tier === 'L4' ? '分步证明' : '分步解析') +
+    '</h4><div class="text">' + rich(q.level3_solution) + '</div>';
+}
+
+function questionHelp(q) {
+  const key = keyFor(q.id);
+  const stage = hintStages.get(key) || 0;
+  const shown = shownAnswers.has(key);
+  const id = esc(q.id);
+  return '<div class="question-help"><div class="help-controls">' +
+    '<button data-act="hint" aria-controls="hints-' + id + '" aria-expanded="' + (stage > 0) + '">' +
+    hintActions[stage] + '</button>' +
+    '<button class="answer-toggle" data-act="answer" aria-controls="answer-' + id + '" aria-expanded="' + shown + '">' +
+    (shown ? '收起答案与解析' : '看答案与解析') + '</button></div>' +
+    '<div class="answer-body" id="answer-' + id + '"' + (shown ? '' : ' hidden') + '>' +
+    (shown ? answerBlock(q) : '') + '</div>' +
+    '<div id="hints-' + id + '">' + hintBlock(q, stage) + '</div></div>';
 }
 function marks(q) {
   const key=keyFor(q.id);
@@ -125,7 +146,7 @@ function card(q) {
   const oi=origins.indexOf(q.origin_tag);
   return '<article class="qcard" tabindex="-1" id="q-'+esc(q.id)+'" data-q="'+esc(q.id)+'"><div class="badges"><span class="badge o'+oi+'">'+esc(q.origin_tag)+'</span><span class="badge '+q.tier+'">'+q.tier+' '+tiers[q.tier]+'</span></div><h3>'+esc(q.title)+'</h3><div class="tags">'+q.model_tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="problem text">'+rich(q.stem)+'</div>'+
     (q.image_path?'<button class="photo" data-act="zoom"><img loading="lazy" src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'题图"><span>'+esc((q.source_ref||'数轴示意图').replace(/PDF/g,'电子版'))+' · 点击放大 ↗</span></button>':'')+
-    '<div class="hints">'+hintBlock(q)+'</div><div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+(q.related_ids.length?'<button data-act="related">练一道同模型题</button>':'')+'<button class="coach" data-act="coach">复制本题问豆包 / DeepSeek</button></div></article>';
+    questionHelp(q) + '<div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+(q.related_ids.length?'<button data-act="related">练一道同模型题</button>':'')+'<button class="coach" data-act="coach">复制本题问豆包 / DeepSeek</button></div></article>';
 }
 function extensionCard(e) {
   return '<article class="ext" id="ext-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3><div class="text">'+rich(e.motivation)+'</div><details><summary>查看原理推导与示范例题</summary><div class="ext-body"><h4>原理推导</h4><div class="text">'+rich(e.derivation)+'</div><h4>示范例题</h4><div class="text">'+rich(e.example)+'</div></div></details><button class="solid" data-act="practice" data-id="'+esc(e.id)+'">立刻刷这 '+e.practice_ids.length+' 道配套专项练 →</button></article>';
@@ -160,7 +181,7 @@ function lessonHeading(active) {
   const {volume, lecture, tab} = current;
   const links = [
     ['practice', '做题', tab === 'review' ? routeLink() : readerLink('')],
-    ['reading', '读讲义', readerLink('contents')],
+    ['reading', '讲义与总结', readerLink('contents')],
     ['review', '错题本', tab === 'review' ? readerLink('') : routeLink('review')]
   ];
   return '<a class="crumb" href="#map?vol=' + esc(volume.id) + '">← 本期课程</a>' +
@@ -222,14 +243,16 @@ function bookReader(selected) {
   const jumpLinks = data.knowledge_guide.map(g => [g.id, g.title]);
   for (const a of data.original_readings.filter(a => a.kind === 'reading')) jumpLinks.push([a.id, a.title]);
   main.innerHTML = '<div class="lesson-body book-reader">' + lessonHeading('reading') +
+    '<section class="reader-summary" id="read-summary" aria-labelledby="summary-title">' +
+    '<div class="summary-heading"><h2 id="summary-title">本讲总结</h2>' +
+    '<a href="' + esc(readerLink('textbook')) + '">跳到原书讲义 ↓</a></div>' +
+    data.handout_summary.map(s => '<h3>' + esc(s.title) + '</h3><div class="text">' + rich(s.content) + '</div>').join('') +
+    '</section><div id="read-textbook">' +
     maps.map(a => '<section class="reader-map"><h2>' + esc(a.title) + '</h2>' +
       '<small class="fine">' + sourceLabel(a.book, a.blocks) + '</small>' + blocksHTML(a.blocks) + '</section>').join('') +
     '<nav class="book-links book-toc" aria-label="阅读目录">' + jumpLinks.map(([id, title]) =>
       '<a class="neutral" href="' + esc(readerLink(id)) + '">' + esc(title) + '</a>').join('') + '</nav>' +
-    sections.join('') + panels.join('') + originalScans +
-    '<details class="reader-section"><summary>本讲解题速查</summary><div class="reader-body">' +
-    data.handout_summary.map(s => '<h3>' + esc(s.title) + '</h3><div class="text">' + rich(s.content) + '</div>').join('') +
-    '</div></details>' + home + '</div>';
+    sections.join('') + panels.join('') + originalScans + '</div>' + home + '</div>';
   const target = document.getElementById('read-' + selected);
   if (target) {
     if (target.tagName === 'DETAILS') target.open = true;
@@ -411,9 +434,23 @@ document.addEventListener('click',event=>{
   const article=button.closest('[data-q]');
   const q=current.data.questions.find(x=>x.id===article?.dataset.q);
   if(!q) return;
-  if(action==='hint'){
-    hintStages.set(keyFor(q.id),Math.min(3,(hintStages.get(keyFor(q.id))||0)+1));
-    article.querySelector('.hints').innerHTML=hintBlock(q);
+  if (action === 'hint') {
+    const key = keyFor(q.id);
+    const stage = ((hintStages.get(key) || 0) + 1) % hintActions.length;
+    hintStages.set(key, stage);
+    button.textContent = hintActions[stage];
+    button.setAttribute('aria-expanded', String(stage > 0));
+    document.getElementById(button.getAttribute('aria-controls')).innerHTML = hintBlock(q, stage);
+  } else if (action === 'answer') {
+    const key = keyFor(q.id);
+    const shown = !shownAnswers.has(key);
+    const panel = document.getElementById(button.getAttribute('aria-controls'));
+    if (shown) shownAnswers.add(key);
+    else shownAnswers.delete(key);
+    button.textContent = shown ? '收起答案与解析' : '看答案与解析';
+    button.setAttribute('aria-expanded', String(shown));
+    panel.hidden = !shown;
+    panel.innerHTML = shown ? answerBlock(q) : '';
   } else if(action==='mastered'||action==='wrong') updateMark(q,action,article);
   else if(action==='coach') coach(q,button);
   else if(action==='zoom') showOverlay('<div class="zoom"><img src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'"></div>',button);
