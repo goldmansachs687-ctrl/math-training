@@ -435,6 +435,17 @@ main {
   margin: auto;
 }
 
+.lesson-utilities {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.lesson-utilities [aria-current="page"] {
+  color: var(--green);
+  font-weight: 700;
+}
+
 .lesson-heading {
   display: flex;
   flex-wrap: wrap;
@@ -474,6 +485,17 @@ main {
   border-bottom: 2px solid transparent;
   color: var(--sub);
   white-space: nowrap;
+}
+
+.lesson-next {
+  display: flex;
+  margin: 16px 0;
+}
+
+.lesson-next a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .lesson-nav [aria-current="page"] {
@@ -594,6 +616,14 @@ main {
   font-size: 20px;
   line-height: 1.45;
   margin: 10px 0 5px;
+}
+
+.question-number {
+  display: inline-block;
+  margin-inline-end: 8px;
+  color: var(--sub);
+  font-size: .78em;
+  white-space: nowrap;
 }
 
 .tags {
@@ -994,21 +1024,26 @@ main {
 
 
 /* 原书导航与阅读 */
-.reader-map, .reader-section, .reader-summary {
+.reader-map, .reader-section, .knowledge-panel, .method-card {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--panel);
 }
-.reader-map h2, .reader-group h2, .reader-summary h2 {
+.reader-map h2, .reader-group h2, .knowledge-panel h2, .method-summary h2 {
   font-family: "Songti SC", "STSong", serif;
   color: var(--ink);
 }
-.reader-map h2, .reader-group h2, .reader-summary h2 {font-size: 21px; margin: 3px 0 8px;}
-.reader-summary {margin: 16px 0; padding: 17px 20px;}
-.summary-heading {display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between;}
-.summary-heading a {font-size: 14px; color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
-.reader-summary h3 {font-size: 16px; margin: 12px 0 3px;}
-.reader-summary h3:first-of-type {margin-top: 4px;}
+.reader-map h2, .reader-group h2, .knowledge-panel h2, .method-summary h2 {font-size: 21px; margin: 3px 0 8px;}
+.knowledge-panel, .method-summary {margin: 16px 0;}
+.knowledge-panel, .method-card {padding: 17px 20px;}
+.knowledge-panel h3, .method-card h3 {font-size: 16px; margin: 12px 0 3px;}
+.knowledge-panel h3:first-of-type {margin-top: 4px;}
+.method-card {margin: 10px 0;}
+.method-card h3 {margin-top: 0;}
+.method-questions, .method-questions ul {display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px;}
+.method-questions {margin-top: 8px; color: var(--sub); font-size: 13px;}
+.method-questions ul {list-style: none; margin: 0; padding: 0;}
+.method-questions a {display: inline-flex; align-items: center; min-height: 36px; color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;}
 .book-links {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 13px;}
 .book-links a {font-size: 14px;}
 .book-links a:not(.solid):not(.neutral) {color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
@@ -1026,8 +1061,7 @@ main {
 .related-reading {background: #eef4e9; border-color: #7f9f7d;}
 .related-reading p {margin: 0 0 8px;}
 .related-reading a {display: inline-block;}
-.book-reader > .crumb:last-child {margin: 20px 0 0;}
 .zoom.book-zoom img {min-width: 0; max-width: none; width: auto;}
 @media (max-width: 600px) {
-  .reader-map, .reader-summary {padding: 12px 14px;}
+  .reader-map, .knowledge-panel, .method-card {padding: 12px 14px;}
 }
