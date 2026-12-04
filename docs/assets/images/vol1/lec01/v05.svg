@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150"
+     viewBox="0 0 360 150" role="img" aria-labelledby="title desc">
+  <title id="title">移动小棒覆盖整点</title>
+  <desc id="desc">数轴刻度从 0 到 5。小棒为闭线段，左端点是 t，右端点是 t + 18/5。虚线标出两个端点在数轴上的位置。</desc>
+  <rect width="360" height="150" rx="14" fill="#f5f8f5"/>
+
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g font-size="16" fill="#38554d">
+      <text x="16" y="25">闭线段的一种位置</text>
+      <text x="344" y="25" text-anchor="end">长度 18/5</text>
+    </g>
+
+    <g text-anchor="middle" font-size="20" font-weight="600" fill="#19564b">
+      <text x="70" y="58">t</text>
+      <text x="268" y="58">t + 18/5</text>
+    </g>
+    <path d="M70 73H268" fill="none" stroke="#267568" stroke-width="5"/>
+    <g fill="#195e52">
+      <circle cx="70" cy="73" r="5.5"/>
+      <circle cx="268" cy="73" r="5.5"/>
+    </g>
+    <path d="M70 81V105 M268 81V105" fill="none" stroke="#498173"
+          stroke-width="1.6" stroke-dasharray="3 3"/>
+
+    <g fill="none" stroke="#374e48" stroke-width="2" stroke-linecap="round">
+      <path d="M15 105H343 M336 101L343 105L336 109"/>
+      <path d="M37 97V105 M92 97V105 M147 97V105 M202 97V105 M257 97V105 M312 97V105"/>
+    </g>
+    <g text-anchor="middle" font-size="20" font-weight="600" fill="#213c33">
+      <text x="37" y="136">0</text>
+      <text x="92" y="136">1</text>
+      <text x="147" y="136">2</text>
+      <text x="202" y="136">3</text>
+      <text x="257" y="136">4</text>
+      <text x="312" y="136">5</text>
+    </g>
+  </g>
+</svg>

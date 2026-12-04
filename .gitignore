@@ -1,0 +1,8 @@
+*.pdf
+*.PDF
+*.[pP][dD][fF]
+_staging/
+__pycache__/
+.venv/
+pipeline/.work/
+.DS_Store

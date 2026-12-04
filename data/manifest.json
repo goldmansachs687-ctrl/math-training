@@ -1,0 +1,116 @@
+{
+  "volumes": [
+    {
+      "id": "vol1",
+      "title": "第 1 期",
+      "lectures": [
+        {
+          "id": "lec01",
+          "number": 1,
+          "chapter": "实数篇章",
+          "title": "有理数与数轴",
+          "status": "ready",
+          "data_path": "./data/vol1/lec01.json"
+        },
+        {
+          "id": "lec02",
+          "number": 2,
+          "chapter": "实数篇章",
+          "title": "实数",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec03",
+          "number": 3,
+          "chapter": "实数篇章",
+          "title": "绝对值的化简",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec04",
+          "number": 4,
+          "chapter": "实数篇章",
+          "title": "绝对值的几何意义",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec05",
+          "number": 5,
+          "chapter": "代数式篇章",
+          "title": "整式的运算",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec06",
+          "number": 6,
+          "chapter": "代数式篇章",
+          "title": "整式化简求值",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec07",
+          "number": 7,
+          "chapter": "代数式篇章",
+          "title": "乘法公式初步",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec08",
+          "number": 8,
+          "chapter": "代数式篇章",
+          "title": "乘法公式深入探索",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec09",
+          "number": 9,
+          "chapter": "代数式篇章",
+          "title": "乘法公式综合应用",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec10",
+          "number": 10,
+          "chapter": "代数式篇章",
+          "title": "因式分解初步",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec11",
+          "number": 11,
+          "chapter": "方程和不等式篇章",
+          "title": "一次方程和方程组的解法",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec12",
+          "number": 12,
+          "chapter": "方程和不等式篇章",
+          "title": "不等式和不等式组的解法",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec13",
+          "number": 13,
+          "chapter": "方程和不等式篇章",
+          "title": "含参及绝对值的方程（组）",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec14",
+          "number": 14,
+          "chapter": "方程和不等式篇章",
+          "title": "含参及绝对值的不等式（组）",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec15",
+          "number": 15,
+          "chapter": "方程和不等式篇章",
+          "title": "方程与不等式综合",
+          "status": "coming_soon"
+        }
+      ]
+    }
+  ]
+}

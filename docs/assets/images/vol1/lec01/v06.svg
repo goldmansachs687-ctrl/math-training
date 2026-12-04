@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150"
+     role="img" aria-labelledby="title description">
+  <title id="title">双动点出发时的位置、速度和方向</title>
+  <desc id="description">数轴从负二到四。P 从 A(-2) 向右出发，每秒走二个单位；Q 从 B(4) 向左出发，每秒走三个单位。</desc>
+  <rect width="360" height="150" rx="14" fill="#f5f8f5"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+     text-anchor="middle">
+    <text x="18" y="22" text-anchor="start" font-size="15" fill="#304642">出发时</text>
+
+    <g font-size="18" font-weight="600">
+      <text x="94" y="47" fill="#205e51">P (2 单位/秒)</text>
+      <text x="266" y="47" fill="#754421">Q (3 单位/秒)</text>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 61 H146 M138 55 L146 61 L138 67" stroke="#267568"/>
+      <path d="M318 61 H214 M222 55 L214 61 L222 67" stroke="#8b552a"/>
+    </g>
+
+    <g stroke="#344b43" stroke-width="2" fill="none">
+      <path d="M14 85 H345 M338 80 L345 85 L338 90"/>
+      <path d="M42 78 V89 M88 78 V89 M134 78 V89 M180 78 V89 M226 78 V89 M272 78 V89 M318 78 V89"/>
+    </g>
+    <circle cx="42" cy="85" r="5" fill="#267568"/>
+    <circle cx="318" cy="85" r="5" fill="#8b552a"/>
+    <g font-size="19" font-weight="500" fill="#223b32">
+      <text x="42" y="112">-2</text>
+      <text x="88" y="112">-1</text>
+      <text x="134" y="112">0</text>
+      <text x="180" y="112">1</text>
+      <text x="226" y="112">2</text>
+      <text x="272" y="112">3</text>
+      <text x="318" y="112">4</text>
+    </g>
+    <g font-size="18" font-weight="600">
+      <text x="42" y="137" fill="#205e51">A(-2)</text>
+      <text x="318" y="137" fill="#754421">B(4)</text>
+    </g>
+  </g>
+</svg>

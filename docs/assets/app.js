@@ -1,0 +1,432 @@
+'use strict';
+const main = document.querySelector('#main');
+const overlay = document.querySelector('#overlay');
+const tiers = {L1:'原版筑基', L2:'讲义拓展', L3:'联赛一试', L4:'二试附加'};
+const origins = ['讲义原题', '练习册原题', 'AI变式补充', '拓展专项练', '二试附加挑战'];
+const tabNames = {core:'讲义精练', variation:'变式补强', extension:'拓展加油站', review:'错题本', challenge:'二试附加'};
+const storageKey = 'math-training-records-v1';
+const cache = new Map();
+let manifest, current, launchFocus, toastTimer, renderTicket = 0;
+let hintStages = new Map();
+const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const keyFor = id => current.volume.id + '/' + current.lecture.id + '/' + id;
+const safeKey = /^[a-z][a-z0-9_-]*\/[a-z][a-z0-9_-]*\/[a-z0-9_-]+$/;
+function readRecords(obj) {
+  if (!obj || obj.version !== 1 || !Array.isArray(obj.mastered) || !Array.isArray(obj.wrong)) throw Error();
+  const keys = [...obj.mastered, ...obj.wrong];
+  if (keys.length > 100000 || keys.some(k => typeof k !== 'string' || !safeKey.test(k)) || new Set(keys).size !== keys.length) throw Error();
+  return {version:1, mastered:obj.mastered.slice(), wrong:obj.wrong.slice()};
+}
+let records = {version:1, mastered:[], wrong:[]};
+try {
+  const saved = localStorage.getItem(storageKey);
+  if (saved) records = readRecords(JSON.parse(saved));
+} catch { notice('本机学习记录未能读取，可从备份恢复。'); }
+function save() {
+  try { localStorage.setItem(storageKey,JSON.stringify(records)); return true; }
+  catch { notice('当前浏览器无法保存，请在关闭前导出学习记录。'); return false; }
+}
+function notice(message) {
+  clearTimeout(toastTimer);
+  document.querySelector('#toast').textContent = message;
+  toastTimer = setTimeout(() => document.querySelector('#toast').textContent = '', 3300);
+}
+function rich(text) {
+  return String(text).split(/(\$\$[\s\S]*?\$\$|\$[^$]+?\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\))/g).map((part,i) => {
+    if (!(i%2)) return esc(part);
+    const bracket = part.startsWith('\\');
+    const display = part.startsWith('$$') || part.startsWith('\\[');
+    const cut = bracket || display ? 2 : 1;
+    return '<span class="formula">'+katex.renderToString(part.slice(cut,-cut),{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'})+'</span>';
+  }).join('');
+}
+async function readFile(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw Error('文件读取失败');
+  return response.json();
+}
+function getRoute() {
+  const [path,query] = location.hash.slice(1).split('?');
+  const [vol,lec] = (path || 'map').split('/');
+  return {vol, lec, params:new URLSearchParams(query)};
+}
+function routeLink(tab='core',tier='',ext='',qid='') {
+  const p = new URLSearchParams();
+  if (tab !== 'core') p.set('tab',tab);
+  if (tier) p.set('tier',tier);
+  if (ext) p.set('ext',ext);
+  if (qid) p.set('q',qid);
+  return '#'+current.volume.id+'/'+current.lecture.id+(p.toString()?'?'+p:'');
+}
+function jump(href) {
+  if (location.hash === href) renderRoute();
+  else location.hash = href;
+}
+function axisArt() {
+  const ticks = Array.from({length:9},(_,i) => {
+    const x=34+i*42, n=i-4;
+    return '<path d="M'+x+' 100v9"/><text x="'+x+'" y="133">'+(n<0?'−'+(-n):n)+'</text>';
+  }).join('');
+  return '<div class="axis-art"><svg role="img" aria-label="数轴上负二到三的距离为五" viewBox="0 20 410 140"><g fill="none" stroke="#c7dbc5" stroke-width="1.5"><path d="M12 100H389m-8-5 8 5-8 5"/><g fill="#dce7d6" stroke-width=".6" font-family="Georgia,serif" font-size="16" text-anchor="middle">'+ticks+'</g><path d="M118 97C142 40 280 40 328 97" stroke="#edc57b" stroke-dasharray="4 5"/><g fill="#f4c777" stroke="#f4c777"><circle cx="118" cy="100" r="4"/><circle cx="328" cy="100" r="4"/></g></g><text x="224" y="46" fill="#f5d89b" font-family="Georgia,serif" font-size="19" text-anchor="middle">|3 − (−2)| = 5</text></svg></div>';
+}
+function backupTools() {
+  return '<div class="backup"><button class="neutral" data-act="export">导出记录</button><button class="neutral" data-act="import">导入记录</button><input hidden type="file" id="records-file" accept=".json,application/json"></div>';
+}
+function home(volume) {
+  const chapters = [...new Set(volume.lectures.map(l=>l.chapter))];
+  const ready = volume.lectures.filter(l=>l.status==='ready');
+  const mastered = new Set(records.mastered);
+  const wrong = new Set(records.wrong);
+  let regularTotal = 0, regularDone = 0, optionalDone = 0, wrongCount = 0;
+  for (const lecture of ready) {
+    const prefix = volume.id + '/' + lecture.id + '/';
+    regularTotal += lecture.stats.regular_ids.length;
+    for (const id of lecture.stats.regular_ids) {
+      if (mastered.has(prefix + id)) regularDone++;
+      if (wrong.has(prefix + id)) wrongCount++;
+    }
+    for (const id of lecture.stats.optional_ids) {
+      if (mastered.has(prefix + id)) optionalDone++;
+      if (wrong.has(prefix + id)) wrongCount++;
+    }
+  }
+  const progress = regularTotal ? Math.round(100 * regularDone / regularTotal) : 0;
+  const chapterBlock = (chapter,i) => '<section class="chapter" id="chapter-'+i+'"><h2 class="section-title"><small>第 '+(i+1)+' 章</small>'+esc(chapter)+'</h2>'+
+    volume.lectures.filter(l=>l.chapter===chapter).map(l=>{
+      const no = String(l.number).padStart(2,'0');
+      if (l.status!=='ready') return '<div class="soon"><span class="num">'+no+'</span><strong>'+esc(l.title)+'</strong><span class="status">即将更新</span></div>';
+      const st=l.stats;
+      const legend=Object.keys(tiers).map(t=>'<span title="'+tiers[t]+'"><i class="c-'+t+'"></i>'+t+' · '+st.tiers[t]+'</span>').join('');
+      return '<a class="lecture" href="#'+volume.id+'/'+l.id+'"><div class="lecture-top"><span class="meta">第 '+no+' 讲</span><span class="tag">已上线</span></div><h3 class="lect-title">'+esc(l.title)+'</h3><div class="fine">'+st.total+' 道训练题 · 含 '+st.extensions+' 个讲义外拓展</div><div class="lecture-foot"><div class="tierblock"><div class="tierbar">'+Object.keys(tiers).map(t=>'<i class="c-'+t+'" style="flex:'+st.tiers[t]+'"></i>').join('')+'</div><div class="legend">'+legend+'</div></div><span class="cta">进入训练 →</span></div></a>';
+    }).join('')+'</section>';
+  const selector = manifest.volumes.length>1 ? '<select id="volume" aria-label="选择期数">'+manifest.volumes.map(v=>'<option value="'+esc(v.id)+'" '+(v===volume?'selected':'')+'>'+esc(v.title)+'</option>').join('')+'</select>' : '';
+  main.innerHTML='<section class="hero"><div class="hero-copy"><div class="overline">初中数学竞赛 · '+esc(volume.title)+'</div><h1>课程地图</h1><p>'+chapters.length+' 个篇章　/　'+volume.lectures.length+' 讲课程　/　已开放 '+ready.length+' 讲</p>'+selector+'</div>'+axisArt()+'</section><div class="layout"><div>'+chapters.map(chapterBlock).join('')+'</div><aside><section class="panel"><h2>本期学习记录</h2><div class="metrics"><div><strong>'+regularDone+'</strong><small>常规已掌握</small></div><div><strong>'+wrongCount+'</strong><small>待订正</small></div></div><div class="track"><i style="width:'+progress+'%"></i></div><p class="fine">常规进度 '+regularDone+' / '+regularTotal+' 道 · 选做已掌握 '+optionalDone+' 道</p>'+backupTools()+'</section><section class="panel aside-nav"><h2>篇章索引</h2>'+chapters.map((c,i)=>'<button class="jump" data-act="chapter" data-id="'+i+'">'+esc(c)+' <span aria-hidden="true">↘</span></button>').join('')+'</section></aside></div>';
+}
+function hintBlock(q) {
+  const n=hintStages.get(keyFor(q.id))||0;
+  const labels = q.tier === 'L4'
+    ? ['提示 1 · 破题方向', '提示 2 · 关键一步', '完整分步证明']
+    : ['提示 1 · 核心模型', '提示 2 · 关键第一步', '完整分步解析'];
+  const items=[q.level1_hint,q.level2_hint,q.level3_solution];
+  let html='';
+  for(let i=0;i<n;i++) html+='<section class="hint-body"><b>'+labels[i]+'</b><div class="text">'+rich(items[i])+'</div>'+(i===2?'<p class="text"><b>答案</b>'+rich(q.answer)+'</p>':'')+'</section>';
+  return html+(n<3?'<button class="hint-btn" data-act="hint">查看'+labels[n]+'</button>':'');
+}
+function marks(q) {
+  const key=keyFor(q.id);
+  return ['mastered','wrong'].map((k,i)=>{
+    const on=records[k].includes(key);
+    const names=i?['加入错题本','移出错题本']:['标记掌握','已掌握 ✓'];
+    return '<button aria-pressed="'+on+'" data-act="'+k+'">'+names[+on]+'</button>';
+  }).join('');
+}
+function card(q) {
+  const oi=origins.indexOf(q.origin_tag);
+  return '<article class="qcard" tabindex="-1" id="q-'+esc(q.id)+'" data-q="'+esc(q.id)+'"><div class="badges"><span class="badge o'+oi+'">'+esc(q.origin_tag)+'</span><span class="badge '+q.tier+'">'+q.tier+' '+tiers[q.tier]+'</span></div><h3>'+esc(q.title)+'</h3><div class="tags">'+q.model_tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="problem text">'+rich(q.stem)+'</div>'+
+    (q.image_path?'<button class="photo" data-act="zoom"><img loading="lazy" src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'题图"><span>'+esc((q.source_ref||'数轴示意图').replace(/PDF/g,'电子版'))+' · 点击放大 ↗</span></button>':'')+
+    '<div class="hints">'+hintBlock(q)+'</div><div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+(q.related_ids.length?'<button data-act="related">练一道同模型题</button>':'')+'<button class="coach" data-act="coach">复制本题问豆包 / DeepSeek</button></div></article>';
+}
+function extensionCard(e) {
+  return '<article class="ext" id="ext-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3><div class="text">'+rich(e.motivation)+'</div><details><summary>查看原理推导与示范例题</summary><div class="ext-body"><h4>原理推导</h4><div class="text">'+rich(e.derivation)+'</div><h4>示范例题</h4><div class="text">'+rich(e.example)+'</div></div></details><button class="solid" data-act="practice" data-id="'+esc(e.id)+'">立刻刷这 '+e.practice_ids.length+' 道配套专项练 →</button></article>';
+}
+function chooseTab(q) {
+  switch (q.origin_tag) {
+    case '二试附加挑战': return 'challenge';
+    case '拓展专项练': return 'extension';
+    case 'AI变式补充': return 'variation';
+    default: return 'core';
+  }
+}
+function regularDoneInLesson() {
+  return current.data.questions.filter(q => q.tier !== 'L4' && records.mastered.includes(keyFor(q.id))).length;
+}
+const bookLabels = {handout: '讲义', workbook: '练习册'};
+
+function readerLink(id) {
+  const {params} = getRoute();
+  if (id) params.set('read', id);
+  else params.delete('read');
+  return '#' + current.volume.id + '/' + current.lecture.id + (params.toString() ? '?' + params : '');
+}
+
+function readingPicture(block) {
+  return '<button class="photo book-photo" data-act="book-zoom">' +
+    '<img loading="lazy" src="' + esc(block.image_path) + '" alt="' + esc(block.caption) + '">' +
+    '<span>' + esc(block.caption) + ' · 点击放大 ↗</span></button>';
+}
+
+function readerPreview(data) {
+  const map = data.original_readings.find(a => a.kind === 'map');
+  const figure = map?.blocks.find(b => b.image_path);
+  const read = data.original_readings.find(a => a.kind === 'reading');
+  const sectionCount = data.knowledge_guide.reduce((sum, g) => sum + g.sections.length, 0);
+  return '<section class="book-preview" aria-labelledby="book-preview-title">' +
+    '<div><span class="book-label">课前阅读</span><h2 id="book-preview-title">原书《知识导航与阅读》</h2>' +
+    '<p>知识导航 ' + sectionCount + ' 节' + (read ? ' · 趣味阅读《' + esc(read.title) + '》' : '') + '</p>' +
+    '<div class="book-links"><a class="solid" href="' + esc(readerLink('contents')) + '">打开知识导航 →</a>' +
+    (read ? '<a href="' + esc(readerLink(read.id)) + '">读《' + esc(read.title) + '》</a>' : '') +
+    '</div></div>' + (figure ? readingPicture(figure) : '') + '</section>';
+}
+
+function blocksHTML(blocks) {
+  return blocks.map(b => {
+    if (b.image_path) return readingPicture(b);
+    if (b.note) return '<aside class="book-note"><strong>编校说明</strong><div class="text">' + rich(b.note) + '</div></aside>';
+    return '<div class="book-paragraph text">' + rich(b.text) + '</div>';
+  }).join('');
+}
+
+function sourceLabel(book, blocks) {
+  const pages = [...new Set(blocks.map(b => b.page))];
+  const range = pages.length === 1 ? pages[0] : pages[0] + '–' + pages[pages.length - 1];
+  return bookLabels[book] + ' · 电子版第 ' + range + ' 页';
+}
+
+function readerSection(book, item) {
+  const link = item.related_extension ? current.data.extensions.find(e => e.id === item.related_extension) : null;
+  return '<details class="reader-section" id="read-' + esc(item.id) + '"><summary>' + esc(item.title) +
+    '</summary><div class="reader-body"><small class="fine">' + sourceLabel(book, item.blocks) + '</small>' +
+    blocksHTML(item.blocks) + (link ? '<aside class="related-reading"><p>' + esc(item.connection) +
+      '</p><a class="neutral" href="' + esc(routeLink('extension') + '&openext=' + link.id) +
+      '">接着学 · ' + esc(link.title) + ' →</a></aside>' : '') + '</div></details>';
+}
+
+function bookReader(selected) {
+  const {data, lecture} = current;
+  const maps = data.original_readings.filter(a => a.kind === 'map');
+  const sections = data.knowledge_guide.map(group =>
+    '<section id="read-' + esc(group.id) + '" class="reader-group"><h2>' + esc(group.title) + '</h2>' +
+    group.sections.map(item => readerSection(group.book, item)).join('') + '</section>');
+  const panels = [];
+  for (const [kind, title] of [['guide', '讲义知识导航'], ['reading', '原书趣味阅读']]) {
+    const items = data.original_readings.filter(a => a.kind === kind);
+    if (items.length) panels.push('<section class="reader-group"><h2>' + title + '</h2>' +
+      items.map(a => readerSection(a.book, a)).join('') + '</section>');
+  }
+  const originalPages = [];
+  for (const [book, record] of Object.entries(data.source_inventory.books)) {
+    for (const p of record.pages.filter(p => p.facsimile)) {
+      const caption = bookLabels[book] + '第 ' + p.page + ' 页';
+      originalPages.push('<button class="neutral" data-act="scan" data-book="' + esc(book) +
+        '" data-page="' + p.page + '">' + caption + '</button>');
+    }
+  }
+  const originalScans = originalPages.length ? '<details class="reader-section"><summary>逐页核对原图</summary>' +
+    '<div class="book-links reader-body">' + originalPages.join('') + '</div></details>' : '';
+  const home = '<a class="crumb" href="' + esc(readerLink('')) + '">← 返回本讲训练</a>';
+  const jumpLinks = data.knowledge_guide.map(g => [g.id, g.title]);
+  for (const a of data.original_readings.filter(a => a.kind === 'reading')) jumpLinks.push([a.id, a.title]);
+  main.innerHTML = '<div class="lesson-body book-reader">' + home +
+    '<header class="reader-heading"><span class="book-label">' + esc(lecture.title) +
+    '</span><h1>原书《知识导航与阅读》</h1></header>' +
+    maps.map(a => '<section class="reader-map"><h2>' + esc(a.title) + '</h2>' +
+      '<small class="fine">' + sourceLabel(a.book, a.blocks) + '</small>' + blocksHTML(a.blocks) + '</section>').join('') +
+    '<nav class="book-links book-toc" aria-label="阅读目录">' + jumpLinks.map(([id, title]) =>
+      '<a class="neutral" href="' + esc(readerLink(id)) + '">' + esc(title) + '</a>').join('') + '</nav>' +
+    sections.join('') + panels.join('') + originalScans +
+    '<details class="reader-section"><summary>本讲解题速查</summary><div class="reader-body">' +
+    data.handout_summary.map(s => '<h3>' + esc(s.title) + '</h3><div class="text">' + rich(s.content) + '</div>').join('') +
+    '</div></details>' + home + '</div>';
+  const target = document.getElementById('read-' + selected);
+  if (target) {
+    if (target.tagName === 'DETAILS') target.open = true;
+    target.scrollIntoView({block:'start'});
+  } else window.scrollTo(0, 0);
+}
+
+function lesson() {
+  const {volume,lecture,data,tab,tier,ext}=current;
+  const questions=data.questions;
+  const count = regularDoneInLesson();
+  const tabs=Object.entries(tabNames).map(([id,name])=>'<button data-act="tab" data-id="'+id+'" aria-pressed="'+(id===tab)+'" class="'+(id===tab?'active':'')+'">'+name+'</button>').join('');
+  const pills=['',...Object.keys(tiers)].map(t=>'<button data-act="tier" data-id="'+t+'" class="'+(tier===t?'active':'')+'" aria-pressed="'+(tier===t)+'">'+(t?t+' '+tiers[t]:'全部')+'</button>').join('');
+  let body='';
+  if (tab==='extension' && !ext) {
+    body = data.extensions.map(extensionCard).join('');
+    if (tier) {
+      const matches = questions.filter(q => q.tier === tier && chooseTab(q) === 'extension');
+      body += '<div class="bar-head"><b>' + tier + ' 配套专项练 · ' + matches.length + ' 题</b></div>';
+      body += matches.map(card).join('') || '<div class="empty">本层暂无专项练。</div>';
+    }
+  } else {
+    const rows=questions.filter(q=>(!tier||q.tier===tier) && (tab==='review'?records.wrong.includes(keyFor(q.id)):chooseTab(q)===tab) && (!ext||ext.practice_ids.includes(q.id)));
+    body='<div class="bar-head"><b>'+esc(ext?ext.title:tabNames[tab])+' · '+rows.length+' 题</b>'+(ext?'<button data-act="back-ext">全部拓展</button>':'')+'</div>';
+    body+=rows.map(card).join('')||'<div class="empty">'+(tab==='review'?'当前没有待订正题目。做题时点击“加入错题本”，就能在这里复习。':'本层暂无题目。')+'</div>';
+  }
+  if (tab === 'challenge') body = '<p class="optional-note">选做挑战 · 学有余力再刷。常规进度只统计 L1–L3。</p>' + body;
+  main.innerHTML='<div class="lesson-body"><a class="crumb" href="#map?vol='+esc(volume.id)+'">← 课程地图</a><header class="hero lesson-hero"><div class="hero-copy"><div class="overline">'+esc(volume.title)+' · '+esc(lecture.chapter)+' · 第 '+lecture.number+' 讲</div><h1>'+esc(lecture.title)+'</h1><p>'+questions.length+' 道训练题（含 '+lecture.stats.optional_ids.length+' 道选做） · '+data.extensions.length+' 个讲义外拓展</p></div><div class="lesson-count"><strong id="master-count">'+count+'</strong><span>常规已掌握</span></div></header>'+readerPreview(data)+'<nav class="tabs" aria-label="训练模块">'+tabs+'</nav><nav class="pills" aria-label="难度筛选">'+pills+'</nav>'+body+(tab==='review'?'<section class="panel"><h2>学习记录备份</h2>'+backupTools()+'</section>':'')+'</div>';
+}
+async function renderRoute() {
+  const ticket=++renderTicket;
+  hideOverlay(false);
+  const {vol,lec,params}=getRoute();
+  try {
+    if (!manifest) manifest=await readFile('./data/manifest.json');
+    if(ticket!==renderTicket) return;
+    const volume=manifest.volumes.find(v=>v.id===(lec?vol:params.get('vol')))||manifest.volumes[0];
+    const lecture=vol===volume.id && volume.lectures.find(l=>l.id===lec && l.status==='ready');
+    if (!lecture) {
+      current=null;
+      document.title='课程地图 · 竞赛数学训练手册';home(volume);window.scrollTo(0,0);return;
+    }
+    const key=volume.id+'/'+lecture.id;
+    if (!cache.has(key)) {
+      main.innerHTML='<p class="loading">正在打开本讲训练…</p>';
+      cache.set(key,readFile(lecture.data_path).catch(error=>{cache.delete(key);throw error;}));
+    }
+    const data=await cache.get(key);
+    if(ticket!==renderTicket) return;
+    const tab=Object.prototype.hasOwnProperty.call(tabNames,params.get('tab'))?params.get('tab'):'core';
+    const tier=Object.prototype.hasOwnProperty.call(tiers,params.get('tier'))?params.get('tier'):'';
+    const ext=tab==='extension' && data.extensions.find(e=>e.id===params.get('ext'));
+    current={volume,lecture,data,tab,tier,ext};
+    document.title=lecture.title+' · 竞赛数学训练手册';
+    if (params.has('read')) {
+      document.title='原书知识导航与阅读 · '+lecture.title;
+      bookReader(params.get('read'));
+      return;
+    }
+    lesson();
+    const extension = tab === 'extension' && document.getElementById('ext-' + params.get('openext'));
+    if (extension) {
+      extension.querySelector('details').open = true;
+      extension.scrollIntoView({block:'start'});
+      return;
+    }
+    const target=document.getElementById('q-'+params.get('q'));
+    if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}
+    else window.scrollTo(0,0);
+  } catch(err) {
+    if(ticket!==renderTicket) return;
+    main.innerHTML='<div class="empty">课程暂时无法打开，请检查网络后重试。<p><button class="neutral" data-act="retry">重新打开</button></p></div>';
+    console.error(err);
+  }
+}
+function showOverlay(inner,trigger) {
+  launchFocus=trigger;
+  overlay.innerHTML='<button class="close" data-act="close">关闭 ×</button>'+inner;
+  overlay.hidden=false;overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
+  overlay.setAttribute('aria-label',inner.includes('textarea')?'复制本题':'放大题图');
+  main.inert=true;document.querySelector('.mast').inert=true;
+  document.body.style.overflow='hidden';overlay.querySelector('button').focus();
+}
+function hideOverlay(restore=true) {
+  overlay.hidden=true;overlay.innerHTML='';main.inert=false;document.querySelector('.mast').inert=false;
+  document.body.style.overflow='';
+  if(restore && launchFocus && launchFocus.isConnected) launchFocus.focus();
+}
+function manualCopy(text,trigger) {
+  showOverlay('<div class="sheet"><h3>长按全选并复制</h3><textarea readonly aria-label="本题追问内容">'+esc(text)+'</textarea></div>',trigger);
+  overlay.querySelector('textarea').select();
+}
+async function coach(q,trigger) {
+  const prompt=['请做我的初中数学竞赛教练。每轮只问一个能让我继续思考的问题，等我回答再继续。','先问我已知条件、目标或已经尝试的步骤。卡住时只给最小提示。即使我要求直接给答案，也请继续引导我自己推导。不要提前给出选项、最终数值或完整解法。等我交出答案后，再逐步检查。',current.lecture.title+' · '+q.title,q.stem,q.image_path?'本题附图；若你无法看到图，请先请我上传原图或描述刻度与标记。':''].filter(Boolean).join('\n\n');
+  try {
+    if(!navigator.clipboard) throw Error();
+    await navigator.clipboard.writeText(prompt);
+  } catch {
+    const box=document.createElement('textarea');
+    box.value=prompt;box.readOnly=true;box.style.cssText='position:fixed;top:0;left:0;opacity:0';
+    document.body.append(box);box.focus();box.select();box.setSelectionRange(0,box.value.length);
+    let ok=false;try {ok=document.execCommand('copy');} catch {}
+    box.remove();
+    if(!ok){manualCopy(prompt,trigger);return;}
+    trigger.focus({preventScroll:true});
+  }
+  notice('已复制，打开豆包或 DeepSeek 即可粘贴。');
+}
+function exportRecords() {
+  const url=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='数学训练学习记录.json';
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+function updateMark(q,field,article) {
+  const k=keyFor(q.id),on=!records[field].includes(k);
+  records[field]=records[field].filter(v=>v!==k);
+  if(on) {
+    records[field].push(k);
+    const other=field==='mastered'?'wrong':'mastered';
+    records[other]=records[other].filter(v=>v!==k);
+  }
+  save();
+  if(current.tab==='review') {lesson();return;}
+  article.querySelector('.actions-marks').innerHTML=marks(q);
+  document.querySelector('#master-count').textContent = regularDoneInLesson();
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('[data-act]');
+  if(!button) {if(event.target===overlay) hideOverlay();return;}
+  const action=button.dataset.act, id=button.dataset.id;
+  if(action==='chapter') return document.getElementById('chapter-'+id).scrollIntoView();
+  if(action==='retry') return renderRoute();
+  if(action==='import') return document.querySelector('#records-file').click();
+  if(action==='export') return exportRecords();
+  if(action==='close') return hideOverlay();
+  if(!current) return;
+  if (action === 'book-zoom' || action === 'scan') {
+    let src, alt;
+    if (action === 'book-zoom') {
+      const img = button.querySelector('img');
+      src = img.getAttribute('src');
+      alt = img.alt;
+    } else {
+      const book = button.dataset.book;
+      const row = current.data.source_inventory.books[book].pages.find(p => p.page === Number(button.dataset.page));
+      src = row.facsimile;
+      alt = button.textContent;
+    }
+    showOverlay('<div class="zoom book-zoom"><img src="' + esc(src) + '" alt="' + esc(alt) + '"></div>', button);
+    overlay.setAttribute('aria-label','放大原书图文');
+    return;
+  }
+  if (action === 'tab') {
+    const nextTier = id === 'challenge' ? 'L4' : current.tier === 'L4' && id !== 'review' ? '' : current.tier;
+    return jump(routeLink(id, nextTier));
+  }
+  if (action === 'tier') {
+    if (id === 'L4' && current.tab !== 'review') return jump(routeLink('challenge', 'L4'));
+    if (current.tab === 'challenge' && id && id !== 'L4') return jump(routeLink('core', id));
+    return jump(routeLink(current.tab, id, current.ext?.id));
+  }
+  if(action==='practice') return jump(routeLink('extension','',id));
+  if(action==='back-ext') return jump(routeLink('extension'));
+  const article=button.closest('[data-q]');
+  const q=current.data.questions.find(x=>x.id===article?.dataset.q);
+  if(!q) return;
+  if(action==='hint'){
+    hintStages.set(keyFor(q.id),Math.min(3,(hintStages.get(keyFor(q.id))||0)+1));
+    article.querySelector('.hints').innerHTML=hintBlock(q);
+  } else if(action==='mastered'||action==='wrong') updateMark(q,action,article);
+  else if(action==='coach') coach(q,button);
+  else if(action==='zoom') showOverlay('<div class="zoom"><img src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'"></div>',button);
+  else if(action==='related'){
+    const dest=current.data.questions.find(x=>x.id===q.related_ids[0]);
+    if(dest) jump(routeLink(chooseTab(dest),'',dest.extension_id||'',dest.id));
+  }
+});
+document.addEventListener('change',async event=>{
+  if(event.target.id==='volume') return jump('#map?vol='+event.target.value);
+  if(event.target.id!=='records-file') return;
+  const file=event.target.files[0];if(!file) return;
+  try {
+    if(file.size>6*1024*1024) throw Error();
+    const incoming=readRecords(JSON.parse(await file.text()));
+    // Imported marks win for matching questions; unrelated local records survive.
+    const replaced=new Set([...incoming.wrong,...incoming.mastered]);
+    for(const field of ['wrong','mastered']) records[field]=records[field].filter(k=>!replaced.has(k)).concat(incoming[field]);
+    const stored=save();await renderRoute();if(stored) notice('学习记录已合并。');
+  } catch { notice('无法读取这份记录，请选择本站导出的学习记录文件。'); }
+  event.target.value='';
+});
+document.addEventListener('keydown',event=>{
+  if(overlay.hidden) return;
+  if(event.key==='Escape') hideOverlay();
+  if(event.key==='Tab') {
+    const options=Array.from(overlay.querySelectorAll('button,textarea'));
+    const first=options[0],last=options[options.length-1];
+    if(event.shiftKey && document.activeElement===first){event.preventDefault();last.focus();}
+    if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}
+  }
+});
+window.addEventListener('hashchange',renderRoute);
+renderRoute();
