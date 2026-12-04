@@ -44,10 +44,40 @@ function rich(text) {
     return '<span class="formula">'+katex.renderToString(part.slice(cut,-cut),{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'})+'</span>';
   }).join('');
 }
-async function readFile(path) {
-  const response = await fetch(path, {cache:'no-cache'});
-  if (!response.ok) throw Error('文件读取失败');
-  return response.json();
+async function readLocalFile(path) {
+  if (!/^\.\/data\/(?:manifest|[a-z][a-z0-9_-]*\/[a-z][a-z0-9_-]*)\.json$/.test(path)) {
+    throw Error('本地课程数据路径无效');
+  }
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.onload = () => {
+      const data = script.mathTrainingData;
+      script.remove();
+      if (data) resolve(data);
+      else reject(Error('本地课程数据为空'));
+    };
+    script.onerror = () => {
+      script.remove();
+      reject(Error('本地课程数据未能读取'));
+    };
+    script.src = path.replace(/\.json$/, '.local.js');
+    document.head.append(script);
+  });
+}
+
+function readFile(path) {
+  if (!cache.has(path)) {
+    const pending = location.protocol === 'file:' ? readLocalFile(path) :
+      fetch(path, {cache:'no-cache'}).then(response => {
+        if (!response.ok) throw Error('文件读取失败');
+        return response.json();
+      });
+    cache.set(path, pending.catch(error => {
+      cache.delete(path);
+      throw error;
+    }));
+  }
+  return cache.get(path);
 }
 function getRoute() {
   const [path,query] = location.hash.slice(1).split('?');
@@ -371,12 +401,8 @@ async function renderRoute() {
       current=null;
       document.title='课程地图 · 竞赛数学训练手册';home(volume);window.scrollTo(0,0);return;
     }
-    const key=volume.id+'/'+lecture.id;
-    if (!cache.has(key)) {
-      main.innerHTML='<p class="loading">正在打开本讲训练…</p>';
-      cache.set(key,readFile(lecture.data_path).catch(error=>{cache.delete(key);throw error;}));
-    }
-    const data=await cache.get(key);
+    if (!cache.has(lecture.data_path)) main.innerHTML='<p class="loading">正在打开本讲训练…</p>';
+    const data=await readFile(lecture.data_path);
     if(ticket!==renderTicket) return;
     const requestedTab = params.get('tab');
     const tab = requestedTab === 'review' || Object.prototype.hasOwnProperty.call(practiceTypes, requestedTab) ? requestedTab : 'core';
@@ -411,7 +437,10 @@ async function renderRoute() {
     else window.scrollTo(0,0);
   } catch(err) {
     if(ticket!==renderTicket) return;
-    main.innerHTML='<div class="empty">课程暂时无法打开，请检查网络后重试。<p><button class="neutral" data-act="retry">重新打开</button></p></div>';
+    const message = location.protocol === 'file:' ?
+      '本地课程暂时无法打开，请确认首页和 data 文件夹都在完整的发布目录中。' :
+      '课程暂时无法打开，请重新载入。';
+    main.innerHTML='<div class="empty">'+message+'<p><button class="neutral" data-act="retry">重新打开</button></p></div>';
     console.error(err);
   }
 }

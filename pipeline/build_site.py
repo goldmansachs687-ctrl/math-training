@@ -203,12 +203,18 @@ def validate(data, volume, lecture):
                 origins={k: origins[k] for k in ORIGINS}, extensions=len(ext_ids))
 
 
-def write_atomic(path, data):
+def write_atomic(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as tmp:
-        json.dump(data, tmp, ensure_ascii=False, indent=2)
-        tmp.write("\n")
+        tmp.write(text)
     os.replace(tmp.name, path)
+
+
+def write_payload(path, data):
+    write_atomic(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    packed = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    script = f"document.currentScript.mathTrainingData = JSON.parse({json.dumps(packed)});\n"
+    write_atomic(path.with_suffix(".local.js"), script)
 
 
 def main():
@@ -244,10 +250,14 @@ def main():
     print(f"缺图 0；WebP 共 {len(webps)} 张，最大 {largest:,} 字节，上限 150,000 字节。")
     target = DOCS / "data"
     for rel, data in payloads.items():
-        write_atomic(target / rel, data)
-    write_atomic(target / "manifest.json", manifest)
+        write_payload(target / rel, data)
+    write_payload(target / "manifest.json", manifest)
     for old in target.glob("*/*.json"):
         if old.relative_to(target) not in payloads:
+            old.unlink()
+    local_payloads = {rel.with_suffix(".local.js") for rel in payloads}
+    for old in target.glob("*/*.local.js"):
+        if old.relative_to(target) not in local_payloads:
             old.unlink()
     print(f"构建通过，已同步 {len(payloads)} 个讲次数据包。")
 

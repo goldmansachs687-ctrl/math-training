@@ -12,7 +12,9 @@ cd "/Users/shenyujie/初中竞赛教培/AI训练成品"
 .venv/bin/python pipeline/build_site.py
 ```
 
-看到全部通过后，启动本机预览。
+看到全部通过后，可以直接在浏览器打开发布目录里的 `docs/index.html`。本地预览需要保留完整的 `docs` 文件夹。
+
+如果要用 HTTP 预览，可以启动本机服务器。
 
 ```sh
 .venv/bin/python -m http.server 8765 --bind 127.0.0.1 -d docs
