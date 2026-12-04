@@ -273,9 +273,13 @@ function knowledgePage(selected) {
 
 function methodPage() {
   const {data, questionIndex} = current;
-  const methods = (data.method_summary || []).map(method =>
-    '<article class="method-card"><h3>' + esc(method.title) + '</h3><div class="text">' + rich(method.content) +
-    '</div><div class="method-questions"><span>对应题目</span><ul>' + method.question_ids.map(id => {
+  const methods = data.method_summary || [];
+  const covered = new Set(methods.flatMap(method => method.question_ids)).size;
+  const cards = methods.map(method =>
+    '<article class="method-card"><h3>' + esc(method.title) + '</h3><dl class="method-explanation">' +
+    (method.when ? '<dt>什么时候用</dt><dd class="text">' + rich(method.when) + '</dd>' : '') +
+    '<dt>具体怎么做</dt><dd class="text">' + rich(method.content) +
+    '</dd></dl><div class="method-questions"><span>对应题目</span><ul>' + method.question_ids.map(id => {
       const {question, number} = questionIndex.get(id);
       return '<li><a data-question-ref="' + esc(id) + '" href="' + esc(questionLink(question)) +
         '" aria-label="' + esc(number + ' · ' + question.title) + '">' + number + '</a></li>';
@@ -283,7 +287,9 @@ function methodPage() {
   ).join('');
   main.innerHTML = '<div class="lesson-body">' + lessonHeading('summary') +
     '<section class="method-summary" aria-labelledby="method-title"><h2 id="method-title">本讲方法总结</h2>' +
-    (methods || '<div class="empty">本讲的方法总结尚未整理。</div>') + '</section></div>';
+    (cards ? '<p class="fine">覆盖 ' + covered + ' / ' + data.questions.length + ' 道题 · ' +
+      methods.length + ' 种做法</p>' + cards : '<div class="empty">本讲的方法总结尚未整理。</div>') +
+    '</section></div>';
   window.scrollTo(0, 0);
 }
 

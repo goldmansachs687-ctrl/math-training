@@ -151,14 +151,18 @@ def validate(data, volume, lecture):
     questions = data["questions"]
     ids = unique_ids(questions, "题目")
     require(ids, "上线讲次缺题")
-    methods = data.get("method_summary", [])
-    require(isinstance(methods, list), "方法总结应为列表")
-    for method in methods:
-        nonempty(method, "title", "content")
-        references = method["question_ids"]
-        require(isinstance(references, list) and references and
-                all(isinstance(qid, str) and qid in ids for qid in references) and
-                len(references) == len(set(references)), f'{method["title"]} 关联的题号无效或重复')
+    if "method_summary" in data:
+        methods = data["method_summary"]
+        require(isinstance(methods, list) and methods, "方法总结应为非空列表")
+        covered = set()
+        for method in methods:
+            nonempty(method, "title", "when", "content")
+            references = method["question_ids"]
+            require(isinstance(references, list) and references and
+                    all(isinstance(qid, str) and qid in ids for qid in references) and
+                    len(references) == len(set(references)), f'{method["title"]} 关联的题号无效或重复')
+            covered.update(references)
+        require(covered == ids, f"方法总结尚未关联这些题目：{', '.join(sorted(ids - covered))}")
     ext_ids = unique_ids(data["extensions"], "拓展点")
     index = {q["id"]: q for q in questions}
     check_inventory(data, index)

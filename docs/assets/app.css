@@ -1040,10 +1040,13 @@ main {
 .knowledge-panel h3:first-of-type {margin-top: 4px;}
 .method-card {margin: 10px 0;}
 .method-card h3 {margin-top: 0;}
+.method-explanation {margin: 8px 0 0;}
+.method-explanation dt {margin-top: 8px; color: var(--green); font-size: 13px; font-weight: 700;}
+.method-explanation dd {margin: 2px 0 0;}
 .method-questions, .method-questions ul {display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px;}
 .method-questions {margin-top: 8px; color: var(--sub); font-size: 13px;}
 .method-questions ul {list-style: none; margin: 0; padding: 0;}
-.method-questions a {display: inline-flex; align-items: center; min-height: 36px; color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;}
+.method-questions a {display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;}
 .book-links {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 13px;}
 .book-links a {font-size: 14px;}
 .book-links a:not(.solid):not(.neutral) {color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
