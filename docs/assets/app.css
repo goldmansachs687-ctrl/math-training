@@ -8,7 +8,6 @@
   --line: #d8dbce;
   --mint: #e2eddf;
   --gold: #f3bd57;
-  --light: #f8f2d9;
   font: 16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
   color: var(--ink);
   background: var(--paper);
@@ -22,7 +21,7 @@ body {
   margin: 0;
 }
 
-button,a,input {
+button,a,input,select {
   font: inherit;
 }
 
@@ -40,7 +39,7 @@ a {
   text-decoration: none;
 }
 
-button:focus-visible,a:focus-visible,summary:focus-visible {
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible {
   outline: 3px solid #bf7b17;
   outline-offset: 3px;
 }
@@ -431,83 +430,87 @@ main {
   margin: 0 0 12px;
 }
 
-.lesson-hero {
-  grid-template-columns: minmax(0,1fr) auto;
-}
-
-.lesson-hero .hero-copy {
-  padding: 24px 30px;
-}
-
-.lesson-hero h1 {
-  font-size: 34px;
-}
-
-.lesson-count {
-  align-self: center;
-  text-align: right;
-  padding: 20px 30px;
-}
-
-.lesson-count strong {
-  font: 38px/1.1 Georgia,serif;
-  color: var(--light);
-}
-
-.lesson-count span {
-  display: block;
-  font-size: 13px;
-  color: #d9e6d9;
-}
-
 .lesson-body {
   max-width: 875px;
   margin: auto;
 }
 
-.tabs,.pills {
+.lesson-heading {
   display: flex;
-  gap: 5px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 18px;
+  margin-bottom: 14px;
 }
 
-.tabs {
-  border-bottom: 1px solid var(--line);
-  margin-top: 14px;
+.lesson-heading h1 {
+  margin: 2px 0 0;
+  font-size: clamp(28px, 5vw, 38px);
+  line-height: 1.28;
 }
 
-.tabs button {
-  flex: 1;
-  border-bottom: 3px solid transparent;
-  padding: 12px 3px;
+.lesson-heading .fine,.lesson-count {
+  margin: 0;
   color: var(--sub);
-  font-weight: 600;
+  font-size: 13px;
 }
 
-.tabs .active {
-  border-color: var(--green);
+.lesson-count strong {
   color: var(--green);
 }
 
-.pills {
-  overflow: auto;
-  scrollbar-width: thin;
-  padding: 13px 0 4px;
-  gap: 7px;
+.lesson-nav {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
 }
 
-.pills button {
+.lesson-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  border-bottom: 2px solid transparent;
+  color: var(--sub);
   white-space: nowrap;
-  flex: none;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  font-size: 13px;
-  padding: 6px 12px;
 }
 
-.pills .active {
-  background: var(--green);
-  color: white;
+.lesson-nav [aria-current="page"] {
   border-color: var(--green);
+  color: var(--green);
+  font-weight: 700;
+}
+
+.practice-toolbar,.practice-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.practice-toolbar {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.practice-toolbar .fine {
+  margin: 0;
+}
+
+.practice-toolbar select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.practice-toolbar .practice-type {
+  font-weight: 600;
 }
 
 .summary {
@@ -577,16 +580,9 @@ main {
   color: #764e11;
 }
 
-.o4,.L4,.optional-note {
+.o4,.L4 {
   color: #355b72;
   background: #e5eff4;
-}
-
-.optional-note {
-  border-left: 3px solid #84a6ba;
-  padding: 10px 14px;
-  border-radius: 6px;
-  font-size: 14px;
 }
 
 .o3,.L3 {
@@ -735,6 +731,11 @@ main {
   margin: 15px 0 0;
 }
 
+.bar-head h2 {
+  margin: 0;
+  font-size: 1em;
+}
+
 .bar-head button {
   font-size: 13px;
   text-decoration: underline;
@@ -842,9 +843,6 @@ main {
   .hero {
     grid-template-columns: 1fr .8fr;
   }
-  .lesson-hero {
-    grid-template-columns: 1fr auto;
-  }
 }
 
 @media(max-width:650px) {
@@ -931,39 +929,6 @@ main {
   .aside-nav {
     display: none;
   }
-  .lesson-hero {
-    grid-template-columns: minmax(0,1fr) auto;
-  }
-  .lesson-hero .hero-copy {
-    padding: 16px;
-  }
-  .lesson-hero h1 {
-    font-size: 25px;
-  }
-  .lesson-count {
-    padding: 10px 14px 10px 0;
-  }
-  .lesson-count strong {
-    font-size: 25px;
-  }
-  .tabs {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1.25fr .8fr 1fr;
-    gap: 0;
-    margin-top: 8px;
-  }
-  .tabs button {
-    white-space: nowrap;
-    font-size: clamp(12px,3.5vw,14px);
-    padding: 10px 0;
-  }
-  .pills {
-    gap: 5px;
-  }
-  .pills button {
-    font-size: 12px;
-    padding: 6px 8px;
-  }
   .qcard,.ext,.empty {
     padding: 15px;
     margin: 10px 0;
@@ -1013,32 +978,19 @@ main {
 
 
 /* 原书导航与阅读 */
-.book-preview, .reader-map, .reader-section, .reader-heading {
+.reader-map, .reader-section {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--panel);
 }
-.book-preview {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(160px, 36%);
-  align-items: center;
-  gap: 20px;
-  padding: 18px 21px;
-  margin: 14px 0 4px;
-  background: #f1f5ec;
-}
-.book-label {font-size: 13px; font-weight: 650; color: var(--green);}
-.book-preview h2, .reader-heading h1, .reader-map h2, .reader-group h2 {
+.reader-map h2, .reader-group h2 {
   font-family: "Songti SC", "STSong", serif;
   color: var(--ink);
 }
-.book-preview h2, .reader-map h2, .reader-group h2 {font-size: 21px; margin: 3px 0 8px;}
-.book-preview p {font-size: 14px; color: var(--sub); margin: 2px 0 10px;}
+.reader-map h2, .reader-group h2 {font-size: 21px; margin: 3px 0 8px;}
 .book-links {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 13px;}
 .book-links a {font-size: 14px;}
 .book-links a:not(.solid):not(.neutral) {color: var(--green); text-decoration: underline; text-underline-offset: 3px;}
-.reader-heading {background: #e5eee1; padding: 16px 20px;}
-.reader-heading h1 {margin: 3px 0 0; font-size: clamp(24px, 4vw, 34px);}
 .reader-group, .reader-map, .book-toc {margin: 18px 0;}
 .reader-map {padding: 17px 20px;}
 .reader-section {margin: 7px 0; scroll-margin-top: 10px;}
@@ -1056,7 +1008,5 @@ main {
 .book-reader > .crumb:last-child {margin: 20px 0 0;}
 .zoom.book-zoom img {min-width: 0; max-width: none; width: auto;}
 @media (max-width: 600px) {
-  .book-preview {grid-template-columns: 1fr; padding: 13px 15px; gap: 10px;}
-  .book-preview .book-photo img {max-height: 78px;}
   .reader-map {padding: 12px 14px;}
 }
