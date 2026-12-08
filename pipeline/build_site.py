@@ -228,6 +228,8 @@ def main():
     unique_ids(manifest["volumes"], "期数")
     payloads = {}
     for volume in manifest["volumes"]:
+        chapter_start = volume.get("chapter_start", 1)
+        require(type(chapter_start) is int and chapter_start > 0, "期数的起始章号须为正整数")
         nonempty(volume, "title")
         lectures = volume["lectures"]
         unique_ids(lectures, "讲次")

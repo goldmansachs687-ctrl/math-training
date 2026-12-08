@@ -125,6 +125,121 @@
           "data_path": "./data/vol1/lec15.json"
         }
       ]
+    },
+    {
+      "id": "vol2",
+      "title": "第 2 期",
+      "chapter_start": 4,
+      "lectures": [
+        {
+          "id": "lec01",
+          "number": 1,
+          "chapter": "整式篇章",
+          "title": "因式分解基本方法",
+          "status": "ready",
+          "data_path": "./data/vol2/lec01.json"
+        },
+        {
+          "id": "lec02",
+          "number": 2,
+          "chapter": "整式篇章",
+          "title": "巧妙选“元”",
+          "status": "ready",
+          "data_path": "./data/vol2/lec02.json"
+        },
+        {
+          "id": "lec03",
+          "number": 3,
+          "chapter": "整式篇章",
+          "title": "高次多项式的分解",
+          "status": "ready",
+          "data_path": "./data/vol2/lec03.json"
+        },
+        {
+          "id": "lec04",
+          "number": 4,
+          "chapter": "整式篇章",
+          "title": "整式恒等变形",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec05",
+          "number": 5,
+          "chapter": "分式与根式篇章",
+          "title": "分式运算技巧",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec06",
+          "number": 6,
+          "chapter": "分式与根式篇章",
+          "title": "分式恒等变形",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec07",
+          "number": 7,
+          "chapter": "分式与根式篇章",
+          "title": "二次根式的运算",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec08",
+          "number": 8,
+          "chapter": "分式与根式篇章",
+          "title": "根式恒等变形",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec09",
+          "number": 9,
+          "chapter": "二次方程篇章",
+          "title": "特殊方程的解法",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec10",
+          "number": 10,
+          "chapter": "二次方程篇章",
+          "title": "判别式与韦达定理",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec11",
+          "number": 11,
+          "chapter": "二次方程篇章",
+          "title": "方程的根",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec12",
+          "number": 12,
+          "chapter": "二次方程篇章",
+          "title": "方程的构造",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec13",
+          "number": 13,
+          "chapter": "数论篇章",
+          "title": "整除与同余",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec14",
+          "number": 14,
+          "chapter": "数论篇章",
+          "title": "不定方程",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec15",
+          "number": 15,
+          "chapter": "数论篇章",
+          "title": "高斯符号",
+          "status": "coming_soon"
+        }
+      ]
     }
   ]
 }

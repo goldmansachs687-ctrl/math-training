@@ -1,0 +1,1692 @@
+{
+  "id": "lec01",
+  "title": "因式分解基本方法",
+  "handout_summary": [
+    {
+      "title": "分组分解法",
+      "content": "先按相同系数、次数或可配公式分组，使每组出现相同因式。如 $ax-ay+x-y=a(x-y)+(x-y)=(a+1)(x-y)$。用的是整式恒等变形，不必把共同因式除掉。"
+    },
+    {
+      "title": "拆项、添项法",
+      "content": "拆项保持同类项系数和不变，添项必须同时拿走相同的一项。首尾都是平方时，先试着配出一个完全平方，再使用 $A^2-B^2=(A-B)(A+B)$。"
+    },
+    {
+      "title": "十字相乘法",
+      "content": "用 $ac,bd$ 对应二次项和常数项，比较 $ad+bc$ 与一次项系数。核对 $(ax+b)(cx+d)=acx^2+(ad+bc)x+bd$。也可以把反复出现的括号当作新的字母，分解后代回。"
+    },
+    {
+      "title": "分解的范围与检验",
+      "content": "本讲默认在有理系数范围内分解。提出的数与字母都要写在结果中，因式能再分时继续。回乘时要得到原式每一项。参数使最高次项消失时，原来推得的乘积恒等式仍需核对。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "prep-notes",
+      "book": "workbook",
+      "title": "预习笔记",
+      "sections": [
+        {
+          "id": "prep-concept",
+          "title": "一、因式分解的概念",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "1. 定义：把一个多项式化成几个整式的积的形式，这种式子变形叫做因式分解，又叫分解因式。\n2. 实质：是一种恒等变形，是一种化和为积的变形。\n因式分解与整式乘法是相反方向的变形。\n图一：多项式 → 几个整式的积，箭头标“化为”。\n图二：多项式与整式乘积之间有两个反向箭头，向右标“因式分解”，向左标“整式乘法”。\n3. 因式分解对结果的要求：\n（1）每个因式都必须是整式；\n（2）分解到不能再分解为止；\n（3）单项式要写在多项式的前面；\n（4）相同的因式要写成幂的形式。"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol2/lec01/guide-w-diagram.webp",
+              "caption": "预习笔记 · 因式分解与整式乘法的关系"
+            },
+            {
+              "page": 4,
+              "note": "编校说明：能否再分解取决于允许的系数范围。题目无特别说明时，本讲的整系数原题按有理系数多项式处理，并保留提取的整数公因数。"
+            }
+          ]
+        },
+        {
+          "id": "prep-common",
+          "title": "二、提公因式法",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "1. 公因式：多项式各项公共的因式。\n2. 用提公因式法进行因式分解要注意下面几点：\n（1）公因式要提尽；\n（2）将公因式提到括号外时，留在括号内的多项式的首项为正。"
+            }
+          ]
+        },
+        {
+          "id": "prep-formulas",
+          "title": "三、公式法",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "1. 把乘法公式反过来，就可以利用公式将某些多项式写成因式的积的形式，即进行因式分解。\n2. 常用公式：\n（1）平方差公式：$a^2-b^2=(a+b)(a-b)$；\n（2）完全平方公式：$(a\\pm b)^2=a^2\\pm2ab+b^2$；\n（3）立方和、差公式：$a^3\\pm b^3=(a\\pm b)(a^2\\mp ab+b^2)$；\n（4）完全立方公式：$a^3\\pm3a^2b+3ab^2\\pm b^3=(a\\pm b)^3$。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "knowledge-map",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 6,
+          "text": "因式分解基本方法。图中由“因式分解基本方法”分出三支：分组分解法、拆、添项法、十字相乘法。"
+        },
+        {
+          "page": 6,
+          "image_path": "./assets/images/vol2/lec01/knowledge-map.webp",
+          "caption": "因式分解基本方法 · 知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "guide-h-group",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　分组分解法",
+      "blocks": [
+        {
+          "page": 7,
+          "text": "分组分解法：\n一般地，分组分解大致分为三步：\n1. 将原式的项适当分组；\n2. 对每一组进行处理（“提”或“代”）；\n3. 将经过处理的每一组当作一项，再采用“提”或“代”进行分解；\n在进行分组分解时，不仅要看到第二步，而且要看到第三步。\n一个整式的项有许多种分组的方法，初学者往往需要经过尝试才能找到适当的分组方法，但是只要努力实践，多加练习，就会成为有经验的“行家”。"
+        }
+      ]
+    },
+    {
+      "id": "guide-h-cross",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三　十字相乘法",
+      "blocks": [
+        {
+          "page": 10,
+          "text": "十字相乘法：\n先看一个乘法公式 $(x+a)(x+b)=x^2+(a+b)x+ab$。\n利用这个乘法公式，我们可以得到分解形如 $x^2+px+q$ 的二次三项式的方法：\n如果可以得到两个数 $a,b$，使得常数项为两者的积，同时一次项系数为两者的和，也即 $ab=q,a+b=p$，如下图："
+        },
+        {
+          "page": 10,
+          "text": "图一：第一行左 $1$、右 $a$，第二行左 $1$、右 $b$。左上连右下，左下连右上。"
+        },
+        {
+          "page": 10,
+          "image_path": "./assets/images/vol2/lec01/cross-monic.webp",
+          "caption": "十字相乘 · 二次项系数为 1"
+        },
+        {
+          "page": 10,
+          "text": "第一列的积为 $1\\times1=1$ 为二次项系数；\n第二列的积为 $a\\times b=q$ 为常数项；\n列间的交叉乘积和 $1\\times b+1\\times a=a+b=p$ 为一次项系数。\n那么我们就完成了对 $x^2+px+q$ 的因式分解：$x^2+px+q=(x+a)(x+b)$。\n这个方法可以推广到二次项系数不为 $1$ 的情形：\n考虑乘法公式 $(ax+b)(cx+d)=acx^2+(ad+bc)x+bd$。\n于是如果我们想要对形如 $px^2+qx+r$ 的二次三项式进行因式分解，那么就需要探索如下图的十字："
+        },
+        {
+          "page": 10,
+          "text": "图二：第一行左 $a$、右 $b$，第二行左 $c$、右 $d$。左上连右下，左下连右上。"
+        },
+        {
+          "page": 10,
+          "image_path": "./assets/images/vol2/lec01/cross-general.webp",
+          "caption": "十字相乘 · 一般二次三项式"
+        },
+        {
+          "page": 10,
+          "text": "其中：\n第一列的积为 $a\\times c=p$ 为二次项系数；\n第二列的积为 $b\\times d=r$ 为常数项；\n列间的交叉乘积和 $a\\times d+b\\times c=q$ 为一次项系数。\n那么我们就完成了对 $px^2+qx+r$ 的因式分解：$px^2+qx+r=(ax+b)(cx+d)$。"
+        }
+      ]
+    },
+    {
+      "id": "reading-angel",
+      "book": "handout",
+      "kind": "reading",
+      "title": "天使与恶魔",
+      "blocks": [
+        {
+          "page": 18,
+          "text": "数学之美不但体现在漂亮的结论和精妙的证明上，那些尚未解决的数学问题也有让人神魂颠倒的魅力。和哥德巴赫猜想、黎曼假设不同，有些悬而未解的问题趣味性很强，“数学性”非常弱，乍看上去并没有触及深刻的数学理论，似乎是一道可以被瞬间秒杀的数学趣题，让数学爱好者们“不找到一个巧解就不爽”；但令人称奇的是，它们的困难程度却不亚于那些著名的数学猜想，这或许比各个领域中艰深的数学难题更折磨人吧。“天使与恶魔”问题就是一个经典的例子。"
+        },
+        {
+          "page": 18,
+          "text": "天使和恶魔在一个无限大的棋盘上玩游戏。每一次，恶魔可以挖掉棋盘上的任意一个格子，天使则可以在棋盘上飞行 1000 步之后落地；如果天使落在了一个被挖掉的格子上，天使就输了。\n问题：恶魔能否困住天使（在天使周围挖一圈厚度 1000 的坑）？"
+        },
+        {
+          "page": 18,
+          "text": "作为一个经典谜题，“天使与恶魔”真的是伤透了不少数学家的脑筋。看似一个很“正常”的组合游戏，“天使与恶魔”的问题竟然一直没能得到解决。目前已经有的结论是，如果天使每次只能移动一步，恶魔一定能获胜。不过，天使只要能每次飞两步，似乎就已经很无敌了。当然，魔鬼的优势也不小——它不用担心自己“走错”，每多挖一个坑对于它来说都是有利的。\n话说回来，题目作者本人似乎仍然相信天使能赢——他悬赏了 1000 美元征求恶魔必胜的证明，但只悬赏了 100 美元征求天使必胜的证明。"
+        },
+        {
+          "page": 18,
+          "note": "编校说明：原书保留了早期介绍的措辞。按 Conway 的标准规则，一次飞行的步数设有上限，只有落地点不得被挖掉。András Máthé 已证明每次最多飞两步的天使有必胜策略，见《The Angel of Power 2 Wins》，2007，DOI 10.1017/S0963548306008303。"
+        },
+        {
+          "page": 18,
+          "image_path": "./assets/images/vol2/lec01/reading-angel.webp",
+          "caption": "天使与恶魔 · 原书阅读页"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "7–13",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "14–17",
+        "count": 5,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "基础练习",
+        "pages": "5–7",
+        "count": 10,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "9–12",
+        "count": 6,
+        "question_ids": [
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "13",
+        "count": 4,
+        "question_ids": [
+          "w17",
+          "w18",
+          "w19",
+          "w20"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 6,
+        "last_page": 19,
+        "pages": [
+          {
+            "page": 6,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 1 讲题扉及知识互联网结构图。",
+            "question_ids": [],
+            "content_ids": [
+              "knowledge-map"
+            ]
+          },
+          {
+            "page": 7,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "思维探究训练。板块一 分组分解法，知识导航及经典例题 1。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide-h-group"
+            ]
+          },
+          {
+            "page": 8,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块一经典例题 2，以及板块二 拆、添项法和经典例题 3。",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 9,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块二经典例题 4。",
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 10,
+            "kinds": [
+              "例题",
+              "知识导航"
+            ],
+            "description": "板块二经典例题 5，以及板块三 十字相乘法的知识导航。",
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [
+              "guide-h-cross"
+            ]
+          },
+          {
+            "page": 11,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三经典例题 6。",
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 12,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三经典例题 7。",
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 13,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三经典例题 8、9。",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 14,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练第 1 题的第（1）至（6）问。",
+            "question_ids": [
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 15,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1 的第（7）、（8）问及拓展 2。",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 16,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3、4。",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 17,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 5。",
+            "question_ids": [
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 18,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "《天使与恶魔》。",
+            "question_ids": [],
+            "content_ids": [
+              "reading-angel"
+            ]
+          },
+          {
+            "page": 19,
+            "kinds": [
+              "笔记"
+            ],
+            "description": "原书学习笔记页，留给读者记录，页上无正文题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 3,
+        "last_page": 13,
+        "pages": [
+          {
+            "page": 3,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 1 讲题扉。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 4,
+            "kinds": [
+              "预习笔记",
+              "知识导航"
+            ],
+            "description": "预习笔记，包括因式分解的概念、提公因式法和公式法。",
+            "question_ids": [],
+            "content_ids": [
+              "prep-concept",
+              "prep-common",
+              "prep-formulas"
+            ]
+          },
+          {
+            "page": 5,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 1–4。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 6,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 5–7。",
+            "question_ids": [
+              "w05",
+              "w06",
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 7,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 8–10。",
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 8,
+            "kinds": [
+              "答案页"
+            ],
+            "description": "基础练习 1–10 的书后答案和部分演算，仅用于校对题库。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 9,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "复习巩固习题 1 及习题 2 第（1）、（2）问。",
+            "question_ids": [
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 10,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "习题 2 第（3）、（4）问，习题 3，以及习题 4 第（1）、（2）问。",
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 11,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "习题 4 第（3）问以及习题 5。",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 12,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "习题 6。",
+            "question_ids": [
+              "w16"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 13,
+            "kinds": [
+              "习题",
+              "补充练习"
+            ],
+            "description": "补充练习 1–4。",
+            "question_ids": [
+              "w17",
+              "w18",
+              "w19",
+              "w20"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "分组之后的第二次提取",
+      "motivation": "例 1、例 2 先处理每组，再在组与组之间找共同括号。本专题进一步练习两个乘积都含相同括号的情形。",
+      "derivation": "若 $AP+BP$ 中 $P$ 是共同整式，分配律给 $(A+B)P$，不必假设 $P\\ne0$。常见前处理是先由 $(U-V)(U+V)=U^2-V^2$ 提出同一个差，再把剩余部分合并。",
+      "example": "分解 $(x+d)(y+b)-(x+a)(y+b)+(y+d)(x+b)-(y+a)(x+b)$。前两项化为 $(d-a)(y+b)$，后两项化为 $(d-a)(x+b)$。再次提取共同因式，得 $(d-a)(x+y+2b)$，包括 $d=a$ 的情形。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "找缺项配平方差",
+      "motivation": "例 4 先配完全平方，再把多补的部分作为另一个平方。比较中项系数能快速看出这个结构。",
+      "derivation": "若首尾项为 $A^2$ 和 $B^2$，把中项记为 $M$。则 $A^2+M+B^2=(A+B)^2-(2AB-M)$。当 $2AB-M=C^2$ 为整式平方，得 $(A+B-C)(A+B+C)$。若这项不是整式平方，本次配法不能直接使用。",
+      "example": "分解 $x^4+9x^2+81$。$(x^2+9)^2$ 的中间项是 $18x^2$，比原式多 $9x^2=(3x)^2$。因此原式是 $(x^2+9)^2-(3x)^2=(x^2+9-3x)(x^2+9+3x)$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "交叉乘积匹配一次项",
+      "motivation": "例 7 的首项系数不为 1，不能只找常数项的因数和。需要同时看首、末两列的配对。",
+      "derivation": "展开 $(ax+b)(cx+d)$ 得 $acx^2+adx+bcx+bd$。给定 $px^2+qx+r$，找到满足 $ac=p$、$bd=r$、$ad+bc=q$ 的整式或常数，就得到正确分解。两因式对调不改变结果。若一次尝试的交乘和不对，可换常数列的次序或换一对因数。",
+      "example": "分解 $6x^2+5x-4$。首项取 $2x$、$3x$，常数分别取 $-1$、$4$，乘积 $-4$。交乘给 $8x-3x=5x$，所以原式为 $(2x-1)(3x+4)$。回乘后一次项也一致。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "分组与提取公因式",
+      "when": "原式可合为若干组，各组可能出现同一因式，或已有可提取的共同部分。",
+      "content": "先考察每组共同的数字、字母与括号。一对相反的括号先统一方向；必要时用立方和、立方差或平方差把一组化成乘积。把整组看作一项，再提各组共同的因式。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h12",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w11",
+        "w12",
+        "w17",
+        "w18",
+        "w19",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "拆项、添项与平方差",
+      "when": "需要制造一个立方、完全平方或平方差，或一个高次项需要先分成两部分。",
+      "content": "先写目标公式，再加减同一项，保证等式两边等价。配方后使用平方差；若得到的因式还能在有理系数范围内分解，继续做到不能再分。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h10",
+        "h11",
+        "w08",
+        "w09",
+        "w10",
+        "w13",
+        "w14",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c01"
+      ]
+    },
+    {
+      "title": "十字相乘与整体代换",
+      "when": "原式在一个字母或一个能整体看待的式子上呈二次结构。",
+      "content": "先按主元降幂。给首、末项各找一对因子，查两条对角线乘积之和。也可以拆中项，分组提取，再替回原来的整体。若二次项系数可能为零，保留乘积恒等式并单独看是否降次。",
+      "question_ids": [
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h13",
+        "h14",
+        "w15",
+        "w16",
+        "w20",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 先分组再提取",
+      "stem": "分解因式：\n（1）$xy-x-y+1$；\n（2）$5x^3-15x^2-x+3$；\n（3）$x(x-1)-y(y-1)$；\n（4）$ax^3+x+a+1$；\n（5）$x^2-4xy+4y^2-1$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "四项或更多项中，哪些两项先合并后有共同括号？",
+      "level2_hint": "第（1）问把含 $y$ 的两项写在同一组，其余两项单列。",
+      "level3_solution": "（1）把含 $y$ 的两项合成 $y(x-1)$，剩余 $-x+1=-(x-1)$。两组都含 $x-1$。因此分解得 $\\left(x - 1\\right) \\left(y - 1\\right)$。\n（2）前两项为 $5x^2(x-3)$，后两项为 $-(x-3)$。因此分解得 $\\left(x - 3\\right) \\left(5 x^{2} - 1\\right)$。\n（3）先展开成 $(x^2-y^2)-(x-y)$。平方差 $x^2-y^2=(x-y)(x+y)$，提出共同的 $x-y$。因此分解得 $\\left(x - y\\right) \\left(x + y - 1\\right)$。\n（4）把 $ax^3+a$ 合为 $a(x^3+1)$。立方和 $x^3+1=(x+1)(x^2-x+1)$，再和 $x+1$ 一起提因式。因此分解得 $\\left(x + 1\\right) \\left(a x^{2} - a x + a + 1\\right)$。\n（5）前三项恰为 $(x-2y)^2$，原式等于 $(x-2y)^2-1^2$。用平方差公式。因此分解得 $\\left(x - 2 y - 1\\right) \\left(x - 2 y + 1\\right)$。",
+      "answer": "（1）$\\left(x - 1\\right) \\left(y - 1\\right)$。\n（2）$\\left(x - 3\\right) \\left(5 x^{2} - 1\\right)$。\n（3）$\\left(x - y\\right) \\left(x + y - 1\\right)$。\n（4）$\\left(x + 1\\right) \\left(a x^{2} - a x + a + 1\\right)$。\n（5）$\\left(x - 2 y - 1\\right) \\left(x - 2 y + 1\\right)$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 4 页（PDF 第 7 页）",
+      "image_path": "./assets/images/vol2/lec01/h01.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 分组后用公式",
+      "stem": "分解因式：\n（1）$x(x+1)+y(y-1)-2xy$；\n（2）$x^2+ax^2+x+ax-1-a$；\n（3）$4a^2-b^2+c^2-9d^2+4ac+6bd$；\n（4）$x^3+x^2+x-y^3-y^2-y$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "按字母、次数或完全平方的结构分组，有什么共同部分？",
+      "level2_hint": "第（1）问展开两个乘积，把二次项放一组、一次项放一组。",
+      "level3_solution": "（1）展开两乘积并归并成 $(x^2-2xy+y^2)+(x-y)=(x-y)^2+(x-y)$。提出 $x-y$。因此分解得 $\\left(x - y\\right) \\left(x - y + 1\\right)$。\n（2）按是否带 $a$ 分组，得到 $(x^2+x-1)+a(x^2+x-1)$。因此分解得 $\\left(a + 1\\right) \\left(x^{2} + x - 1\\right)$。\n（3）$(4a^2+4ac+c^2)-(b^2-6bd+9d^2)=(2a+c)^2-(b-3d)^2$，用平方差。因此分解得 $\\left(2 a - b + c + 3 d\\right) \\left(2 a + b + c - 3 d\\right)$。\n（4）按同次数成对写成 $(x^3-y^3)+(x^2-y^2)+(x-y)$。前两组分别用立方差和平方差，可一起提出 $x-y$。因此分解得 $\\left(x - y\\right) \\left(x^{2} + x y + x + y^{2} + y + 1\\right)$。",
+      "answer": "（1）$\\left(x - y\\right) \\left(x - y + 1\\right)$。\n（2）$\\left(a + 1\\right) \\left(x^{2} + x - 1\\right)$。\n（3）$\\left(2 a - b + c + 3 d\\right) \\left(2 a + b + c - 3 d\\right)$。\n（4）$\\left(x - y\\right) \\left(x^{2} + x y + x + y^{2} + y + 1\\right)$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 5 页（PDF 第 8 页）",
+      "image_path": "./assets/images/vol2/lec01/h02.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 拆中间项制造共同因式",
+      "stem": "分解因式：\n（1）$x^3-9x+8$；\n（2）$x^4+x^3+4x^2+3x+3$；\n（3）$x^3+6x^2+11x+6$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "拆项"
+      ],
+      "level1_hint": "可以把哪一个系数拆成两份，让各组出现同一括号？",
+      "level2_hint": "第（1）问先提取 $x^3-x$ 的因式，再想办法在其余两项中配出相同因式。",
+      "level3_solution": "（1）将 $-9x$ 写成 $-x-8x$，原式成为 $(x^3-x)-8(x-1)$。又 $x^3-x=x(x-1)(x+1)$，提 $x-1$ 后余下 $x(x+1)-8$。因此分解得 $\\left(x - 1\\right) \\left(x^{2} + x - 8\\right)$。\n（2）把 $4x^2$ 写成 $x^2+3x^2$。前三项成为 $x^2(x^2+x+1)$，后三项成为 $3(x^2+x+1)$。因此分解得 $\\left(x^{2} + 3\\right) \\left(x^{2} + x + 1\\right)$。\n（3）将 $6x^2+11x+6$ 拆为 $x^2+5x^2+5x+6x+6$，分组得到 $x^2(x+1)+5x(x+1)+6(x+1)$。余下 $x^2+5x+6$，用 $2+3=5$，$2\\cdot3=6$ 完成分解。因此分解得 $\\left(x + 1\\right) \\left(x + 2\\right) \\left(x + 3\\right)$。",
+      "answer": "（1）$\\left(x - 1\\right) \\left(x^{2} + x - 8\\right)$。\n（2）$\\left(x^{2} + 3\\right) \\left(x^{2} + x + 1\\right)$。\n（3）$\\left(x + 1\\right) \\left(x + 2\\right) \\left(x + 3\\right)$。",
+      "source_ref": "讲义 · 例 3 · 印刷第 5 页（PDF 第 8 页）",
+      "image_path": "./assets/images/vol2/lec01/h03.webp",
+      "related_ids": [
+        "w13",
+        "h11",
+        "c01"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 添项配成平方差",
+      "stem": "分解因式：\n（1）$x^4-3x^2+1$；\n（2）$x^4-7x^2y^2+81y^4$；\n（3）$x^4+4$；\n（4）$x^2-y^2+2x+6y-8$；\n（5）$x^3+x^2-2$；\n（6）$a^4+2a^3b+3a^2b^2+2ab^3+b^4$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "首尾项能同时看成平方吗？中项还差多少才是完全平方？",
+      "level2_hint": "第（1）问先写出 $(x^2-1)^2$ 并逐项与题设比较。",
+      "level3_solution": "（1）先写成 $x^4-2x^2+1-x^2=(x^2-1)^2-x^2$。把 $x^2$ 视为 $x$ 的平方后作平方差。因此分解得 $\\left(x^{2} - x - 1\\right) \\left(x^{2} + x - 1\\right)$。\n（2）添出配方所需的 $18x^2y^2$，原式等于 $(x^2+9y^2)^2-25x^2y^2$。用平方差。因此分解得 $\\left(x^{2} - 5 x y + 9 y^{2}\\right) \\left(x^{2} + 5 x y + 9 y^{2}\\right)$。\n（3）补上并减去 $4x^2$，得到 $(x^2+2)^2-(2x)^2$。用平方差。因此分解得 $\\left(x^{2} - 2 x + 2\\right) \\left(x^{2} + 2 x + 2\\right)$。\n（4）配方得 $(x+1)^2-(y-3)^2$，其中常数净值为 $1-9=-8$。两平方的和与差分别为 $x+y-2$ 与 $x-y+4$。因此分解得 $\\left(x - y + 4\\right) \\left(x + y - 2\\right)$。\n（5）将常数 $-2$ 拆成两个 $-1$，得到 $(x^3-1)+(x^2-1)$。立方差和平方差分别提出 $x-1$，余项相加得 $x^2+2x+2$。因此分解得 $\\left(x - 1\\right) \\left(x^{2} + 2 x + 2\\right)$。\n（6）展开 $(a^2+ab+b^2)^2$。三个平方给 $a^4+a^2b^2+b^4$，三项两两的两倍积给 $2a^3b+2a^2b^2+2ab^3$，和题设逐项一致。因此分解得 $\\left(a^{2} + a b + b^{2}\\right)^{2}$。",
+      "answer": "（1）$\\left(x^{2} - x - 1\\right) \\left(x^{2} + x - 1\\right)$。\n（2）$\\left(x^{2} - 5 x y + 9 y^{2}\\right) \\left(x^{2} + 5 x y + 9 y^{2}\\right)$。\n（3）$\\left(x^{2} - 2 x + 2\\right) \\left(x^{2} + 2 x + 2\\right)$。\n（4）$\\left(x - y + 4\\right) \\left(x + y - 2\\right)$。\n（5）$\\left(x - 1\\right) \\left(x^{2} + 2 x + 2\\right)$。\n（6）$\\left(a^{2} + a b + b^{2}\\right)^{2}$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 6 页（PDF 第 9 页）",
+      "image_path": "./assets/images/vol2/lec01/h04.webp",
+      "related_ids": [
+        "c01",
+        "e23",
+        "w08"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 连续做两次平方差",
+      "stem": "分解因式：\n（1）$x^4-2(a^2+b^2)x^2+(a^2-b^2)^2$；\n（2）$-a^4-b^4-c^4+2a^2b^2+2b^2c^2+2c^2a^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "把一个整体先配方，第二次分解会出现什么平方？",
+      "level2_hint": "第（1）问把原式视为 $x^2$ 的二次式，配方并保留常数差。",
+      "level3_solution": "（1）先配成 $(x^2-a^2-b^2)^2-(2ab)^2$，因为 $(a^2+b^2)^2-(2ab)^2=(a^2-b^2)^2$。用平方差后得到 $[x^2-(a+b)^2][x^2-(a-b)^2]$，两个括号各再做平方差。因此分解得 $\\left(- a - b + x\\right) \\left(- a + b + x\\right) \\left(a - b + x\\right) \\left(a + b + x\\right)$。\n（2）原式成对组合为 $4a^2b^2-(a^2+b^2-c^2)^2$，展开可核对各项。初次分解得 $[c^2-(a-b)^2][(a+b)^2-c^2]$，再将两个括号各做平方差。因此分解得 $- \\left(a - b - c\\right) \\left(a - b + c\\right) \\left(a + b - c\\right) \\left(a + b + c\\right)$。",
+      "answer": "（1）$\\left(- a - b + x\\right) \\left(- a + b + x\\right) \\left(a - b + x\\right) \\left(a + b + x\\right)$。\n（2）$- \\left(a - b - c\\right) \\left(a - b + c\\right) \\left(a + b - c\\right) \\left(a + b + c\\right)$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 7 页（PDF 第 10 页）",
+      "image_path": "./assets/images/vol2/lec01/h05.webp",
+      "related_ids": [
+        "c01",
+        "e23",
+        "w08"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 二次首一式的十字相乘",
+      "stem": "分解因式：\n（1）$x^2+5x+6$；\n（2）$x^2-6x+8$；\n（3）$x^2-x-6$；\n（4）$-x^2-2x+8$；\n（5）$x^2-20xy+64y^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "每个一次因式的常数项之和、之积要满足什么？",
+      "level2_hint": "第（1）问先列出积为 $6$ 的正整数对，再查它们的和。",
+      "level3_solution": "（1）找两数积为 $6$、和为 $5$，取 $2,3$。把 $5x$ 写成 $2x+3x$ 后分组。因此分解得 $\\left(x + 2\\right) \\left(x + 3\\right)$。\n（2）找两数积为 $8$、和为 $-6$，取 $-2,-4$。以 $-2x-4x$ 代替中项。因此分解得 $\\left(x - 4\\right) \\left(x - 2\\right)$。\n（3）找两数积为 $-6$、和为 $-1$，取 $2,-3$。将两数组成线性因式。因此分解得 $\\left(x - 3\\right) \\left(x + 2\\right)$。\n（4）先提负号，成为 $-(x^2+2x-8)$。取和 $2$、积 $-8$ 的 $4,-2$。因此分解得 $- \\left(x - 2\\right) \\left(x + 4\\right)$。\n（5）把 $y$ 看作另一个字母，$-4y,-16y$ 的和是 $-20y$，积是 $64y^2$，据此构成两个因式。因此分解得 $\\left(x - 16 y\\right) \\left(x - 4 y\\right)$。",
+      "answer": "（1）$\\left(x + 2\\right) \\left(x + 3\\right)$。\n（2）$\\left(x - 4\\right) \\left(x - 2\\right)$。\n（3）$\\left(x - 3\\right) \\left(x + 2\\right)$。\n（4）$- \\left(x - 2\\right) \\left(x + 4\\right)$。\n（5）$\\left(x - 16 y\\right) \\left(x - 4 y\\right)$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 8 页（PDF 第 11 页）",
+      "image_path": "./assets/images/vol2/lec01/h06.webp",
+      "related_ids": [
+        "e31",
+        "v03",
+        "w15"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 二次首项系数不为 1",
+      "stem": "分解因式：\n（1）$3a^2-7a-6$；\n（2）$5x^2+12x-9$；\n（3）$-6x^2-11x+7$；\n（4）$32-12x-27x^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "首项和常数项要怎样配对，交乘才得到原式中的一次项？",
+      "level2_hint": "第（1）问先在十字左列填 $3a$ 和 $a$，再列出常数 $-6$ 的有符号因子对。",
+      "level3_solution": "（1）取首项 $3a,a$，末项 $2,-3$，交乘和 $3a(-3)+a(2)=-7a$。因此分解得 $\\left(a - 3\\right) \\left(3 a + 2\\right)$。\n（2）取首项 $5x,x$，末项 $-3,3$，交乘和 $5x(3)+x(-3)=12x$。因此分解得 $\\left(x + 3\\right) \\left(5 x - 3\\right)$。\n（3）先提出负号得 $-(6x^2+11x-7)$。对括号取首项 $2x,3x$，末项 $-1,7$，交乘和 $14x-3x=11x$。因此分解得 $- \\left(2 x - 1\\right) \\left(3 x + 7\\right)$。\n（4）降幂排列并提出负号，得 $-(27x^2+12x-32)$。取首项 $3x,9x$，末项 $4,-8$，交乘和 $-24x+36x=12x$。因此分解得 $- \\left(3 x + 4\\right) \\left(9 x - 8\\right)$。",
+      "answer": "（1）$\\left(a - 3\\right) \\left(3 a + 2\\right)$。\n（2）$\\left(x + 3\\right) \\left(5 x - 3\\right)$。\n（3）$- \\left(2 x - 1\\right) \\left(3 x + 7\\right)$。\n（4）$- \\left(3 x + 4\\right) \\left(9 x - 8\\right)$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 9 页（PDF 第 12 页）",
+      "image_path": "./assets/images/vol2/lec01/h07.webp",
+      "related_ids": [
+        "w20",
+        "e31",
+        "v03"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 以整块式子作主元",
+      "stem": "分解因式：\n（1）$x^4+7x^2-30$；\n（2）$(x+y)^2-4(x+y)-12$；\n（3）$(x^2+4x+8)^2+3x(x^2+4x+8)+2x^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "有哪些反复出现、可以整块看成一个新量的式子？",
+      "level2_hint": "第（1）问令 $T=x^2$，把原式只用 $T$ 写成一个二次三项式。",
+      "level3_solution": "（1）设 $T=x^2$。以 $10,-3$ 配成积 $-30$、和 $7$，得 $(T+10)(T-3)$，再替回 $T$。因此分解得 $\\left(x^{2} - 3\\right) \\left(x^{2} + 10\\right)$。\n（2）设 $T=x+y$。因 $(-6)\\cdot2=-12$ 且 $-6+2=-4$，得 $(T-6)(T+2)$。因此分解得 $\\left(x + y - 6\\right) \\left(x + y + 2\\right)$。\n（3）设 $T=x^2+4x+8$。因为 $x+2x=3x$、$x\\cdot2x=2x^2$，原式成 $(T+x)(T+2x)$。替回得到 $(x^2+5x+8)(x^2+6x+8)$，再用 $2+4=6$、$2\\cdot4=8$ 分解第二因式。因此分解得 $\\left(x + 2\\right) \\left(x + 4\\right) \\left(x^{2} + 5 x + 8\\right)$。",
+      "answer": "（1）$\\left(x^{2} - 3\\right) \\left(x^{2} + 10\\right)$。\n（2）$\\left(x + y - 6\\right) \\left(x + y + 2\\right)$。\n（3）$\\left(x + 2\\right) \\left(x + 4\\right) \\left(x^{2} + 5 x + 8\\right)$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 10 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/h08.webp",
+      "related_ids": [
+        "e33",
+        "e32",
+        "w16"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 将字母系数也配成因式",
+      "stem": "分解因式：$abcx^2+(a^2b^2+c^2)x+abc$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "首末两项的因子里，哪些组合可使交乘出现平方？",
+      "level2_hint": "先将首项拆成两个含 $x$ 的一次因子，把对应的字母写在十字左列。",
+      "level3_solution": "把 $x$ 作主元。给首项 $abcx^2$ 配成 $(abx)(cx)$，给常数 $abc$ 配成 $(c)(ab)$。交乘和 $(abx)(ab)+(cx)c=(a^2b^2+c^2)x$，确与中项相同。整个推导是乘积恒等式，不要求 $abc$ 非零。因此分解得 $\\left(a b + c x\\right) \\left(a b x + c\\right)$。",
+      "answer": "$\\left(a b + c x\\right) \\left(a b x + c\\right)$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 10 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/h09.webp",
+      "related_ids": [
+        "w20",
+        "e31",
+        "v03"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 多项式分解的混合练习",
+      "stem": "分解因式：\n（1）$x(x-1)(x-2)-6$；\n（2）$32ac^2+15cx^2-48ax^2-10c^3$；\n（3）$(x^2+1)^2+x(x-2)(x^2+x+1)-x^2$；\n（4）$x^{2n}+x^n-\\frac{1}{9}y^{4m}+\\frac{1}{4}$；\n（5）$(a^2+9b^2-1)^2-36a^2b^2$；\n（6）$x^4+2x^3+2x^2+2x+1$；\n（7）$(a+b)^3+(b+c)^3+(c+a)^3+a^3+b^3+c^3$；\n（8）$1+x+x^2+\\cdots+x^{15}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "先看能否提公因式或配成平方差，再找适合的拆法。",
+      "level2_hint": "第（1）问先只展开 $x(x-1)(x-2)$，把三次项与二次项分在同一组。",
+      "level3_solution": "（1）展开 $x(x-1)(x-2)-6=x^3-3x^2+2x-6$。按次数分组为 $x^2(x-3)+2(x-3)$，提共同括号。因此分解得 $\\left(x - 3\\right) \\left(x^{2} + 2\\right)$。\n（2）把含 $a$ 的两项合为 $16a(2c^2-3x^2)$，其余两项为 $-5c(2c^2-3x^2)$，提共同括号。因此分解得 $- \\left(16 a - 5 c\\right) \\left(- 2 c^{2} + 3 x^{2}\\right)$。\n（3）先把第一项和末项合成 $(x^2+1)^2-x^2=x^4+x^2+1=(x^2+x+1)(x^2-x+1)$。与中间一项合并后，余下 $(x^2-x+1)+x(x-2)=2x^2-3x+1=(x-1)(2x-1)$。因此分解得 $\\left(x - 1\\right) \\left(2 x - 1\\right) \\left(x^{2} + x + 1\\right)$。\n（4）设 $T=x^n$、$U=y^{2m}$。原式为 $(T+\\frac12)^2-(\\frac13 U)^2$，作平方差，再把每个因式通分为分母 $6$。因此分解得 $\\frac{\\left(6 x^{n} - 2 y^{2 m} + 3\\right) \\left(6 x^{n} + 2 y^{2 m} + 3\\right)}{36}$。\n（5）先作平方差得 $[a^2+9b^2+6ab-1][a^2+9b^2-6ab-1]$。两个括号分别为 $(a+3b)^2-1$、$(a-3b)^2-1$，再次用平方差。因此分解得 $\\left(a - 3 b - 1\\right) \\left(a - 3 b + 1\\right) \\left(a + 3 b - 1\\right) \\left(a + 3 b + 1\\right)$。\n（6）把 $2x^2$ 分成两项，然后分组为 $x^2(x^2+2x+1)+(x^2+2x+1)$。共同的括号是 $(x+1)^2$。因此分解得 $\\left(x + 1\\right)^{2} \\left(x^{2} + 1\\right)$。\n（7）立方展开后，每个单字母立方出现三次，每个形如 $3a^2b$ 的混合项各出现一次，且没有 $abc$ 项。提出 $3$，其余正好按平方分三组：$a^2(a+b+c)+b^2(a+b+c)+c^2(a+b+c)$。因此分解得 $3 \\left(a + b + c\\right) \\left(a^{2} + b^{2} + c^{2}\\right)$。\n（8）前八项与后八项的关系，是后八项都多了因式 $x^8$，先提得 $(1+x^8)(1+x+\\cdots+x^7)$。同法把八项、四项、两项依次等分，分别得到因式 $1+x^4$、$1+x^2$、$1+x$。这一路只分组，没有除以 $x-1$，所以 $x=1$ 也成立。因此分解得 $\\left(x + 1\\right) \\left(x^{2} + 1\\right) \\left(x^{4} + 1\\right) \\left(x^{8} + 1\\right)$。\n\n编校说明：原书第 4 小问未注明 $m,n$ 的范围。若把原式作为多项式，可令 $m,n$ 为非负整数；当所有写出的幂有定义时，配方所得恒等式也成立。",
+      "answer": "（1）$\\left(x - 3\\right) \\left(x^{2} + 2\\right)$。\n（2）$- \\left(16 a - 5 c\\right) \\left(- 2 c^{2} + 3 x^{2}\\right)$。\n（3）$\\left(x - 1\\right) \\left(2 x - 1\\right) \\left(x^{2} + x + 1\\right)$。\n（4）$\\frac{\\left(6 x^{n} - 2 y^{2 m} + 3\\right) \\left(6 x^{n} + 2 y^{2 m} + 3\\right)}{36}$。\n（5）$\\left(a - 3 b - 1\\right) \\left(a - 3 b + 1\\right) \\left(a + 3 b - 1\\right) \\left(a + 3 b + 1\\right)$。\n（6）$\\left(x + 1\\right)^{2} \\left(x^{2} + 1\\right)$。\n（7）$3 \\left(a + b + c\\right) \\left(a^{2} + b^{2} + c^{2}\\right)$。\n（8）$\\left(x + 1\\right) \\left(x^{2} + 1\\right) \\left(x^{4} + 1\\right) \\left(x^{8} + 1\\right)$。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 11、12 页（PDF 第 14、15 页）",
+      "image_path": "./assets/images/vol2/lec01/h10.webp",
+      "related_ids": [
+        "c01",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 拆出两个平方差",
+      "stem": "分解因式：$x^4+2x^3-9x^2-2x+8$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "拆项"
+      ],
+      "level1_hint": "哪两组成对项同时包含 $x^2-1$？",
+      "level2_hint": "把 $-9x^2+8$ 写成 $-x^2-8(x^2-1)$。",
+      "level3_solution": "将原式写为 $(x^4-x^2)+(2x^3-2x)-8(x^2-1)$，三组都含 $x^2-1$。提取得 $(x^2-1)(x^2+2x-8)$，先分解平方差，再按和 $2$、积 $-8$ 分解后一括号。因此分解得 $\\left(x - 2\\right) \\left(x - 1\\right) \\left(x + 1\\right) \\left(x + 4\\right)$。",
+      "answer": "$\\left(x - 2\\right) \\left(x - 1\\right) \\left(x + 1\\right) \\left(x + 4\\right)$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 12 页（PDF 第 15 页）",
+      "image_path": "./assets/images/vol2/lec01/h11.webp",
+      "related_ids": [
+        "w13",
+        "h03",
+        "c01"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 把双字母三次式分组",
+      "stem": "分解因式：$x^3(a+1)-xy(x-y)(a-b)+y^3(b+1)$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "按参数 $a,b$ 是否出现，能分成哪三组？",
+      "level2_hint": "先展开 $-xy(x-y)(a-b)$，分别写出它所含的 $a$ 项和 $b$ 项。",
+      "level3_solution": "把原式展开后收集带 $a$、带 $b$ 和不带这两个字母的项。三组分别为 $ax(x^2-xy+y^2)$、$by(x^2-xy+y^2)$ 和 $x^3+y^3=(x+y)(x^2-xy+y^2)$。提出三组的共同因式。因此分解得 $\\left(x^{2} - x y + y^{2}\\right) \\left(a x + b y + x + y\\right)$。",
+      "answer": "$\\left(x^{2} - x y + y^{2}\\right) \\left(a x + b y + x + y\\right)$。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 13 页（PDF 第 16 页）",
+      "image_path": "./assets/images/vol2/lec01/h12.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "v01"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 把平方和当成二次式",
+      "stem": "分解因式：$(x+1)^4+(x^2-1)^2+(x-1)^4$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "展开前后两个四次幂时，奇次项会怎样？",
+      "level2_hint": "先只相加 $(x+1)^4$ 和 $(x-1)^4$，保留偶次幂。",
+      "level3_solution": "令 $A=(x+1)^2$、$B=(x-1)^2$，则 $(x^2-1)^2=AB$，原式为 $A^2+AB+B^2$。也可直接把 $(x+1)^4+(x-1)^4$ 的奇次项抵消，得 $2x^4+12x^2+2$；再加 $x^4-2x^2+1$，得 $3x^4+10x^2+3$。令 $T=x^2$，取因式 $3T+1$ 与 $T+3$，交乘和为 $10T$。因此分解得 $\\left(x^{2} + 3\\right) \\left(3 x^{2} + 1\\right)$。",
+      "answer": "$\\left(x^{2} + 3\\right) \\left(3 x^{2} + 1\\right)$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 13 页（PDF 第 16 页）",
+      "image_path": "./assets/images/vol2/lec01/h13.webp",
+      "related_ids": [
+        "e32",
+        "w16",
+        "e33"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 在含参式中找共同二项式",
+      "stem": "分解因式：\n（1）$x^4-x^2(a^2+1)+a^2$；\n（2）$(a-b)x^2+2ax+a+b$；\n（3）$x^2+(a+b+c)x+(a+b)c$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "可否把某个平方或字母和看成一个整体，检查中项和常数项？",
+      "level2_hint": "第（1）问先拆开 $-x^2(a^2+1)$，找出含 $x^2-1$ 的结构。",
+      "level3_solution": "（1）展开中项后重组为 $x^2(x^2-1)-a^2(x^2-1)=(x^2-a^2)(x^2-1)$，再各作平方差。因此分解得 $\\left(- a + x\\right) \\left(a + x\\right) \\left(x - 1\\right) \\left(x + 1\\right)$。\n（2）按 $a,b$ 分为 $a(x^2+2x+1)-b(x^2-1)$，于是有 $a(x+1)^2-b(x+1)(x-1)$。提 $x+1$。当 $a=b$ 时余因式变成常数 $2a$；若还 $a=b=0$，两边都为零。因此分解得 $\\left(x + 1\\right) \\left(a x + a - b x + b\\right)$。\n（3）把 $x^2+(a+b+c)x+(a+b)c$ 看成关于 $x$ 的二次式。$a+b$ 和 $c$ 之和是 $a+b+c$，之积恰为常数项。因此分解得 $\\left(c + x\\right) \\left(a + b + x\\right)$。",
+      "answer": "（1）$\\left(- a + x\\right) \\left(a + x\\right) \\left(x - 1\\right) \\left(x + 1\\right)$。\n（2）$\\left(x + 1\\right) \\left(a x + a - b x + b\\right)$。\n（3）$\\left(c + x\\right) \\left(a + b + x\\right)$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 14 页（PDF 第 17 页）",
+      "image_path": "./assets/images/vol2/lec01/h14.webp",
+      "related_ids": [
+        "e32",
+        "w16",
+        "e33"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "基础练习 1 · 判断是否为因式分解",
+      "stem": "下列从左到右的变形，是因式分解的是（　）。\nA. $(a+3)(a-3)=a^2-9$\nB. $x^2+x-5=x(x+1)-5$\nC. $x^2+1=x\\left(x+\\frac1x\\right)$\nD. $x^2+4x+4=(x+2)^2$",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "判断因式"
+      ],
+      "level1_hint": "右端整体是否为若干整式的乘积？",
+      "level2_hint": "先看 A、B 的等式右边最外层是什么运算。",
+      "level3_solution": "A 从两个因式乘积变为多项式，方向为展开。B 的右端是积减 $5$，整体不是乘积。C 的右端含 $\\frac1x$，因式不是整式，且 $x=0$ 时右端无定义。D 的右端 $(x+2)^2=(x+2)(x+2)$ 是两个整式的乘积。选择 D。",
+      "answer": "D。",
+      "source_ref": "练习册 · 基础练习 1 · 印刷第 3 页（PDF 第 5 页）",
+      "image_path": "./assets/images/vol2/lec01/w01.webp",
+      "related_ids": [
+        "w02",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "基础练习 2 · 辨认指定因式",
+      "stem": "下列多项式中，含有因式 $(y+1)$ 的多项式是（　）。\nA. $y^2-2xy-3x^2$\nB. $(y+1)^2-(y-1)^2$\nC. $(y+1)^2-(y^2-1)$\nD. $(y+1)^2+2(y+1)+1$",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "判断因式"
+      ],
+      "level1_hint": "如果有 $y+1$ 作因式，代入 $y=-1$ 会怎样？",
+      "level2_hint": "先把 A 中的 $y$ 全部替换为 $-1$，把 $x$ 保留为字母。",
+      "level3_solution": "被 $y+1$ 整除等价于代 $y=-1$ 得到关于 $x$ 的零多项式。A 得 $1+2x-3x^2$；B 得 $-4$；C 得 $0$；D 得 $1$。也可把 C 改写为 $(y+1)^2-(y-1)(y+1)=2(y+1)$。选择 C。",
+      "answer": "C。",
+      "source_ref": "练习册 · 基础练习 2 · 印刷第 3 页（PDF 第 5 页）",
+      "image_path": "./assets/images/vol2/lec01/w02.webp",
+      "related_ids": [
+        "w01",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "基础练习 3 · 填出共同的单项式",
+      "stem": "（1）多项式 $6x^3y^2-3x^2y^2+12x^2y^3$ 的公因式是 ______；\n（2）多项式 $-2a^2b^3c-6ab^2c^2-4a^3b^2c^2$ 的公因式是 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提取单项式公因式"
+      ],
+      "level1_hint": "所有项的数字公因数、字母最低次数各是多少？",
+      "level2_hint": "先列出第（1）问三项所含 $x$、$y$ 的两组指数。",
+      "level3_solution": "（1）系数 $6,-3,12$ 的正最大公约数为 $3$，各项的 $x$、$y$ 最小次数都是 $2$，因此填 $3x^2y^2$。\n（2）绝对系数的最大公约数是 $2$，$a,b,c$ 的最低次数分别为 $1,2,1$。各原项系数为负，按书后口径提出负号，填 $-2ab^2c$。提出的因式与正号版本只差一个常数因子 $-1$。",
+      "answer": "（1）$3x^2y^2$。\n（2）$-2ab^2c$。",
+      "source_ref": "练习册 · 基础练习 3 · 印刷第 3 页（PDF 第 5 页）",
+      "image_path": "./assets/images/vol2/lec01/w03.webp",
+      "related_ids": [
+        "w04",
+        "w07",
+        "e11"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "基础练习 4 · 提取数字和两个字母",
+      "stem": "分解因式：$6x^2y^2-4x^2y+8xy^2+2xy$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提取单项式公因式"
+      ],
+      "level1_hint": "四项都有的数字和字母分别是什么？",
+      "level2_hint": "先求 $6,4,8,2$ 的最大公约数，接着记录两个字母的最低次数。",
+      "level3_solution": "四项共享系数因数 $2$ 以及字母 $x,y$ 各一次。逐项提出 $2xy$ 后，余项依次为 $3xy,-2x,4y,1$。因此分解得 $2 x y \\left(3 x y - 2 x + 4 y + 1\\right)$。",
+      "answer": "$2 x y \\left(3 x y - 2 x + 4 y + 1\\right)$。",
+      "source_ref": "练习册 · 基础练习 4 · 印刷第 3 页（PDF 第 5 页）",
+      "image_path": "./assets/images/vol2/lec01/w04.webp",
+      "related_ids": [
+        "w03",
+        "w07",
+        "e11"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "基础练习 5 · 统一两个括号的符号",
+      "stem": "分解因式：$m(x-2y)-n(2y-x)=(x-2y)(\\ \\underline{\\hspace{2em}}\\ )$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "两个括号互差一个什么因数？",
+      "level2_hint": "先把 $2y-x$ 用 $x-2y$ 改写。",
+      "level3_solution": "因为 $2y-x=-(x-2y)$，所以减去 $n(2y-x)$ 等于加上 $n(x-2y)$。提取共同的 $x-2y$ 得 $(x-2y)(m+n)$，空内填 $m+n$。",
+      "answer": "$m+n$。",
+      "source_ref": "练习册 · 基础练习 5 · 印刷第 4 页（PDF 第 6 页）",
+      "image_path": "./assets/images/vol2/lec01/w05.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "基础练习 6 · 提共同括号",
+      "stem": "因式分解：$(a-b)(x-y)-(b-a)(x+y)$；",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "减去含 $b-a$ 的一项时，提出 $a-b$ 后符号怎样？",
+      "level2_hint": "先把两项的第一个括号整理成同一个二项式。",
+      "level3_solution": "用 $b-a=-(a-b)$，原式化为 $(a-b)[(x-y)+(x+y)]$。括号中 $-y$ 和 $y$ 抵消，只余 $2x$。因此分解得 $2 x \\left(a - b\\right)$。",
+      "answer": "$2 x \\left(a - b\\right)$。",
+      "source_ref": "练习册 · 基础练习 6 · 印刷第 4 页（PDF 第 6 页）",
+      "image_path": "./assets/images/vol2/lec01/w06.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "基础练习 7 · 比较幂指数来提公因式",
+      "stem": "分解因式：\n（1）$15a(a-b)^{2n+1}-10ab(b-a)^{2n}$（$n$ 为正整数）\n（2）$4a^{2n+1}b^m-6a^{n+2}b^{m-1}$（$m,n$ 为大于 1 的自然数）",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "分组与提取公因式",
+        "提取单项式公因式"
+      ],
+      "level1_hint": "同底数的幂能提出多少次？符号会不会随指数变化？",
+      "level2_hint": "第（1）问先判断 $2n$ 的奇偶，再把所有的二项式幂统一到底数 $a-b$。",
+      "level3_solution": "（1）$n$ 为正整数，所以 $2n$ 为偶数，$(b-a)^{2n}=(a-b)^{2n}$。提出 $5a(a-b)^{2n}$，余式是 $3(a-b)-2b=3a-5b$。\n（2）因 $n>1$，有 $(2n+1)-(n+2)=n-1>0$。又 $m>1$，较小的 $b$ 指数为 $m-1$。两项提出 $2a^{n+2}b^{m-1}$ 后，第一项余 $2a^{n-1}b$，第二项余 $-3$。",
+      "answer": "（1）$5a(a-b)^{2n}(3a-5b)$。\n（2）$2a^{n+2}b^{m-1}(2a^{n-1}b-3)$。",
+      "source_ref": "练习册 · 基础练习 7 · 印刷第 4 页（PDF 第 6 页）",
+      "image_path": "./assets/images/vol2/lec01/w07.webp",
+      "related_ids": [
+        "w03",
+        "w04",
+        "e11"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "基础练习 8 · 反推被盖住的数字",
+      "stem": "马小虎同学做了一道因式分解的习题，做完之后，不小心让墨水把等式：\n$a^4-\\blacksquare=(a^2+4)(a+2)(a-\\blacktriangle)$ 中的两个数字盖住了，那么式子中的 ■、▲ 处对应的两个数字分别是（　）。\nA. 64，8　 B. 24，3　 C. 16，2　 D. 8，1",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "把字母取成什么值，可让等式一边变成零？",
+      "level2_hint": "选一个能使右端已知的一次因式为零的 $a$ 值，直接代入原恒等式。",
+      "level3_solution": "设被盖住的两个数依次是 $P,Q$。恒等式右侧有因式 $a+2$，令 $a=-2$ 得 $16-P=0$，故 $P=16$。再用 $a^4-16=(a^2+4)(a^2-4)=(a^2+4)(a+2)(a-2)$，比较线性因式可知 $Q=2$。选择 C。",
+      "answer": "C。■ 为 16，▲ 为 2。",
+      "source_ref": "练习册 · 基础练习 8 · 印刷第 5 页（PDF 第 7 页）",
+      "image_path": "./assets/images/vol2/lec01/w08.webp",
+      "related_ids": [
+        "c01",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "基础练习 9 · 对两块式子做平方差",
+      "stem": "分解因式：\n（1）$\\left(3a-\\frac{1}{2}b\\right)^2-\\left(3a+\\frac{1}{2}b\\right)^2$；\n（2）因式分解 $(x^2+4)^2-16x^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "两个平方相减以后，和、差分别会消去哪些项？",
+      "level2_hint": "第（1）问先把两括号分别写在两行，再列出一个括号的减式与加式。",
+      "level3_solution": "（1）把两括号分别记为 $A=3a-\\frac12b$ 和 $B=3a+\\frac12b$，则 $A-B=-b$，$A+B=6a$。按平方差公式相乘。因此分解得 $- 6 a b$。\n（2）把 $16x^2$ 看成 $(4x)^2$，先得 $(x^2+4-4x)(x^2+4+4x)$。前者为 $(x-2)^2$，后者为 $(x+2)^2$。因此分解得 $\\left(x - 2\\right)^{2} \\left(x + 2\\right)^{2}$。",
+      "answer": "（1）$- 6 a b$。\n（2）$\\left(x - 2\\right)^{2} \\left(x + 2\\right)^{2}$。",
+      "source_ref": "练习册 · 基础练习 9 · 印刷第 5 页（PDF 第 7 页）",
+      "image_path": "./assets/images/vol2/lec01/w09.webp",
+      "related_ids": [
+        "c01",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "基础练习 10 · 同时利用平方差与立方和差",
+      "stem": "分解因式：$x^6-1$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "把 $x^6$ 先视为哪个整式的平方？",
+      "level2_hint": "先用一个基础乘法公式把六次式改写成两个三次因式相乘。",
+      "level3_solution": "$x^6-1=(x^3-1)(x^3+1)$。两括号再分别按立方差与立方和展开为 $(x-1)(x^2+x+1)$ 与 $(x+1)(x^2-x+1)$。因此分解得 $\\left(x - 1\\right) \\left(x + 1\\right) \\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right)$。",
+      "answer": "$\\left(x - 1\\right) \\left(x + 1\\right) \\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right)$。",
+      "source_ref": "练习册 · 基础练习 10 · 印刷第 5 页（PDF 第 7 页）",
+      "image_path": "./assets/images/vol2/lec01/w10.webp",
+      "related_ids": [
+        "c01",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "复习巩固 习题 1 · 分组与配平方差",
+      "stem": "分解因式：\n（1）$7x^2-3y+xy-21x$；\n（2）$2(x^2-3ab)+x(4a-3b)$；\n（3）$(a+b)^2+(a+c)^2-(c+d)^2-(b+d)^2$；\n（4）$-2x+y^2-x^2-1$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "可以按共同因式或同一个平方差邻近配对吗？",
+      "level2_hint": "第（1）问把 $7x^2$ 与 $-21x$ 放一起，再处理剩余两项。",
+      "level3_solution": "（1）分组得 $7x(x-3)+y(x-3)$，提出 $x-3$。因此分解得 $\\left(x - 3\\right) \\left(7 x + y\\right)$。\n（2）展开后将 $2x^2-3bx$ 与 $4ax-6ab$ 分组，写成 $x(2x-3b)+2a(2x-3b)$。因此分解得 $\\left(2 a + x\\right) \\left(- 3 b + 2 x\\right)$。\n（3）配成 $(a+b)^2-(b+d)^2$ 和 $(a+c)^2-(c+d)^2$ 两组。分别作平方差，两组共同的因式是 $a-d$，另两因式之和为 $(a+2b+d)+(a+2c+d)=2(a+b+c+d)$。因此分解得 $2 \\left(a - d\\right) \\left(a + b + c + d\\right)$。\n（4）重排成 $y^2-(x^2+2x+1)=y^2-(x+1)^2$，用平方差。把第一因式 $y-x-1$ 提出负号，就和答案排列一致。因此分解得 $- \\left(x - y + 1\\right) \\left(x + y + 1\\right)$。",
+      "answer": "（1）$\\left(x - 3\\right) \\left(7 x + y\\right)$。\n（2）$\\left(2 a + x\\right) \\left(- 3 b + 2 x\\right)$。\n（3）$2 \\left(a - d\\right) \\left(a + b + c + d\\right)$。\n（4）$- \\left(x - y + 1\\right) \\left(x + y + 1\\right)$。",
+      "source_ref": "练习册 · 复习巩固 习题 1 · 印刷第 7 页（PDF 第 9 页）",
+      "image_path": "./assets/images/vol2/lec01/w11.webp",
+      "related_ids": [
+        "e13",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "复习巩固 习题 2 · 分组后再找完全平方",
+      "stem": "分解因式：\n（1）$x^3+y^3+x^2+2xy+y^2$；\n（2）$ax^2-bx^2+bx-ax+a-b$；\n（3）$x^2+y^2-z^2-2xy-2z-1$；\n（4）$(a+2b)^2-2a-4b+1$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "能否认出立方和或二项式的平方？",
+      "level2_hint": "第（1）问把三次项和二次项分两组，再分别尝试乘法公式。",
+      "level3_solution": "（1）立方和与完全平方分成两组：$x^3+y^3=(x+y)(x^2-xy+y^2)$，$x^2+2xy+y^2=(x+y)^2$。提共同的 $x+y$。因此分解得 $\\left(x + y\\right) \\left(x^{2} - x y + x + y^{2} + y\\right)$。\n（2）按 $a,b$ 分组，得到 $a(x^2-x+1)-b(x^2-x+1)$。因此分解得 $\\left(a - b\\right) \\left(x^{2} - x + 1\\right)$。\n（3）前一组是 $(x-y)^2$，后一组是 $-(z+1)^2$，两组合并作平方差。因此分解得 $\\left(x - y - z - 1\\right) \\left(x - y + z + 1\\right)$。\n（4）设 $T=a+2b$，则 $-2a-4b=-2T$。原式成 $T^2-2T+1=(T-1)^2$。因此分解得 $\\left(a + 2 b - 1\\right)^{2}$。",
+      "answer": "（1）$\\left(x + y\\right) \\left(x^{2} - x y + x + y^{2} + y\\right)$。\n（2）$\\left(a - b\\right) \\left(x^{2} - x + 1\\right)$。\n（3）$\\left(x - y - z - 1\\right) \\left(x - y + z + 1\\right)$。\n（4）$\\left(a + 2 b - 1\\right)^{2}$。",
+      "source_ref": "练习册 · 复习巩固 习题 2 · 印刷第 7、8 页（PDF 第 9、10 页）",
+      "image_path": "./assets/images/vol2/lec01/w12.webp",
+      "related_ids": [
+        "e13",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "复习巩固 习题 3 · 添入同一项再分组",
+      "stem": "分解因式：\n（1）$x^3+3x^2-4$；\n（2）$a^3-4a+3$；\n（3）$a^3+3a^2+3a+b^3+3b^2+3b+2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "拆项"
+      ],
+      "level1_hint": "新增和减去哪一项能让两组都出现公式？",
+      "level2_hint": "第（1）问把常数 $-4$ 拆成与 $x^3$、$3x^2$ 分别相组的两个常数。",
+      "level3_solution": "（1）拆成 $(x^3-1)+3(x^2-1)$，分别提出 $x-1$。余下 $x^2+x+1+3(x+1)=x^2+4x+4=(x+2)^2$。因此分解得 $\\left(x - 1\\right) \\left(x + 2\\right)^{2}$。\n（2）拆成 $(a^3-1)-4(a-1)$。用立方差提出 $a-1$，余式为 $a^2+a+1-4$。因此分解得 $\\left(a - 1\\right) \\left(a^{2} + a - 3\\right)$。\n（3）把常数 $2$ 拆成 $1+1$，原式为 $(a+1)^3+(b+1)^3$。立方和的第二因式为 $(a+1)^2-(a+1)(b+1)+(b+1)^2$，展开即为 $a^2-ab+b^2+a+b+1$。因此分解得 $\\left(a + b + 2\\right) \\left(a^{2} - a b + a + b^{2} + b + 1\\right)$。",
+      "answer": "（1）$\\left(x - 1\\right) \\left(x + 2\\right)^{2}$。\n（2）$\\left(a - 1\\right) \\left(a^{2} + a - 3\\right)$。\n（3）$\\left(a + b + 2\\right) \\left(a^{2} - a b + a + b^{2} + b + 1\\right)$。",
+      "source_ref": "练习册 · 复习巩固 习题 3 · 印刷第 8 页（PDF 第 10 页）",
+      "image_path": "./assets/images/vol2/lec01/w13.webp",
+      "related_ids": [
+        "h11",
+        "h03",
+        "c01"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "复习巩固 习题 4 · 配平方后逐层分解",
+      "stem": "分解因式：\n（1）$x^8+x^4+1$；\n（2）$x^4-23x^2+1$；\n（3）$(1+y)^2-2x^2(1+y^2)+x^4(1-y)^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "怎样补项才能得到只差一个平方的式子？",
+      "level2_hint": "第（1）问比较原式与 $(x^4+1)^2$，先把两式相差的项写出来。",
+      "level3_solution": "（1）配成 $(x^4+1)^2-(x^2)^2$，得到 $(x^4+x^2+1)(x^4-x^2+1)$。前者又等于 $(x^2+1)^2-x^2$，继续拆一次；后者在有理系数域内无进一步的因式。因此分解得 $\\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right) \\left(x^{4} - x^{2} + 1\\right)$。\n（2）配成 $(x^2+1)^2-(5x)^2$。因为方差的中间系数是 $2-25=-23$，正好满足题设。因此分解得 $\\left(x^{2} - 5 x + 1\\right) \\left(x^{2} + 5 x + 1\\right)$。\n（3）把 $(1+y)^2$ 展开后重组成 $(1-y)^2+4y$，整理原式为 $(1-x^2)[(1+y)^2-x^2(1-y)^2]$。展开后 $x^2$ 的系数确为 $-[(1+y)^2+(1-y)^2]=-2(1+y^2)$。写成 $(1-x)(1+x)[1+y-x(1-y)][1+y+x(1-y)]$。把第一个和第三个因式各提出一个负号，再展开后两个一次因式就与答案一致。因此分解得 $\\left(x - 1\\right) \\left(x + 1\\right) \\left(x y - x - y - 1\\right) \\left(x y - x + y + 1\\right)$。",
+      "answer": "（1）$\\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right) \\left(x^{4} - x^{2} + 1\\right)$。\n（2）$\\left(x^{2} - 5 x + 1\\right) \\left(x^{2} + 5 x + 1\\right)$。\n（3）$\\left(x - 1\\right) \\left(x + 1\\right) \\left(x y - x - y - 1\\right) \\left(x y - x + y + 1\\right)$。",
+      "source_ref": "练习册 · 复习巩固 习题 4 · 印刷第 8、9 页（PDF 第 10、11 页）",
+      "image_path": "./assets/images/vol2/lec01/w14.webp",
+      "related_ids": [
+        "c01",
+        "e23",
+        "h10"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "复习巩固 习题 5 · 配对二次项与常数项",
+      "stem": "分解因式：\n（1）$x^2-5x+6$；\n（2）$-x^2+xy+2y^2$；\n（3）$3x^2-8x-3$；\n（4）$-12x^2-28x+5$；\n（5）$x^2+144y^2-25xy$；\n（6）$6x^2-7xy+2y^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "哪一对因子能同时给出末项与交乘和？",
+      "level2_hint": "遇到首项系数为负的二次式，先把负号提到外面，再列首、末项分解。",
+      "level3_solution": "（1）$-3,-2$ 的积为 $6$、和为 $-5$，可据此把中项拆开。因此分解得 $\\left(x - 3\\right) \\left(x - 2\\right)$。\n（2）先提出负号，括号中 $x^2-xy-2y^2$ 的中项系数来自 $y-2y=-y$，常数项来自 $y(-2y)=-2y^2$。因此分解得 $- \\left(x - 2 y\\right) \\left(x + y\\right)$。\n（3）取首项 $3x,x$，常数 $1,-3$，交乘和 $-9x+x=-8x$。因此分解得 $\\left(x - 3\\right) \\left(3 x + 1\\right)$。\n（4）提出负号。对 $12x^2+28x-5$ 取首项 $2x,6x$，常数 $5,-1$，交乘和 $-2x+30x=28x$。因此分解得 $- \\left(2 x + 5\\right) \\left(6 x - 1\\right)$。\n（5）将原式依 $x$ 降幂。因 $-16y$ 和 $-9y$ 的和为 $-25y$、积为 $144y^2$，据此分解。因此分解得 $\\left(x - 16 y\\right) \\left(x - 9 y\\right)$。\n（6）首项拆为 $2x,3x$，常数拆为 $-y,-2y$。交乘和 $-4xy-3xy=-7xy$，两末项相乘为 $2y^2$。因此分解得 $\\left(2 x - y\\right) \\left(3 x - 2 y\\right)$。",
+      "answer": "（1）$\\left(x - 3\\right) \\left(x - 2\\right)$。\n（2）$- \\left(x - 2 y\\right) \\left(x + y\\right)$。\n（3）$\\left(x - 3\\right) \\left(3 x + 1\\right)$。\n（4）$- \\left(2 x + 5\\right) \\left(6 x - 1\\right)$。\n（5）$\\left(x - 16 y\\right) \\left(x - 9 y\\right)$。\n（6）$\\left(2 x - y\\right) \\left(3 x - 2 y\\right)$。",
+      "source_ref": "练习册 · 复习巩固 习题 5 · 印刷第 9 页（PDF 第 11 页）",
+      "image_path": "./assets/images/vol2/lec01/w15.webp",
+      "related_ids": [
+        "h06",
+        "e31",
+        "h07"
+      ]
+    },
+    {
+      "id": "w16",
+      "title": "复习巩固 习题 6 · 对复合式十字相乘",
+      "stem": "分解因式：\n（1）$5+7(a+1)-6(a+1)^2$；\n（2）$(a-2b)^2-8(a-2b)+12$；\n（3）$12(x+y)^2+11(x+y)(x-y)+2(x-y)^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "有哪些括号应先当成一个整体，而不必逐项展开？",
+      "level2_hint": "第（1）问令 $T=a+1$，先把原式改写成按 $T$ 降幂的二次式。",
+      "level3_solution": "（1）令 $T=a+1$。原式是 $-6T^2+7T+5=(-3T+5)(2T+1)$，交叉乘积之和为 $-3T+10T$。恢复 $T$ 后，前因式为 $-3a+2$，后因式为 $2a+3$。因此分解得 $- \\left(2 a + 3\\right) \\left(3 a - 2\\right)$。\n（2）令 $T=a-2b$。两数 $-6,-2$ 之积为 $12$，和为 $-8$，故有 $(T-6)(T-2)$。再回代。因此分解得 $\\left(a - 2 b - 6\\right) \\left(a - 2 b - 2\\right)$。\n（3）令 $T=x+y$、$U=x-y$。将首项拆成 $3T,4T$，末项对应拆为 $2U,U$，交乘和为 $3TU+8TU=11TU$。得 $(3T+2U)(4T+U)$，分别代回并合并同类项。因此分解得 $\\left(5 x + y\\right) \\left(5 x + 3 y\\right)$。",
+      "answer": "（1）$- \\left(2 a + 3\\right) \\left(3 a - 2\\right)$。\n（2）$\\left(a - 2 b - 6\\right) \\left(a - 2 b - 2\\right)$。\n（3）$\\left(5 x + y\\right) \\left(5 x + 3 y\\right)$。",
+      "source_ref": "练习册 · 复习巩固 习题 6 · 印刷第 10 页（PDF 第 12 页）",
+      "image_path": "./assets/images/vol2/lec01/w16.webp",
+      "related_ids": [
+        "e33",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "w17",
+      "title": "补充练习 1 · 重排四项",
+      "stem": "分解因式：$ac^2+bd^2-ad^2-bc^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "把共同的字母平方放在一组，会发现哪两个相反的括号？",
+      "level2_hint": "先把含 $c^2$ 的两项排在一起。",
+      "level3_solution": "按含 $c^2,d^2$ 分组，得到 $c^2(a-b)-d^2(a-b)$。提共同因式后，对 $c^2-d^2$ 作平方差。因此分解得 $\\left(a - b\\right) \\left(c - d\\right) \\left(c + d\\right)$。",
+      "answer": "$\\left(a - b\\right) \\left(c - d\\right) \\left(c + d\\right)$。",
+      "source_ref": "练习册 · 补充练习 1 · 印刷第 11 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/w17.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h01"
+      ]
+    },
+    {
+      "id": "w18",
+      "title": "补充练习 2 · 将三次式拆成两组",
+      "stem": "分解因式：$1+(b-a^2)x^2-abx^3$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "常数 $1$ 可与哪个平方组成平方差？",
+      "level2_hint": "先改写成 $(1-a^2x^2)$ 加上余下的两项。",
+      "level3_solution": "把原式拆成 $(1-a^2x^2)+(bx^2-abx^3)$。第一组是 $(1-ax)(1+ax)$，第二组是 $bx^2(1-ax)$。提共同因式 $1-ax$，写成 $-(ax-1)$ 也等价。因此分解得 $- \\left(a x - 1\\right) \\left(a x + b x^{2} + 1\\right)$。",
+      "answer": "$- \\left(a x - 1\\right) \\left(a x + b x^{2} + 1\\right)$。",
+      "source_ref": "练习册 · 补充练习 2 · 印刷第 11 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/w18.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h01"
+      ]
+    },
+    {
+      "id": "w19",
+      "title": "补充练习 3 · 凑出相同平方",
+      "stem": "分解因式：$a(1-b)^2-1+2b-b^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "末三项相加是什么完全平方的相反数？",
+      "level2_hint": "先用括号括起 $-1+2b-b^2$，再提出负号。",
+      "level3_solution": "后三项 $-1+2b-b^2=-(1-b)^2$。相同平方先提出，可得 $(a-1)(1-b)^2$。因为 $(1-b)^2=(b-1)^2$，与答案一致。因此分解得 $\\left(a - 1\\right) \\left(b - 1\\right)^{2}$。",
+      "answer": "$\\left(a - 1\\right) \\left(b - 1\\right)^{2}$。",
+      "source_ref": "练习册 · 补充练习 3 · 印刷第 11 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/w19.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h01"
+      ]
+    },
+    {
+      "id": "w20",
+      "title": "补充练习 4 · 二次式的首末配对",
+      "stem": "分解因式：\n（1）$-x-12+x^2$；\n（2）$4xy-3y^2-x^2$；\n（3）$12x^2-11x-15$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "先排定主元后，哪两个因式能把一次项交乘出来？",
+      "level2_hint": "第（1）问按 $x$ 降幂重排，再列出乘积为 $-12$ 的整数对。",
+      "level3_solution": "（1）依 $x$ 降幂为 $x^2-x-12$，取 $-4,3$；和为 $-1$，积为 $-12$。因此分解得 $\\left(x - 4\\right) \\left(x + 3\\right)$。\n（2）重排并提负号得 $-(x^2-4xy+3y^2)$。用 $-3y,-y$ 配出相应和、积。因此分解得 $- \\left(x - 3 y\\right) \\left(x - y\\right)$。\n（3）首项拆为 $3x,4x$，末项分别取 $-5,3$，交乘和 $9x-20x=-11x$。因此分解得 $\\left(3 x - 5\\right) \\left(4 x + 3\\right)$。",
+      "answer": "（1）$\\left(x - 4\\right) \\left(x + 3\\right)$。\n（2）$- \\left(x - 3 y\\right) \\left(x - y\\right)$。\n（3）$\\left(3 x - 5\\right) \\left(4 x + 3\\right)$。",
+      "source_ref": "练习册 · 补充练习 4 · 印刷第 11 页（PDF 第 13 页）",
+      "image_path": "./assets/images/vol2/lec01/w20.webp",
+      "related_ids": [
+        "e31",
+        "h06",
+        "h07"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "变式 · 分组后提共同括号",
+      "stem": "分解因式：$xy-4x-3y+12$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "含 $x$ 的两项放在一起会留下怎样的另一组？",
+      "level2_hint": "先把前两项提出 $x$，再把后两项放在一起。",
+      "level3_solution": "将含 $x$ 的两项合为 $x(y-4)$，将剩余两项合为 $-3(y-4)$。提取两组共同的 $y-4$。因此分解得 $\\left(x - 3\\right) \\left(y - 4\\right)$。",
+      "answer": "$\\left(x - 3\\right) \\left(y - 4\\right)$。",
+      "related_ids": [
+        "e13",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "变式 · 为四次式配平方差",
+      "stem": "分解因式：$x^4+64$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "首尾分别是哪两个平方？中项差多少？",
+      "level2_hint": "先写出 $(x^2+8)^2$，与原式逐项比较。",
+      "level3_solution": "$(x^2+8)^2=x^4+16x^2+64$。原式等于 $(x^2+8)^2-(4x)^2$。两因式为 $x^2+8-4x$ 与 $x^2+8+4x$。因此分解得 $\\left(x^{2} - 4 x + 8\\right) \\left(x^{2} + 4 x + 8\\right)$。",
+      "answer": "$\\left(x^{2} - 4 x + 8\\right) \\left(x^{2} + 4 x + 8\\right)$。",
+      "related_ids": [
+        "c01",
+        "e23",
+        "h10"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "变式 · 首尾两组因子怎样组合",
+      "stem": "分解因式：$6x^2-11x-10$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "两个常数的乘积为负，交乘和也为负，符号应怎样排列？",
+      "level2_hint": "在纸上写首列 $2x$、$3x$，列出常数 $-10$ 的有符号因子对。",
+      "level3_solution": "首项取 $2x,3x$，常数取 $-5,2$，交乘和 $4x-15x=-11x$，末项是 $-5\\cdot2=-10$。对应的两个一次因式可直接相乘检查。因此分解得 $\\left(2 x - 5\\right) \\left(3 x + 2\\right)$。",
+      "answer": "$\\left(2 x - 5\\right) \\left(3 x + 2\\right)$。",
+      "related_ids": [
+        "h06",
+        "w20",
+        "e31"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "专项入门 · 共同的差",
+      "stem": "分解因式：$x(x+1)-y(y+1)$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "展开后哪些项有机会组成平方差？",
+      "level2_hint": "先展开两个乘积，把二次项分进同一组。",
+      "level3_solution": "展开并重排成 $(x^2-y^2)+(x-y)$。第一个括号按平方差写成 $(x-y)(x+y)$，再合提 $x-y$。因此分解得 $\\left(x - y\\right) \\left(x + y + 1\\right)$。",
+      "answer": "$\\left(x - y\\right) \\left(x + y + 1\\right)$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h12"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "专项进阶 · 两组平方差共有因式",
+      "stem": "分解因式：$(a+x)^2-(b+x)^2+(a+y)^2-(b+y)^2$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "两个不同的平方差，能不能有相同的差因式？",
+      "level2_hint": "先把带 $x$ 的两项另写一行，对它们单独应用平方差。",
+      "level3_solution": "按加了 $x$ 或 $y$ 分两组。第一组为 $(a-b)(a+b+2x)$，后一组为 $(a-b)(a+b+2y)$。提 $a-b$ 后，余项为 $2a+2b+2x+2y$，再提 $2$。因此分解得 $2 \\left(a - b\\right) \\left(a + b + x + y\\right)$。",
+      "answer": "$2 \\left(a - b\\right) \\left(a + b + x + y\\right)$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h12"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "专项综合 · 跨次数提取因式",
+      "stem": "分解因式：$ax^3+bx^3-ax-bx$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "分组与提取公因式",
+        "提公因式"
+      ],
+      "level1_hint": "先按次数还是按参数分组更容易看见共同部分？",
+      "level2_hint": "先将所有三次项合为一组，将所有一次项合为另一组。",
+      "level3_solution": "三次项之和是 $x^3(a+b)$，一次项之和是 $-x(a+b)$。提取 $x(a+b)$ 后剩 $x^2-1$，再作平方差。因此分解得 $x \\left(a + b\\right) \\left(x - 1\\right) \\left(x + 1\\right)$。",
+      "answer": "$x \\left(a + b\\right) \\left(x - 1\\right) \\left(x + 1\\right)$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h01",
+        "h02",
+        "v01"
+      ]
+    },
+    {
+      "id": "e21",
+      "title": "专项入门 · 给代数式加减同一项",
+      "stem": "分解因式：$x^4+1+x^2$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "两端都已经是平方，怎样配出中间项？",
+      "level2_hint": "展开 $(x^2+1)^2$，写出它与原式的差。",
+      "level3_solution": "重排并添减 $x^2$，得到 $(x^2+1)^2-x^2$。平方差两因式为 $x^2+1-x$ 与 $x^2+1+x$。因此分解得 $\\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right)$。",
+      "answer": "$\\left(x^{2} - x + 1\\right) \\left(x^{2} + x + 1\\right)$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "c01",
+        "h10",
+        "w08"
+      ]
+    },
+    {
+      "id": "e22",
+      "title": "专项进阶 · 没有二次项也能配方",
+      "stem": "分解因式：$x^4+324$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "配方后多出来的项可否写成一个平方？",
+      "level2_hint": "先只用首项和常数项选择完全平方的括号。",
+      "level3_solution": "$324=18^2$，而 $(x^2+18)^2$ 比原式多 $36x^2=(6x)^2$。所以原式是平方差 $(x^2+18)^2-(6x)^2$。因此分解得 $\\left(x^{2} - 6 x + 18\\right) \\left(x^{2} + 6 x + 18\\right)$。",
+      "answer": "$\\left(x^{2} - 6 x + 18\\right) \\left(x^{2} + 6 x + 18\\right)$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "c01",
+        "h10",
+        "w08"
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "专项综合 · 对三元式做平方差",
+      "stem": "分解因式：$(a^2+b^2+c^2)^2-4a^2b^2$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "原式的外层是否已经是两个整块平方相减？",
+      "level2_hint": "先把第一项的括号记作一个新字母，确定第二个平方的底式。",
+      "level3_solution": "令 $T=a^2+b^2+c^2$，原式为 $T^2-(2ab)^2$。写成 $(T-2ab)(T+2ab)$ 后替回，括号可分别看成 $(a-b)^2+c^2$ 与 $(a+b)^2+c^2$。因此分解得 $\\left(a^{2} - 2 a b + b^{2} + c^{2}\\right) \\left(a^{2} + 2 a b + b^{2} + c^{2}\\right)$。",
+      "answer": "$\\left(a^{2} - 2 a b + b^{2} + c^{2}\\right) \\left(a^{2} + 2 a b + b^{2} + c^{2}\\right)$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "c01",
+        "h04",
+        "h05"
+      ]
+    },
+    {
+      "id": "e31",
+      "title": "专项入门 · 有负常数的十字相乘",
+      "stem": "分解因式：$6x^2+x-2$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "十字相乘"
+      ],
+      "level1_hint": "常数积是负数，常数的符号怎样配？",
+      "level2_hint": "先列首项 $6x^2$ 的两种正整数拆法，再按一个正、一个负列常数对。",
+      "level3_solution": "取首项 $2x,3x$，常数取 $-1,2$。交乘和为 $4x-3x=x$，常数积是 $-2$。读出相应的两因式。因此分解得 $\\left(2 x - 1\\right) \\left(3 x + 2\\right)$。",
+      "answer": "$\\left(2 x - 1\\right) \\left(3 x + 2\\right)$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h06",
+        "w20",
+        "h07"
+      ]
+    },
+    {
+      "id": "e32",
+      "title": "专项进阶 · 对一个括号十字相乘",
+      "stem": "分解因式：$6(x+1)^2-17(x+1)+12$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "式中的两个 $x+1$ 能否用同一个主元表示？",
+      "level2_hint": "令 $T=x+1$，先按 $T$ 降幂写出三项。",
+      "level3_solution": "设 $T=x+1$。首项取 $2T,3T$，两常数取 $-3,-4$，交乘和 $-8T-9T=-17T$。得到 $(2T-3)(3T-4)$，替回后为 $(2x-1)(3x-1)$。因此分解得 $\\left(2 x - 1\\right) \\left(3 x - 1\\right)$。",
+      "answer": "$\\left(2 x - 1\\right) \\left(3 x - 1\\right)$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h13",
+        "h14",
+        "h08"
+      ]
+    },
+    {
+      "id": "e33",
+      "title": "专项综合 · 双整体的二次三项式",
+      "stem": "分解因式：$6(x+y)^2-11(x+y)(x-y)+3(x-y)^2$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "十字相乘与整体代换",
+        "整体代换"
+      ],
+      "level1_hint": "能把原式看成两个整块式子的齐次二次式吗？",
+      "level2_hint": "分别给 $x+y$ 和 $x-y$ 取一个字母名，按新字母整理后再做十字配对。",
+      "level3_solution": "设 $T=x+y$、$U=x-y$。给首项拆为 $2T,3T$，末项放 $-3U,-U$，交乘和 $-2TU-9TU=-11TU$。于是原式为 $(2T-3U)(3T-U)$。代回后第一因式是 $-x+5y$，第二因式是 $2x+4y$，提出常数因数即可。因此分解得 $- 2 \\left(x - 5 y\\right) \\left(x + 2 y\\right)$。",
+      "answer": "$- 2 \\left(x - 5 y\\right) \\left(x + 2 y\\right)$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h08",
+        "w16",
+        "h13"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "二试挑战 · 哪些四次和可以是素数",
+      "stem": "设 $n,m$ 为正整数。求所有使 $n^4+4m^4$ 为素数的有序数对 $(n,m)$，并证明无其他情形。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "拆项、添项与平方差",
+        "配方与平方差"
+      ],
+      "level1_hint": "能否把四次和改写成两个正整数因式？",
+      "level2_hint": "先展开 $(n^2+2m^2)^2$，比较它与题设四次和的差。",
+      "level3_solution": "设 $A=n^2+2m^2$。由于 $A^2=n^4+4n^2m^2+4m^4$，原式为 $A^2-(2nm)^2$。平方差给出 $[n^2-2nm+2m^2][n^2+2nm+2m^2]$。\n小因式等于 $(n-m)^2+m^2$，是正整数；大因式等于 $(n+m)^2+m^2$，至少为 $5$。所以原式若为素数，小因式必须为 $1$。因 $m$ 为正整数，$m^2\\ge1$，只能 $m=1$ 且 $n-m=0$，即 $n=1$。\n代回 $n=m=1$ 得 $1^4+4=5$，确为素数。必要条件与充分条件均已核对。",
+      "answer": "只有 $(n,m)=(1,1)$，得到素数 $5$。",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ]
+}

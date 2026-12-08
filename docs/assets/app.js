@@ -130,7 +130,8 @@ function home(volume) {
     }
   }
   const progress = regularTotal ? Math.round(100 * regularDone / regularTotal) : 0;
-  const chapterBlock = (chapter,i) => '<section class="chapter" id="chapter-'+i+'"><h2 class="section-title"><small>第 '+(i+1)+' 章</small>'+esc(chapter)+'</h2>'+
+  const chapterStart = volume.chapter_start ?? 1;
+  const chapterBlock = (chapter,i) => '<section class="chapter" id="chapter-'+i+'"><h2 class="section-title"><small>第 '+(chapterStart+i)+' 章</small>'+esc(chapter)+'</h2>'+
     volume.lectures.filter(l=>l.chapter===chapter).map(l=>{
       const no = String(l.number).padStart(2,'0');
       if (l.status!=='ready') return '<div class="soon"><span class="num">'+no+'</span><strong>'+esc(l.title)+'</strong><span class="status">即将更新</span></div>';
