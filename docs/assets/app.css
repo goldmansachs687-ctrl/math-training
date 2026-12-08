@@ -841,14 +841,19 @@ main {
   padding: 16px;
 }
 
-#overlay .close {
+.overlay-controls {
   align-self: flex-end;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.overlay-controls button {
   color: white;
   background: #324c40;
   padding: 9px 15px;
   border: 1px solid #728478;
   border-radius: 8px;
-  margin-bottom: 12px;
 }
 
 .zoom {
@@ -861,9 +866,12 @@ main {
 
 .zoom img {
   width: auto;
-  min-width: min(86vw,900px);
-  max-width: none;
+  max-width: 100%;
   display: block;
+}
+
+.zoom.original-size img {
+  max-width: none;
 }
 
 .sheet {
@@ -1036,10 +1044,6 @@ main {
   .bar-head {
     font-size: 14px;
   }
-  .zoom img {
-    min-width: 100%;
-    max-width: 1100px;
-  }
   .hero p {
     line-height: 1.55;
   }
@@ -1096,7 +1100,6 @@ main {
 .related-reading {background: #eef4e9; border-color: #7f9f7d;}
 .related-reading p {margin: 0 0 8px;}
 .related-reading a {display: inline-block;}
-.zoom.book-zoom img {min-width: 0; max-width: none; width: auto;}
 @media (max-width: 600px) {
   .reader-map, .knowledge-panel, .method-card {padding: 12px 14px;}
 }

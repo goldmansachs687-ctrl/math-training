@@ -202,11 +202,14 @@ def lecture13():
     first = (a+b)**2011*x - a*b*x/(a+b) - a + b - 5
     second = (2*k*x + a)/3 - (x - b*k)/6 - 2
     constants = sp.solve(sp.Poly(second.subs(x, 1), k).all_coeffs(), (a, b))
+    degenerate = second.subs(k, Q(1, 4))
     yield "h03", (
         values == {a: 2, b: -3}, roots(first.subs(values)) == sp.FiniteSet(-Q(10, 7)),
+        x not in degenerate.free_symbols,
+        roots(degenerate.subs({a: 0, b: 0})) == E,
+        roots(degenerate.subs(constants)) == R,
         (2*a + 3*b).subs(constants) == 1,
         equal(second.subs(constants), (4*k - 1)*(x - 1)/6),
-        roots(second.subs(constants).subs(k, Q(1, 4))) == R,
     )
     first = k*x + b - ((3*k - 1)*x + 2)
     yield "h04", (
@@ -531,7 +534,7 @@ SIGNATURES = {'lec12': {'h01': 'c83ff604ef425feb7eb5056482377c2a53ebebd74f668137
            'c01': 'fc8db556d6a9e731e00b28bb086b7de2bd57b873176004c6d39391311ed4ed34'},
  'lec13': {'h01': '1a63fffdad54a42b5325abe47629172c008d478204fe624f59be4b85d97488dc',
            'h02': 'e7159a71ece20402360fe197115bdeb4b6f74906c19d072ed221cde1d8b6697b',
-           'h03': 'af300ddffdbd8d1e94d6ea7c973cda5e7b4af0f93f267d260682f87ec07b7b90',
+           'h03': '1a54c29bd05d997598bd0b29f71ae114f07ff4574deb6fd6e6e8257797095867',
            'h04': '3b55d99876b1ee4549b796ab682e7ac503d174df6ee844996534bc820a40e0fa',
            'h05': 'd2b5d0dfe53c47b509da79ac6c5984dd36092742451495279e7b74586d519ad8',
            'h06': 'aa19c30815f2bc48a66f90eac9b7b4528b5e2a7e416d167464072d56998daa27',

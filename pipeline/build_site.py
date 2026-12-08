@@ -38,10 +38,16 @@ def nonempty(row, *keys):
 
 def check_picture(q, volume, lecture):
     image = q.get("image_path")
-    if not image:
+    if image:
+        check_image_file(image, volume, lecture)
+    else:
         require(q["origin_tag"] not in ORIGINS[:2], f'{q["id"]} 缺原题图')
-        return
-    check_image_file(image, volume, lecture)
+    figures = q.get("answer_figures", [])
+    require(isinstance(figures, list), f'{q["id"]} 解析图应为列表')
+    for figure in figures:
+        require(isinstance(figure, dict), f'{q["id"]} 解析图格式不合法')
+        nonempty(figure, "image_path", "caption", "alt")
+        check_image_file(figure["image_path"], volume, lecture)
 
 
 def check_image_file(image, volume, lecture):

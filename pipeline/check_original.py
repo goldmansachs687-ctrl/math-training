@@ -34,12 +34,12 @@ def v01(q):
 
 
 def v02(q):
-    F = k*(k+1)*(k+2)*(k+3)
-    term = k*(k+1)*(k+2)
-    equal(F-F.subs(k, k-1), 4*term)
-    closed = F.subs(k,n)/4
-    equal(s.summation(term, (k,1,n)), closed)
-    assert q["answer"] == r"$\frac{n(n+1)(n+2)(n+3)}{4}$"
+    term = (2*k-1)*(2*k+1)*(2*k+3)
+    four_factors = term*(2*k+5)
+    equal(four_factors-four_factors.subs(k, k-1), 8*term)
+    closed = ((2*n-1)*(2*n+1)*(2*n+3)*(2*n+5)+15)/8
+    equal(s.summation(s.expand(term), (k,1,n)), closed)
+    assert q["answer"] == r"$\frac{(2n-1)(2n+1)(2n+3)(2n+5)+15}{8}$。裂项系数为 $8$。"
 
 
 def v03(q):
@@ -222,7 +222,7 @@ REVIEWED = {
     "c04": "af2e6e84e1baf1ddedb4cdc8cf661de31e81bb742d66f35a7a15447bf9518375",
     "c05": "58b90c17af3da417d8675da8fdc0cbbd0114d2d7eba75c570c0def6f9d66db44",
     "v01": "6a7efcb17b86da84984af0b8da65550ed0c50ed3f5da95019a63c33cee7802d2",
-    "v02": "ef239be32a1b2d6fa2bf30d6e55ea561e72fddc45738c697bc44a698094b7937",
+    "v02": "361d417898fb0974f3944a4beb715fbdfc109160ebf5bc7639388e7c2e622778",
     "v03": "63cddb94db02275fd94ae9597c4f2769f9c1f16943978e10c5544221c71e0690",
     "v04": "7a3a8cd1cce1b380095e85319a148f5a87192297b3421977c4fff058a79fc7df",
     "v05": "ab1e9d58a6a7327d80e1c87d9f2d7f8939a57f11c14bf02f7bbd2ed70e2f2f5a",

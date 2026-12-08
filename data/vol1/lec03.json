@@ -728,8 +728,8 @@
       "level3_solution": "同号时 $|a+b|=8,|a-b|=2$；异号时 $|a+b|=2,|a-b|=8$。两种情况下其差的绝对值都是 $6$。",
       "answer": "$6$。",
       "related_ids": [
-        "v02",
-        "h02"
+        "h02",
+        "v03"
       ],
       "source_ref": "练习册 · 拓展 1 · 印刷第 27 页（PDF 第 29 页）",
       "image_path": "./assets/images/vol1/lec03/w01.webp"

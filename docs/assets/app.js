@@ -151,7 +151,11 @@ function hintBlock(q, stage) {
 }
 
 function answerBlock(q) {
+  const figures = (q.answer_figures || []).map(figure =>
+    pictureButton(figure.image_path, figure.alt, figure.caption)
+  ).join('');
   return '<h4>答案</h4><div class="text">' + rich(q.answer) + '</div>' +
+    figures +
     '<h4>' + (q.tier === 'L4' ? '分步证明' : '分步解析') +
     '</h4><div class="text">' + rich(q.level3_solution) + '</div>';
 }
@@ -186,7 +190,8 @@ function questionCard(q, instanceId, supplementary = false) {
   const {number} = current.questionIndex.get(q.id);
   const relatedId = !supplementary && q.related_ids.length ? 'related-panel-' + q.id : '';
   return '<article class="qcard" tabindex="-1" id="'+esc(instanceId)+'" data-q="'+esc(q.id)+'"><div class="badges"><span class="badge o'+oi+'">'+esc(q.origin_tag)+'</span><span class="badge '+q.tier+'">'+q.tier+' '+tiers[q.tier]+'</span></div><h3><span class="question-number">'+number+'</span>'+esc(q.title)+'</h3><div class="tags">'+q.model_tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="problem text">'+rich(q.stem)+'</div>'+
-    (q.image_path?'<button class="photo" data-act="zoom"><img loading="lazy" src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'题图"><span>'+esc((q.source_ref||'数轴示意图').replace(/PDF/g,'电子版'))+' · 点击放大 ↗</span></button>':'')+
+    (q.image_path ? pictureButton(q.image_path, q.title + '题图',
+      (q.source_ref || '数轴示意图').replace(/PDF/g, '电子版')) : '') +
     questionHelp(q, instanceId) + '<div class="actions"><span class="actions-marks">'+marks(q)+'</span>'+
     (relatedId ? '<button data-act="related" aria-expanded="false" aria-controls="' +
       esc(relatedId) + '">练一道同模型题</button>' : '') +
@@ -218,10 +223,11 @@ function studyLink(view, read) {
   return lessonLink(view, tab === 'review' ? {read} : {tab,tier,ext:ext?.id,read});
 }
 
-function readingPicture(block) {
-  return '<button class="photo book-photo" data-act="book-zoom">' +
-    '<img loading="lazy" src="' + esc(block.image_path) + '" alt="' + esc(block.caption) + '">' +
-    '<span>' + esc(block.caption) + ' · 点击放大 ↗</span></button>';
+function pictureButton(src, alt, caption, reading = false) {
+  return '<button class="photo' + (reading ? ' book-photo' : '') + '" data-act="' +
+    (reading ? 'book-zoom' : 'zoom') + '">' +
+    '<img loading="lazy" src="' + esc(src) + '" alt="' + esc(alt) + '">' +
+    '<span>' + esc(caption) + ' · 点击放大 ↗</span></button>';
 }
 
 function lessonHeading(active) {
@@ -245,7 +251,7 @@ function lessonHeading(active) {
 
 function blocksHTML(blocks) {
   return blocks.map(b => {
-    if (b.image_path) return readingPicture(b);
+    if (b.image_path) return pictureButton(b.image_path, b.caption, b.caption, true);
     if (b.note) return '<aside class="book-note"><strong>编校说明</strong><div class="text">' + rich(b.note) + '</div></aside>';
     return '<div class="book-paragraph text">' + rich(b.text) + '</div>';
   }).join('');
@@ -444,13 +450,19 @@ async function renderRoute() {
     console.error(err);
   }
 }
-function showOverlay(inner,trigger) {
+function showOverlay(inner, trigger, label, controls = '') {
   launchFocus=trigger;
-  overlay.innerHTML='<button class="close" data-act="close">关闭 ×</button>'+inner;
+  overlay.innerHTML='<div class="overlay-controls">' + controls +
+    '<button class="close" data-act="close">关闭 ×</button></div>' + inner;
   overlay.hidden=false;overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
-  overlay.setAttribute('aria-label',inner.includes('textarea')?'复制本题':'放大题图');
+  overlay.setAttribute('aria-label', label);
   main.inert=true;document.querySelector('.mast').inert=true;
-  document.body.style.overflow='hidden';overlay.querySelector('button').focus();
+  document.body.style.overflow='hidden';overlay.querySelector('.close').focus();
+}
+function showImage(src, alt, trigger, label) {
+  showOverlay('<div class="zoom" role="region" aria-label="图片预览" tabindex="0"><img src="' +
+    esc(src) + '" alt="' + esc(alt) + '"></div>', trigger, label,
+    '<button data-act="image-size">原图大小</button>');
 }
 function hideOverlay(restore=true) {
   overlay.hidden=true;overlay.innerHTML='';main.inert=false;document.querySelector('.mast').inert=false;
@@ -458,7 +470,7 @@ function hideOverlay(restore=true) {
   if(restore && launchFocus && launchFocus.isConnected) launchFocus.focus();
 }
 function manualCopy(text,trigger) {
-  showOverlay('<div class="sheet"><h3>长按全选并复制</h3><textarea readonly aria-label="本题追问内容">'+esc(text)+'</textarea></div>',trigger);
+  showOverlay('<div class="sheet"><h3>长按全选并复制</h3><textarea readonly aria-label="本题追问内容">'+esc(text)+'</textarea></div>',trigger,'复制本题');
   overlay.querySelector('textarea').select();
 }
 async function coach(q,trigger) {
@@ -565,23 +577,23 @@ document.addEventListener('click',event=>{
   if(action==='import') return document.querySelector('#records-file').click();
   if(action==='export') return exportRecords();
   if(action==='close') return hideOverlay();
+  if(action==='image-size') {
+    const view = overlay.querySelector('.zoom');
+    const originalSize = view.classList.toggle('original-size');
+    button.textContent = originalSize ? '适应宽度' : '原图大小';
+    if (!originalSize) view.scrollTo(0, 0);
+    return;
+  }
   if(!current) return;
   if(action==='close-related') return closeRelated(button.closest('.related-panel'));
-  if (action === 'book-zoom' || action === 'scan') {
-    let src, alt;
-    if (action === 'book-zoom') {
-      const img = button.querySelector('img');
-      src = img.getAttribute('src');
-      alt = img.alt;
-    } else {
-      const book = button.dataset.book;
-      const row = current.data.source_inventory.books[book].pages.find(p => p.page === Number(button.dataset.page));
-      src = row.facsimile;
-      alt = button.textContent;
-    }
-    showOverlay('<div class="zoom book-zoom"><img src="' + esc(src) + '" alt="' + esc(alt) + '"></div>', button);
-    overlay.setAttribute('aria-label','放大原书图文');
-    return;
+  if (action === 'zoom' || action === 'book-zoom') {
+    const img = button.querySelector('img');
+    return showImage(img.getAttribute('src'), img.alt, button, '放大图片');
+  }
+  if (action === 'scan') {
+    const book = button.dataset.book;
+    const row = current.data.source_inventory.books[book].pages.find(p => p.page === Number(button.dataset.page));
+    return showImage(row.facsimile, button.textContent, button, '放大原书图文');
   }
   if(action==='practice') return jump(routeLink('extension','',id));
   if(action==='back-ext') return jump(routeLink('extension'));
@@ -607,7 +619,6 @@ document.addEventListener('click',event=>{
     panel.innerHTML = shown ? answerBlock(q) : '';
   } else if(action==='mastered'||action==='wrong') updateMark(q,action);
   else if(action==='coach') coach(q,button);
-  else if(action==='zoom') showOverlay('<div class="zoom"><img src="'+esc(q.image_path)+'" alt="'+esc(q.title)+'"></div>',button);
   else if(action==='related') toggleRelated(q,button);
 });
 document.addEventListener('change',async event=>{
@@ -630,7 +641,7 @@ document.addEventListener('keydown',event=>{
   if(overlay.hidden) return;
   if(event.key==='Escape') hideOverlay();
   if(event.key==='Tab') {
-    const options=Array.from(overlay.querySelectorAll('button,textarea'));
+    const options=Array.from(overlay.querySelectorAll('button,textarea,[tabindex="0"]'));
     const first=options[0],last=options[options.length-1];
     if(event.shiftKey && document.activeElement===first){event.preventDefault();last.focus();}
     if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}

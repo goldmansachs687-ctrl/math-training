@@ -655,7 +655,14 @@
         "h03"
       ],
       "source_ref": "讲义 · 例 1 · 印刷第 130、131 页（PDF 第 133、134 页）",
-      "image_path": "./assets/images/vol1/lec12/h01.webp"
+      "image_path": "./assets/images/vol1/lec12/h01.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h01.webp",
+          "caption": "第（2）问和第（4）问的数轴",
+          "alt": "第（2）问的三个小项依次是 −2 空心向右、1.5 实心向左、−1 和 2 空心且连两点之间。第（4）问从 1 连到 2，两端空心。"
+        }
+      ]
     },
     {
       "id": "h02",
@@ -677,7 +684,14 @@
         "h03"
       ],
       "source_ref": "讲义 · 例 2 · 印刷第 131、132 页（PDF 第 134、135 页）",
-      "image_path": "./assets/images/vol1/lec12/h02.webp"
+      "image_path": "./assets/images/vol1/lec12/h02.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h02.webp",
+          "caption": "第（2）问的数轴",
+          "alt": "−2 实心，从 −2 向右画射线。"
+        }
+      ]
     },
     {
       "id": "h03",
@@ -694,12 +708,20 @@
       "level3_solution": "（1）$2x<8$，所以 $x<4$。（2）乘 12 后 $3x+6\\ge8x-4$，所以 $x\\le2$，从实心 2 向左。各自只取大于零的整数。",
       "answer": "（1）$1,2,3$；（2）$x\\le2$，正整数解为 $1,2$。",
       "related_ids": [
+        "w10",
         "v01",
         "h01",
         "h02"
       ],
       "source_ref": "讲义 · 例 3 · 印刷第 132 页（PDF 第 135 页）",
-      "image_path": "./assets/images/vol1/lec12/h03.webp"
+      "image_path": "./assets/images/vol1/lec12/h03.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h03.webp",
+          "caption": "第（2）问的数轴",
+          "alt": "2 实心，从 2 向左画射线。"
+        }
+      ]
     },
     {
       "id": "h04",
@@ -716,6 +738,7 @@
       "level3_solution": "（1）$-3x\\le-12$，即 $x\\ge4$。（2）$4(2x+1)-12\\ge3(3+5x)$，整理为 $-7x\\ge17$，所以 $x\\le-17/7$。（3）$3(2p-3)\\le4(p+4)-12$，得 $2p\\le13$，筛出正整数。",
       "answer": "（1）$x\\ge4$；（2）$x\\le-\\frac{17}7$；（3）$p=1,2,3,4,5,6$。",
       "related_ids": [
+        "h03",
         "v01",
         "h01",
         "h02"
@@ -738,12 +761,20 @@
       "level3_solution": "（1）限制为 $x>-1/2$ 与 $x\\le1$。（2）限制为 $x>3$ 与 $x\\le4$，3 空心，4 实心，选 C。（3）得 $x\\le4$ 与 $x>-1$。（4）得 $2x>5$ 与 $2x\\le8$。各问取交集。",
       "answer": "（1）D，$(-1/2,1]$；（2）C，$(3,4]$；（3）$(-1,4]$；（4）$(5/2,4]$。",
       "related_ids": [
+        "h13",
         "v01",
         "h01",
         "h02"
       ],
       "source_ref": "讲义 · 例 5 · 印刷第 133、134 页（PDF 第 136、137 页）",
-      "image_path": "./assets/images/vol1/lec12/h05.webp"
+      "image_path": "./assets/images/vol1/lec12/h05.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h05.webp",
+          "caption": "第（2）问 · 选项 C 的公共部分",
+          "alt": "3 空心、4 实心，连 3 与 4 之间。"
+        }
+      ]
     },
     {
       "id": "h06",
@@ -760,6 +791,7 @@
       "level3_solution": "（1）$x<3$、$x>1$，只含整数 2。（2）① 两式依次给 $x\\le-1$、$x>-2$；② 给 $x\\ge0$、$x>-5$；③ 给 $x\\le2$、$x<15/4$；④ 给 $x\\le3$、$x\\ge9$，最后两范围不交。各不等式都可用正公倍数去分母后移项求得。",
       "answer": "（1）$2$；（2）① $(-2,-1]$；② $[0,+\\infty)$；③ $(-\\infty,2]$；④ 无解。",
       "related_ids": [
+        "w11",
         "h01",
         "h03",
         "h04"
@@ -807,7 +839,14 @@
         "h02"
       ],
       "source_ref": "讲义 · 习题 1 · 印刷第 138 页（PDF 第 141 页）",
-      "image_path": "./assets/images/vol1/lec12/h08.webp"
+      "image_path": "./assets/images/vol1/lec12/h08.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h08.webp",
+          "caption": "四个不等式的数轴",
+          "alt": "第（1）问 −2 空心向右。第（2）问 6 空心向左。第（3）问 3 实心向右。第（4）问 4 实心向左。"
+        }
+      ]
     },
     {
       "id": "h09",
@@ -824,12 +863,19 @@
       "level3_solution": "（1）左端 $-7/3$ 空心，右端 1 实心；（2）左端 $-5/2$ 实心，右端 $1/2$ 空心；（3）$-5,1$ 均空心。各图都保留两端之间。",
       "answer": "（1）$-2,-1,0,1$；（2）$-2,-1,0$；（3）$-4,-3,-2,-1,0$。",
       "related_ids": [
-        "v01",
         "h01",
+        "v01",
         "h02"
       ],
       "source_ref": "讲义 · 习题 2 · 印刷第 138 页（PDF 第 141 页）",
-      "image_path": "./assets/images/vol1/lec12/h09.webp"
+      "image_path": "./assets/images/vol1/lec12/h09.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h09.webp",
+          "caption": "三个解集的数轴",
+          "alt": "第（1）问 −7/3 空心、1 实心。第（2）问 −5/2 实心、1/2 空心。第（3）问 −5 和 1 均为空心。每一问均连两个端点之间。"
+        }
+      ]
     },
     {
       "id": "h10",
@@ -851,7 +897,14 @@
         "h02"
       ],
       "source_ref": "讲义 · 习题 3 · 印刷第 138 页（PDF 第 141 页）",
-      "image_path": "./assets/images/vol1/lec12/h10.webp"
+      "image_path": "./assets/images/vol1/lec12/h10.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h10.webp",
+          "caption": "两个解集的数轴",
+          "alt": "第（1）问 −7 空心向右。第（2）问 26/5 空心向左。"
+        }
+      ]
     },
     {
       "id": "h11",
@@ -873,7 +926,14 @@
         "h02"
       ],
       "source_ref": "讲义 · 习题 4 · 印刷第 139 页（PDF 第 142 页）",
-      "image_path": "./assets/images/vol1/lec12/h11.webp"
+      "image_path": "./assets/images/vol1/lec12/h11.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h11.webp",
+          "caption": "三个解集的数轴",
+          "alt": "第（1）问 42 空心向右。第（2）问 −5 实心向右。第（3）问 2 空心向右。"
+        }
+      ]
     },
     {
       "id": "h12",
@@ -890,6 +950,7 @@
       "level3_solution": "（1）除以 $-3$ 得 $x<-4/3$，因此最大整数是 $-2$。（2）$x\\le2$，正整数为 1、2，和为 3。",
       "answer": "（1）B，$-2$；（2）$3$。",
       "related_ids": [
+        "w10",
         "v01",
         "h01",
         "h02"
@@ -912,12 +973,20 @@
       "level3_solution": "（1）$x<3$、$x\\ge-1$，交集为 $[-1,3)$。（2）$x<2$、$11x\\ge-11$，交集为 $[-1,2)$，$-1$ 实心、2 空心，两端之间涂线。",
       "answer": "（1）$[-1,3)$；（2）$[-1,2)$。",
       "related_ids": [
+        "h05",
         "v01",
         "h01",
         "h02"
       ],
       "source_ref": "讲义 · 习题 6 · 印刷第 139 页（PDF 第 142 页）",
-      "image_path": "./assets/images/vol1/lec12/h13.webp"
+      "image_path": "./assets/images/vol1/lec12/h13.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-h13.webp",
+          "caption": "第（2）问 · 两条限制的公共部分",
+          "alt": "−1 实心、2 空心，连 −1 与 2 之间。"
+        }
+      ]
     },
     {
       "id": "h14",
@@ -1144,6 +1213,7 @@
       "level3_solution": "（1）合并得 $x\\ge-3$。（2）得 $4x<17$，即 $x<17/4$。（3）整理为 $18x-35\\le6x-6$，得 $x\\le29/12$；将各范围按要求筛选。",
       "answer": "（1）$x\\ge-3$，负整数 $-3,-2,-1$；（2）$1,2,3,4$；（3）$0,1,2$。",
       "related_ids": [
+        "h03",
         "v01",
         "h01",
         "h02"
@@ -1166,6 +1236,7 @@
       "level3_solution": "第一条得 $2x>43/7$，第二条得 $4x<47$。于是整数从 4 到 11，个数为 $11-4+1=8$。",
       "answer": "$8$ 个。",
       "related_ids": [
+        "h06",
         "h01",
         "h03",
         "h04"
@@ -1188,6 +1259,7 @@
       "level3_solution": "（1）两个零点 $-3,4$ 将数轴分段，只有两零点之间异号，且排除端点。（2）只有同时为负的 $x<1$ 和同时为正的 $x>3/2$。（3）前后两个比较给 $m<0$、$m<1/2$，交集为 $m<0$。",
       "answer": "（1）$-3<x<4$；（2）$x<1$ 或 $x>3/2$；（3）$m<0$。",
       "related_ids": [
+        "w13",
         "h05",
         "h06",
         "h07"
@@ -1209,6 +1281,7 @@
       "level3_solution": "（1）零点 1、2；同号区间为 $(-\\infty,1)$ 或 $(2,+\\infty)$。（2）化为 $(3x-2)/(5x+3)>0$，两个临界点 $-3/5,2/3$；同号区间在两个端点之外，端点均排除。",
       "answer": "（1）$x<1$ 或 $x>2$；（2）$x<-3/5$ 或 $x>2/3$。",
       "related_ids": [
+        "w12",
         "w02",
         "w03",
         "w04"
@@ -1253,6 +1326,13 @@
         "h01",
         "h02",
         "h03"
+      ],
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol1/lec12/answer-v01.webp",
+          "caption": "解集的数轴",
+          "alt": "2 空心，从 2 向右画射线。"
+        }
       ]
     },
     {
@@ -1269,6 +1349,7 @@
       "level3_solution": "最小整数为 $-2$，最大为 2，按 $2-(-2)+1$ 得 5。",
       "answer": "$5$",
       "related_ids": [
+        "h09",
         "h01",
         "h03",
         "h04"
@@ -1289,6 +1370,7 @@
       "level3_solution": "三式给 $x>-1/2$、$x<13/3$、$x\\le3$，交集含 $0,1,2,3$。",
       "answer": "$0,1,2,3$",
       "related_ids": [
+        "w11",
         "h01",
         "h03",
         "h04"
@@ -1309,6 +1391,7 @@
       "level3_solution": "范围为 $-6<x\\le7/2$，偶整数是 $-4,-2,0,2$，相加为 $-4$。",
       "answer": "$-4$",
       "related_ids": [
+        "w11",
         "h01",
         "h03",
         "h04"
@@ -1317,7 +1400,7 @@
     },
     {
       "id": "c01",
-      "title": "二试 · 联立三条不等式找最强界",
+      "title": "二试 · 联立两条不等式找最强界",
       "stem": "正数 $x,y,z$ 满足 $x+y<3z$、$2y<x+z$。证明 $y<\\frac43z$，并证明常数 $4/3$ 不能再减小。",
       "origin_tag": "二试附加挑战",
       "tier": "L4",
