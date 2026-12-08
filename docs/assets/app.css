@@ -601,7 +601,13 @@ main {
   padding: 0;
 }
 
-.related-return {
+.related-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.related-return,.related-next {
   min-height: 44px;
   padding: 7px 10px;
   font-size: 13px;
@@ -1039,7 +1045,10 @@ main {
     margin-bottom: 8px;
   }
   .photo img {
-    max-height: 145px;
+    width: 100%;
+    height: auto;
+    max-height: 55vh;
+    object-fit: contain;
   }
   .bar-head {
     font-size: 14px;

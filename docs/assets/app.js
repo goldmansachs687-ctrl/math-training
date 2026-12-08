@@ -547,18 +547,26 @@ function closeRelated(panel) {
   trigger.scrollIntoView({block:'nearest'});
 }
 
+function renderRelated(q, panel, index) {
+  const dest = current.questionIndex.get(q.related_ids[index])?.question;
+  if (!dest) return false;
+  const {number} = current.questionIndex.get(q.id);
+  const returnButton = '<button class="neutral related-return" data-act="close-related">返回原题</button>';
+  const nextButton = q.related_ids.length > 1
+    ? '<button class="neutral related-next" data-act="next-related">换一道（' +
+      (index + 1) + '/' + q.related_ids.length + '）</button>'
+    : '';
+  panel.dataset.relatedIndex = index;
+  panel.innerHTML = '<header class="related-header"><h4 id="related-title-' + esc(q.id) + '" tabindex="-1">' +
+    number + '的同模型练习</h4><div class="related-controls">' + nextButton + returnButton + '</div></header>' +
+    questionCard(dest, 'supplement-q-' + q.id + '-' + dest.id, true) + returnButton;
+  return true;
+}
+
 function toggleRelated(q, trigger) {
   const panel = document.getElementById(trigger.getAttribute('aria-controls'));
   if (!panel.hidden) return closeRelated(panel);
-  if (!panel.firstElementChild) {
-    const dest = current.questionIndex.get(q.related_ids[0])?.question;
-    if (!dest) return;
-    const {number} = current.questionIndex.get(q.id);
-    const returnButton = '<button class="neutral related-return" data-act="close-related">返回原题</button>';
-    panel.innerHTML = '<header class="related-header"><h4 id="related-title-' + esc(q.id) + '" tabindex="-1">' +
-      number + '的同模型练习</h4>' + returnButton + '</header>' +
-      questionCard(dest, 'supplement-q-' + q.id, true) + returnButton;
-  }
+  if (!panel.firstElementChild && !renderRelated(q, panel, 0)) return;
   panel.dataset.returnTop = trigger.getBoundingClientRect().top;
   trigger.textContent = '收起同模型题';
   trigger.setAttribute('aria-expanded', 'true');
@@ -620,6 +628,13 @@ document.addEventListener('click',event=>{
   } else if(action==='mastered'||action==='wrong') updateMark(q,action);
   else if(action==='coach') coach(q,button);
   else if(action==='related') toggleRelated(q,button);
+  else if(action==='next-related') {
+    const panel = button.closest('.related-panel');
+    const nextIndex = (Number(panel.dataset.relatedIndex) + 1) % q.related_ids.length;
+    if (renderRelated(q, panel, nextIndex)) {
+      panel.querySelector('[data-act="next-related"]').focus({preventScroll:true});
+    }
+  }
 });
 document.addEventListener('change',async event=>{
   if(event.target.id==='volume') return jump('#map?vol='+event.target.value);

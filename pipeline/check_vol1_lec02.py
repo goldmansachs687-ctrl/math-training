@@ -57,6 +57,9 @@ def original_handout():
 
     xx = sp.solve(3*x+2+x-6, x)[0]
     assert (3*xx+2)**2 == (xx-6)**2 == 25
+    same_root = sp.solve((3*x+2)-(x-6), x)[0]
+    assert same_root == -4 and 3*same_root+2 == same_root-6 == -10
+    assert (3*same_root+2)**2 == 100
     ab = sp.solve([a-b-7, 2*a+b-8], (a,b))
     assert sp.solveset(x**2-sqrt((a+b+22).subs(ab)), x, sp.S.Reals) == sp.FiniteSet(-sqrt(5),sqrt(5))
 
@@ -262,7 +265,7 @@ def challenges_and_examples():
 REVIEWED = {
     "h01": "1a100d71642f68dc37e7f513731a1d03cc7a6aff300e7170fbf0b90a9d32fc4f",
     "h02": "65262fcbe13cc0768c3eb05e376195374e5705fe4494dab0dc1d0b1fea857de6",
-    "h03": "b058e38b4a0103804919cf204f6bcfc3b4c45d3a085f9d8180f3a68672920d3a",
+    "h03": "355283f3985ed05e0d55cafdeadcdcb0b881d6e6ebb25ac243d2e19ecefa32a4",
     "h04": "f5135bfc6cb956ef7e8e76a340e882988bc822650a467f020f4c5baa2ce6a509",
     "h05": "c256021ca73654e7e03945d419443f360caf34d1208a2f30c642226db5cf3070",
     "h06": "57f8aa22344ecbd8b63ae42075f9c45a70fbaa5dfdcba36713248d8c0c946473",
@@ -277,14 +280,14 @@ REVIEWED = {
     "h15": "fb968d184392c58e840acb215b27f4c511c3eef1b7f9dc56d76c951023de9a0a",
     "w01": "f4345fbf6d52e78f11f7ff436ad80ed886079dded40091e67e54999760f1982c",
     "w02": "baa334078b6142f50e7fdc2a9fa2ba9f907ee8972771b31bdc1e74532ee151f7",
-    "w03": "324dd997d13d7bc76ba9cf57b834d5d4b886e47d687ced5a288270caa3a48990",
-    "w04": "312c598da8d7dd3d37c0c24b0e6d65f4ffe6e3f8ca3d9f20357a8553f55d5461",
+    "w03": "d5692b77a065a6b3d2bd91b60752723eb61eb75e1ce47abb72e3ae4e58c3a646",
+    "w04": "d77ea1d30dc7e31ca793bc2dacd981cd667d56778720b4fa2110558f4bbc57ac",
     "w05": "cb7b2b68ab2d68d2780378509dcdf06263939af189b167baaba38be18002a2dd",
     "w06": "b5ce2ee324c2ba318a65a34590a0d5af76f2758d2522e98e042e459ead3fc39e",
     "w07": "b728e2844055bfac0c14e158b535d8d51522c2ca0765daae5bfb0c6b55ca1211",
     "w08": "fd433b1aa31bc0b5624fdadca7f4ace2914aa549310c6e6883afad27f47ea482",
     "w09": "bfa90082027997bdb7ccc087144cfd19c5d345c366c0a06bdfd3b59d9ed13e45",
-    "w10": "94261e1fff00ab8db36817538b8931460937e5d44011ca2e9605f2d3af63674f",
+    "w10": "67742d076c88e30681348321a7744bb6668a8bf713cb1469068f21b6bf8e6b4b",
     "w11": "3e7da555f67c008fe4129eb3b0bbb9c51d461c54fb03607055ab40b52985bfe5",
     "v01": "8b13485f37d83bc7929d9c729f2a4a1be32a6e22e21f1ddbd92ea949bde39ac7",
     "v02": "22b859af9639cd16df1eae8b818c968520943843ee463098c38d300eb15a564e",
@@ -307,7 +310,7 @@ REVIEWED = {
     "c02": "04601c66462880f3ec229f471238d509b0a120055984de328768c3bdc5449e1c",
     "c03": "194ac05e888c8fa7709826eac5c156dc99266d534a3016c8f28034541789ecab",
     "c04": "98e9a26b83aee3df60b5e02994fe11fae7db53ebf21924733fa04682821d2ed7",
-    "c05": "b6ef2146ea2b5fa0adccade0e121fb2b2c0ef7afa92e02760d0bbf6090f4f002",
+    "c05": "ada0a3391967fdd5475f41e68ad47c32c906ee5da0ad5c40b61806039219e49f",
 }
 
 

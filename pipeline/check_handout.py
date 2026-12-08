@@ -23,7 +23,7 @@ def h01():
     third = (285+Q(6,7)+181+Q(10,11)+153+Q(12,13))/(Q(1,7)+Q(1,11)+Q(1,13))
     assert bracket == Q(289,144)
     assert (first, second, third) == (Q(-286,27),-289,2001)
-    return r'$-\frac{286}{27}$，$-289$，$2001$。'
+    return r'（1）$-\frac{286}{27}$；（2）$-289$；（3）$2001$。'
 
 
 def h02():
@@ -31,7 +31,7 @@ def h02():
     signs = (1,-1,-1,1)
     grouped = sum(I(j)*signs[(j-1)%4] for j in range(1,2015))
     assert (alternating,grouped) == (-50,-1)
-    return '$-50$，$-1$。'
+    return '（1）$-50$；（2）$-1$。'
 
 
 def h03():
@@ -41,7 +41,7 @@ def h03():
     assert sp.cancel(1/k-1/(k+1)-1/(k*(k+1))) == 0
     assert sp.expand((k+1)*(k+2)*k-(k-1)*k*(k+1)-3*k*(k+1)) == 0
     assert sp.simplify(sp.summation(k*(k+1), (k,1,n))-n*(n+1)*(n+2)/3) == 0
-    return r'$\frac{3^{2014}-1}{2}$，$\frac{2011}{2012}$，$\frac{n(n+1)(n+2)}{3}$。'
+    return r'（1）$\frac{3^{2014}-1}{2}$；（2）$\frac{2011}{2012}$；（3）$\frac{n(n+1)(n+2)}{3}$。'
 
 
 def h04():
@@ -119,7 +119,7 @@ def h10():
     second=sum(I(j)*(-1 if j%4==1 else 1) for j in range(1,2014,2))
     third=sum(I(j)*(1 if j%4 in (1,2) else -1) for j in range(1,2012))
     assert (first,second,third)==(Q(26,25),-1007,0)
-    return r'$\frac{26}{25}$，$-1007$，$0$。'
+    return r'（1）$\frac{26}{25}$；（2）$-1007$；（3）$0$。'
 
 
 def h11():

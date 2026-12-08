@@ -1006,9 +1006,9 @@
       "level3_solution": "代入后，四个左边的值依次为 $0,16,12,0$。只有①、④成立。",
       "answer": "B，2 个。",
       "related_ids": [
-        "w05",
+        "w03",
         "w01",
-        "w03"
+        "w05"
       ],
       "source_ref": "练习册 · 基础练习 4 · 印刷第 54 页（PDF 第 56 页）",
       "image_path": "./assets/images/vol1/lec11/w04.webp"
@@ -1027,8 +1027,8 @@
       "level3_solution": "代 $y=1$ 得 $(m-1)/3=0$，故 $m=1$。第二式为 $x-3-2=1$，所以 $x=6$。",
       "answer": "B，$x=6$。",
       "related_ids": [
-        "w04",
         "v01",
+        "w04",
         "h01"
       ],
       "source_ref": "练习册 · 基础练习 5 · 印刷第 55 页（PDF 第 57 页）",
