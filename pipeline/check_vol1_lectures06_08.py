@@ -101,7 +101,14 @@ def verify_06(data):
 
 
 def verify_07(data):
-    fill_cases = ((3*x-2)**2, (3*x+2)**2, (Q(9, 4)*x*x+2)**2)
+    fill_coefficients = {}
+    for degree, root_degree in ((0, 1), (1, 1), (2, 1), (4, 2)):
+        polynomial = 9*x*x + m*x**degree + 4
+        square = (u*x**root_degree + v)**2
+        coefficients = sp.Poly(square - polynomial, x).all_coeffs()
+        fill_coefficients[degree] = {
+            coefficient for _, _, coefficient in sp.solve(coefficients, (u, v, m))
+        }
     diff = (a+b)**2-(a-b)**2
     checks = {
         "h01": (equal((a+b)*(a-b), a*a-b*b), equal((a+b)**2, a*a+2*a*b+b*b)),
@@ -131,17 +138,14 @@ def verify_07(data):
                 equal((a*a+b*b-(a-b)**2)/2, a*b)),
         "h09": ((13+5)/2 == 9, (13-5)/4 == 2, (3**2-3*p+11).subs(p, -10) == 50),
         "h10": equal((2*a+2*b)*(a-b)/2, a*a-b*b),
-        "h11": equal((a-b)**2, a*a-2*a*b+b*b),
+        "h11": (equal((a-b)**2, a*a-2*a*b+b*b),
+                equal((a-b)**2+2*b*(a-b)+b*b, a*a)),
         "h12": (equal((x-y)**2-(x+y)*(x-y), 2*y*y-2*x*y),
                 equal((2*x-3*y/5-z/3)*(3*y/5-z/3+2*x), 4*x*x-4*x*z/3+z*z/9-9*y*y/25),
                 equal((a*a+a*b+b*b)*(a*a-a*b+b*b), a**4+a*a*b*b+b**4),
                 equal((2*x-y+2)*(y-2*x+2), 4-4*x*x+4*x*y-y*y)),
         "h13": prod(2**(2**i)+1 for i in range(6))+1 == 2**64,
-        "h14": (all(equal(9*x*x+4+term, form)
-                    for term, form in zip((-12*x, 12*x, Q(81, 16)*x**4), fill_cases, strict=True)),
-                equal(9*x*x+(u**2-9)*x*x+4, (u*x)**2+4),
-                equal(9*x*x+(u**2-4)+4, (3*x)**2+u**2),
-                equal(k*(m*u+9*z+4)-(k*m*u+9*z), 9*(k-1)*z+4*k)),
+        "h14": fill_coefficients == {0: {-4}, 1: {-12, 12}, 2: {-9}, 4: {Q(81, 16)}},
         "h15": (1+25)/2+(1-25)/4 == 7,
         "h16": sp.sqrt(2*24-6**2) == 2*sp.sqrt(3),
         "w01": Q('1.2345')**2+Q('0.7655')**2+Q('2.469')*Q('0.7655') == 4,
@@ -239,6 +243,6 @@ def verify_08(data):
 
 REVIEWED = {
     6: "58dfe0d9f678b7d7daf192a8c53df397371c78c25e77963c7e4e851d64719388",
-    7: "003ac7e34f382ca51916bd429b0c93a190eb02d67a6ede328b319e63cda370b6",
+    7: "0f98f06b6a5cc18f899f763e38aed24f9e96cb6913d781d7fcca2a0c7cc7aa7f",
     8: "4aa570f66f4e84ca921212b9c0e430856d7edfcbff6d538a3219309b1059b821",
 }

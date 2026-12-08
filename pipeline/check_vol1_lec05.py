@@ -1,5 +1,6 @@
 """第 5 讲逐题核算，含原题小问、余式边界及三道拓展示范。"""
 from hashlib import sha256
+from itertools import accumulate
 
 import sympy as sp
 
@@ -133,9 +134,15 @@ def workbook_checks():
     yield "w11", sp.solve(sp.Poly(identity,x).all_coeffs(),(m,n)) == {m:-3,n:-1}
     target = sp.Poly((x**2+p*x+8)*(x**2-3*x+q),x)
     yield "w12", sp.solve([target.nth(2),target.nth(3)],(p,q)) == {p:3,q:1}
+    first_dividend = 2*x**3 + 3*x**2 - 5*x + 1
+    second_dividend = 6*x**4 - 5*x**3 - 3*x**2 - x + 4
+    first_row = tuple(accumulate(sp.Poly(first_dividend, x).all_coeffs(), lambda prev, coef: 2*prev + coef))
+    second_row = tuple(accumulate(sp.Poly(second_dividend, x).all_coeffs(), lambda prev, coef: -prev/2 + coef))
     yield "w13", (
-        division(2*x**3+3*x**2-5*x+1,x-2,2*x**2+7*x+9,19),
-        division(6*x**4-5*x**3-3*x**2-x+4,2*x+1,3*x**3-4*x**2+x/2-Q(3,4),Q(19,4)),
+        first_row == (2, 7, 9, 19),
+        second_row == (6, -8, 1, -Q(3, 2), Q(19, 4)),
+        division(first_dividend, x-2, 2*x**2+7*x+9, 19),
+        division(second_dividend, 2*x+1, 3*x**3-4*x**2+x/2-Q(3,4), Q(19,4)),
     )
 
 
@@ -263,7 +270,7 @@ REVIEWED = {
     "w10": "5c08cb8789f196be051b4c645eb7be5511937636b8dff9235f1810a21b18229c",
     "w11": "df01b79d9d366457254a33083155e481f784837ae196fa8829abff97f542f894",
     "w12": "be6c728ba946934ef1b65f075e42286b09466dca2418b269e2e326dd4f419c7a",
-    "w13": "f362a5ac4619c56f35691db8bc1cf0aaf408e9066dbb75a9a33f6e864bf4a7ea",
+    "w13": "793b2d62b5620cf64fec558171d7fbf99ff4bfd50b6b876c51061ff62db411b8",
     "v01": "34eb9526ec8a29a27b80fc9f4406f4d399e289993b9edd6e051772a608260c1a",
     "v02": "72905cc60e47301ad9c520110fdd929eb355a1ff6553a7837c714e904d848801",
     "v03": "6ff30ca9154af0a307ce8bb1ff4c789b47b2f70b2d482e69ebf4209348746183",

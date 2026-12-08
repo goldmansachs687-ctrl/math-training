@@ -118,7 +118,14 @@ def workbook_checks():
                   and all(e.is_polynomial(*e.free_symbols) and sp.Poly(e,*e.free_symbols).total_degree()==1
                           for e in system)] == [3,5,6]
 
-    yield "w11", solves([3*x/5-3,2*y/5-4],(x,y),(5,10))
+    original = sp.Matrix(2, 2, sp.symbols("a1 b1 a2 b2"))
+    scale = sp.diag(Q(3, 5), Q(2, 5))
+    transformed = original * scale
+    yield "w11", (
+        scale * sp.Matrix([5, 10]) == sp.Matrix([3, 4]),
+        sp.expand(transformed.det() - Q(6, 25)*original.det()) == 0,
+        solves([3*x/5-3,2*y/5-4],(x,y),(5,10)),
+    )
     yield "w12", (
         solves((Q(".1")*x-Q(".02"))/Q(".002")-(Q(".1")*x+Q(".1"))/Q(".05")-Q(".3"),x,Q(41,160)),
         solves((x-4)/Q(".3")-(x+2)/Q(".5")-Q("1.7"),x,Q(571,40)),
@@ -219,7 +226,7 @@ REVIEWED = {'h01': 'a31385cbbdc53f7e8f39368bb01ebdb31894f25de6d9cd7122344e305a9e
  'w08': 'a47c3625764716ad559991e58bdb410616bee569d57fd3815cf5b2b548da187a',
  'w09': '8840c6bc65d13768320d8a288ad8988aa5ed50af1f3f6eea28a8c1fae33d2f8d',
  'w10': 'fc6b40b8e9c7f485ad4ded4ea7b97456ec086991500a7282dabbc40373ed8ca5',
- 'w11': '2774ff925b07b6c55a018578ae89d8d42c83f3719ceaa1395c07ae783d050a06',
+ 'w11': 'd55bb2914e97127d2286a0a08dcf8c81df2fc874860d8882d8cdc9ed47778a1a',
  'w12': '0cd4411ee3243d76081519b29b727aa18349397ef1ce904ef9f440b63d0933e2',
  'w13': '5cb8c20533566b11ce85a25193d820a019eba743d4119bc4a63ae5d2a595ea44',
  'w14': '999f0437b86d3f1e094caccdee66e33ce7805e3fbc3d7707f3786159ff1cef43',

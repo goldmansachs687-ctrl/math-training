@@ -110,7 +110,13 @@ def math_checks():
     ab3 = sp.solve((3*7-a-10,2*7+b-15),(a,b))
     grouped = ((3*(x+y)-a*(x-y)-10).subs(ab3),(2*(x+y)+b*(x-y)-15).subs(ab3))
     difference = (a-b).subs(sp.solve(((3*x-a*y-10).subs(y,-1),(2*x+b*y-15).subs(y,-1)),(a,b)))
-    yield "w03", sp.solve(grouped,(x,y)) == {x:4,y:3} and interval(x,difference>0) == sp.Interval.open(-sp.oo,5)
+    coefficient_matrix = sp.Matrix([[3,-a],[2,b]]).subs(ab3)
+    yield "w03", (
+        ab3 == {a:11,b:1},
+        coefficient_matrix.det() == 25 and coefficient_matrix * sp.Matrix([7,1]) == sp.Matrix([10,15]),
+        sp.solve(grouped,(x,y)) == {x:4,y:3},
+        interval(x,difference>0) == sp.Interval.open(-sp.oo,5),
+    )
 
     m_values = set(sp.solve(2*m+1-7,m) + sp.solve(7-m-7,m))
     yield "v01", {j for j in m_values if max(2*j+1,7-j)==7} == {0,3}
@@ -158,4 +164,4 @@ def verify(data):
     print("  PASS  ext01 拓展示例与《九章算术》引例")
 
 
-REVIEWED_MATH = "6b7796e7015181eb7c50101ca9d6c208527e2ecc7a2d3e70c7696a2ba34e1d94"
+REVIEWED_MATH = "1cb0742c849f4c69f146ea9f67ec7a65d23eed7493a5087ce9293ffdaa8ef670"

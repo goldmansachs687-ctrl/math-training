@@ -31,13 +31,19 @@ def equal(left, right):
 
 
 def lecture12():
+    balance_options = (region(m > 1, m < 2, variable=m),
+                       region(m < 1, m > 2, variable=m),
+                       region(m > 1, m > 2, variable=m),
+                       region(m < 1, m < 2, variable=m))
+    balance_target = region(m > 1, m < 2, variable=m)
     yield "h01", (
         bool((3*x > -1).subs(x, 2)),
         region(x > -2) == I.open(-2, O),
         region(x <= Q(3, 2)) == I(-O, Q(3, 2)),
         region(x > -1, x < 2) == I.open(-1, 2),
         sum(ints(region(x > -3, x <= 2))) == 0,
-        region(x > 1, x < 2) == I.open(1, 2),
+        balance_target == I.open(1, 2),
+        [i for i, option in enumerate(balance_options) if option == balance_target] == [0],
     )
     yield "h02", (
         region(3*x + 2 >= 5) == I(1, O),
@@ -54,9 +60,13 @@ def lecture12():
         region((2*x + 1)/3 - 1 >= (3 + 5*x)/4) == I(-O, -Q(17, 7)),
         ints(region((2*x - 3)/4 <= (x + 4)/3 - 1), low=1) == [1, 2, 3, 4, 5, 6],
     )
+    line_options = (region(x > 3, x >= 4), region(x < 3, x <= 4),
+                    region(x > 3, x <= 4), region(x < 3, x >= 4))
+    line_target = region(x + 8 < 4*x - 1, x/2 <= 8 - 3*x/2)
     yield "h05", (
         region(2*x > -1, x - 1 <= 0) == I.Lopen(-Q(1, 2), 1),
-        region(x + 8 < 4*x - 1, x/2 <= 8 - 3*x/2) == I.Lopen(3, 4),
+        line_target == I.Lopen(3, 4),
+        [i for i, option in enumerate(line_options) if option == line_target] == [2],
         region(3*x - 2 <= x + 6, (5*x + 3)/2 > x) == I.Lopen(-1, 4),
         region(5*x - 2 > 3*(x + 1), x/2 - 1 <= 7 - 3*x/2) == I.Lopen(Q(5, 2), 4),
     )
@@ -231,6 +241,9 @@ def lecture13():
         roots(other.subs(a, Q(1, 2))) == sp.FiniteSet(-8),
         coupled == [3*k], equal((k/m - 2).subs(m, coupled[0]), -Q(5, 3)),
         sp.solve((k+m, 2*k-m), (k, m)) == {k: 0, m: 0},
+        roots(((k+m)*x+4).subs({k: 0, m: 0})) == E,
+        roots(((2*k-m)*x-1).subs({k: 0, m: 0})) == E,
+        equal((k+m).subs(k,m/3), 4*m/3), equal((2*k-m).subs(k,m/3), -m/3),
     )
     yield "h07", sp.solve((3*x - 5*y - 2*a, 2*x + 7*y - a + 18, x + y), (x, y, a)) == {x: 2, y: -2, a: 8}
     yield "h08", (
@@ -499,11 +512,11 @@ def verify_vol1_lec14(data):
     verify_rows(data, lecture14(), SIGNATURES["lec14"])
 
 
-SIGNATURES = {'lec12': {'h01': 'c83ff604ef425feb7eb5056482377c2a53ebebd74f668137b223cfa0ab8475d3',
+SIGNATURES = {'lec12': {'h01': '4e679864341e230476bdaf685c8f56095272f84f51c5af79047d6503004c2f9c',
            'h02': '5f77a1ed4c454a0783327c3740fc98a0b816edeacad16b4b5204d18c309c42df',
            'h03': '87a6d543c40f28a3f4d16bd98d4bc6d9051825366b760867b21dc87e22762b22',
            'h04': '0edf9a048112034522fadd7955ee92ff0662ef985e407fc862424144c326710b',
-           'h05': '495b03489da0c90602ff1e5a74d69c9ecced31cf77dadc9e912ea0a53ae68279',
+           'h05': '2ed9b2c2dc0adaa1582f411f185aeb7ba72c29cb257b2d57a9a6349d44cee608',
            'h06': 'e7a16b82cb63f87e4107fb1e44790a31d17abbc71495e4f5fbc4aa0f95ef13e2',
            'h07': '343410a0859e2b94a0a72447300aab8360de9396607e30ae049eea2f28238bf1',
            'h08': 'd54395ab4f6203790fa8b24ee4addb1017bc168894bd658bc6ff3413d6ba1adf',
@@ -537,7 +550,7 @@ SIGNATURES = {'lec12': {'h01': 'c83ff604ef425feb7eb5056482377c2a53ebebd74f668137
            'h03': '1a54c29bd05d997598bd0b29f71ae114f07ff4574deb6fd6e6e8257797095867',
            'h04': '3b55d99876b1ee4549b796ab682e7ac503d174df6ee844996534bc820a40e0fa',
            'h05': 'd2b5d0dfe53c47b509da79ac6c5984dd36092742451495279e7b74586d519ad8',
-           'h06': 'aa19c30815f2bc48a66f90eac9b7b4528b5e2a7e416d167464072d56998daa27',
+           'h06': '8834b37097b10ec1292f9df3295bda08a3c630b9f385f1e94bcbfcbdaed834e8',
            'h07': 'b7dd416b84fe9ba7fd6883caba2a599f43f7810c74735508bd298b573a7a7392',
            'h08': 'ae8a2f3d74b2f63ceec6b31c69a51b6195d7791490e25fc0273ceaa8295e5047',
            'h09': '2587ed8ae51d3cfcf2ba380b1a2f190265a1e1868b9584167a34cb02873a1044',
@@ -546,7 +559,7 @@ SIGNATURES = {'lec12': {'h01': 'c83ff604ef425feb7eb5056482377c2a53ebebd74f668137
            'h12': '3e9c8f62d2b0afba089ec8551122d5cf90c307701152315e33553dea0cbf50f6',
            'h13': 'e1b5cc612aba417a2f4e2a40668b1bb735a6872b754b148d67022cffcceb6021',
            'h14': '90c77be64eb7240286553d2baf4fbbf38377b0cccbfcf0e85d3fc7946316b264',
-           'h15': '7dbd2e4cc3a3b67702d5991bb07e198dae20accfcc35499ca538d274d5789cf5',
+           'h15': '04b9909f04f4f6a7c5b163dfe311333fd86ce4ada962490507174e5706a0c006',
            'h16': '3b56da84ab4408298d18b14868a70f3bbfce9ef635001eea5dd6f77c8d944dd7',
            'w01': '4ba057a07a196a9518e1b3067833b704389c4a123490a865ca304e23da428026',
            'w02': 'a18e16bd744cb46e4bb8b549b2f562f3c3735f4e8c3eea92d3f7e1885f67a91f',
@@ -561,7 +574,7 @@ SIGNATURES = {'lec12': {'h01': 'c83ff604ef425feb7eb5056482377c2a53ebebd74f668137
            'c01': 'f2a668625e7efaee6768a17f9348dfc439033c1639975dd9bf38a7ec4cdb4a8c'},
  'lec14': {'h01': '4119331eb56ca8fc787df30f1d67c00ff9aa880600835d6700736d770d9ed99d',
            'h02': '923f25662cdbfc47977970f64c978cbefcbe0f3b37ac552e4eb4584ca58b2810',
-           'h03': '8b0787fe932fbe9de024fb9b8a9a482cc9c81de905958d7e7c16bbb374efffb9',
+           'h03': 'cffe13216ba44083e08500c8b9bd6aae4b0f755344c4652e382fbf26670cf5d0',
            'h04': 'cf419936cdbbec1ac277cb194741e98022102ceb211da157aacb60422b425788',
            'h05': '403db49aefd3d512d0d1e62014af76aaafa7b9535ac11b44fc20b59e5c1df72e',
            'h06': '299e28ed1186b850f1ea3969424246d87c7e5734e23ccb4b0cb5534ccb7dfbde',
