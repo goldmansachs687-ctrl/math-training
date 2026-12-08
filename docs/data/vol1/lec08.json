@@ -1,0 +1,1072 @@
+{
+  "id": "lec08",
+  "title": "乘法公式深入探索",
+  "handout_summary": [
+    {
+      "title": "立方和、立方差与完全立方",
+      "content": "用 $(A\\pm B)(A^2\\mp AB+B^2)=A^3\\pm B^3$，以及 $(A\\pm B)^3=A^3\\pm B^3\\pm3AB(A\\pm B)$。"
+    },
+    {
+      "title": "用杨辉三角展开高次幂",
+      "content": "由第 $n$ 行取得系数 $\\binom nk$；每项为 $\\binom nk a^{n-k}b^k$。如果是 $a-b$，奇数 $k$ 时带负号。"
+    },
+    {
+      "title": "展开多元完全平方",
+      "content": "各加数分别平方；每一对不同加数的乘积取两倍。减去的项连负号一起看成一个加数。"
+    },
+    {
+      "title": "平方差和判等",
+      "content": "写成 $\\frac12[(a-b)^2+(b-c)^2+(c-a)^2]$。平方和为零要求三个差同时为零。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "handout-basics",
+      "title": "知识导航",
+      "book": "handout",
+      "sections": [
+        {
+          "id": "cubic-formulas",
+          "title": "板块一 · 立方和差公式、完全立方公式及应用",
+          "blocks": [
+            {
+              "page": 89,
+              "text": "立方和公式：$(a+b)(a^2-ab+b^2)=a^3+b^3$；\n立方差公式：$(a-b)(a^2+ab+b^2)=a^3-b^3$；\n和的完全立方公式：$(a+b)^3=a^3+3a^2b+3ab^2+b^3$；\n差的完全立方公式：$(a-b)^3=a^3-3a^2b+3ab^2-b^3$。\n在实战中，我们常用如下公式变形：$(a\\pm b)^3=a^3\\pm b^3\\pm3ab(a\\pm b)$，这样通常更方便。（该式实际上揭示了立方和差公式与完全立方公式之间的联系）"
+            },
+            {
+              "page": 89,
+              "image_path": "./assets/images/vol1/lec08/cubic-formulas.webp",
+              "caption": "板块一 · 立方和差公式、完全立方公式及应用"
+            }
+          ]
+        },
+        {
+          "id": "ternary-square",
+          "title": "板块二 · 三元完全平方公式的应用",
+          "blocks": [
+            {
+              "page": 90,
+              "text": "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca$。\n$a^2+b^2+c^2+ab+bc+ca=\\frac12[(a+b)^2+(b+c)^2+(c+a)^2]$。"
+            },
+            {
+              "page": 90,
+              "image_path": "./assets/images/vol1/lec08/ternary-square.webp",
+              "caption": "板块二 · 三元完全平方公式的应用"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "handout-map",
+      "title": "知识互联网",
+      "kind": "map",
+      "book": "handout",
+      "blocks": [
+        {
+          "page": 88,
+          "text": "乘法公式深入探索：立方和差公式、完全立方公式及应用；三元完全平方公式的应用。"
+        },
+        {
+          "page": 88,
+          "image_path": "./assets/images/vol1/lec08/handout-map-88.webp",
+          "caption": "知识互联网 · PDF 第 88 页"
+        }
+      ]
+    },
+    {
+      "id": "handout-yang-hui",
+      "title": "杨辉三角",
+      "kind": "reading",
+      "book": "handout",
+      "blocks": [
+        {
+          "page": 96,
+          "text": "图示逐行数字：\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n1 9 36 84 126 126 84 36 9 1\n杨辉，字谦光，南宋时期杭州人。在他 1261 年所著的《详解九章算法》一书中，辑录了如上所示的三角形数表，称之为“开方作法本源”图，并说明此表引自 11 世纪前半贾宪的《释锁算术》，并绘画了“古法七乘方图”。故此，杨辉三角又被称为“贾宪三角”。元朝数学家朱世杰在《四元玉鉴》（1303 年）扩充了“贾宪三角”成“古法七乘方图”。\n意大利人称之为“塔塔利亚三角形”（Triangolo di Tartaglia）以纪念在 16 世纪发现一元三次方程解的塔塔利亚。在欧洲直到 1623 年以后，法国数学家帕斯卡在 13 岁时发现了“帕斯卡三角”。布莱士·帕斯卡的著作 Traité du triangle arithmétique（1655 年）介绍了这个三角形。帕斯卡搜集了几个关于它的结果，并以此解决一些概率论上的问题，影响面广泛，Pierre Raymondde Montmort（1708 年）和亚伯拉罕·棣·美弗（1730 年）都用帕斯卡来称呼这个三角形。近年来国外也逐渐承认这项成果属于中国，所以有些书上称这是“中国三角形”（Chinese triangle）。"
+        },
+        {
+          "page": 96,
+          "image_path": "./assets/images/vol1/lec08/handout-yang-hui-96.webp",
+          "caption": "杨辉三角 · PDF 第 96 页"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "89–92",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "复习巩固 · 习题",
+        "pages": "93–94",
+        "count": 6,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "思维拓展",
+        "pages": "45–46",
+        "count": 5,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 88,
+        "last_page": 97,
+        "pages": [
+          {
+            "page": 88,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "题扉、知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "handout-map"
+            ]
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h01",
+              "h02",
+              "h03"
+            ],
+            "content_ids": [
+              "cubic-formulas"
+            ]
+          },
+          {
+            "page": 90,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [
+              "ternary-square"
+            ]
+          },
+          {
+            "page": 91,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 92,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 93,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 94,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 95,
+            "kinds": [
+              "空白"
+            ],
+            "description": "空白",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 96,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "趣味阅读",
+            "question_ids": [],
+            "content_ids": [
+              "handout-yang-hui"
+            ]
+          },
+          {
+            "page": 97,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 44,
+        "last_page": 46,
+        "pages": [
+          {
+            "page": 44,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "题扉",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 45,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 46,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w03",
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "method_summary": [
+    {
+      "title": "立方和、立方差与完全立方",
+      "when": "一次因子和带三个项的二次因子可以配对，或已知两数的和与差。",
+      "content": "用 $(A\\pm B)(A^2\\mp AB+B^2)=A^3\\pm B^3$，以及 $(A\\pm B)^3=A^3\\pm B^3\\pm3AB(A\\pm B)$。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h09",
+        "h10",
+        "w01",
+        "w03",
+        "e11",
+        "e12",
+        "e13",
+        "v01",
+        "c02"
+      ]
+    },
+    {
+      "title": "用杨辉三角展开高次幂",
+      "when": "二项式幂的指数较大，逐项连乘容易漏项。",
+      "content": "由第 $n$ 行取得系数 $\\binom nk$；每项为 $\\binom nk a^{n-k}b^k$。如果是 $a-b$，奇数 $k$ 时带负号。",
+      "question_ids": [
+        "h04",
+        "h11",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "展开多元完全平方",
+      "when": "括号里有至少三个可以看作整体的加数。",
+      "content": "各加数分别平方；每一对不同加数的乘积取两倍。减去的项连负号一起看成一个加数。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "w02",
+        "w04",
+        "v02"
+      ]
+    },
+    {
+      "title": "平方差和判等",
+      "when": "目标出现 $a^2+b^2+c^2$ 与 $ab+bc+ca$，或者已知差。",
+      "content": "写成 $\\frac12[(a-b)^2+(b-c)^2+(c-a)^2]$。平方和为零要求三个差同时为零。",
+      "question_ids": [
+        "h08",
+        "h12",
+        "h13",
+        "h14",
+        "w05",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "从和、差与积得到立方",
+      "motivation": "例 3 把相同的交叉项补回去。反过来，知道和与积也能直接求立方和。",
+      "derivation": "令 $s=a+b,p=ab$，由 $(a+b)^3=a^3+b^3+3ps$ 得 $a^3+b^3=s^3-3ps$。若已知差 $d=a-b$，则 $a^3-b^3=d^3+3pd$。",
+      "example": "若 $a+b=4,ab=3$，则 $a^3+b^3=64-36=28$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "直接取二项展开中的指定项",
+      "motivation": "例 4 推出内部系数的相加规律。幂次大时可只计数目标项，无需完整展开。",
+      "derivation": "在 $(a+b)^n$ 的 $n$ 个因子中，选 $k$ 个取 $b$，其余取 $a$；共有 $\\binom nk$ 个选择。若 $b$ 含系数或负号，该因子的 $k$ 次幂也要计入。",
+      "example": "$(x+2)^6$ 的 $x^4$ 项在两个因子中取 $2$，系数为 $\\binom62\\cdot2^2=60$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "由平方差和找等号",
+      "motivation": "例 8 和习题 6 把对称式变为三个非负平方。相同变形还能直接证明界。",
+      "derivation": "把三对距离逐项平方相加，得到 $D=a^2+b^2+c^2-ab-bc-ca$ 的两倍。由于平方非负，$D\\ge0$，且 $D=0$ 当且仅当所有对的差都为零。",
+      "example": "取 $(a,b,c)=(1,2,4)$，$D=[1+4+9]/2=7$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 立方和差公式填空",
+      "stem": "利用立方和、立方差公式填空：\n（1）$(b-\\underline{\\quad})(4a^2+2ab+b^2)=b^3-8a^3$；\n（2）$(x+3y)(x^2-\\underline{\\quad}+9y^2)=x^3+27y^3$；\n（3）$(m+2n)(\\underline{\\quad}-2mn+\\underline{\\quad})=m^3+8n^3$；\n（4）$(2m+n^2)(4m^2-2mn^2+n^4)=\\underline{\\quad}$；\n（5）$(x-2y)^2(x^2+2xy+4y^2)^2=\\underline{\\quad}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "从三次项或一次因子里找出两个参与配对的整体。",
+      "level2_hint": "和式二次因子的中项为负，差式中项为正。第（5）问先把两个平方合在一起。",
+      "level3_solution": "（1）$8a^3=(2a)^3$，缺 $2a$。（2）令 $A=x,B=3y$，二次式中项是 $-3xy$。（3）用 $A=m,B=2n$，缺 $m^2,4n^2$。（4）用 $A=2m,B=n^2$，结果为 $8m^3+n^6$。（5）内部等于 $x^3-8y^3$，再整体平方。",
+      "answer": "（1）$2a$；（2）$3xy$；（3）$m^2$、$4n^2$；（4）$8m^3+n^6$；（5）$(x^3-8y^3)^2$。",
+      "related_ids": [
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · 印刷第 86 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol1/lec08/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 完全立方的展开和缩写",
+      "stem": "利用完全立方公式填空：\n（1）把 $(a+3b)^3$ 展开，再写成 $a^3+\\underline{\\quad}b^3+\\underline{\\quad}\\cdot(a+3b)$；\n（2）$(\\frac12x^2-4y)^3=\\underline{\\quad}$；\n（3）$(-3m^3-2n^2)^3=\\underline{\\quad}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "完全立方应有四项。两个中间项可以合并成什么乘积？",
+      "level2_hint": "依次用系数 $1,3,3,1$；第（3）问也可先提出外部负号。",
+      "level3_solution": "（1）依次得到 $a^3,9a^2b,27ab^2,27b^3$；中间两项为 $9ab(a+3b)$。（2）依次计算 $A^3,-3A^2B,3AB^2,-B^3$，其中 $A=x^2/2,B=4y$。（3）把 $-1$ 提到立方之外，再对 $3m^3+2n^2$ 展开。",
+      "answer": "（1）$a^3+9a^2b+27ab^2+27b^3=a^3+27b^3+9ab(a+3b)$；\n（2）$\\frac18x^6-3x^4y+24x^2y^2-64y^3$；\n（3）$-27m^9-54m^6n^2-36m^3n^4-8n^6$。",
+      "related_ids": [
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · 印刷第 86 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol1/lec08/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 由和或差求立方组合",
+      "stem": "（1）$a+b=5$，求 $a^3+b^3+15ab$。（2）$m-n=3$，求 $m^3-n^3-9mn$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "$15ab$ 与 $3ab(a+b)$ 有什么关系？",
+      "level2_hint": "把每一问分别凑成 $(a+b)^3$ 和 $(m-n)^3$。",
+      "level3_solution": "（1）$15ab=3ab(a+b)$，所以原式为 $(a+b)^3=125$。（2）$9mn=3mn(m-n)$，原式为 $(m-n)^3=27$。",
+      "answer": "（1）$125$；（2）$27$。",
+      "related_ids": [
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · 印刷第 86 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol1/lec08/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 由相邻行推导四次和五次幂",
+      "stem": "推导 $(a+b)^4,(a+b)^5$ 的公式，比较 $(a+b)^2,(a+b)^3,(a+b)^4,(a+b)^5$ 并探索规律。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "用杨辉三角展开高次幂"
+      ],
+      "level1_hint": "先用已经知道的三次式乘一个 $a+b$。",
+      "level2_hint": "若前一行系数依次排列，本行的内部每格来自前一行哪两个格？",
+      "level3_solution": "$(a+b)^4=(a+b)(a^3+3a^2b+3ab^2+b^3)$。整理系数为 $1,4,6,4,1$，再乘一次 $a+b$ 得 $1,5,10,10,5,1$。指数总和等于幂次，$a$ 的指数逐项减一，$b$ 的指数逐项加一。边项系数总为 $1$，内部每项由上一行相邻系数相加。",
+      "answer": "$(a+b)^4=a^4+4a^3b+6a^2b^2+4ab^3+b^4$。$(a+b)^5=a^5+5a^4b+10a^3b^2+10a^2b^3+5ab^4+b^5$。",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · 印刷第 87 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol1/lec08/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 推广多元完全平方",
+      "stem": "推导 $(a+b+c)^2$ 和 $(a+b+c+d)^2$ 的公式，比较二元、三元、四元完全平方并探索规律。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "把前三项看作一组，再平方。",
+      "level2_hint": "从四元完整展开式中，每两个不同字母会怎样出现？",
+      "level3_solution": "先令 $u=a+b$，$(u+c)^2=u^2+2uc+c^2$，展开得三元式。再令 $v=a+b+c$，按相同步骤处理 $(v+d)^2$。一般地，$(\\sum_i a_i)^2=\\sum_i a_i^2+2\\sum_{i<j}a_ia_j$，因为乘法表里每个不同的两项组合出现两次。",
+      "answer": "三元式为 $a^2+b^2+c^2+2ab+2bc+2ca$；四元式再加 $d^2+2ad+2bd+2cd$。",
+      "related_ids": [
+        "v02",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · 印刷第 87 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol1/lec08/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 展开再反向配平方",
+      "stem": "（1）计算 $(3x-y+5z)^2$；（2）计算 $(x-5y-9)^2$。\n（3）填空：$\\frac19a^2+\\frac1{16}b^2+\\frac14c^2+\\frac16ab+\\frac14bc+\\frac13ca=(\\underline{\\quad}+\\underline{\\quad}+\\underline{\\quad})^2$。\n（4）填空：$4m^2+n^2+16p^2-4mn-8np+16pm=(\\underline{\\quad}-\\underline{\\quad}+4p)^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "把每项的符号一同带进平方公式。反向配方先看已有的平方项。",
+      "level2_hint": "对每个不同项乘积取两倍。第（4）问 $np$ 的系数为负。",
+      "level3_solution": "（1）交叉项为 $-6xy,30xz,-10yz$。（2）交叉项为 $-10xy,-18x,90y$。分别加上三个平方。（3）取 $a/3,b/4,c/2$，其两倍乘积依次为 $ab/6,bc/4,ca/3$。（4）取 $2m,-n,4p$，三个交叉项与原式相符。",
+      "answer": "（1）$9x^2+y^2+25z^2-6xy+30xz-10yz$；（2）$x^2+25y^2+81-10xy-18x+90y$；（3）$a/3,b/4,c/2$；（4）$2m,n$。",
+      "related_ids": [
+        "v02",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · 印刷第 88 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol1/lec08/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 三式相加求和的平方",
+      "stem": "已知 $b^2+2ac=14,c^2+2ab=29,a^2+2bc=21$，求 $a+b+c$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "把左边三式相加，你会认出什么？",
+      "level2_hint": "相加只得到和的平方。看看同时给三数换符号是否改变原条件。",
+      "level3_solution": "三式相加得 $(a+b+c)^2=14+29+21=64$，故和为 $8$ 或 $-8$。$(a,b,c)=(1,2,5)$ 满足三式；整体换号后也满足。两种符号均可取。",
+      "answer": "$8$ 或 $-8$。",
+      "related_ids": [
+        "v02",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · 印刷第 88 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol1/lec08/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 将对称式写成差的平方",
+      "stem": "（1）$a=\\frac1{20}x+20,b=\\frac1{20}x+19,c=\\frac1{20}x+21$，求 $a^2+b^2+c^2-ab-bc-ca$。\n（2）已知 $a-b=b-c=\\frac35,a^2+b^2+c^2=1$，求 $ab+bc+ca$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "两问都已知或能易求字母之间的差。",
+      "level2_hint": "把平方和减去乘积和写成三个平方差之和的一半。",
+      "level3_solution": "（1）三个差为 $1,-2,1$，所以目标为 $(1+4+1)/2=3$。（2）三个差为 $3/5,3/5,-6/5$，平方和之半为 $27/25$。故 $ab+bc+ca=1-27/25=-2/25$。",
+      "answer": "（1）$3$；（2）$-\\frac2{25}$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · 印刷第 89 页（PDF 第 92 页）",
+      "image_path": "./assets/images/vol1/lec08/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "习题 1 · 多步立方和差配对",
+      "stem": "计算：（1）$(b+3a)(9a^2-3ab+b^2)$；（2）$(2a+b)^2[4a^2-(2a-b)b]^2$；（3）$(a-\\frac13)(a+\\frac13)(a^2-\\frac13a+\\frac19)(a^2+\\frac13a+\\frac19)$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "（2）展开中括号识别二次因子。（3）把四个因子先重排。",
+      "level2_hint": "分别按 $3a,b$，$2a,b$ 和 $a,1/3$ 套公式。最后一问可再用平方差。",
+      "level3_solution": "（1）是 $(3a)^3+b^3$。（2）括号内为 $4a^2-2ab+b^2$，两平方相乘等于 $(8a^3+b^3)^2$。（3）两组配对为 $a^3-1/27$ 与 $a^3+1/27$，相乘得 $a^6-1/729$。",
+      "answer": "（1）$27a^3+b^3$；（2）$(8a^3+b^3)^2$；（3）$a^6-\\frac1{729}$。",
+      "related_ids": [
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 1 · 印刷第 90 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol1/lec08/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "习题 2 · 凑成差的立方",
+      "stem": "已知 $m-n=3$，求 $m^3-n^3-9mn$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "$9mn$ 能化成 $3mn$ 乘什么？",
+      "level2_hint": "使用 $(m-n)^3=m^3-n^3-3mn(m-n)$。",
+      "level3_solution": "因为 $3mn(m-n)=9mn$，原式等于 $(m-n)^3=3^3=27$。",
+      "answer": "$27$。",
+      "related_ids": [
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 2 · 印刷第 90 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol1/lec08/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "习题 3 · 杨辉系数与奇数次符号",
+      "stem": "分别展开 $(a+b)^6$ 和 $(a-b)^6$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "用杨辉三角展开高次幂"
+      ],
+      "level1_hint": "先从五次幂的系数行推到六次。",
+      "level2_hint": "两式的系数绝对值相同，第二式中含奇数次 $b$ 的项取负。",
+      "level3_solution": "六次行是 $1,6,15,20,15,6,1$。前式按 $a$ 的降幂排列，后式把每项的 $b$ 换成 $-b$。",
+      "answer": "$(a+b)^6=a^6+6a^5b+15a^4b^2+20a^3b^3+15a^2b^4+6ab^5+b^6$；$(a-b)^6=a^6-6a^5b+15a^4b^2-20a^3b^3+15a^2b^4-6ab^5+b^6$。",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 3 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol1/lec08/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "习题 4 · 用三个差求对称式",
+      "stem": "已知 $a-b=3,b-c=1$，求 $a^2+b^2+c^2-ab-bc-ca$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "由前两个差求 $c-a$。",
+      "level2_hint": "用 $\\frac12[(a-b)^2+(b-c)^2+(c-a)^2]$。",
+      "level3_solution": "$c-a=-(3+1)=-4$，所以目标为 $(9+1+16)/2=13$。",
+      "answer": "$13$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 4 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol1/lec08/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "习题 5 · 差与乘积和求平方和",
+      "stem": "已知 $b-c=c-a=2,ab+bc+ca=5$，求 $a^2+b^2+c^2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "先把三个差全部写出。",
+      "level2_hint": "已知乘积和，在差的平方和公式中只剩平方和未知。",
+      "level3_solution": "$a-b=-4$，另两个差均为 $2$。平方和减乘积和为 $(16+4+4)/2=12$，所以平方和为 $5+12=17$。",
+      "answer": "$17$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 5 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol1/lec08/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "习题 6 · 平方和为零先确定相等",
+      "stem": "已知 $3a+2b+c=24$，且 $a^2+b^2+c^2=ab+bc+ca$，求 $a^3+b^2+c$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "把后一个等式化成非负项之和等于零。",
+      "level2_hint": "令三个差都为零，然后由第一式求公共值。",
+      "level3_solution": "后式给出 $(a-b)^2+(b-c)^2+(c-a)^2=0$，故 $a=b=c$。代入第一式得 $6a=24$，三数均为 $4$。按题目所写的指数求得 $4^3+4^2+4=84$。",
+      "answer": "$84$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 6 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol1/lec08/h14.webp"
+    },
+    {
+      "id": "w01",
+      "title": "拓展 1 · 多项式连乘中的两次配对",
+      "stem": "计算：（1）$(a+b)^2(a-b)^2(a^2-ab+b^2)^2(a^2+ab+b^2)^2$；（2）$(a^3-1)(a^9+1)(a^6+a^3+1)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "看清哪些因子可配成立方和或立方差。",
+      "level2_hint": "（1）先把四个平方合并。（2）将 $a^3$ 看作整体。",
+      "level3_solution": "（1）把一次和、一次差分别和合适的二次因子相乘，得到 $(a^3+b^3)^2(a^3-b^3)^2=(a^6-b^6)^2$。（2）$(a^3-1)(a^6+a^3+1)=a^9-1$，再乘 $a^9+1$，得 $a^{18}-1$。",
+      "answer": "（1）$(a^6-b^6)^2$；（2）$a^{18}-1$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 思维拓展 1 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol1/lec08/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "拓展 2 · 提取相同结构",
+      "stem": "计算：（1）$(x+2y)(x-2y)(x^4-8x^2y^2+16y^4)$；（2）$(a-b+c-d)(c-a-d-b)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "第一问的三项式看起来像某个平方。第二问有三个项在两括号里相同。",
+      "level2_hint": "写出 $(x^2-4y^2)^2$，再令 $u=c-b-d$。",
+      "level3_solution": "（1）前两个因子乘为 $x^2-4y^2$，第三个因子是它的平方，所以结果为 $(x^2-4y^2)^3$。（2）两因子等于 $(u+a)(u-a)$，所以是 $u^2-a^2$。",
+      "answer": "（1）$(x^2-4y^2)^3$；（2）$(c-b-d)^2-a^2$。",
+      "related_ids": [
+        "h05",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "练习册 · 思维拓展 2 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol1/lec08/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "拓展 3 · 三种高次式分组",
+      "stem": "计算：（1）$(x+\\frac12)(x-\\frac12)(x^4-\\frac12x^2+\\frac1{16})$；（2）$(x+1)^2(x^4+x^2+1)^2(x-1)^2$；（3）$(x+y-z)[(x+y)^2+(x+y)z+z^2]$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "试把 $x^2$ 和 $x+y$ 当作整体。",
+      "level2_hint": "（1）三项式是 $x^2-1/4$ 的平方。（2）先合并两个一次因子再套立方差。",
+      "level3_solution": "（1）一次因子乘为 $x^2-1/4$，与其平方相乘。（2）把三个平方合并，内部为 $(x^2-1)((x^2)^2+x^2+1)=x^6-1$。（3）用 $A=x+y,B=z$，直接得到 $A^3-B^3$。",
+      "answer": "（1）$(x^2-\\frac14)^3$；（2）$(x^6-1)^2$；（3）$(x+y)^3-z^3$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 思维拓展 3 · 印刷第 43–44 页（PDF 第 45–46 页）",
+      "image_path": "./assets/images/vol1/lec08/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "拓展 4 · 带符号的多元平方展开",
+      "stem": "利用例题规律推导 $(a+b+c-d)^2,(a+b-c-d)^2,(a+b+c+d+e)^2$ 的展开式。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "平方项恒为正，交叉项的符号怎样决定？",
+      "level2_hint": "给每一对不同字母配一个两倍乘积。同号正，异号负。",
+      "level3_solution": "第一式中只有含 $d$ 的交叉项为负。第二式中跨越正组 $a,b$ 和负组 $c,d$ 的交叉项为负，$ab,cd$ 的交叉项为正。第三式五个平方加十对两倍乘积。",
+      "answer": "第一式 $a^2+b^2+c^2+d^2+2ab+2ac+2bc-2ad-2bd-2cd$；\n第二式 $a^2+b^2+c^2+d^2+2ab+2cd-2ac-2ad-2bc-2bd$；\n第三式 $a^2+b^2+c^2+d^2+e^2+2(ab+ac+ad+ae+bc+bd+be+cd+ce+de)$。",
+      "related_ids": [
+        "h05",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "练习册 · 思维拓展 4 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol1/lec08/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "拓展 5 · 四次式等号条件",
+      "stem": "若 $a,b,c$ 为正数，且 $a^4+b^4+c^4=a^2b^2+b^2c^2+c^2a^2$，则 $a,b,c$ 之间有什么关系？",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "把 $a^2,b^2,c^2$ 当作三个新的变量。",
+      "level2_hint": "两端之差可写成三个平方的和。",
+      "level3_solution": "左边减右边等于 $\\frac12[(a^2-b^2)^2+(b^2-c^2)^2+(c^2-a^2)^2]$。每个平方均须为零，所以 $a^2=b^2=c^2$。三数皆正，取正平方根，得 $a=b=c$；反代也满足。",
+      "answer": "$a=b=c$。",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h13"
+      ],
+      "source_ref": "练习册 · 思维拓展 5 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol1/lec08/w05.webp"
+    },
+    {
+      "id": "e11",
+      "title": "入门 · 从和、积算立方和",
+      "stem": "$a+b=6,ab=8$，求 $a^3+b^3$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "展开和的立方。",
+      "level2_hint": "从 $6^3$ 中扣除 $3ab(a+b)$。",
+      "level3_solution": "$a^3+b^3=216-3\\cdot8\\cdot6=72$。",
+      "answer": "$72$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "进阶 · 用差及积求立方差",
+      "stem": "$a-b=4,ab=5$，求 $a^3-b^3$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "目标比差的立方多什么？",
+      "level2_hint": "加上 $3ab(a-b)$。",
+      "level3_solution": "$a^3-b^3=64+3\\cdot5\\cdot4=124$。",
+      "answer": "$124$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "综合 · 先补交叉项确定积",
+      "stem": "$a+b=5,a^3+b^3=35$，求 $ab$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "把两个已知数代入立方恒等式。",
+      "level2_hint": "$125-35=3ab\\cdot5$。",
+      "level3_solution": "$15ab=90$，故 $ab=6$。",
+      "answer": "$6$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "入门 · 只取一个混合项",
+      "stem": "求 $(a+b)^7$ 中 $a^5b^2$ 的系数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "用杨辉三角展开高次幂"
+      ],
+      "level1_hint": "从 7 个因子中有几个选 $b$？",
+      "level2_hint": "选择这两个位置。",
+      "level3_solution": "共有 $\\binom72=21$ 种不同的位置组合，系数是 $21$。",
+      "answer": "$21$。",
+      "related_ids": [
+        "h04",
+        "h11",
+        "e22"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "进阶 · 系数带符号",
+      "stem": "求 $(x-2)^5$ 中 $x^2$ 的系数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "用杨辉三角展开高次幂"
+      ],
+      "level1_hint": "要从几个因子挑 $x$？",
+      "level2_hint": "从剩余三个因子各取 $-2$。",
+      "level3_solution": "$\\binom52(-2)^3=10\\cdot(-8)=-80$。",
+      "answer": "$-80$。",
+      "related_ids": [
+        "h04",
+        "h11",
+        "e21"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "综合 · 带一次系数的展开",
+      "stem": "求 $(2x-3)^6$ 中 $x^4$ 的系数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "用杨辉三角展开高次幂"
+      ],
+      "level1_hint": "挑出乘积中恰好四个 $2x$。",
+      "level2_hint": "剩下两个因子贡献 $(-3)^2$。",
+      "level3_solution": "系数为 $\\binom64\\cdot2^4\\cdot(-3)^2=15\\cdot16\\cdot9=2160$。",
+      "answer": "$2160$。",
+      "related_ids": [
+        "h04",
+        "h11",
+        "e21"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "入门 · 有两差即可求平方差和",
+      "stem": "已知 $a-b=2,b-c=4$，求 $a^2+b^2+c^2-ab-bc-ca$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "由两差相加得到 $a-c$。",
+      "level2_hint": "三个平方差之一是 $6^2$。",
+      "level3_solution": "所求为 $(2^2+4^2+6^2)/2=28$。",
+      "answer": "$28$。",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h13"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "进阶 · 已知平方和再求乘积和",
+      "stem": "已知 $a-b=1,b-c=2,a^2+b^2+c^2=12$，求 $ab+bc+ca$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "先求 $a-c$。",
+      "level2_hint": "平方和减乘积和等于三个差的平方和的一半。",
+      "level3_solution": "$a-c=3$，差的平方和除以 $2$ 得 $7$，所以乘积和 $12-7=5$。",
+      "answer": "$5$。",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h13"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "综合 · 用固定和求等号",
+      "stem": "若 $a+b+c=12$ 且 $a^2+b^2+c^2=ab+bc+ca$，求 $a,b,c$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "后一个等式意味着三个平方加起来为零。",
+      "level2_hint": "由每个平方为零得到三个数字相同。",
+      "level3_solution": "$a=b=c$，于是 $3a=12$，所以均为 $4$。",
+      "answer": "$a=b=c=4$。",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h13"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "v01",
+      "title": "变式 · 完全立方带负号",
+      "stem": "展开 $(2x-y)^3$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "令 $A=2x,B=y$。",
+      "level2_hint": "四项符号依次为 $+,-,+,-$。",
+      "level3_solution": "按完全立方逐项得 $8x^3,-12x^2y,6xy^2,-y^3$。",
+      "answer": "$8x^3-12x^2y+6xy^2-y^3$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "一试 · 三个已知式合成一个平方",
+      "stem": "已知 $a^2+2bc=3,b^2+2ac=3,c^2+2ab=3$，求 $a+b+c$ 的全部可能值。",
+      "origin_tag": "AI变式补充",
+      "tier": "L3",
+      "model_tags": [
+        "展开多元完全平方"
+      ],
+      "level1_hint": "相加后左边是哪一个平方？",
+      "level2_hint": "用 $a=b=c$ 检验正负两种结果是否都能取到。",
+      "level3_solution": "相加得 $(a+b+c)^2=9$。$a=b=c=1$ 与 $a=b=c=-1$ 均满足条件，分别取到 $3,-3$。",
+      "answer": "$3$ 或 $-3$。",
+      "related_ids": [
+        "h05",
+        "h06",
+        "h07"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "二试 · 三个实数固定和时的最小平方和",
+      "stem": "证明对任意实数 $a,b,c$，$a^2+b^2+c^2\\ge\\frac{(a+b+c)^2}{3}$，并确定取等条件。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "平方差和判等"
+      ],
+      "level1_hint": "把两边之差乘以 $3$，尝试凑成差的平方。",
+      "level2_hint": "整理得到 $(a-b)^2+(b-c)^2+(c-a)^2$。",
+      "level3_solution": "$3(a^2+b^2+c^2)-(a+b+c)^2=(a-b)^2+(b-c)^2+(c-a)^2\\ge0$。等号当且仅当 $a=b=c$，固定和为 $s$ 时可取 $a=b=c=s/3$。",
+      "answer": "最小值为 $\\frac{(a+b+c)^2}{3}$，等号当且仅当 $a=b=c$。",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h13"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "二试 · 固定和时立方和的下界",
+      "stem": "证明：任意实数 $a,b$ 在 $a+b=2$ 时满足 $a^3+b^3\\ge2$，并说明等号何时成立。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "立方和、立方差与完全立方"
+      ],
+      "level1_hint": "用和的立方公式先把目标转成积。",
+      "level2_hint": "由差平方非负知 $ab\\le1$。",
+      "level3_solution": "由 $a+b=2$ 得 $a^3+b^3=8-6ab$。又 $4-4ab=(a-b)^2\\ge0$，故 $ab\\le1$，所以立方和至少为 $2$。等号当且仅当 $a=b=1$。",
+      "answer": "$a^3+b^3\\ge2$，等号当且仅当 $a=b=1$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ]
+    }
+  ]
+}

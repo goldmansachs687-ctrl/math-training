@@ -17,98 +17,112 @@
           "number": 2,
           "chapter": "实数篇章",
           "title": "实数",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec02.json"
         },
         {
           "id": "lec03",
           "number": 3,
           "chapter": "实数篇章",
           "title": "绝对值的化简",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec03.json"
         },
         {
           "id": "lec04",
           "number": 4,
           "chapter": "实数篇章",
           "title": "绝对值的几何意义",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec04.json"
         },
         {
           "id": "lec05",
           "number": 5,
           "chapter": "代数式篇章",
           "title": "整式的运算",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec05.json"
         },
         {
           "id": "lec06",
           "number": 6,
           "chapter": "代数式篇章",
           "title": "整式化简求值",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec06.json"
         },
         {
           "id": "lec07",
           "number": 7,
           "chapter": "代数式篇章",
           "title": "乘法公式初步",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec07.json"
         },
         {
           "id": "lec08",
           "number": 8,
           "chapter": "代数式篇章",
           "title": "乘法公式深入探索",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec08.json"
         },
         {
           "id": "lec09",
           "number": 9,
           "chapter": "代数式篇章",
           "title": "乘法公式综合应用",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec09.json"
         },
         {
           "id": "lec10",
           "number": 10,
           "chapter": "代数式篇章",
           "title": "因式分解初步",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec10.json"
         },
         {
           "id": "lec11",
           "number": 11,
           "chapter": "方程和不等式篇章",
           "title": "一次方程和方程组的解法",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec11.json"
         },
         {
           "id": "lec12",
           "number": 12,
           "chapter": "方程和不等式篇章",
           "title": "不等式和不等式组的解法",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec12.json"
         },
         {
           "id": "lec13",
           "number": 13,
           "chapter": "方程和不等式篇章",
           "title": "含参及绝对值的方程（组）",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec13.json"
         },
         {
           "id": "lec14",
           "number": 14,
           "chapter": "方程和不等式篇章",
           "title": "含参及绝对值的不等式（组）",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec14.json"
         },
         {
           "id": "lec15",
           "number": 15,
           "chapter": "方程和不等式篇章",
           "title": "方程与不等式综合",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol1/lec15.json"
         }
       ]
     }

@@ -4,6 +4,16 @@ from pathlib import Path
 
 from check_handout import verify as check_handout
 from check_workbook import verify as check_workbook
+from check_vol1_lec02 import verify as second_lecture
+from check_vol1_lec03 import verify as third_lecture
+from check_vol1_lec04 import verify as fourth_lecture
+from check_vol1_lec05 import verify as fifth_lecture
+from check_vol1_lectures06_08 import verify_06, verify_07, verify_08
+from check_vol1_lec09 import verify as ninth_lecture
+from check_vol1_lec10 import verify as tenth_lecture
+from check_vol1_lec11 import verify as eleventh_lecture
+from check_vol1_lec12_14 import verify_vol1_lec12, verify_vol1_lec13, verify_vol1_lec14
+from check_vol1_lec15 import verify as fifteenth_lecture
 from check_original import verify as check_original, verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,7 +53,23 @@ def first_lecture(data):
 
 
 # 每次上线新讲，必须在这里登记该讲的逐题验算函数。
-LECTURE_CHECKS = {("vol1", "lec01"): first_lecture}
+LECTURE_CHECKS = {
+    ("vol1", "lec01"): first_lecture,
+    ("vol1", "lec02"): second_lecture,
+    ("vol1", "lec03"): third_lecture,
+    ("vol1", "lec04"): fourth_lecture,
+    ("vol1", "lec05"): fifth_lecture,
+    ("vol1", "lec06"): verify_06,
+    ("vol1", "lec07"): verify_07,
+    ("vol1", "lec08"): verify_08,
+    ("vol1", "lec09"): ninth_lecture,
+    ("vol1", "lec10"): tenth_lecture,
+    ("vol1", "lec11"): eleventh_lecture,
+    ("vol1", "lec12"): verify_vol1_lec12,
+    ("vol1", "lec13"): verify_vol1_lec13,
+    ("vol1", "lec14"): verify_vol1_lec14,
+    ("vol1", "lec15"): fifteenth_lecture,
+}
 
 
 def verify(volume_id, lecture_id, data):

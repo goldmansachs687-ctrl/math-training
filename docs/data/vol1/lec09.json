@@ -1,0 +1,1039 @@
+{
+  "id": "lec09",
+  "title": "乘法公式综合应用",
+  "handout_summary": [
+    {
+      "title": "和差积互换",
+      "content": "设 $s=x+y,p=xy$。平方和等于 $s^2-2p$，差平方等于 $s^2-4p$，立方和等于 $s^3-3sp$。先从已知挑能消去未知量的式子。"
+    },
+    {
+      "title": "高次幂和",
+      "content": "设 $S_n=x^n+y^n$。由 $t^2-st+p=0$ 对 $t=x,y$ 都成立，得 $S_n=sS_{n-1}-pS_{n-2}$，其中 $S_0=2,S_1=s$。"
+    },
+    {
+      "title": "配方与等号",
+      "content": "在实数中各平方非负。配成 $A(x-u)^2+B(y-v)^2+C$（$A,B>0$）后，要检验能否同时取零。"
+    },
+    {
+      "title": "平方和恒等式",
+      "content": "将乘积与平方之差写成若干平方和。三个量同权时，可用 $3(a^2+b^2+c^2)-(a+b+c)^2=(a-b)^2+(b-c)^2+(c-a)^2$。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "hand-map",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 98,
+          "text": "乘法公式综合运用 → 乘法公式综合运用、配方法。"
+        },
+        {
+          "page": 98,
+          "image_path": "./assets/images/vol1/lec09/hand-map-98.webp",
+          "caption": "知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "hand-identities",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 乘法公式综合运用",
+      "blocks": [
+        {
+          "page": 99,
+          "text": "对于完全平方公式，不仅要熟悉他的基本形式 $(a\\pm b)^2=a^2\\pm2ab+b^2$，同时它的几个变形式以及由完全平方公式引出的不等式关系都需要熟练掌握。另外，$a\\pm b$、$ab$、$a^2+b^2$ 三者之间的关系是十分常见的考点。"
+        },
+        {
+          "page": 99,
+          "image_path": "./assets/images/vol1/lec09/hand-identities-99.webp",
+          "caption": "板块一 · 乘法公式综合运用"
+        }
+      ]
+    },
+    {
+      "id": "hand-completion",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 配方法",
+      "blocks": [
+        {
+          "page": 100,
+          "text": "配方是完全平方运算的逆过程，通常情况是用二次项和一次项配出相应的常数项，使之成为完全平方，它是数学中的一种重要思想方法，在因式分解、等式或不等式的证明、方程以及函数中都有着广泛的应用。"
+        },
+        {
+          "page": 100,
+          "image_path": "./assets/images/vol1/lec09/hand-completion-100.webp",
+          "caption": "板块二 · 配方法"
+        }
+      ]
+    },
+    {
+      "id": "hand-euler",
+      "book": "handout",
+      "kind": "reading",
+      "title": "数学界的莎士比亚——欧拉",
+      "blocks": [
+        {
+          "page": 104,
+          "text": "欧拉（1707～1783）－欧拉瑞士数学家，英国皇家学会会员。\n\n欧拉从小着迷数学，是一位不折不扣的数学天才。他13岁便成为着名的巴塞尔大学的学生，16岁获硕士学位，23岁就晋升为教授。\n\n1727年，他应邀去俄国圣彼得堡科学院工作。过度的劳累，致使他双目失明。但是，这并没有影响他的工作。欧拉具有惊人的记忆力。据说，1771年圣彼得堡的一场大火，把他的大量藏书和手稿化为灰烬。他就凭着惊人的记忆，口授发表了论文400多篇、论着多部。\n\n欧拉这个18世纪数学巨星，在微积分、微分方程、几何、数论、变分学等领域都作出了巨大贡献，从而确定了他作为变分法奠基人、复变函数先驱者的地位。同时，他还是一位出色的科普作家，他发表的科普读物，在长达90年内不断重印。\n\n欧拉是古往今来最多产的数学家，据说他留下的宝贵的文化遗产够当时的圣彼得堡所有的印刷机同时忙上几年。\n\n欧拉作为历史上对数学贡献最大的四位数学家之一（另外三位是阿基米德、牛顿、高斯），被誉为“数学界的莎士比亚”。"
+        },
+        {
+          "page": 104,
+          "image_path": "./assets/images/vol1/lec09/hand-euler-104.webp",
+          "caption": "数学界的莎士比亚——欧拉"
+        },
+        {
+          "page": 104,
+          "note": "以上为讲义原文。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "例题",
+        "pages": "99、100、101",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "习题",
+        "pages": "102、103",
+        "count": 7,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "思维拓展",
+        "pages": "48、49、50",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 98,
+        "last_page": 105,
+        "pages": [
+          {
+            "page": 98,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "题扉、知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "hand-map"
+            ]
+          },
+          {
+            "page": 99,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h01",
+              "h02",
+              "h03"
+            ],
+            "content_ids": [
+              "hand-identities"
+            ]
+          },
+          {
+            "page": 100,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [
+              "hand-completion"
+            ]
+          },
+          {
+            "page": 101,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h06",
+              "h07",
+              "h08",
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 102,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 103,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h15",
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 104,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "趣味阅读",
+            "question_ids": [],
+            "content_ids": [
+              "hand-euler"
+            ]
+          },
+          {
+            "page": 105,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 47,
+        "last_page": 50,
+        "pages": [
+          {
+            "page": 47,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "题扉",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 48,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "从韦达关系到幂和递推",
+      "motivation": "当已知两数的和、积时，高次幂不必逐个求出再代入。",
+      "derivation": "令 $s=x+y,p=xy$。由 $(t-x)(t-y)=t^2-st+p$，对 $t=x,y$ 有 $t^n=st^{n-1}-pt^{n-2}$。相加可从 $S_0=2,S_1=s$ 连续递推。",
+      "example": "若 $s=3,p=2$，则 $S_2=3\\cdot3-2\\cdot2=5$，$S_3=3\\cdot5-2\\cdot3=9$。",
+      "practice_ids": [
+        "e01",
+        "e02",
+        "e03"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "和、差、积与平方和",
+      "when": "已知一对量的和、差、积中的两种。",
+      "content": "先写 $(u\\pm v)^2=u^2+v^2\\pm2uv$，把可直接求得的组合代入。求最值时检查零差能否实现。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h11",
+        "v01"
+      ]
+    },
+    {
+      "title": "重写为非负平方和",
+      "when": "二次式需要判零或求最值。",
+      "content": "按变量逐次完成平方，交叉项先放进同一个平方。每个平方的系数应为正，然后逐个检查取等条件。",
+      "question_ids": [
+        "h03",
+        "h06",
+        "h07",
+        "h08",
+        "h13",
+        "h14",
+        "h17",
+        "w04",
+        "v02"
+      ]
+    },
+    {
+      "title": "由和与积递推幂和",
+      "when": "出现两变量的高次幂和或需要比较两个高次幂和。",
+      "content": "设 $s=x+y,p=xy$，用 $S_n=sS_{n-1}-pS_{n-2}$ 从 $2,s$ 起推。若从三次或五次条件消去 $s$，先处理 $s=0$。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "w01",
+        "w05",
+        "e01",
+        "e02",
+        "e03"
+      ]
+    },
+    {
+      "title": "乘积减平方的恒等式",
+      "when": "需要比较两个平方和的乘积与内积平方。",
+      "content": "展开后归并为各对交叉积的平方。等号成立时，每个交叉积都必须为零，再用题设区分零向量和非零向量。",
+      "question_ids": [
+        "h02",
+        "h09",
+        "h10",
+        "h12",
+        "h15",
+        "h16",
+        "w03",
+        "w06",
+        "w09",
+        "c01"
+      ]
+    },
+    {
+      "title": "对称展开计数",
+      "when": "目标由多组对称项拼成。",
+      "content": "先把已知的对称和相乘，按单项式逐项清点重复项，再扣除多算部分。",
+      "question_ids": [
+        "w02"
+      ]
+    },
+    {
+      "title": "逐层使用均值等号",
+      "when": "若干正数高次幂的和等于乘积的倍数。",
+      "content": "先成对用平方非负性压缩，再比较剩余乘积。由首尾相等反推每一步的等号并求出各变量关系。",
+      "question_ids": [
+        "w07",
+        "w08"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 用差和积求平方和",
+      "stem": "已知 $(2008-a)(2006-a)=2007$，则 $(2008-a)^2+(2006-a)^2$ 的值为______。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "和差积互换"
+      ],
+      "level1_hint": "两个括号相减为什么数？",
+      "level2_hint": "设 $u=2008-a,v=2006-a$，用 $u^2+v^2=(u-v)^2+2uv$。",
+      "level3_solution": "这里 $u-v=2$、$uv=2007$。因此平方和为 $2^2+2\\cdot2007=4018$。",
+      "answer": "$4018$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "讲义 · 例题 1 · 印刷第 96 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol1/lec09/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 两个平方相加",
+      "stem": "已知 $a,b,x,y$ 满足 $ax+by=3$，$ay-bx=5$，则 $(a^2+b^2)(x^2+y^2)=$______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "把已知的两个式子平方后相加。",
+      "level2_hint": "两个展开式中的交叉项是 $2abxy$ 与 $-2abxy$。",
+      "level3_solution": "由分配律，$(ax+by)^2+(ay-bx)^2=a^2x^2+b^2y^2+a^2y^2+b^2x^2=(a^2+b^2)(x^2+y^2)$。代入左边为 $9+25=34$。",
+      "answer": "$34$。",
+      "related_ids": [
+        "h09",
+        "h10"
+      ],
+      "source_ref": "讲义 · 例题 2 · 印刷第 96 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol1/lec09/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 和固定时的最值",
+      "stem": "设 $a,b$ 为有理数，且 $a+b=20$，则 $a^2+b^2$ 的最小值为______，$ab$ 的最大值为______。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "和差积互换",
+        "配方"
+      ],
+      "level1_hint": "什么时候两个数的差的平方等于零？",
+      "level2_hint": "用 $(a-b)^2=(a+b)^2-4ab$ 先控制积。",
+      "level3_solution": "由 $ab=100-(a-b)^2/4\\le100$。因此 $a^2+b^2=400-2ab\\ge200$。取 $a=b=10$ 时同时达到两个最值。",
+      "answer": "$a^2+b^2$ 的最小值为 $200$，$ab$ 的最大值为 $100$。",
+      "related_ids": [
+        "v01",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例题 3 · 印刷第 96 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol1/lec09/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 高次幂降阶",
+      "stem": "已知 $x+y=1$，$x^3+y^3=7$，求 $x^5+y^5$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "先由立方和推回 $xy$。",
+      "level2_hint": "若 $S_n=x^n+y^n$，则 $S_n=(x+y)S_{n-1}-xyS_{n-2}$。",
+      "level3_solution": "由 $1^3-3xy=7$ 得 $xy=-2$。因此 $S_n=S_{n-1}+2S_{n-2}$。从 $S_0=2,S_1=1$ 得 $S_2=5,S_3=7,S_4=17,S_5=31$。",
+      "answer": "$31$。",
+      "related_ids": [
+        "e01",
+        "e02"
+      ],
+      "source_ref": "讲义 · 例题 4 · 印刷第 97 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol1/lec09/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 两组幂和相同",
+      "stem": "已知 $a+b=c+d$，$a^3+b^3=c^3+d^3$，求证 $a^{1999}+b^{1999}=c^{1999}+d^{1999}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "共同的和可能为零，需要区分两种情形。",
+      "level2_hint": "和非零时从立方和推出两组乘积相同。",
+      "level3_solution": "记共同和为 $s$。若 $s=0$，则 $b=-a,d=-c$，两个奇次幂和均为零。若 $s\\ne0$，由 $s^3-3s\\,ab=s^3-3s\\,cd$ 得 $ab=cd$。两组均为同一首一二次式 $t^2-st+ab$ 的两根，含重数的根集相同，故幂和相同。",
+      "answer": "等式成立。",
+      "related_ids": [
+        "e01",
+        "e02"
+      ],
+      "source_ref": "讲义 · 例题 5 · 印刷第 97 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol1/lec09/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 三个平方同时为零",
+      "stem": "已知 $x^2+y^2+z^2-2x+4y-6z+14=0$，求 $x+y+z$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "一次项系数分别除以 2 后是什么？",
+      "level2_hint": "将三个变量分别配成 $(x-1)^2,(y+2)^2,(z-3)^2$。",
+      "level3_solution": "原左式恰为 $(x-1)^2+(y+2)^2+(z-3)^2$。每项非负且和为零，故 $x=1,y=-2,z=3$，相加为 $2$。",
+      "answer": "$2$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 例题 6 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol1/lec09/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 两元二次式最值",
+      "stem": "求多项式 $2x^2-4xy+5y^2-12y+13$ 的最值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "先把含 $x$ 的项和一部分 $y^2$ 配在一起。",
+      "level2_hint": "先分出 $2(x-y)^2$，再对剩余的 $y$ 项配方。",
+      "level3_solution": "原式 $=2(x-y)^2+3(y-2)^2+1$。两项可在 $x=y=2$ 同时取零，故最小值为 $1$。固定 $y=2$ 并让 $x$ 任意增大时无上界。",
+      "answer": "最小值 $1$，无最大值。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 例题 7 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol1/lec09/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 配平方确定乘积",
+      "stem": "若 $a,b$ 为有理数且 $a^2-2ab+2b^2+4a+8=0$，则 $ab=$______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "先把含 $a$ 的部分看成关于 $a$ 的一元二次式。",
+      "level2_hint": "将左式写成 $(a-b+2)^2+(b+2)^2$。",
+      "level3_solution": "两个平方都为零，所以 $b=-2$，$a=b-2=-4$。故 $ab=8$。",
+      "answer": "$8$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 例题 8 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol1/lec09/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 先确定三个变量",
+      "stem": "若 $a+b-c=3$，$a^2+b^2+c^2=3$，那么 $a^{2012}+b^{2012}+c^{2012}=$______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "把第三个量当成 $-c$，再做配方。",
+      "level2_hint": "试计算 $(a-1)^2+(b-1)^2+(c+1)^2$。",
+      "level3_solution": "平方和等于 $3-2(a+b-c)+3=0$，故 $a=b=1,c=-1$。因为 $2012$ 为偶数，三项均为 $1$。",
+      "answer": "$3$。",
+      "related_ids": [
+        "h02",
+        "h10"
+      ],
+      "source_ref": "讲义 · 例题 9 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol1/lec09/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 平方和的比例条件",
+      "stem": "若 $14(a^2+b^2+c^2)=(a+2b+3c)^2$，求 $a:b:c$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "注意 $14=1^2+2^2+3^2$。",
+      "level2_hint": "把差写成 $(2a-b)^2+(3a-c)^2+(3b-2c)^2$。",
+      "level3_solution": "展开验证 $14(a^2+b^2+c^2)-(a+2b+3c)^2=(2a-b)^2+(3a-c)^2+(3b-2c)^2$。故 $b=2a,c=3a$。非零三元组的比为 $1:2:3$。若 $a=0$，三项都为零，原等式也成立，但此时比值无定义。",
+      "answer": "非零时 $a:b:c=1:2:3$。零三元组不能写成比例。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "讲义 · 例题 10 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol1/lec09/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "习题 1 · 和与平方和求积",
+      "stem": "若 $n$ 满足 $(n-2004)^2+(2005-n)^2=1$，求 $(n-2004)(2005-n)$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "和差积互换"
+      ],
+      "level1_hint": "两个括号的和是一个常量。",
+      "level2_hint": "用 $2uv=(u+v)^2-(u^2+v^2)$。",
+      "level3_solution": "令 $u=n-2004,v=2005-n$，则 $u+v=1$。因平方和也是 $1$，故 $2uv=1-1=0$。",
+      "answer": "$0$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "讲义 · 习题 1 · 印刷第 99 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol1/lec09/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "习题 2 · 检查奇数幂的符号",
+      "stem": "$a+b-c=9$，$a^2+b^2+c^2=27$，则 $a^{2015}+b^{2015}+c^{2015}=$______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "把 $a,b,-c$ 和它们的平均数比较。",
+      "level2_hint": "将 $(a-3)^2+(b-3)^2+(c+3)^2$ 展开。",
+      "level3_solution": "三平方之和为 $27-6\\cdot9+27=0$。所以 $a=b=3,c=-3$。$2015$ 是奇数，$c^{2015}=-3^{2015}$，总和为 $3^{2015}$。",
+      "answer": "$3^{2015}$。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "讲义 · 习题 2 · 印刷第 99 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol1/lec09/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "习题 3 · 消元后再配方",
+      "stem": "已知实数 $a,b,c$ 满足 $a-b+c=7$，$ab+bc+b+c^2+16=0$，则 $\\frac ba$ 的值等于______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "在第二式中先把 $ab+bc$ 提出 $b$。",
+      "level2_hint": "由第一式得 $a+c=b+7$，带进第二式。",
+      "level3_solution": "第二式化成 $b(b+7)+b+c^2+16=(b+4)^2+c^2=0$。所以 $b=-4,c=0,a=3$。分母非零，所求为 $-4/3$。",
+      "answer": "$-\\frac43$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 习题 3 · 印刷第 99 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol1/lec09/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "习题 4 · 相加凑出三个平方",
+      "stem": "已知 $a,b,c$ 满足 $a^2+2b=7$，$b^2-2c=-1$，$c^2-6a=-17$，求 $a+b+c$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "三式相加后再按变量分组。",
+      "level2_hint": "试将 $a^2-6a$、$b^2+2b$、$c^2-2c$ 分别配方。",
+      "level3_solution": "三式相加得 $a^2-6a+b^2+2b+c^2-2c=-11$。左边等于 $(a-3)^2+(b+1)^2+(c-1)^2-11$。故 $(a,b,c)=(3,-1,1)$，代回三式都成立，相加为 $3$。",
+      "answer": "$3$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 习题 4 · 印刷第 99 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol1/lec09/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "习题 5 · 平方和等号",
+      "stem": "若 $x,y$ 满足 $3(x^2+y^2+z^2)=(x+y+z)^2$，求证 $x=y=z$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "将等式两边移到一起。",
+      "level2_hint": "将相减结果写成 $(x-y)^2+(y-z)^2+(z-x)^2$。",
+      "level3_solution": "按通常约定三者均为实数。展开可验证左减右等于三项差的平方之和。其和为零时每项为零，故三个量相等。原书在“满足”前仅列 $x,y$，式中出现的 $z$ 也按实数处理。",
+      "answer": "在实数范围内，$x=y=z$。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "讲义 · 习题 5 · 印刷第 100 页（PDF 第 103 页）",
+      "image_path": "./assets/images/vol1/lec09/h15.webp"
+    },
+    {
+      "id": "h16",
+      "title": "习题 6 · 从平方和得到上界",
+      "stem": "若实数 $a,b,c$ 满足 $a^2+b^2+c^2=9$，代数式 $(a-b)^2+(b-c)^2+(c-a)^2$ 的最大值是（　）。\nA. $27$　B. $18$　C. $15$　D. $12$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "对比差平方和与普通的平方和。",
+      "level2_hint": "差平方和等于 $3(a^2+b^2+c^2)-(a+b+c)^2$。",
+      "level3_solution": "所求等于 $27-(a+b+c)^2\\le27$。取 $(a,b,c)=(3/\\sqrt2,-3/\\sqrt2,0)$，满足平方和 $9$ 且总和为零，所以达到上界。",
+      "answer": "A，$27$。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "讲义 · 习题 6 · 印刷第 100 页（PDF 第 103 页）",
+      "image_path": "./assets/images/vol1/lec09/h16.webp"
+    },
+    {
+      "id": "h17",
+      "title": "习题 7 · 含交叉项的方程",
+      "stem": "已知 $x^2-2xy+2y^2+6x-6y+9=0$，求 $x,y$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "把 $x-y$ 视为整体。",
+      "level2_hint": "用 $(x-y)^2+6(x-y)+9$ 配方。",
+      "level3_solution": "原式 $=(x-y+3)^2+y^2$。每项都为零，故 $y=0,x-y+3=0$，得到 $x=-3$。",
+      "answer": "$x=-3,y=0$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "讲义 · 习题 7 · 印刷第 100 页（PDF 第 103 页）",
+      "image_path": "./assets/images/vol1/lec09/h17.webp"
+    },
+    {
+      "id": "w01",
+      "title": "拓展 1 · 从和、积递推幂和",
+      "stem": "已知 $x+y=a,xy=b$。求① $x^2+y^2$；② $x^3+y^3$；③ $x^4+y^4$；④ $x^5+y^5$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "先求平方和与立方和。",
+      "level2_hint": "用 $S_n=aS_{n-1}-bS_{n-2}$ 可依次得到四项。",
+      "level3_solution": "由 $(t-x)(t-y)=t^2-at+b$ 得 $x^n=ax^{n-1}-bx^{n-2}$，$y$ 同理。相加，从 $S_0=2,S_1=a$ 起依次算得下列四式。",
+      "answer": "① $a^2-2b$；② $a^3-3ab$；③ $a^4-4a^2b+2b^2$；④ $a^5-5a^3b+5ab^2$。",
+      "related_ids": [
+        "e01",
+        "e02"
+      ],
+      "source_ref": "练习册 · 思维拓展 1 · 印刷第 46 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol1/lec09/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "拓展 2 · 三元对称和乘积",
+      "stem": "已知 $x+y+z=a$，$xy+yz+zx=b$，$xyz=c$。求 $xy^2+x^2y+yz^2+y^2z+z^2x+zx^2$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "对称展开"
+      ],
+      "level1_hint": "试把两组已知的和相乘。",
+      "level2_hint": "展开 $(x+y+z)(xy+yz+zx)$，注意 $xyz$ 出现的次数。",
+      "level3_solution": "九个乘积中有六项正是所求，剩下 $x(yz),y(zx),z(xy)$ 都等于 $xyz$。所以用 $ab$ 减去 $3c$。",
+      "answer": "$ab-3c$。",
+      "related_ids": [],
+      "source_ref": "练习册 · 思维拓展 2 · 印刷第 46 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol1/lec09/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "拓展 3 · 三对交叉积为零",
+      "stem": "已知 $(x^2+y^2+z^2)(a^2+b^2+c^2)=(ax+by+cz)^2$，$a,b,c$ 不为 $0$，求证 $\\frac xa=\\frac yb=\\frac zc$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "把乘积减平方。",
+      "level2_hint": "整理成三对交叉积的平方 $(ay-bx)^2+(bz-cy)^2+(cx-az)^2$。",
+      "level3_solution": "将左减右逐项展开，可合并成提示中的三个平方。在实数范围，和为零意味着每项为零，从而 $ay=bx,bz=cy,cx=az$。由于三个分母都非零，可分别相除获得比例。",
+      "answer": "$\\frac xa=\\frac yb=\\frac zc$。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "练习册 · 思维拓展 3 · 印刷第 46 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol1/lec09/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "拓展 4 · 三个相等和拼出平方",
+      "stem": "已知 $x,y,z$ 均不为 $0$，并且 $x^2+4y^2+9z^2=x^3+2y^3+3z^3=x^4+y^4+z^4$，则 $(2x-1)^2+(2y-2)^2+(2z-3)^2=$______。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "三个相等的和可按“首项减两倍中间项加末项”组合。",
+      "level2_hint": "组合后为 $x^2(x-1)^2+y^2(y-2)^2+z^2(z-3)^2$。",
+      "level3_solution": "每一项都是非负数，组合结果为零，且 $xyz\\ne0$。因此 $x=1,y=2,z=3$。代入目标式得到 $1+4+9=14$。",
+      "answer": "$14$。",
+      "related_ids": [
+        "v02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 思维拓展 4 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol1/lec09/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "拓展 5 · 五次幂和锁定两根",
+      "stem": "若 $a,b,c,d$ 满足 $a+b=c+d$，$a^5+b^5=c^5+d^5$，求 $a^{2007}+b^{2007}-c^{2007}-d^{2007}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "设共同和 $s$、两个乘积 $p,q$。先处理 $s=0$。",
+      "level2_hint": "使用 $S_5=s^5-5s^3p+5sp^2$ 并因式分解两组差。",
+      "level3_solution": "若 $s=0$，两组的奇次幂和均为零。否则第五次幂和相等给出 $(p-q)(p+q-s^2)=0$。实数范围内 $4p\\le s^2,4q\\le s^2$，故 $p+q\\le s^2/2<s^2$，只能 $p=q$。两组有相同的和、积，故为同一二次式的两根，所求为零。",
+      "answer": "$0$。",
+      "related_ids": [
+        "e01",
+        "e02"
+      ],
+      "source_ref": "练习册 · 思维拓展 5 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol1/lec09/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "拓展 6 · 用比例消去平方和",
+      "stem": "已知非零有理数 $a_1,a_2,a_3,\\ldots,a_n,b_1,b_2,\\ldots,b_n,p,q$ 满足：\n① $a_1^2+a_2^2+\\cdots+a_n^2=p^2$；② $a_1b_1+a_2b_2+\\cdots+a_nb_n=pq$；③ $b_1^2+b_2^2+\\cdots+b_n^2=q^2$。\n求证 $\\frac{a_1}{b_1}=\\frac{a_2}{b_2}=\\cdots=\\frac{a_n}{b_n}=\\frac pq$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "先把要证的比例改写为乘积式。",
+      "level2_hint": "试计算 $\\sum_{i=1}^n(qa_i-pb_i)^2$。",
+      "level3_solution": "求和展开得 $q^2p^2-2pq\\cdot pq+p^2q^2=0$。每个 $qa_i-pb_i$ 都等于零，且 $q,b_i$ 非零，所以逐项相除得到结论。",
+      "answer": "所列比例相等。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "练习册 · 思维拓展 6 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol1/lec09/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "拓展 7 · 四次幂均值的等号",
+      "stem": "已知正数 $a,b,c,d$ 满足 $a^4+b^4+c^4+d^4=4abcd$，求证 $a=b=c=d$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "均值等号"
+      ],
+      "level1_hint": "先将四次幂两两配对。",
+      "level2_hint": "$a^4+b^4\\ge2a^2b^2$，$c^4+d^4\\ge2c^2d^2$，继续比较两组。",
+      "level3_solution": "由平方非负，$a^4+b^4+c^4+d^4\\ge2(a^2b^2+c^2d^2)\\ge4abcd$。已知首尾相等，全部等号同时成立，故 $a^2=b^2,c^2=d^2,ab=cd$。结合正数条件得到四数相等。",
+      "answer": "$a=b=c=d$。",
+      "related_ids": [
+        "w08"
+      ],
+      "source_ref": "练习册 · 思维拓展 7 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol1/lec09/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "拓展 8 · 六个正数的均值等号",
+      "stem": "已知正数 $a,b,c,d,e,f$ 满足 $a^6+b^6+c^6+d^6+e^6+f^6=6abcdef$，求证 $a=b=c=d=e=f$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "均值等号"
+      ],
+      "level1_hint": "将六次幂成对分组，先得到三个立方。",
+      "level2_hint": "用 $u^3+v^3+w^3-3uvw=(u+v+w)((u-v)^2+(v-w)^2+(w-u)^2)/2$。",
+      "level3_solution": "将 $a^6+b^6$ 估成 $2(ab)^3$，其余两组类似。在第二步取 $u=ab,v=cd,w=ef$，立方和恒等式给出下界 $6abcdef$。已知两端恰相等，故 $a=b,c=d,e=f$ 且 $ab=cd=ef$。正值确保六个量都相等。",
+      "answer": "$a=b=c=d=e=f$。",
+      "related_ids": [
+        "w07"
+      ],
+      "source_ref": "练习册 · 思维拓展 8 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol1/lec09/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "拓展 9 · 三元乘积减平方",
+      "stem": "证明恒等式：$(a^2+b^2+c^2)(m^2+n^2+k^2)-(am+bn+ck)^2=(an-bm)^2+(bk-cn)^2+(cm-ak)^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "展开左边后，哪些项直接抵消？",
+      "level2_hint": "将每对交叉项分别与两个平方项组合。",
+      "level3_solution": "展开时 $a^2m^2,b^2n^2,c^2k^2$ 抵消。余项按字母对分三组：$a^2n^2-2abmn+b^2m^2$、$b^2k^2-2bcnk+c^2n^2$、$c^2m^2-2camk+a^2k^2$。各自恰是右侧的三个平方。",
+      "answer": "恒等式成立。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ],
+      "source_ref": "练习册 · 思维拓展 9 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol1/lec09/w09.webp"
+    },
+    {
+      "id": "v01",
+      "title": "变式 · 用平方差求平方和",
+      "stem": "已知 $xy=14$，$(x-y)^2=9$，求 $x^2+y^2$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "和差积互换"
+      ],
+      "level1_hint": "展开差的平方。",
+      "level2_hint": "补回交叉项 $2xy$。",
+      "level3_solution": "$x^2+y^2=(x-y)^2+2xy=9+28=37$。",
+      "answer": "$37$。",
+      "related_ids": [
+        "h01",
+        "h03"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "变式 · 最高层的两个平方",
+      "stem": "求 $x^2+2xy+3y^2-4y+5$ 的最小值，并写出取等点。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "配方"
+      ],
+      "level1_hint": "先把 $x+y$ 视作整体。",
+      "level2_hint": "写成 $(x+y)^2+2(y-1)^2+C$。",
+      "level3_solution": "展开得 $C=3$。两项恰在 $y=1,x=-1$ 同时为零，最小值为 $3$。",
+      "answer": "$3$，在 $(-1,1)$ 处达到。",
+      "related_ids": [
+        "h03",
+        "h06"
+      ]
+    },
+    {
+      "id": "e01",
+      "title": "专项 · 第三次幂和",
+      "stem": "已知 $x+y=4,xy=3$，求 $x^3+y^3$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "从 $S_0,S_1$ 起算。",
+      "level2_hint": "$S_2=4S_1-3S_0$。",
+      "level3_solution": "先得 $S_2=16-6=10$，再得 $S_3=40-12=28$。",
+      "answer": "$28$。",
+      "related_ids": [
+        "e02",
+        "e03"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e02",
+      "title": "专项 · 和为零时的高次幂",
+      "stem": "已知 $x+y=0,xy=-4$，求 $x^6+y^6$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "和为零会让递推少一项。",
+      "level2_hint": "$S_n=4S_{n-2}$。",
+      "level3_solution": "从 $S_0=2$ 得 $S_2=8,S_4=32,S_6=128$。",
+      "answer": "$128$。",
+      "related_ids": [
+        "e01",
+        "e03"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e03",
+      "title": "专项 · 由幂和反求乘积",
+      "stem": "已知 $x+y=2,x^4+y^4=16$，且 $x,y\\ge0$。求 $xy$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "幂和"
+      ],
+      "level1_hint": "先写出四次幂和与乘积的关系。",
+      "level2_hint": "设 $p=xy$，则 $x^4+y^4=16-16p+2p^2$，且 $0\\le p\\le1$。",
+      "level3_solution": "代入给出 $2p(p-8)=0$。由 $x,y\\ge0$ 以及 $(x-y)^2=4-4p\\ge0$，排除 $p=8$。$p=0$ 可由 $(0,2)$ 达到。",
+      "answer": "$0$。",
+      "related_ids": [
+        "e01",
+        "e02"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "c01",
+      "title": "二试 · 固定平方和的最大内积",
+      "stem": "实数 $x,y,z$ 满足 $x^2+y^2+z^2=14$。求 $x+2y+3z$ 的最大、最小值，并写出取等点。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "平方和恒等式"
+      ],
+      "level1_hint": "先比较目标平方与两个平方和的乘积。",
+      "level2_hint": "利用 $196-(x+2y+3z)^2=(2x-y)^2+(3x-z)^2+(3y-2z)^2$。",
+      "level3_solution": "恒等式给出 $|x+2y+3z|\\le14$。取等必须 $y=2x,z=3x$，再由平方和条件得到 $x=\\pm1$。两组三元组均满足条件，代入目标式分别得 $14$ 与 $-14$。",
+      "answer": "最大值 $14$，在 $(1,2,3)$ 取得。最小值 $-14$，在 $(-1,-2,-3)$ 取得。",
+      "related_ids": [
+        "h02",
+        "h09"
+      ]
+    }
+  ]
+}

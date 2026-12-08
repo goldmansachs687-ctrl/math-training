@@ -1,0 +1,1038 @@
+{
+  "id": "lec06",
+  "title": "整式化简求值",
+  "handout_summary": [
+    {
+      "title": "先化简再代入",
+      "content": "先去括号、合并同类项，分式先检查分母非零。非负项的和等于零时，可以分别令各项等于零。"
+    },
+    {
+      "title": "凑已知整体",
+      "content": "按同类项对比系数，求目标的线性组合。条件不足以单独求出各字母时，组合仍可能唯一。"
+    },
+    {
+      "title": "看正负代入的变化",
+      "content": "把 $P(x)$ 写成偶次部分与奇次部分。加 $P(-x)$ 留偶项，减 $P(-x)$ 留奇项。"
+    },
+    {
+      "title": "降次与因式",
+      "content": "用方程替掉最高次幂，反复降次。也可求多项式的余式，或用零点写出对应因式。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "handout-basics",
+      "title": "知识导航",
+      "book": "handout",
+      "sections": [
+        {
+          "id": "simplification",
+          "title": "板块一 · 先化简，再求值",
+          "blocks": [
+            {
+              "page": 69,
+              "text": "要求某一代数式的值，一定要先把该代数式化到最简，然后再代入字母的取值，求得这个代数式的值。"
+            },
+            {
+              "page": 69,
+              "image_path": "./assets/images/vol1/lec06/simplification.webp",
+              "caption": "板块一 · 先化简，再求值"
+            }
+          ]
+        },
+        {
+          "id": "whole-substitution",
+          "title": "板块二 · 整体思想求值",
+          "blocks": [
+            {
+              "page": 70,
+              "text": "对于已知条件中的字母较多或次数较高时，不必将所有字母的值一一求出，只需把已知条件作为一个整体，代入到所求中即可。\n常用的求值方法有：整体代入，待定系数，降次等。"
+            },
+            {
+              "page": 70,
+              "image_path": "./assets/images/vol1/lec06/whole-substitution.webp",
+              "caption": "板块二 · 整体思想求值"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "handout-map",
+      "title": "知识互联网",
+      "kind": "map",
+      "book": "handout",
+      "blocks": [
+        {
+          "page": 68,
+          "text": "整式化简求值：先化简，再求值；整体思想求值；高次展开式。"
+        },
+        {
+          "page": 68,
+          "image_path": "./assets/images/vol1/lec06/handout-map-68.webp",
+          "caption": "知识互联网 · PDF 第 68 页"
+        }
+      ]
+    },
+    {
+      "id": "handout-gauss",
+      "title": "高斯（二）",
+      "kind": "reading",
+      "book": "handout",
+      "blocks": [
+        {
+          "page": 76,
+          "text": "高斯不仅仅是个数学家，他研究的领域非常多，而且几乎每个领域上都有一些杰出的成果。\n高斯总结了复数的应用，并且严格证明了每一个 n 阶的代数方程必有 n 个实数或者复数解。在他的第一本著名的著作《算术研究》中，作出了二次互反律的证明，成为数论继续发展的重要基础。在这部著作的第一章，导出了三角形全等定理的概念。\n高斯在最小二乘法基础上创立的测量平差理论的帮助下，测算天体的运行轨迹。他用这种方法，测算出了小行星谷神星的运行轨迹。高斯将这种方法发表在其著作《天体运动论》中。\n出于对实际应用的兴趣，高斯发明了日光反射仪。日光反射仪可以将光束反射至大约 450 公里外的地方。高斯后来不止一次地为原先的设计作出改进，试制成功了后来被广泛应用于大地测量的镜式六分仪。\n19 世纪 30 年代，高斯发明了磁强计。他辞去了天文台的工作，而转向物理的研究。他与韦伯（1804–1891）在电磁学领域共同工作。他比韦伯年长 27 岁，以亦师亦友的身份与其合作。1833 年，通过受电磁影响的罗盘指针，他向韦伯发送出电报。这不仅是从韦伯的实验室与天文台之间的第一个电话电报系统，也是世界首创的第一个电话电报系统。尽管线路才 8 公里长。\n1840 年，他和韦伯画出了世界第一张地球磁场图，并且定出了地球磁南极和磁北极的位置。次年，这些位置得到美国科学家的证实。\n高斯在数个领域进行研究，但只把他认为已经成熟的理论发表出来。他经常对他的同事表示，该同事的结论已经被自己以前证明过了，只是因为基础理论的不完备而没有发表。批评者说他这样做是因为喜欢抢出风头。事实上高斯把他的研究结果都记录起来了。他死后，他的 20 部纪录着他的研究结果和想法的笔记被发现，证明高斯所说的是事实。一般人认为，20 部笔记并非高斯笔记的全部。\n高斯的肖像曾被印刷在从 1989 年至 2001 年流通的 10 元德国马克纸币上，以纪念他伟大杰出的贡献。"
+        },
+        {
+          "page": 76,
+          "image_path": "./assets/images/vol1/lec06/handout-gauss-76.webp",
+          "caption": "高斯（二） · PDF 第 76 页"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "69–72",
+        "count": 7,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "复习巩固 · 习题",
+        "pages": "73–75",
+        "count": 6,
+        "question_ids": [
+          "h08",
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "思维拓展",
+        "pages": "41",
+        "count": 5,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 68,
+        "last_page": 77,
+        "pages": [
+          {
+            "page": 68,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "题扉、知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "handout-map"
+            ]
+          },
+          {
+            "page": 69,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "simplification"
+            ]
+          },
+          {
+            "page": 70,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "知识导航、例题",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": [
+              "whole-substitution"
+            ]
+          },
+          {
+            "page": 71,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 72,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 73,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 74,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "习题"
+            ],
+            "description": "习题",
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "趣味阅读",
+            "question_ids": [],
+            "content_ids": [
+              "handout-gauss"
+            ]
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 40,
+        "last_page": 41,
+        "pages": [
+          {
+            "page": 40,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "题扉",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03",
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "method_summary": [
+    {
+      "title": "先化简再代入",
+      "when": "目标是多项式或单项式商，且已知字母值。",
+      "content": "先去括号、合并同类项，分式先检查分母非零。非负项的和等于零时，可以分别令各项等于零。",
+      "question_ids": [
+        "h01",
+        "h08",
+        "h09",
+        "v01"
+      ]
+    },
+    {
+      "title": "凑已知整体",
+      "when": "已知若干代数式的值，目标式由这些式子组合而成。",
+      "content": "按同类项对比系数，求目标的线性组合。条件不足以单独求出各字母时，组合仍可能唯一。",
+      "question_ids": [
+        "h02",
+        "h04",
+        "w01",
+        "w02",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "看正负代入的变化",
+      "when": "整式出现成对自变量或只需奇偶次项的和。",
+      "content": "把 $P(x)$ 写成偶次部分与奇次部分。加 $P(-x)$ 留偶项，减 $P(-x)$ 留奇项。",
+      "question_ids": [
+        "h06",
+        "h07",
+        "h10",
+        "h13",
+        "w03",
+        "w05",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    },
+    {
+      "title": "降次与因式",
+      "when": "已知低次方程，要计算高次式，或知道多项式在几个点的值。",
+      "content": "用方程替掉最高次幂，反复降次。也可求多项式的余式，或用零点写出对应因式。",
+      "question_ids": [
+        "h03",
+        "h05",
+        "h11",
+        "h12",
+        "w04",
+        "e21",
+        "e22",
+        "e23",
+        "v02",
+        "c02"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "只求目标的线性组合",
+      "motivation": "第 4 例和练习册拓展 1 都给了多个条件。求目标值时，可先判断目标能否由这些条件组合。",
+      "derivation": "对目标的每个字母，要求其系数等于各已知式的对应系数乘权重之和。解出权重后，要检查所有字母；若有一个系数不匹配，就不能用该组合推出目标。",
+      "example": "例如 $u+v=5,u-v=1$，则 $3u+v=2(u+v)+(u-v)=11$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "余式告诉你还会不会依赖变量",
+      "motivation": "第 5 例和练习册拓展 4 用方程降次。比较降次的余式，能判断是否得到常数。",
+      "derivation": "设已知 $D(x)=0$。把 $P(x)$ 写成 $D(x)Q(x)+R(x)$，则在任何符合条件的 $x$ 上都有 $P(x)=R(x)$。若余式是常数，所有根给出同一个值；若余式含 $x$，还要检查各个可能的根。",
+      "example": "若 $x^2-x-6=0$，则 $x^2=x+6$，所以 $x^3=x^2+6x=7x+6$，而 $x^3-7x=6$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "正负成对代入",
+      "motivation": "第 6、7 例通过选择 $1$ 和 $-1$ 直接求系数和。相同办法也能在任意对称点分离两类项。",
+      "derivation": "设 $P(x)=E(x)+O(x)$，其中 $E$ 仅含偶次，$O$ 仅含奇次。因为 $P(-x)=E(x)-O(x)$，两式相加得 $E(x)$，相减得 $O(x)$。取 $x=1$ 会变成系数之和，取 $x=2$ 会变成以 $2^k$ 作权的和。",
+      "example": "若 $P(x)=(1+2x)^4$，则 $P(1)=81,P(-1)=1$，偶次系数和为 $41$，奇次系数和为 $40$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 先约分和合并再代入",
+      "stem": "（1）当 $x=\\frac12,y=-4$ 时，求 $(\\frac34x^4y^7+\\frac12x^3y^8-\\frac19x^2y^6)\\div(-\\frac13xy^3)^2$ 的值。\n（2）已知 $a,b,c$ 满足① $5(a+3)^2+2|b-2|=0$，② $\\frac13x^{2-a}y^{1+b+c}$ 是 7 次单项式。求 $a^2b-[a^2b-(2abc-a^2c-3a^2b)-4a^2c]-abc$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "先化简再代入"
+      ],
+      "level1_hint": "分式先约去公因式。第二问可由非负项之和判断什么？",
+      "level2_hint": "逐项除以 $\\frac19x^2y^6$。第二问用两个指数的和确定 $c$，再去括号。",
+      "level3_solution": "（1）先化为 $\\frac{27}4x^2y+\\frac92xy^2-1$，代入得 $-\\frac{27}4+36-1=\\frac{113}4$。\n（2）非负性给出 $a=-3,b=2$。次数 $2-a+1+b+c=7$，所以 $c=-1$。目标式化为 $abc+3a^2c-3a^2b$，代入得到 $6-27-54=-75$。",
+      "answer": "（1）$\\frac{113}4$；（2）$-75$。",
+      "related_ids": [
+        "v01",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol1/lec06/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 整体代入与异号值",
+      "stem": "（1）已知 $x^2+3x+5$ 的值是 $7$，$3x^2+9x-2$ 的值是多少？\n（2）已知 $x=-2$ 时 $ax^3+bx+1$ 的值为 $6$，那么当 $x=2$ 时，$ax^3+bx+1$ 的值是多少？",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "先比较系数。第二问的三次项和一次项有相同的奇偶性吗？",
+      "level2_hint": "（1）先写成 $3(x^2+3x+5)-17$。（2）单独分离常数 $1$。",
+      "level3_solution": "（1）$3\\cdot7-17=4$。（2）在 $x=-2$ 时，$ax^3+bx=5$。在 $x=2$ 时，两项均反号，故全式为 $-5+1=-4$。",
+      "answer": "（1）$4$；（2）$-4$。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · 印刷第 67 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol1/lec06/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 两个零点与对称乘积",
+      "stem": "多项式 $P(x)=x^3+ax^2+bx+c$ 中，$a,b,c$ 为常数，$P(1)=1$，$P(2)=2$。设 $P(8)=M$，$P(-5)=N$，求 $M-N$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "观察 $P(x)-x$ 与 $x=1,2$ 的关系。",
+      "level2_hint": "写成 $P(x)-x=(x-1)(x-2)(x+t)$，比较 $8$ 与 $-5$ 时前两因子的乘积。",
+      "level3_solution": "$P(x)-x$ 为首一三次式，在 $1,2$ 都为零，故设为 $(x-1)(x-2)(x+t)$。两处因子积分别为 $7\\cdot6$ 和 $(-6)(-7)$，都等于 $42$。因此 $M-N=42[(8+t)-(-5+t)]+13=559$。",
+      "answer": "$559$。",
+      "related_ids": [
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · 印刷第 67 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol1/lec06/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 两个条件作线性组合",
+      "stem": "（1）有甲、乙、丙三种商品，购甲 3 件、乙 7 件、丙 1 件，需 3.15 元；购甲 4 件、乙 10 件、丙 1 件，需 4.20 元。若购甲、乙、丙各 1 件，需多少元？\n（2）已知 $a^2+bc=14,b^2-2bc=-6$，求 $3a^2+4b^2-5bc$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "不必先解出单价。目标中的三个系数怎样由两条条件凑成？",
+      "level2_hint": "（1）先由丙的系数得到组合系数的和是 $1$。（2）由 $a^2,b^2$ 的系数确定两条式子的倍数。",
+      "level3_solution": "（1）设三种单价为 $a,b,c$。$3(3a+7b+c)-2(4a+10b+c)=a+b+c$，故总价 $3\\cdot3.15-2\\cdot4.20=1.05$ 元。（2）$3(a^2+bc)+4(b^2-2bc)=3a^2+4b^2-5bc=3\\cdot14+4(-6)=18$。",
+      "answer": "（1）$1.05$ 元；（2）$18$。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · 印刷第 68 页（PDF 第 71 页）",
+      "image_path": "./assets/images/vol1/lec06/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 由二次关系降次",
+      "stem": "若 $x^2-x-1=0$，求 $-x^3+2x+2002$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "先把 $x^2$ 写成一次式。",
+      "level2_hint": "写成 $x^3=x(x+1)$ 并继续代换。",
+      "level3_solution": "$x^2=x+1$，所以 $x^3=x^2+x=2x+1$。目标式化为 $-(2x+1)+2x+2002=2001$。",
+      "answer": "$2001$。",
+      "related_ids": [
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · 印刷第 68 页（PDF 第 71 页）",
+      "image_path": "./assets/images/vol1/lec06/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 展开式代入三个特殊值",
+      "stem": "已知 $(2x-1)^5=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+a_5x^5$。求（1）$a_0-a_1+a_2-a_3+a_4-a_5$；（2）$a_1+a_2+a_3+a_4+a_5$；（3）$a_0+a_2+a_4$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "什么值的幂能呈现交替正负号？哪一个值只会保留常数项？",
+      "level2_hint": "求 $P(-1),P(1),P(0)$，再把正负代入的结果相加。",
+      "level3_solution": "记 $P(x)=(2x-1)^5$。$P(-1)=-243$，即交替和。$P(1)=1,P(0)=-1$，故非常数项系数和为 $2$。$P(1)+P(-1)=2(a_0+a_2+a_4)$，偶次系数和为 $-121$。",
+      "answer": "（1）$-243$；（2）$2$；（3）$-121$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · 印刷第 69 页（PDF 第 72 页）",
+      "image_path": "./assets/images/vol1/lec06/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 偶次系数的总和",
+      "stem": "已知 $(x^2-x+1)^6=a_{12}x^{12}+a_{11}x^{11}+a_{10}x^{10}+\\cdots+a_2x^2+a_1x+a_0$，求 $a_{12}+a_{10}+a_8+\\cdots+a_2+a_0$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "想办法让 $x$ 的奇数次幂互相抵消。",
+      "level2_hint": "取 $x=1$ 和 $x=-1$，把两式相加。",
+      "level3_solution": "两处函数值分别为 $1^6=1$ 和 $3^6=729$。相加时奇次项消失，每个偶次系数计两次，所以答案是 $(1+729)/2=365$。",
+      "answer": "$365$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · 印刷第 69 页（PDF 第 72 页）",
+      "image_path": "./assets/images/vol1/lec06/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "习题 1 · 非负条件和化简",
+      "stem": "已知 $(a+2)^2+|b-\\frac14|=0$，求 $5a^2b-[2a^2b-(ab^2-2a^2b)-4]-2ab^2$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "先化简再代入"
+      ],
+      "level1_hint": "两个非负数相加为零，它们分别等于多少？",
+      "level2_hint": "去中括号时各项反号。把 $a^2b$ 和 $ab^2$ 分别合并。",
+      "level3_solution": "由非负性得 $a=-2,b=\\frac14$。原式为 $a^2b-ab^2+4$。代得 $1+\\frac18+4=\\frac{41}8$。",
+      "answer": "$\\frac{41}8$。",
+      "related_ids": [
+        "v01",
+        "h01",
+        "h09"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 1 · 印刷第 70 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol1/lec06/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "习题 2 · 偶次项解释抄错",
+      "stem": "当 $a=2,b=-2$ 时，求 $2(a^2-3ab-3b)-3(-a^2-2ab+2b)$。马小虎把 $a=2$ 错抄成 $a=-2$，王小明抄对，两人的结果却一样。说明理由。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "先化简再代入"
+      ],
+      "level1_hint": "去括号之后，含 $ab$ 的两项会发生什么？",
+      "level2_hint": "把式子整理成仅含 $a^2$ 和 $b$ 的形式。",
+      "level3_solution": "展开为 $2a^2-6ab-6b+3a^2+6ab-6b=5a^2-12b$。把 $a$ 换成 $-a$ 不改变 $a^2$，所以两人均得 $20+24=44$。",
+      "answer": "两人都得到 $44$。",
+      "related_ids": [
+        "v01",
+        "h01",
+        "h08"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 2 · 印刷第 70 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol1/lec06/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "习题 3 · 利用对称代入求值",
+      "stem": "（1）$x=3$ 时 $ax^3+bx+8$ 的值为 $12$，求 $x=-3$ 时 $ax^3+bx-5$ 的值。\n（2）$x=1,y=-1$ 时 $ax+by-3=0$。当 $x=-1,y=1$ 时，$ax+by-3$ 的值是多少？\n（3）$ax^3+bx+c$ 在 $x=0$ 时的值为 $2$，在 $x=3$ 时的值为 $1$，求它在 $x=-3$ 时的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "对每问先分开会反号的项与固定常数。",
+      "level2_hint": "（1）$27a+3b=4$。（2）$a-b=3$。（3）先用零点代入求出常数项。",
+      "level3_solution": "（1）奇次部分变为 $-4$，所以为 $-4-5=-9$。（2）同时改变 $x,y$ 的符号，$ax+by$ 由 $3$ 变为 $-3$，结果为 $-6$。（3）$c=2$，在 $3$ 的奇次部分为 $1-2=-1$，在 $-3$ 变为 $1$，总值为 $3$。",
+      "answer": "（1）$-9$；（2）$-6$；（3）$3$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 3 · 印刷第 71 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol1/lec06/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "习题 4 · 二次关系替换三次式",
+      "stem": "已知 $m^2+m-1=0$，求 $m^3+2m^2-1997$。A. $1997$　B. $-1997$　C. $1996$　D. $-1996$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "用 $m$ 的一次式表示 $m^2$。",
+      "level2_hint": "$m^3=m(1-m)$，继续代换。",
+      "level3_solution": "$m^2=1-m$，因此 $m^3=2m-1$，而 $m^3+2m^2=1$。原式为 $1-1997=-1996$。",
+      "answer": "D，$-1996$。",
+      "related_ids": [
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 4 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol1/lec06/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "习题 5 · 提出反复出现的三次式",
+      "stem": "若 $3x^3-x=1$，则 $9x^4+12x^3-3x^2-7x+1999$ 等于多少？A. $1997$　B. $1999$　C. $2001$　D. $2003$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "把四次项写成某个式子乘 $3x$。",
+      "level2_hint": "找出 $3x(3x^3-x)$ 与 $4(3x^3-x)$。",
+      "level3_solution": "原式等于 $(3x+4)(3x^3-x)-3x+1999$。代入 $3x^3-x=1$ 后，结果为 $3x+4-3x+1999=2003$。",
+      "answer": "D，$2003$。",
+      "related_ids": [
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 5 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol1/lec06/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "习题 6 · 全部与偶次系数和",
+      "stem": "若 $(2x-1)^6=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+a_5x^5+a_6x^6$，求 $a_0+a_1+a_2+a_3+a_4+a_5+a_6$ 与 $a_0+a_2+a_4+a_6$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "系数总和怎样由一个函数值得到？",
+      "level2_hint": "总和取 $x=1$。偶次和取正负两处平均。",
+      "level3_solution": "记左端为 $P(x)$。$P(1)=1$ 是总和；$P(-1)=729$，偶次和为 $(1+729)/2=365$。",
+      "answer": "$1$，$365$。",
+      "related_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ],
+      "source_ref": "讲义 · 复习巩固 · 习题 6 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol1/lec06/h13.webp"
+    },
+    {
+      "id": "w01",
+      "title": "拓展 1 · 反向匹配组合系数",
+      "stem": "（1）已知 $a-2b+3c=7,4a+3b-2c=3$，求 $5a+12b-13c$。\n（2）已知 $a+2b+3c+4d=3,a-2b+4c+5d=2$，求 $a+10b+c+2d$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "设两条等式的组合系数为未知数。",
+      "level2_hint": "用 $a,b$ 两项解组合系数，再核对其余字母。",
+      "level3_solution": "（1）$-3(a-2b+3c)+2(4a+3b-2c)=5a+12b-13c=-21+6=-15$。（2）$3(a+2b+3c+4d)-2(a-2b+4c+5d)=a+10b+c+2d=9-4=5$。",
+      "answer": "（1）$-15$；（2）$5$。",
+      "related_ids": [
+        "h02",
+        "h04",
+        "w02"
+      ],
+      "source_ref": "练习册 · 思维拓展 1 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol1/lec06/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "拓展 2 · 消掉不需要的字母",
+      "stem": "已知 $3a+b+2c=3$，且 $a+3b+2c=1$，求 $2a+c$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "哪个系数相消后最有利？",
+      "level2_hint": "第一式乘 $3$ 再减第二式。",
+      "level3_solution": "$3(3a+b+2c)-(a+3b+2c)=8a+4c=9-1=8$，除以 $4$ 得 $2a+c=2$。",
+      "answer": "$2$。",
+      "related_ids": [
+        "h02",
+        "h04",
+        "w01"
+      ],
+      "source_ref": "练习册 · 思维拓展 2 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol1/lec06/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "拓展 3 · 正负代入分离常数",
+      "stem": "$y=ax^7+bx^5+cx^3+dx+e$，其中 $a,b,c,d,e$ 为常数。当 $x=2$ 时 $y=23$，当 $x=-2$ 时 $y=-35$，求 $e$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "除常数外，每项的指数有什么特点？",
+      "level2_hint": "把 $y(2)$ 和 $y(-2)$ 相加。",
+      "level3_solution": "两边相加，奇次项一一消去，留下 $2e=23-35=-12$，所以 $e=-6$。",
+      "answer": "$-6$。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 思维拓展 3 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol1/lec06/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "拓展 4 · 高次式整除",
+      "stem": "已知 $3x^2+4x-7=0$，求 $6x^4+11x^3-7x^2-3x-7$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "最高次项除以已知二次式的首项，商的第一项是什么？",
+      "level2_hint": "逐步减去已知式的 $2x^2$ 倍和 $x$ 倍，再看剩下什么。",
+      "level3_solution": "目标式恰等于 $(3x^2+4x-7)(2x^2+x+1)$。第一因子为零，所以整式值为零。",
+      "answer": "$0$。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ],
+      "source_ref": "练习册 · 思维拓展 4 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol1/lec06/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "拓展 5 · 用代入求绝对值和",
+      "stem": "若 $(1-3x)^5=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+a_5x^5$，求 $|a_1|+|a_2|+|a_3|+|a_4|+|a_5|$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "展开后，$x^k$ 系数的符号由哪个因子决定？",
+      "level2_hint": "代入 $x=-1$，各项都成为非负。别忘记去掉常数项。",
+      "level3_solution": "每个 $x^k$ 的系数符号为 $(-1)^k$，因此代入 $-1$ 得所有系数绝对值之和 $4^5=1024$。去掉 $a_0=1$ 后得 $1023$。",
+      "answer": "$1023$。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 思维拓展 5 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol1/lec06/w05.webp"
+    },
+    {
+      "id": "e11",
+      "title": "入门 · 按系数凑一倍加一倍",
+      "stem": "已知 $x+y=8,x-y=2$，求 $2x$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "将两式左右两边分别相加。",
+      "level2_hint": "相加后 $y$ 消去。",
+      "level3_solution": "$(x+y)+(x-y)=8+2=10$。",
+      "answer": "$10$。",
+      "related_ids": [
+        "h02",
+        "h04",
+        "w01"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "进阶 · 让第三个字母自动匹配",
+      "stem": "已知 $a+b+c=6,a-b+c=2$，求 $3a-b+3c$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "设前后两式系数分别为 $s,t$。",
+      "level2_hint": "比较 $a,b$，得到 $s+t=3,s-t=-1$。",
+      "level3_solution": "$s=1,t=2$。$c$ 的系数也等于 $s+t=3$，故目标为 $6+2\\cdot2=10$。",
+      "answer": "$10$。",
+      "related_ids": [
+        "h02",
+        "h04",
+        "w01"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "综合 · 从三条等式消两个字母",
+      "stem": "已知 $a+b+c=6,a-b=1,b-c=2$，求 $4a+b-2c$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "凑已知整体"
+      ],
+      "level1_hint": "第三个系数可由 $a+b+c$ 的系数和帮助确定。",
+      "level2_hint": "尝试把目标写成 $a+b+c+3(a-c)$。",
+      "level3_solution": "$a-c=(a-b)+(b-c)=3$，目标为 $6+3\\cdot3=15$。",
+      "answer": "$15$。",
+      "related_ids": [
+        "h02",
+        "h04",
+        "w01"
+      ],
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "入门 · 三次式降到一次",
+      "stem": "若 $x^2=x+2$，求 $x^3-3x$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "把 $x^3$ 写成 $x\\cdot x^2$。",
+      "level2_hint": "替换两次 $x^2$。",
+      "level3_solution": "$x^3=x(x+2)=x^2+2x=3x+2$，故目标是 $2$。",
+      "answer": "$2$。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "进阶 · 余式还依赖根",
+      "stem": "若 $x^2-x-2=0$，求 $x^3$ 的所有可能值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "降次后还会剩下 $x$。",
+      "level2_hint": "因式分解 $x^2-x-2$ 以枚举所有根。",
+      "level3_solution": "方程根为 $2,-1$，代入 $x^3=3x+2$，分别得到 $8,-1$。",
+      "answer": "$8$ 或 $-1$。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "综合 · 让余式中的一次项消失",
+      "stem": "若 $x^2-x-2=0$，求使 $x^4-kx$ 对两根取同值的 $k$，并求该值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "先求 $x^4$ 降次后的式子。",
+      "level2_hint": "由 $x^3=3x+2$ 得 $x^4=3x^2+2x$。",
+      "level3_solution": "$x^4=5x+6$，目标取值为 $(5-k)x+6$。两根不同，取值相同等价于 $k=5$，公共值为 $6$。",
+      "answer": "$k=5$，公共值 $6$。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ],
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "入门 · 求奇次系数和",
+      "stem": "写 $P(x)=(1+x)^5$ 为多项式，求奇次项系数和。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "先取 $1,-1$。",
+      "level2_hint": "两值之差的一半就是所求。",
+      "level3_solution": "$P(1)=32,P(-1)=0$，奇次系数和 $16$。",
+      "answer": "$16$。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "进阶 · 求偶次系数加权和",
+      "stem": "设 $P(x)=(2+x)^4=\\sum_{k=0}^4a_kx^k$，求 $a_0+4a_2+16a_4$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "这些权数是哪个数的偶次幂？",
+      "level2_hint": "取 $x=2,-2$。",
+      "level3_solution": "$P(2)=256,P(-2)=0$，和的一半即 $128$。",
+      "answer": "$128$。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "综合 · 同时判断符号和绝对值",
+      "stem": "设 $(2-3x)^4=\\sum_{k=0}^4a_kx^k$，求 $|a_1|+|a_3|$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "奇次系数的符号是什么？",
+      "level2_hint": "先求奇次系数和，再取其相反数。",
+      "level3_solution": "奇次系数均为负，$P(1)=1,P(-1)=625$。奇次系数和为 $(1-625)/2=-312$，故绝对值之和为 $312$。",
+      "answer": "$312$。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ],
+      "extension_id": "ext03"
+    },
+    {
+      "id": "v01",
+      "title": "变式 · 合并后字母的一次项消失",
+      "stem": "当 $x=-3,y=2$ 时，求 $2(x^2-xy+3y)-(2x^2-2xy+y)$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "先化简再代入"
+      ],
+      "level1_hint": "先按同类项比较。",
+      "level2_hint": "平方项与混合项相互抵消。",
+      "level3_solution": "展开得 $2x^2-2xy+6y-2x^2+2xy-y=5y$，代入 $y=2$ 得 $10$。",
+      "answer": "$10$。",
+      "related_ids": [
+        "h01",
+        "h08",
+        "h09"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "一试 · 降次后只剩常数",
+      "stem": "若 $x^2=x+1$，求 $x^4-3x$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L3",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "先由二次式得到三次式。",
+      "level2_hint": "已知 $x^3=2x+1$，再乘 $x$。",
+      "level3_solution": "$x^4=2x^2+x=2(x+1)+x=3x+2$，所以结果为 $2$。",
+      "answer": "$2$。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "二试 · 只依赖偶次数据的充要条件",
+      "stem": "证明：实系数多项式 $P$ 满足 $P(t)=P(-t)$ 对每个实数 $t$ 成立，当且仅当 $P$ 的所有奇次项系数为零。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "看正负代入的变化"
+      ],
+      "level1_hint": "写出差 $P(t)-P(-t)$。",
+      "level2_hint": "若差在所有实数点为零，利用非零多项式的根数有限。",
+      "level3_solution": "若奇次项系数全为零，每个偶次幂满足 $(-t)^{2k}=t^{2k}$，故相等。反过来，差等于 $2(a_1t+a_3t^3+\\cdots)$，在所有实数点为零。非零多项式至多有次数那么多个根，所以差是零多项式，所有奇次系数为零。",
+      "answer": "所述充要条件成立。",
+      "related_ids": [
+        "h06",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "二试 · 何时目标值对两根都相同",
+      "stem": "设二次多项式 $D(x)$ 有两个不同实根。证明：任一多项式 $P(x)$ 在两根处取相同值，当且仅当其除以 $D(x)$ 的余式为常数。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "降次与因式"
+      ],
+      "level1_hint": "先写出带余除法的式子。",
+      "level2_hint": "两根代入后只留下余式 $ux+v$。",
+      "level3_solution": "由带余除法写成 $P(x)=D(x)Q(x)+ux+v$。两根 $r,s$ 给出 $P(r)-P(s)=u(r-s)$。因 $r\\ne s$，同值与 $u=0$ 等价；此时公共值就是 $v$。",
+      "answer": "结论成立，公共值是常数余式。",
+      "related_ids": [
+        "h03",
+        "h05",
+        "h11"
+      ]
+    }
+  ]
+}
