@@ -184,21 +184,24 @@
           "number": 7,
           "chapter": "分式与根式篇章",
           "title": "二次根式的运算",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec07.json"
         },
         {
           "id": "lec08",
           "number": 8,
           "chapter": "分式与根式篇章",
           "title": "根式恒等变形",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec08.json"
         },
         {
           "id": "lec09",
           "number": 9,
           "chapter": "二次方程篇章",
           "title": "特殊方程的解法",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec09.json"
         },
         {
           "id": "lec10",

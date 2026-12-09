@@ -1,0 +1,1745 @@
+{
+  "id": "lec07",
+  "title": "二次根式的运算",
+  "handout_summary": [
+    {
+      "title": "先写允许取值",
+      "content": "偶次根式要求被开方数非负。根式在分母里时还要分母非零。$\\sqrt{A^2}=|A|$，去绝对值前必须先判断 $A$ 的符号。"
+    },
+    {
+      "title": "提出平方因子再合并",
+      "content": "对非负数，$\\sqrt{m^2n}=m\\sqrt n$（$m,n\\ge0$）。统一被开方数后再合并同类根式。不同被开方数的简单无理项不能直接合并。"
+    },
+    {
+      "title": "共轭、平方差和裂项",
+      "content": "$(\\sqrt a+\\sqrt b)(\\sqrt a-\\sqrt b)=a-b$。若 $a,b\\ge0$ 且 $a\\ne b$，同乘非零共轭可去掉分母根号。多项和的相邻项可结合首尾抵消。"
+    },
+    {
+      "title": "同号才按同一种办法比较",
+      "content": "比较非负数可平方，比较负数可先取相反数再反转不等号。比较相同正分子的分式时，分母更大的分式更小。取最大或最小时还要检查等号能否取得。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-prestudy",
+      "book": "workbook",
+      "title": "预习笔记",
+      "sections": [
+        {
+          "id": "wb-radical-definition",
+          "title": "一、根式中的相关概念",
+          "blocks": [
+            {
+              "page": 49,
+              "image_path": "./assets/images/vol2/lec07/wb-radical-definition.webp",
+              "caption": "一、根式中的相关概念"
+            },
+            {
+              "page": 49,
+              "text": "1. 二次根式：形如 $\\sqrt a$（$a\\ge0$）的代数式叫做二次根式；\n2. $n$ 次根式：形如 $\\sqrt[n]a$ 的代数式叫做 $n$ 次根式，其中若 $n$ 为偶数，则必须满足 $a\\ge0$；\n3. 最简二次根式：满足以下两个条件的二次根式叫做最简二次根式：\n（1）被开方数的因数是整数，因式是整式；\n（2）被开方数中不含有能开方的因数或因式。\n4. 同类二次根式：几个二次根式化成最简二次根式之后，如果被开方数相同，则这几个根式叫做同类二次根式。\n5. 设 $a,b,c,d,m$ 是有理数，且 $\\sqrt m$ 是无理数，则当且仅当 $a=c,b=d$ 时，$a+b\\sqrt m=c+d\\sqrt m$。"
+            }
+          ]
+        },
+        {
+          "id": "wb-radical-properties",
+          "title": "二、二次根式的性质",
+          "blocks": [
+            {
+              "page": 49,
+              "image_path": "./assets/images/vol2/lec07/wb-radical-properties.webp",
+              "caption": "二、二次根式的性质"
+            },
+            {
+              "page": 49,
+              "text": "1. $(\\sqrt a)^2=a$（$a\\ge0$）；\n2. $\\sqrt{a^2}=|a|=\\begin{cases}a,&a>0\\\\0,&a=0\\\\-a,&a<0\\end{cases}$。"
+            }
+          ]
+        },
+        {
+          "id": "wb-radical-operation",
+          "title": "三、二次根式的运算法则",
+          "blocks": [
+            {
+              "page": 49,
+              "image_path": "./assets/images/vol2/lec07/wb-radical-operation.webp",
+              "caption": "三、二次根式的运算法则"
+            },
+            {
+              "page": 49,
+              "text": "对于二次根式的加减运算，先把二次根式化为最简二次根式，再合并同类二次根式即可。\n1. $a\\sqrt m\\pm b\\sqrt m=(a\\pm b)\\sqrt m$。\n2. $\\sqrt a\\cdot\\sqrt b=\\sqrt{ab}$（$a\\ge0,b\\ge0$）。\n3. $\\frac{\\sqrt a}{\\sqrt b}=\\sqrt{\\frac ab}$（$a\\ge0,b>0$）。\n4. $(\\sqrt a)^m=\\sqrt{a^m}$（$a\\ge0$）。\n5. 若 $a>b>0$，则 $\\sqrt a>\\sqrt b$。"
+            },
+            {
+              "page": 49,
+              "note": "编校说明：第 4 条须对两边的幂同时检查定义域。若 $m$ 为正整数，原列条件足够；若 $m$ 是零或负整数，还须 $a>0$。"
+            }
+          ]
+        },
+        {
+          "id": "wb-radical-simplify",
+          "title": "四、二次根式的化简",
+          "blocks": [
+            {
+              "page": 49,
+              "image_path": "./assets/images/vol2/lec07/wb-radical-simplify.webp",
+              "caption": "四、二次根式的化简"
+            },
+            {
+              "page": 49,
+              "text": "将二次根式化为最简二次根式的方法：\n设 $a,b$ 为正整数，则\n$\\sqrt{a^2b}=\\sqrt{a^2}\\cdot\\sqrt b=a\\sqrt b$，$\\sqrt{\\frac ab}=\\frac{\\sqrt a}{\\sqrt b}=\\frac{\\sqrt a\\cdot\\sqrt b}{\\sqrt b\\cdot\\sqrt b}=\\frac{\\sqrt{ab}}b$。\n例：$\\sqrt{12}=\\sqrt{2^2\\times3}=\\sqrt{2^2}\\times\\sqrt3=2\\sqrt3$，\n$\\sqrt{\\frac35}=\\frac{\\sqrt3}{\\sqrt5}=\\frac{\\sqrt3\\times\\sqrt5}{\\sqrt5\\times\\sqrt5}=\\frac{\\sqrt{15}}5$。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "knowledge-map",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 74,
+          "text": "二次根式的运算。结构图由“二次根式的运算”分出三支：二次根式的运算技巧、分母有理化、比较大小。"
+        },
+        {
+          "page": 74,
+          "image_path": "./assets/images/vol2/lec07/knowledge-map.webp",
+          "caption": "二次根式的运算 · 知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "guide-rationalize",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 分母有理化",
+      "blocks": [
+        {
+          "page": 77,
+          "text": "1. 把分母中的根号去掉叫做分母有理化。\n2. 互为有理化因式：\n两个含有根式的代数式相乘，如果它们的积不含有根式，则这两个代数式互为有理化因式。\n$\\sqrt a+\\sqrt b$ 与 $\\sqrt a-\\sqrt b$ 互为有理化因式；分式有理化时，一定要保证有理化因式的值不为 $0$。"
+        },
+        {
+          "page": 77,
+          "image_path": "./assets/images/vol2/lec07/guide-rationalize.webp",
+          "caption": "分母有理化 · 原书知识导航"
+        }
+      ]
+    },
+    {
+      "id": "reading-plato",
+      "book": "handout",
+      "kind": "reading",
+      "title": "数学家的缔造者柏拉图",
+      "blocks": [
+        {
+          "page": 82,
+          "image_path": "./assets/images/vol2/lec07/reading-plato.webp",
+          "caption": "原书趣味阅读 · 数学家的缔造者柏拉图"
+        },
+        {
+          "page": 82,
+          "text": "柏拉图（公元前427年－公元前347年）生于雅典贵族家庭，早年受过良好的教育，他十分喜爱文学，写过诗歌和悲剧。在20岁的时候他成为苏格拉底的弟子，由于受老师的影响，他开始倾心研究哲学。而他的学生是大名鼎鼎的哲学家亚里士多德。师徒三人也被公认为是全部西方哲学乃至整个西方文化最伟大的哲学家和思想家。"
+        },
+        {
+          "page": 82,
+          "text": "柏拉图以其著作《理想国》一书闻名于世。这部书由10篇对话组成，核心部分勾勒出形而上学和科学的哲学。其中第6篇谈及数学假设和证明。他写到，“研究几何、算术这类学问的人，首先要假定奇数、偶数、三种类型的角以及诸如此类的东西是已知的。……从已知的假设出发，以前后一致的方式向下推，直至得到所要的结论。”由此可见，演绎推理在学园里已经盛行。柏拉图还严格把数学作图工具限制为直尺和圆规，这对于后来欧几里德几何公理体系的形成有着重要的促进作用。"
+        },
+        {
+          "page": 82,
+          "text": "在很多数人看来，柏拉图是一位政治学家。他早年确实有过政治抱负，但苏格拉底的命运改变了他的人生轨迹。公元前387年，柏拉图在政治事业屡遭失败的情况下，他在雅典运动场附近创办了一所以希腊英雄阿卡德米命名的学园，这是西方最早的高等学府，后世的高等学术机构都使用这个名字。"
+        },
+        {
+          "page": 82,
+          "text": "柏拉图办学园的目标是定在研究哲学思想理论，而不是为了传授实用的技艺。他将哲学确定最主要的课程，同时还教授数学、天文学等自然科学的知识。在柏拉图指导下，学园的数学教育取得了极大的成功。当时有很多学生到学院来求学，学园为数学交流活动提供了场所，学者之间经常进行讨论或交流。因此学园逐渐成为研究哲学、数学等科学的中心。公元前4世纪的希腊，绝大多数知名的数学家都是柏拉图的学生或朋友，他们以柏拉图为核心形成一个学派，史称柏拉图学派。其中最杰出的数学家有欧多克索斯、泰特托斯和门奈赫莫斯等人。也都取得了一些重要的研究成果，以他的弟子命名的数学定理和计算方法有很多。"
+        },
+        {
+          "page": 82,
+          "text": "后来还有好几个著名的古希腊数学家都曾在这里学习过，欧几里得早年也曾在学园攻读过数学，他的《几何原本》中的大部分内容都是来源于柏拉图学派数学家的研究成果。"
+        },
+        {
+          "page": 82,
+          "text": "学园是世界上第一所研究型大学，直到公元529年学园被查士丁尼大帝关闭止，在长达900多年历史中，它为西方文明的发展作出了极大的贡献。综上所述，一些西方学者认为它对世界学术发展的影响要比现今牛津大学、剑桥大学、哈佛大学和耶鲁大学加在一起还大。"
+        },
+        {
+          "page": 82,
+          "note": "编校说明：原文从古代学园谈到公元529年，涉及不同时期的柏拉图主义学派。把这段历史视为同一机构连续办学，或把学园直接称为现代意义的“研究型大学”，须加以区分。欧几里得是否曾在雅典学园就读，是据其数学渊源所作的推断。原文末段的大学影响力比较属于评价。参见《互联网哲学百科全书》Plato: The Academy 和圣安德鲁斯大学 MacTutor 的 Euclid 条目。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "75–79",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "80–81",
+        "count": 5,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "基础练习",
+        "pages": "50–52",
+        "count": 10,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "55–58",
+        "count": 6,
+        "question_ids": [
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "59–60",
+        "count": 6,
+        "question_ids": [
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 74,
+        "last_page": 83,
+        "pages": [
+          {
+            "page": 74,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 7 讲题扉及知识互联网结构图。",
+            "content_ids": [
+              "knowledge-map"
+            ],
+            "question_ids": []
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "例题"
+            ],
+            "description": "思维探究训练。板块一 二次根式的运算技巧，经典例题 1、2。",
+            "content_ids": [],
+            "question_ids": [
+              "h01",
+              "h02"
+            ]
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 3，共 5 小问。",
+            "content_ids": [],
+            "question_ids": [
+              "h03"
+            ]
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二 分母有理化。知识导航、经典例题 4 及 5。",
+            "content_ids": [
+              "guide-rationalize"
+            ],
+            "question_ids": [
+              "h04",
+              "h05"
+            ]
+          },
+          {
+            "page": 78,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 6，以及板块三 比较大小和经典例题 7。",
+            "content_ids": [],
+            "question_ids": [
+              "h06",
+              "h07"
+            ]
+          },
+          {
+            "page": 79,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三经典例题 8、9。",
+            "content_ids": [],
+            "question_ids": [
+              "h08",
+              "h09"
+            ]
+          },
+          {
+            "page": 80,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练第 1、2 题，及第 3 题第（1）问。",
+            "content_ids": [],
+            "question_ids": [
+              "h10",
+              "h11",
+              "h12"
+            ]
+          },
+          {
+            "page": 81,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3 第（2）问，及拓展 4、5。",
+            "content_ids": [],
+            "question_ids": [
+              "h12",
+              "h13",
+              "h14"
+            ]
+          },
+          {
+            "page": 82,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "《数学家的缔造者柏拉图》。",
+            "content_ids": [
+              "reading-plato"
+            ],
+            "question_ids": []
+          },
+          {
+            "page": 83,
+            "kinds": [
+              "学习笔记",
+              "空白"
+            ],
+            "description": "原书学习笔记页，仅留空白区域及页脚。",
+            "content_ids": [],
+            "question_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 48,
+        "last_page": 60,
+        "pages": [
+          {
+            "page": 48,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 7 讲题扉。",
+            "content_ids": [],
+            "question_ids": []
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "知识导航",
+              "预习笔记"
+            ],
+            "description": "预习笔记四节，含根式概念、性质、运算法则与化简。",
+            "content_ids": [
+              "wb-radical-definition",
+              "wb-radical-properties",
+              "wb-radical-operation",
+              "wb-radical-simplify"
+            ],
+            "question_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 1–4。",
+            "content_ids": [],
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03",
+              "w04"
+            ]
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 5–7。",
+            "content_ids": [],
+            "question_ids": [
+              "w05",
+              "w06",
+              "w07"
+            ]
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 8–10。",
+            "content_ids": [],
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ]
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "空白"
+            ],
+            "description": "留空演算页，仅有本讲页脚。",
+            "content_ids": [],
+            "question_ids": []
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "答案页"
+            ],
+            "description": "基础练习 1–10 的原书答案，供对校。",
+            "content_ids": [],
+            "question_ids": []
+          },
+          {
+            "page": 55,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "复习巩固习题 1，四小问。",
+            "content_ids": [],
+            "question_ids": [
+              "w11"
+            ]
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "复习巩固习题 2、3，以及习题 4 第（1）问。",
+            "content_ids": [],
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14"
+            ]
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "复习巩固习题 4 第（2）、（3）问，以及习题 5。",
+            "content_ids": [],
+            "question_ids": [
+              "w14",
+              "w15"
+            ]
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "习题",
+              "复习巩固"
+            ],
+            "description": "复习巩固习题 6，两小问。",
+            "content_ids": [],
+            "question_ids": [
+              "w16"
+            ]
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "习题",
+              "补充练习"
+            ],
+            "description": "补充练习 1–3。",
+            "content_ids": [],
+            "question_ids": [
+              "w17",
+              "w18",
+              "w19"
+            ]
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "习题",
+              "补充练习"
+            ],
+            "description": "补充练习 4–6。",
+            "content_ids": [],
+            "question_ids": [
+              "w20",
+              "w21",
+              "w22"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "平方前后都要追踪定义域",
+      "motivation": "基础练习 1 体现了分母不能取零，例 1 提醒我们平方推出的结论还要代回。",
+      "derivation": "$\\sqrt{A(t)}=B(t)$ 在实数范围内等价于 $A(t)=B(t)^2$ 且 $B(t)\\ge0$。一方面平方得到数量关系。另一方面 $B(t)^2\\ge0$，且 $B(t)\\ge0$ 时 $\\sqrt{B(t)^2}=B(t)$。分式在乘分母或约分之前，还应保留原分母非零条件。",
+      "example": "求 $\\sqrt{2x+3}=x$ 的实数解。原式要求 $x\\ge0$ 且 $2x+3\\ge0$。平方后得 $x^2-2x-3=(x-3)(x+1)=0$，所以候选为 $3,-1$。舍去负的候选，代入 $x=3$ 时两边都是 $3$，故 $x=3$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "共轭有理化与相邻抵消",
+      "motivation": "例 4 用平方差消分母，例 5 用相邻项的差缩短长和。即使相邻被开方数相差的常数大于 1，方法仍适用。",
+      "derivation": "对 $u\\ge0$ 及 $d>0$，$\\sqrt{u+d}-\\sqrt u>0$，并且 $\\frac1{\\sqrt u+\\sqrt{u+d}}=(\\sqrt{u+d}-\\sqrt u)/d$。如果下一项起始于 $u+d$，上一项的正根式与下一项的负根式正好抵消。连加以后只算首尾差再除以 $d$。",
+      "example": "计算 $\\frac1{\\sqrt3+\\sqrt5}+\\frac1{\\sqrt5+\\sqrt7}+\\frac1{\\sqrt7+3}$。每一组被开方数相差 $2$，化为 $[(\\sqrt5-\\sqrt3)+(\\sqrt7-\\sqrt5)+(3-\\sqrt7)]/2$，消去中间项，得 $(3-\\sqrt3)/2$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "先比较非负量，再还原大小",
+      "motivation": "例 7 的正根式和可以平方，例 8 的有理化结果适合比较正分母，两种办法都以符号为起点。",
+      "derivation": "对非负数 $P,Q$，$P>Q$ 当且仅当 $P^2>Q^2$，因为平方差为 $(P-Q)(P+Q)$，当 $P+Q=0$ 时两数相等。对正分母 $P,Q$，则 $1/P-1/Q=(Q-P)/(PQ)$，所以比较倒数要反向。寻找取等时再检查界值是否属于定义域。",
+      "example": "比较 $\\sqrt6+\\sqrt{10}$ 与 $2\\sqrt8$。二者正。平方分别是 $16+2\\sqrt{60}$ 和 $32$。因为 $60<64$，所以前者的平方小于 $32$，即 $\\sqrt6+\\sqrt{10}<2\\sqrt8$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "核对定义域并化简根式",
+      "when": "根号、分母或等式给出范围，或者要把各式化成同类根式。",
+      "content": "先列出偶次根的被开方数非负和分母非零条件。把完全平方因子提出根号，牢记平方的算术平方根是绝对值。按根式是否同类合并，根式方程平方后逐一回代。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h10",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "共轭有理化与裂项",
+      "when": "分母是两个根式的和或差，或长和各项的分母具有相邻结构。",
+      "content": "先确保原分母和拟乘的共轭因式都非零。用平方差去掉根号，比较相邻项能否抵消。多项分母可先分组或提出共同根式，避免盲目展开。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h12",
+        "w11",
+        "w12",
+        "w13",
+        "w22",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "比较、放缩与取等",
+      "when": "目标是判断大小、寻找最值或取整数部分。",
+      "content": "先管住符号，再平方、取倒数或运用单调性。长式作差时找共轭化简。到达边界后逐次检查原条件，并算出取等时的变量。",
+      "question_ids": [
+        "h07",
+        "h08",
+        "h09",
+        "h11",
+        "h13",
+        "h14",
+        "w14",
+        "w15",
+        "w16",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 由根式和找整数组合",
+      "stem": "求方程 $\\sqrt{x}+\\sqrt{y}=\\sqrt{1998}$ 的整数解。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式整数解"
+      ],
+      "level1_hint": "平方后能推出哪个根式必须为有理数？先检查可以取零的端点。",
+      "level2_hint": "先列出 $x,y\\ge0$，再把 $\\sqrt y$ 移到右边，将 $\\sqrt{1998}-\\sqrt x$ 平方。",
+      "level3_solution": "定义域是 $x,y\\ge0$。若 $x$ 或 $y$ 为零，从原式即得 $(0,1998)$ 或 $(1998,0)$。对于 $x>0,y>0$，由 $y=1998+x-2\\sqrt{1998x}$ 得 $\\sqrt{1998x}=(1998+x-y)/2$ 是有理数。整数的平方根若有理便是整数，因为最简分数平方为整数时分母只能为 $1$。质因数分解 $1998=9\\cdot222$，其中 $222=2\\cdot3\\cdot37$ 不含非平凡平方因子。要使 $1998x$ 成完全平方，$x$ 必为 $222m^2$，其中 $m$ 为正整数。交换 $x,y$ 得 $y=222n^2$，$n$ 为正整数。代回原式并约去 $\\sqrt{222}$，得 $m+n=3$，仅有 $(1,2)$ 或 $(2,1)$。两组正解与两个零端点都满足原式。",
+      "answer": "$(x,y)=(0,1998),(222,888),(888,222),(1998,0)$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol2/lec07/h01.webp",
+      "related_ids": [
+        "c01",
+        "v01",
+        "h02"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 共同提取两根之和",
+      "stem": "求满足等式 $x\\sqrt y+\\sqrt x\\,y-\\sqrt{2003x}-\\sqrt{2003y}+\\sqrt{2003xy}=2003$ 的正整数对 $(x,y)$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式整数解"
+      ],
+      "level1_hint": "前两项分组以后，哪两个根式会同时出现？",
+      "level2_hint": "令 $u=\\sqrt{x},v=\\sqrt{y},c=\\sqrt{2003}$，先把等式各项依次写成只含 $u,v,c$ 的式子。",
+      "level3_solution": "令 $u=\\sqrt x,v=\\sqrt y,c=\\sqrt{2003}$，三量都正。移项后的等式为 $u^2v+uv^2-cu-cv+cuv-c^2=0$。先把前四项合为 $(u+v)(uv-c)$，后两项合为 $c(uv-c)$，得到 $(u+v+c)(uv-c)=0$。首因式严格为正，因此 $uv=c$，即 $xy=2003$。$\\sqrt{2003}<45$，逐一试除不超过 $43$ 的素数 $2,3,5,7,11,13,17,19,23,29,31,37,41,43$ 均无整除，故 $2003$ 为素数。正整数因数对只有 $(1,2003),(2003,1)$。两对均令 $uv-c=0$，所以都满足原式。",
+      "answer": "$(x,y)=(1,2003)$ 或 $(2003,1)$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol2/lec07/h02.webp",
+      "related_ids": [
+        "c01",
+        "v01",
+        "h01"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 利用共轭积与整体配因式",
+      "stem": "（1）$\\frac{1}{1-\\sqrt[4]{3}}+\\frac{1}{1+\\sqrt[4]{3}}+\\frac{2}{1+\\sqrt3}$；\n（2）$(-\\sqrt2+\\sqrt3+\\sqrt5)(\\sqrt2-\\sqrt3+\\sqrt5)(\\sqrt2+\\sqrt3-\\sqrt5)(\\sqrt2+\\sqrt3+\\sqrt5)$；\n（3）$(2\\sqrt3-\\sqrt{11})^{16}(2\\sqrt3+\\sqrt{11})^{17}$；\n（4）$(5+\\sqrt6)(5\\sqrt2-2\\sqrt3)$；\n（5）$\\frac{3\\sqrt{15}-\\sqrt{10}-2\\sqrt6+3\\sqrt3-\\sqrt2+18}{\\sqrt5+2\\sqrt3+1}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "哪些和或积能配成一对共轭式？最后一式的分子能否按分母的三项分组？",
+      "level2_hint": "第（1）问先记 $t=\\sqrt[4]3$，只通分前两项。第（2）问把前两因子分别写成以 $\\sqrt5$ 为共同部分的形式。第（3）问从两个幂中各取一个因子配对。第（4）问先写下分配律展开的四组乘积。第（5）问把分子按含 $\\sqrt5$、含 $2\\sqrt3$ 和剩余项分三组，寻找共同因式。",
+      "level3_solution": "（1）令 $t=\\sqrt[4]3$，前两项和为 $2/(1-t^2)=2/(1-\\sqrt3)$。再与第三项通分，得 $4/(1-3)=-2$。\n（2）令 $u=\\sqrt{2},v=\\sqrt{3},w=\\sqrt{5}$，有 $w^2=u^2+v^2$。前两因子乘积是 $w^2-(u-v)^2=2uv$，后两因子乘积是 $(u+v)^2-w^2=2uv$。总积为 $4u^2v^2=24$。\n（3）每取一对共轭因子，乘积即 $(2\\sqrt3)^2-(\\sqrt{11})^2=12-11=1$。配满 $16$ 对，余一个 $2\\sqrt3+\\sqrt{11}$。\n（4）展开为 $25\\sqrt2-10\\sqrt3+5\\sqrt{12}-2\\sqrt{18}$。用 $\\sqrt{12}=2\\sqrt3$、$\\sqrt{18}=3\\sqrt2$ 化简，得 $19\\sqrt2$。\n（5）设 $P=3\\sqrt3-\\sqrt2$。分子分成 $(3\\sqrt{15}-\\sqrt{10})+(18-2\\sqrt6)+(3\\sqrt3-\\sqrt2)=P\\sqrt5+2P\\sqrt3+P$。提出 $P$ 后的括号与分母相同，分母严格为正，约去得 $P$。",
+      "answer": "（1）$-2$。\n（2）$24$。\n（3）$2\\sqrt3+\\sqrt{11}$。\n（4）$19\\sqrt2$。\n（5）$3\\sqrt3-\\sqrt2$。",
+      "source_ref": "讲义 · 例 3 · 印刷第 73 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol2/lec07/h03.webp",
+      "related_ids": [
+        "e23",
+        "e21",
+        "v02"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 用非零共轭消掉分母根号",
+      "stem": "化简\n（1）$\\frac{1}{\\sqrt3-\\sqrt2}$；\n（2）$\\frac3{\\sqrt{10}+\\sqrt7}$；\n（3）$\\frac{\\sqrt2}{\\sqrt6+2}$；\n（4）$\\frac{\\sqrt7-2}{\\sqrt7+2}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "需要把哪一项变号，才能使分母的乘积变成平方差？",
+      "level2_hint": "给各分母写下只改变中间正负号的式子，比较两项的平方以确认它不为零。",
+      "level3_solution": "（1）分子分母同乘 $\\sqrt3+\\sqrt2$，分母变为 $3-2=1$。\n（2）同乘 $\\sqrt{10}-\\sqrt7$，分母变为 $10-7=3$，与原分子中的 $3$ 约去。\n（3）同乘 $\\sqrt6-2$，分母 $6-4=2$，分子 $\\sqrt{12}-2\\sqrt2=2\\sqrt3-2\\sqrt2$。约去 $2$。\n（4）同乘 $\\sqrt7-2$ 后为 $(\\sqrt7-2)^2/(7-4)=(11-4\\sqrt7)/3$。四问所乘共轭因式都非零，因为构成平方差的两平方不相等。",
+      "answer": "（1）$\\sqrt3+\\sqrt2$。\n（2）$\\sqrt{10}-\\sqrt7$。\n（3）$\\sqrt3-\\sqrt2$。\n（4）$\\frac{11-4\\sqrt7}{3}$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 74 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol2/lec07/h04.webp",
+      "related_ids": [
+        "e21",
+        "e23",
+        "v02"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 相邻项共轭后首尾抵消",
+      "stem": "计算 $\\frac1{1+\\sqrt2}+\\frac1{\\sqrt2+\\sqrt3}+\\frac1{\\sqrt3+\\sqrt4}+\\cdots+\\frac1{\\sqrt{2013}+\\sqrt{2014}}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "相邻裂项"
+      ],
+      "level1_hint": "每项的分母是相邻两个平方根的和。它们的平方差是多少？",
+      "level2_hint": "先将一般项 $\\frac1{\\sqrt{k}+\\sqrt{k+1}}$ 的分子分母同乘非零共轭因式。",
+      "level3_solution": "对 $1\\le k\\le2013$，因 $\\sqrt{k+1}-\\sqrt{k}>0$，可同乘此差得到 $\\frac1{\\sqrt{k}+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt{k}$。因此求和为 $(\\sqrt2-1)+(\\sqrt3-\\sqrt2)+\\cdots+(\\sqrt{2014}-\\sqrt{2013})$。各中间根式正负各出现一次，只余 $\\sqrt{2014}-1$。",
+      "answer": "$\\sqrt{2014}-1$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 74 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol2/lec07/h05.webp",
+      "related_ids": [
+        "w22",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 化简前记录根号与分母约束",
+      "stem": "计算 $\\frac{x-4}{\\sqrt{x-3}+1}-\\frac{x-7}{\\sqrt{x-3}-2}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "两个分子能否各写成一个与分母有关的平方差？",
+      "level2_hint": "设 $t=\\sqrt{x-3}$。先写出 $t$ 的范围与第二分母不能取零的条件。",
+      "level3_solution": "令 $t=\\sqrt{x-3}$，则 $t\\ge0$ 且 $x=t^2+3$。第一个分母 $t+1>0$，第二个要求 $t\\ne2$，所以定义域为 $x\\ge3$ 且 $x\\ne7$。两分子分别为 $t^2-1=(t+1)(t-1)$ 与 $t^2-4=(t-2)(t+2)$，在原定义域可约去相应因式，得 $(t-1)-(t+2)=-3$。约分后仍须排除 $x=7$。",
+      "answer": "$-3$，原式定义域为 $x\\ge3$ 且 $x\\ne7$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 75 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol2/lec07/h06.webp",
+      "related_ids": [
+        "e23",
+        "e21",
+        "v02"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 先判符号再平方或化共轭",
+      "stem": "比较大小\n（1）$2+\\sqrt6\\ \\underline{\\hspace{1cm}}\\ \\sqrt3+\\sqrt7$；\n（2）$\\sqrt{10}+\\sqrt{12}\\ \\underline{\\hspace{1cm}}\\ 2\\sqrt{11}$；\n（3）$\\frac1{\\sqrt7-\\sqrt6}\\ \\underline{\\hspace{1cm}}\\ \\frac1{\\sqrt6-\\sqrt5}$；\n（4）$\\sqrt{15}-\\sqrt{13}\\ \\underline{\\hspace{1cm}}\\ \\sqrt{14}-\\sqrt{12}$；",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "各对数都是什么符号？哪两问先有理化更简洁？",
+      "level2_hint": "先确认各式为正。第（1）、（2）问分别写出两个平方。第（3）问同乘各自分母的共轭式。第（4）问把每个差分别写成平方差除以共轭和。",
+      "level3_solution": "（1）两边均正，平方分别为 $10+4\\sqrt6$ 和 $10+2\\sqrt{21}$。因 $(4\\sqrt6)^2=96>84=(2\\sqrt{21})^2$，左边较大。\n（2）两边均正，平方分别为 $22+2\\sqrt{120}$ 与 $44$。由于 $120<121$，有 $\\sqrt{120}<11$，故左边较小。\n（3）分母均正且对应平方差都为 $1$。有理化后分别为 $\\sqrt7+\\sqrt6$ 与 $\\sqrt6+\\sqrt5$，左边较大。\n（4）以共轭和有理化分别得 $2/(\\sqrt{15}+\\sqrt{13})$ 与 $2/(\\sqrt{14}+\\sqrt{12})$。左边分母更大且为正，故左边较小。",
+      "answer": "（1）填 $>$。\n（2）填 $<$。\n（3）填 $>$。\n（4）填 $<$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 75 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol2/lec07/h07.webp",
+      "related_ids": [
+        "e31",
+        "e32",
+        "v03"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 倒数比较与严格不等式",
+      "stem": "（1）设 $A=\\sqrt{2012}-\\sqrt{2010}$，$B=\\frac1{\\sqrt{2011}}$，比较 $A,B$ 的大小。\n（2）设 $r\\ge4$，$a=\\frac1r-\\frac1{r+1}$，$b=\\frac1{\\sqrt r}-\\frac1{\\sqrt{r+1}}$，$c=\\frac1{r(\\sqrt r+\\sqrt{r+1})}$，试比较 $a,b,c$ 的大小。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "能否把待比各式写成相同正分子的分式？",
+      "level2_hint": "第（1）问先把两个平方根的差化为分式。第（2）问分别通分 $a,b$。",
+      "level3_solution": "（1）$A=2/(\\sqrt{2012}+\\sqrt{2010})$，$B=2/(2\\sqrt{2011})$。比较分母的平方，前者为 $4022+2\\sqrt{2011^2-1}<4022+2\\cdot2011=8044$，后者为 $8044$。分母都正，故 $A>B$。\n（2）通分得 $a=1/[r(r+1)]$。再用 $\\sqrt{r+1}-\\sqrt r=1/(\\sqrt r+\\sqrt{r+1})$，得 $b=1/[\\sqrt r\\sqrt{r+1}(\\sqrt r+\\sqrt{r+1})]$。由于 $\\sqrt r\\sqrt{r+1}>r$，故 $b<c$。同时 $1/\\sqrt r+1/\\sqrt{r+1}<1$，因为 $r\\ge4$ 令前项至多 $\\frac12$、后项严格小于 $\\frac12$。乘 $\\sqrt r\\sqrt{r+1}>0$ 得 $\\sqrt r+\\sqrt{r+1}<\\sqrt r\\sqrt{r+1}$，所以 $b$ 的分母小于 $r(r+1)$，即 $a<b$。",
+      "answer": "（1）$A>B$。\n（2）$a<b<c$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 76 页（PDF 第 79 页）",
+      "image_path": "./assets/images/vol2/lec07/h08.webp",
+      "related_ids": [
+        "e31",
+        "e32",
+        "v03"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 利用夹逼确定小数部分",
+      "stem": "已知 $9+\\sqrt{13}$ 与 $9-\\sqrt{13}$ 的小数部分分别是 $a$ 和 $b$，求 $ab-3a+4b+8$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "取整与根式估计"
+      ],
+      "level1_hint": "先把根号下的数夹在两个连续完全平方数之间。",
+      "level2_hint": "比较 $13$ 与 $3^2,4^2$。据此先写下两个原数各自的整数部分。",
+      "level3_solution": "由 $9<13<16$ 得 $3<\\sqrt{13}<4$。于是 $12<9+\\sqrt{13}<13$，$5<9-\\sqrt{13}<6$，故 $a=\\sqrt{13}-3$、$b=4-\\sqrt{13}$。令 $t=\\sqrt{13}$，代入得 $(t-3)(4-t)-3(t-3)+4(4-t)+8$。展开消去一次项，余 $21-t^2=21-13=8$。",
+      "answer": "$8$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 76 页（PDF 第 79 页）",
+      "image_path": "./assets/images/vol2/lec07/h09.webp",
+      "related_ids": [
+        "c02",
+        "e33",
+        "e31"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 将两串乘积提成同一个和",
+      "stem": "化简 $\\sqrt{\\frac{1\\times2\\times3+2\\times4\\times6+\\cdots+n\\cdot2n\\cdot3n}{1\\times5\\times10+2\\times10\\times20+\\cdots+n\\cdot5n\\cdot10n}}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "分子和分母的第 $k$ 项分别是 $k$ 的几次幂？",
+      "level2_hint": "用同一个 $k$ 写出两列的通项，先各提出与 $k$ 无关的数字因数。",
+      "level3_solution": "按原式列出的有限项，$n$ 为正整数。令 $S=1^3+2^3+\\cdots+n^3>0$。因第 $k$ 项的分子为 $k(2k)(3k)=6k^3$，分母为 $k(5k)(10k)=50k^3$，所以根号内为 $6S/(50S)=3/25$，其算术平方根为 $\\sqrt3/5$。若把 $n=0$ 理解成空和，分母为零，无法计算。",
+      "answer": "$\\frac{\\sqrt3}{5}$。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol2/lec07/h10.webp",
+      "related_ids": [
+        "e12",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 有理化后取最大值",
+      "stem": "若 $x\\ne0$，求 $\\frac{\\sqrt{1+x^2+x^4}-\\sqrt{1+x^4}}{x}$ 的最大值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "比较、放缩与取等",
+        "放缩与取等"
+      ],
+      "level1_hint": "有理化以后，分母乘上或除以 $|x|$，会出现哪个对称量？",
+      "level2_hint": "先给分子乘共轭并约掉允许约去的因子，再分别检查 $x$ 为正、为负时的符号。",
+      "level3_solution": "分子先有理化，原式成为 $x/(\\sqrt{1+x^2+x^4}+\\sqrt{1+x^4})$。若 $x<0$，它为负。若 $x>0$，分子分母都除以 $x$ 得 $1/(\\sqrt{x^2+x^{-2}+1}+\\sqrt{x^2+x^{-2}})$。由 $(x-1/x)^2\\ge0$ 得 $x^2+x^{-2}\\ge2$，当且仅当 $x=1$ 时取等，因为这里 $x>0$。分母随该对称量严格增大，故最大值为 $1/(\\sqrt3+\\sqrt2)=\\sqrt3-\\sqrt2$，在 $x=1$ 时取得。",
+      "answer": "最大值为 $\\sqrt3-\\sqrt2$，仅在 $x=1$ 时取得。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol2/lec07/h11.webp",
+      "related_ids": [
+        "c02",
+        "e33",
+        "h13"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 多项根式分组作共轭",
+      "stem": "化简\n（1）$\\frac{\\sqrt2}{\\sqrt2+\\sqrt3-\\sqrt5}$；\n（2）$\\frac{\\sqrt6}{\\sqrt7-\\sqrt3-2}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "分母含三项时，能否先把两项当成一个整体？",
+      "level2_hint": "第（1）问把 $\\sqrt2+\\sqrt3$ 当作一个量，第（2）问把 $\\sqrt3+2$ 当作一个量，先分别写出共轭因式。",
+      "level3_solution": "（1）用 $\\sqrt2+\\sqrt3+\\sqrt5$ 乘分子和分母，分母变成 $(\\sqrt2+\\sqrt3)^2-5=2\\sqrt6>0$。提取 $\\sqrt2/(2\\sqrt6)=\\sqrt3/6$，乘入三个根式得 $(\\sqrt6+3+\\sqrt{15})/6$。\n（2）同乘 $\\sqrt7+\\sqrt3+2$，分母变成 $7-(\\sqrt3+2)^2=-4\\sqrt3\\ne0$。再化 $\\sqrt6/(-4\\sqrt3)=-\\sqrt2/4$，乘入括号得到 $-(\\sqrt{14}+\\sqrt6+2\\sqrt2)/4$。",
+      "answer": "（1）$\\frac{\\sqrt6+3+\\sqrt{15}}{6}$。\n（2）$-\\frac{\\sqrt{14}+\\sqrt6+2\\sqrt2}{4}$。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 77、78 页（PDF 第 80、81 页）",
+      "image_path": "./assets/images/vol2/lec07/h12.webp",
+      "related_ids": [
+        "e21",
+        "v02",
+        "w11"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 用平方比较得到严格下界",
+      "stem": "正实数 $a,b,c,d$ 满足 $a+b+c+d=1$，设 $p=\\sqrt{3a+1}+\\sqrt{3b+1}+\\sqrt{3c+1}+\\sqrt{3d+1}$，则（　）。\n$\\text{A. }p>5$　$\\text{B. }p=5$　$\\text{C. }p<5$　D. $p$ 与 $5$ 的大小关系不确定。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "比较、放缩与取等",
+        "放缩与取等"
+      ],
+      "level1_hint": "每个变量都在哪个开区间内？怎样给单个根式找出一个可相加的下界？",
+      "level2_hint": "先把 $\\sqrt{1+3t}$ 与 $1+t$ 平方作差，其中 $t$ 代表四个正实数中的一个。",
+      "level3_solution": "四数都正且和为 $1$，所以每个 $t$ 都满足 $0<t<1$。又 $1+3t-(1+t)^2=t(1-t)>0$。因为 $1+t>0$，可比较非负平方根，得到 $\\sqrt{1+3t}>1+t$。将四个严格不等式相加，得 $p>4+a+b+c+d=5$。两个取等端点 $0,1$ 均不允许，因此严格大于。",
+      "answer": "选 A，$p>5$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol2/lec07/h13.webp",
+      "related_ids": [
+        "c02",
+        "e33",
+        "h11"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 不同次数根用共同正整数次幂比较",
+      "stem": "比较大小：$\\sqrt2,\\sqrt[3]3,\\sqrt[5]5$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "找一个能同时去掉三种根号的正整数指数。",
+      "level2_hint": "先求 $2,3,5$ 的最小公倍数，再把三数分别取这么高的次幂。",
+      "level3_solution": "三数都正，取 $30$ 次方不改变大小关系。三者对应 $2^{15}=32768$、$3^{10}=59049$、$5^6=15625$。按整数依次排序，再回到原数得 $\\sqrt[5]5<\\sqrt2<\\sqrt[3]3$。",
+      "answer": "$\\sqrt[5]5<\\sqrt2<\\sqrt[3]3$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol2/lec07/h14.webp",
+      "related_ids": [
+        "e31",
+        "e32",
+        "v03"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "基础练习 1 · 分开处理根号时的非负与非零",
+      "stem": "$x$ 是怎样的实数时，下列各式在实数范围内有意义？\n（1）$\\sqrt{x-1}$；\n（2）$\\sqrt{1-x}$；\n（3）$\\frac1{\\sqrt{x-1}}$；\n（4）$\\frac1{\\sqrt{x}-1}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "根号在分母中时，什么时候根号下可以取零？",
+      "level2_hint": "依次抄下每个被开方数和每个分母，把两个条件分别写出来。",
+      "level3_solution": "（1）根号有意义当且仅当 $x-1\\ge0$，即 $x\\ge1$。\n（2）$1-x\\ge0$ 等价于 $x\\le1$，端点允许。\n（3）分母 $\\sqrt{x-1}$ 还需非零，所以 $x-1>0$，即 $x>1$。\n（4）首先有 $x\\ge0$。分母 $\\sqrt{x}-1$ 在且仅在 $x=1$ 时为零，所以还须排除 $1$。$x=0$ 时分母是 $-1$，允许。",
+      "answer": "（1）$x\\ge1$。\n（2）$x\\le1$。\n（3）$x>1$。\n（4）$x\\ge0$ 且 $x\\ne1$。",
+      "source_ref": "练习册 · 基础练习 1 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol2/lec07/w01.webp",
+      "related_ids": [
+        "e11",
+        "w17",
+        "w20"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "基础练习 2 · 检查最简二次根式的两条标准",
+      "stem": "在二次根式 $\\sqrt{\\frac12}$、$\\sqrt{4a}$、$\\sqrt{a^2+1}$、$\\frac1{\\sqrt3}$ 中，是最简二次根式的是 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "判断时既看被开方数有没有分母，也看它能不能再提出平方因子。",
+      "level2_hint": "将前两项分别改写成能看到分母或平方因子的形式，再逐项检查。",
+      "level3_solution": "$\\sqrt{1/2}$ 的被开方数是分数，可写成 $\\sqrt2/2$。$\\sqrt{4a}$ 在 $a\\ge0$ 时可提出 $2$，为 $2\\sqrt a$。$\\frac1{\\sqrt3}$ 要改写成 $\\sqrt3/3$。把 $a$ 视为字母时，$a^2+1$ 没有可提出的非平凡平方因式，所以 $\\sqrt{a^2+1}$ 是题设的最简根式。",
+      "answer": "$\\sqrt{a^2+1}$。",
+      "source_ref": "练习册 · 基础练习 2 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol2/lec07/w02.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "基础练习 3 · 合并前先辨认同类根式",
+      "stem": "与 $2\\sqrt3$ 是同类二次根式的是（　）。\nA. $\\sqrt{18}$　B. $\\sqrt3-1$　C. $\\sqrt9$　D. $-\\sqrt{27}$",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "先化到最简后，哪个式子的单个根式部分还是 $\\sqrt3$？",
+      "level2_hint": "把 $18$ 与 $27$ 分别拆成一个完全平方数和剩余部分的乘积。",
+      "level3_solution": "A 化为 $3\\sqrt2$，被开方数不是 $3$。B 是一个根式减一个有理数，整个式子不是与 $2\\sqrt3$ 同类的单个二次根式。C 化为整数 $3$。D 化为 $-3\\sqrt3$，与 $2\\sqrt3$ 的被开方数相同，所以选 D。",
+      "answer": "选 D。",
+      "source_ref": "练习册 · 基础练习 3 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol2/lec07/w03.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "基础练习 4 · 让最简根式的被开方数相等",
+      "stem": "若最简二次根式 $\\sqrt{3a-5}$ 和 $\\sqrt{a+7}$ 是同类二次根式，则 $a=$ ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "已知两式都是最简形式，同类条件约束的是哪一部分？",
+      "level2_hint": "把两个被开方数分别写出来，由同类的定义列等式。",
+      "level3_solution": "两式已经是最简二次根式。同类要求被开方数一致，所以 $3a-5=a+7$，解得 $2a=12$，即 $a=6$。代入后两根式都为 $\\sqrt{13}$，确有意义且不可再提出平方因数。",
+      "answer": "$6$。",
+      "source_ref": "练习册 · 基础练习 4 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol2/lec07/w04.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "基础练习 5 · 两个相反的被开方数同时非负",
+      "stem": "已知 $x,y$ 为实数，$y=\\frac{\\sqrt{x^2-9}-\\sqrt{9-x^2}+1}{x-3}$，求 $5x+6y$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "两个根号下的量互为相反数，能否同时为正？",
+      "level2_hint": "先列出两个被开方数的非负不等式，再列出原分母的限制。",
+      "level3_solution": "根号要求 $x^2-9\\ge0$ 和 $9-x^2\\ge0$，因此 $x^2=9$，即 $x=\\pm3$。由于分母 $x-3\\ne0$，只剩 $x=-3$。代入得 $y=(0-0+1)/(-6)=-1/6$，所以 $5x+6y=-15-1=-16$。",
+      "answer": "$-16$。",
+      "source_ref": "练习册 · 基础练习 5 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol2/lec07/w05.webp",
+      "related_ids": [
+        "e11",
+        "w17",
+        "w20"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "基础练习 6 · 逐项检验根式加减",
+      "stem": "下列计算正确的是（　）。\nA. $\\sqrt2+\\sqrt3=\\sqrt5$　B. $3\\sqrt3-3=\\sqrt3$\nC. $\\sqrt{63}+\\sqrt{28}=5\\sqrt7$　D. $\\frac{\\sqrt8+\\sqrt{18}}2=\\sqrt4+\\sqrt9$",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "哪些项先提平方因子后才能判断？整数能否与无理根式直接合并？",
+      "level2_hint": "先把 C、D 左边出现的各根式拆出完全平方因子。",
+      "level3_solution": "A 左边平方为 $5+2\\sqrt6>5$，故不等于 $\\sqrt5$。若 B 成立，则 $2\\sqrt3=3$，平方得到 $12=9$，矛盾。C 左边化为 $3\\sqrt7+2\\sqrt7=5\\sqrt7$。D 左边为 $5\\sqrt2/2$，右边为 $5$，二者不等。因此只选 C。",
+      "answer": "选 C。",
+      "source_ref": "练习册 · 基础练习 6 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol2/lec07/w06.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "基础练习 7 · 提出平方后直接合并",
+      "stem": "计算：$\\sqrt{32}-\\sqrt2=$ ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "把 $32$ 写成一个平方数乘 $2$。",
+      "level2_hint": "先拆分 $32$，把完全平方的部分提出根号。",
+      "level3_solution": "$32=16\\cdot2$，故 $\\sqrt{32}=4\\sqrt2$，从而 $\\sqrt{32}-\\sqrt2=(4-1)\\sqrt2=3\\sqrt2$。",
+      "answer": "$3\\sqrt2$。",
+      "source_ref": "练习册 · 基础练习 7 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol2/lec07/w07.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "基础练习 8 · 统一根式再合并系数",
+      "stem": "计算：$9\\sqrt3+7\\sqrt{12}-5\\sqrt{48}+2\\sqrt{\\frac13}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "最后一项也能写成常数乘 $\\sqrt3$ 吗？",
+      "level2_hint": "先把 $12,48$ 分别因式分解为平方数乘 $3$，并把最后一式的分母有理化。",
+      "level3_solution": "分别有 $\\sqrt{12}=2\\sqrt3$、$\\sqrt{48}=4\\sqrt3$、$\\sqrt{1/3}=\\sqrt3/3$。原式的 $\\sqrt3$ 系数为 $9+14-20+2/3=11/3$，故结果为 $11\\sqrt3/3$。",
+      "answer": "$\\frac{11\\sqrt3}{3}$。",
+      "source_ref": "练习册 · 基础练习 8 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol2/lec07/w08.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "基础练习 9 · 去括号时保留每一项的符号",
+      "stem": "计算：$3\\sqrt{\\frac43}-\\left(\\sqrt{0.5}+\\frac34\\sqrt{12}-4\\sqrt{\\frac18}\\right)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "括号内外的根式分别能归到 $\\sqrt2$ 还是 $\\sqrt3$？",
+      "level2_hint": "先把 $0.5$ 写成分数，并分别化简外面的根式和括号中的三项。",
+      "level3_solution": "外项为 $3\\sqrt{4/3}=2\\sqrt3$。内项依次为 $\\sqrt2/2$、$3\\sqrt3/2$、$-\\sqrt2$，因此括号为 $3\\sqrt3/2-\\sqrt2/2$。减去整个括号，得到 $\\sqrt3/2+\\sqrt2/2$。",
+      "answer": "$\\frac{\\sqrt3+\\sqrt2}{2}$。",
+      "source_ref": "练习册 · 基础练习 9 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol2/lec07/w09.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w18"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "基础练习 10 · 分式约分前记除式非零",
+      "stem": "先化简，再求值：$\\frac{x^2+4x+3}{x^2-2x+1}\\div\\frac{x+3}{x^2-1}-\\frac1{x-1}$，其中 $x=\\sqrt2+1$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "除式自身的分母和除式的值，各有什么约束？",
+      "level2_hint": "先把 $x^2+4x+3$、$x^2-2x+1$、$x^2-1$ 因式分解，再把除法改为乘法。",
+      "level3_solution": "原式要求 $x\\ne\\pm1$，且除式分子 $x+3\\ne0$，故还排除 $x=-3$。因式分解后，前两项的商为 $\\frac{(x+3)(x+1)}{(x-1)^2}\\cdot\\frac{(x-1)(x+1)}{x+3}=\\frac{(x+1)^2}{x-1}$。再减 $1/(x-1)$，得 $(x^2+2x)/(x-1)$。$x=1+\\sqrt2$ 在定义域内。此时 $x^2+2x=5+4\\sqrt2$，分母为 $\\sqrt2$，所以结果为 $4+5\\sqrt2/2$。",
+      "answer": "$4+\\frac{5\\sqrt2}{2}$。化简式为 $\\frac{x^2+2x}{x-1}$，要求 $x\\ne-3,-1,1$。",
+      "source_ref": "练习册 · 基础练习 10 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol2/lec07/w10.webp",
+      "related_ids": [
+        "e11",
+        "w17",
+        "w20"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "复习巩固 习题 1 · 用配对消掉根式乘积",
+      "stem": "计算\n（1）$(\\sqrt{10}+\\sqrt2-\\sqrt5)^2-(\\sqrt{10}-\\sqrt2+\\sqrt5)^2$；\n（2）$(1+\\sqrt x)(1-\\sqrt x)(1+x+\\sqrt x)(1+x-\\sqrt x)$；\n（3）$(\\sqrt2+\\sqrt3+\\sqrt5)(3\\sqrt2+2\\sqrt3-\\sqrt{30})+2$；\n（4）$\\frac{\\sqrt{10}+\\sqrt{14}-\\sqrt{15}-\\sqrt{21}}{\\sqrt{10}+\\sqrt{14}+\\sqrt{15}+\\sqrt{21}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "哪些地方出现同一式子加减同一根式？分式还可以先提出哪个共同因式？",
+      "level2_hint": "第（1）问分别写出两个平方底的和与差。第（2）问先用括号标出两对共轭因子。第（3）问把第一因子的三项逐项乘第二因子，把乘积中同类的根式归在一起。第（4）问把分子、分母各自分成可分别提出 $\\sqrt2$、$\\sqrt3$ 的两组。",
+      "level3_solution": "（1）两个平方的底之和为 $2\\sqrt{10}$，差为 $2(\\sqrt2-\\sqrt5)$。相乘为 $4\\sqrt{20}-4\\sqrt{50}=8\\sqrt5-20\\sqrt2$。\n（2）根号要求 $x\\ge0$。前两因子乘积为 $1-x$，后两因子乘积是 $(1+x)^2-x=1+x+x^2$。由立方差公式，总积为 $1-x^3$。\n（3）直接展开乘积，常数项是 $6+6$。混合项中，$2\\sqrt6+3\\sqrt6$ 抵消 $-\\sqrt{150}=-5\\sqrt6$，$3\\sqrt{10}$ 抵消 $-\\sqrt{90}=-3\\sqrt{10}$，$2\\sqrt{15}$ 抵消 $-\\sqrt{60}=-2\\sqrt{15}$。乘积为 $12$，再加 $2$ 得 $14$。\n（4）$\\sqrt{10}+\\sqrt{14}=\\sqrt2(\\sqrt5+\\sqrt7)$，$\\sqrt{15}+\\sqrt{21}=\\sqrt3(\\sqrt5+\\sqrt7)$。约去正因式 $\\sqrt5+\\sqrt7$，得 $(\\sqrt2-\\sqrt3)/(\\sqrt2+\\sqrt3)$。同乘 $\\sqrt2-\\sqrt3$ 后得到 $(5-2\\sqrt6)/(2-3)=2\\sqrt6-5$。",
+      "answer": "（1）$8\\sqrt5-20\\sqrt2$。\n（2）$1-x^3$（$x\\ge0$）。\n（3）$14$。\n（4）$2\\sqrt6-5$。",
+      "source_ref": "练习册 · 复习巩固 习题 1 · 印刷第 53 页（PDF 第 55 页）",
+      "image_path": "./assets/images/vol2/lec07/w11.webp",
+      "related_ids": [
+        "e23",
+        "h04",
+        "h12"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "复习巩固 习题 2 · 从四项分母提出整个共轭",
+      "stem": "化简 $\\frac{\\sqrt3+\\sqrt5}{3-\\sqrt6-\\sqrt{10}+\\sqrt{15}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "分母哪些项可分别看成 $\\sqrt3$ 与 $-\\sqrt2$ 乘上同一个括号？",
+      "level2_hint": "先把 $3+\\sqrt{15}$ 写成 $\\sqrt3$ 乘以另一个整块，并把剩余两项合为一组。",
+      "level3_solution": "$3+\\sqrt{15}=\\sqrt3(\\sqrt3+\\sqrt5)$，$-\\sqrt6-\\sqrt{10}=-\\sqrt2(\\sqrt3+\\sqrt5)$。于是分母为 $(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt5)>0$。约去共同因式，再把 $1/(\\sqrt3-\\sqrt2)$ 有理化，得到 $\\sqrt3+\\sqrt2$。",
+      "answer": "$\\sqrt3+\\sqrt2$。",
+      "source_ref": "练习册 · 复习巩固 习题 2 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol2/lec07/w12.webp",
+      "related_ids": [
+        "e23",
+        "h04",
+        "h12"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "复习巩固 习题 3 · 层层处理连分式",
+      "stem": "如果 $a=-2+\\sqrt2$，那么 $1+\\frac1{2+\\frac1{3+a}}$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "按从内到外的次序，哪个倒数先有理化？",
+      "level2_hint": "先代入求 $3+a$，再单独化简 $\\frac1{3+a}$。",
+      "level3_solution": "代入得 $3+a=1+\\sqrt2>0$。由于 $(1+\\sqrt2)(\\sqrt2-1)=1$，有 $1/(3+a)=\\sqrt2-1$，于是外层分母 $2+1/(3+a)=1+\\sqrt2$ 仍为同一个正数。再取倒数，整个式子为 $1+(\\sqrt2-1)=\\sqrt2$。\n\n编校说明：原书句末省去了“求”。按前后语义求所列连分式的值。",
+      "answer": "$\\sqrt2$。",
+      "source_ref": "练习册 · 复习巩固 习题 3 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol2/lec07/w13.webp",
+      "related_ids": [
+        "e23",
+        "h04",
+        "h12"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "复习巩固 习题 4 · 从正数和与根式差判断大小",
+      "stem": "（1）设 $a=\\sqrt{10}$，$b=\\sqrt7+1$，$c=\\sqrt3+\\sqrt2$，试比较 $a,b,c$ 的大小关系。\n（2）已知 $c>1$，$x=\\sqrt c-\\sqrt{c-1}$，$y=\\sqrt{c+1}-\\sqrt c$，$z=\\sqrt{c+2}-\\sqrt{c+1}$，比较 $x,y,z$ 的大小。\n（3）比较大小：$-\\sqrt5-\\sqrt2$ 与 $-2-\\sqrt3$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "平方比较时需要什么符号条件？减法式有理化以后怎样比较正分母？",
+      "level2_hint": "第（1）问分别写出三个正数的平方。第（2）问用各自的共轭和处理三个根式差。第（3）问先把两边同时取相反数，再写出两个平方。",
+      "level3_solution": "（1）三数均正，$a^2=10,b^2=8+2\\sqrt7,c^2=5+2\\sqrt6$。由于 $\\sqrt7>1$，有 $b^2>10$。因 $(2\\sqrt6)^2=24<25=5^2$，有 $c^2<10$。所以 $c<a<b$。\n（2）有理化后，三数分别为 $1/(\\sqrt c+\\sqrt{c-1})$、$1/(\\sqrt{c+1}+\\sqrt c)$、$1/(\\sqrt{c+2}+\\sqrt{c+1})$。当 $c>1$，各分母均正，并按此顺序严格递增，所以 $x>y>z$。\n（3）比较相反数 $\\sqrt5+\\sqrt2$ 和 $2+\\sqrt3$，它们均正。平方为 $7+2\\sqrt{10}$ 与 $7+4\\sqrt3$，且 $40=(2\\sqrt{10})^2<48=(4\\sqrt3)^2$。故 $\\sqrt5+\\sqrt2<2+\\sqrt3$，取负数后不等号反向。",
+      "answer": "（1）$c<a<b$。\n（2）$x>y>z$。\n（3）$-\\sqrt5-\\sqrt2>-2-\\sqrt3$。",
+      "source_ref": "练习册 · 复习巩固 习题 4 · 印刷第 54、55 页（PDF 第 56、57 页）",
+      "image_path": "./assets/images/vol2/lec07/w14.webp",
+      "related_ids": [
+        "h14",
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "复习巩固 习题 5 · 有理化后分母相同",
+      "stem": "试比较 $\\frac{\\sqrt5+1}{\\sqrt5-1}$ 与 $\\frac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}$ 的大小。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "两个原分母分别乘共轭后，是否会变成同一个数？",
+      "level2_hint": "将两个分式分别同乘各分母的共轭因式，并先算出新分母。",
+      "level3_solution": "两原分母均正。分子分母同乘各自的共轭因式后，分别得到 $(\\sqrt5+1)^2/(5-1)=(3+\\sqrt5)/2$，$(\\sqrt7+\\sqrt3)^2/(7-3)=(5+\\sqrt{21})/2$。由于 $3<5$ 且 $\\sqrt5<\\sqrt{21}$，第一个分式较小。",
+      "answer": "$\\frac{\\sqrt5+1}{\\sqrt5-1}<\\frac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}$。",
+      "source_ref": "练习册 · 复习巩固 习题 5 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol2/lec07/w15.webp",
+      "related_ids": [
+        "h14",
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "id": "w16",
+      "title": "复习巩固 习题 6 · 通分或同减一个分式",
+      "stem": "（1）已知 $\\sqrt a+\\frac1{\\sqrt{bc}}<\\sqrt b+\\frac1{\\sqrt{ac}}<\\sqrt c+\\frac1{\\sqrt{ab}}$，试比较 $a,b,c$ 的大小关系。\n（2）比较下列二次根式的大小：$\\frac{\\sqrt a+4}{\\sqrt a+5}$ 与 $\\frac{\\sqrt a+5}{\\sqrt a+6}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "第（1）问三项是否包含同一个正因式？第（2）问每个分子都比分母小多少？",
+      "level2_hint": "第（1）问先写定义域，试把每项整体乘 $\\sqrt{abc}$。第（2）问把分子写成分母减 $1$。",
+      "level3_solution": "（1）三个单独的根号要求 $a,b,c\\ge0$，三个分母要求 $bc,ac,ab>0$，故 $a,b,c$ 都正。第一项可写成 $\\sqrt a(1+1/\\sqrt{abc})$，其余两项同样分别提出 $\\sqrt b,\\sqrt c$。约去共同正因式 $1+1/\\sqrt{abc}$，得到 $\\sqrt a<\\sqrt b<\\sqrt c$，即 $a<b<c$。\n（2）定义域为 $a\\ge0$，两个分母均正。两式分别为 $1-1/(\\sqrt a+5)$ 和 $1-1/(\\sqrt a+6)$。由于第一个倒数较大，减去它所得的第一个分式严格较小。",
+      "answer": "（1）$a<b<c$。\n（2）$\\frac{\\sqrt a+4}{\\sqrt a+5}<\\frac{\\sqrt a+5}{\\sqrt a+6}$，其中 $a\\ge0$。",
+      "source_ref": "练习册 · 复习巩固 习题 6 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol2/lec07/w16.webp",
+      "related_ids": [
+        "h14",
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "id": "w17",
+      "title": "补充练习 1 · 根据三角形边长去绝对值",
+      "stem": "已知 $a,b,c$ 为 $\\triangle ABC$ 的三边长，化简 $\\sqrt{(a+b-c)^2}+\\sqrt{(a-b-c)^2}-\\sqrt{(b-c-a)^2}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "三角形的任意两边和与第三边的大小关系是什么？",
+      "level2_hint": "先把三个算术平方根写成绝对值，再给每个括号标出正负。",
+      "level3_solution": "$\\sqrt{u^2}=|u|$。三角形不等式给出 $a+b-c>0$、$a-b-c<0$、$b-c-a<0$。因此原式为 $(a+b-c)+(b+c-a)-(c+a-b)=3b-a-c$。三边是非退化三角形的边长，以上三个符号均为严格符号。",
+      "answer": "$3b-a-c$。",
+      "source_ref": "练习册 · 补充练习 1 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol2/lec07/w17.webp",
+      "related_ids": [
+        "e11",
+        "w01",
+        "w05"
+      ]
+    },
+    {
+      "id": "w18",
+      "title": "补充练习 2 · 连续整数的首尾配对凑平方",
+      "stem": "计算 $\\sqrt{2005\\times2006\\times2007\\times2008+1}-2006^2$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "首尾两个因数的积与中间两个因数的积只差多少？",
+      "level2_hint": "设 $P=2006\\cdot2007$，把 $2005\\cdot2008$ 也写成含 $P$ 的式子。",
+      "level3_solution": "令 $P=2006\\cdot2007$。$2005\\cdot2008=(2006-1)(2007+1)=P-2$，故被开方数为 $P(P-2)+1=(P-1)^2$。因 $P>1$，根式为 $P-1$。再减 $2006^2$，得 $2006(2007-2006)-1=2005$。",
+      "answer": "$2005$。",
+      "source_ref": "练习册 · 补充练习 2 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol2/lec07/w18.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "w02"
+      ]
+    },
+    {
+      "id": "w19",
+      "title": "补充练习 3 · 嵌套根号恢复固定点",
+      "stem": "设 $x=\\sqrt{1+\\sqrt{1+\\sqrt{1+x}}}$，求 $x^4-x^3-x-1$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式方程与回代"
+      ],
+      "level1_hint": "把同一个根式操作看成函数。若第一次操作让输入变大，第二次、第三次会怎样？",
+      "level2_hint": "令 $f(t)=\\sqrt{1+t}$，将原方程写成连续用三次 $f$ 后回到 $x$ 的形式。",
+      "level3_solution": "原式说明 $x\\ge0$。令 $f(t)=\\sqrt{1+t}$（$t\\ge0$），则 $f$ 严格递增且取非负值。题设为 $f(f(f(x)))=x$。若 $f(x)>x$，依次使用单调性有 $f(f(x))>f(x)$、$f(f(f(x)))>f(f(x))$，与回到 $x$ 矛盾。若 $f(x)<x$，同理会严格递减，也矛盾。因此 $f(x)=x$，得到 $x^2=1+x$。于是 $x^4-x^3=x^2(x^2-x)=x^2=x+1$，所求为 $0$。正根 $(1+\\sqrt5)/2$ 确实满足 $f(x)=x$ 及原题。",
+      "answer": "$0$。",
+      "source_ref": "练习册 · 补充练习 3 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol2/lec07/w19.webp",
+      "related_ids": [
+        "e13",
+        "w21",
+        "c01"
+      ]
+    },
+    {
+      "id": "w20",
+      "title": "补充练习 4 · 分子两非负项同时为零",
+      "stem": "已知 $\\frac{\\sqrt{n-2m+1}+|16-m^2|}{\\sqrt{4-m}}=0$，求 $mn+n-2$ 的倒数的算术平方根。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "分母有意义时对 $m$ 的限制是什么？分子两项属于什么符号？",
+      "level2_hint": "先写出分母根式必须严格为正的条件，然后让分子的每个非负项分别为零。",
+      "level3_solution": "原分母为实数且非零，所以 $4-m>0$。分式为零要求分子为零，且两个分子项均非负，故 $n-2m+1=0$、$16-m^2=0$。因此 $m=\\pm4$，排除 $m=4$，留下 $m=-4,n=2m-1=-9$。此时 $mn+n-2=36-9-2=25>0$。它的倒数的算术平方根是 $\\sqrt{1/25}=1/5$。",
+      "answer": "$\\frac15$。",
+      "source_ref": "练习册 · 补充练习 4 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol2/lec07/w20.webp",
+      "related_ids": [
+        "e11",
+        "w01",
+        "w05"
+      ]
+    },
+    {
+      "id": "w21",
+      "title": "补充练习 5 · 先用定义域确定绝对值符号",
+      "stem": "若 $\\sqrt{(2006-m)^2}+\\sqrt{m-2007}=m$，求代数式 $m-2006^2$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式方程与回代"
+      ],
+      "level1_hint": "第二根号决定的范围，能否直接得到第一个绝对值的符号？",
+      "level2_hint": "先从 $m-2007$ 得到 $m$ 的范围，再将第一个根式改写成绝对值。",
+      "level3_solution": "第二根式要求 $m\\ge2007$。所以 $\\sqrt{(2006-m)^2}=|2006-m|=m-2006$，原等式简化为 $\\sqrt{m-2007}=2006$。两边非负，可平方得到 $m-2007=2006^2$。该值满足 $m\\ge2007$ 且代回原式成立，所以 $m-2006^2=2007$。",
+      "answer": "$2007$。",
+      "source_ref": "练习册 · 补充练习 5 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol2/lec07/w21.webp",
+      "related_ids": [
+        "e13",
+        "w19",
+        "c01"
+      ]
+    },
+    {
+      "id": "w22",
+      "title": "补充练习 6 · 步长固定的裂项求和",
+      "stem": "化简 $\\frac1{\\sqrt8+\\sqrt{11}}+\\frac1{\\sqrt{11}+\\sqrt{14}}+\\frac1{\\sqrt{14}+\\sqrt{17}}+\\frac1{\\sqrt{17}+\\sqrt{20}}+\\frac1{\\sqrt{20}+\\sqrt{23}}+\\frac1{\\sqrt{23}+\\sqrt{26}}+\\frac1{\\sqrt{26}+\\sqrt{29}}+\\frac1{\\sqrt{29}+\\sqrt{32}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "相邻裂项"
+      ],
+      "level1_hint": "每相邻两根的被开方数差是多少？有理化后的相邻项会不会抵消？",
+      "level2_hint": "用 $\\sqrt{11}-\\sqrt8$ 处理第一项，保留平方差得到的常数分母。",
+      "level3_solution": "对于每个出现的 $k=8,11,\\ldots,29$，有 $\\sqrt{k+3}-\\sqrt k>0$，所以可同乘此差，得到 $\\frac1{\\sqrt k+\\sqrt{k+3}}=(\\sqrt{k+3}-\\sqrt k)/3$。把八项相加，中间根式正负抵消，只剩 $(\\sqrt{32}-\\sqrt8)/3=(4\\sqrt2-2\\sqrt2)/3=2\\sqrt2/3$。",
+      "answer": "$\\frac{2\\sqrt2}{3}$。",
+      "source_ref": "练习册 · 补充练习 6 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol2/lec07/w22.webp",
+      "related_ids": [
+        "e22",
+        "h05",
+        "e21"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "变式 · 从同类根式方程恢复被开方数",
+      "stem": "求非负整数 $x$，使 $\\sqrt{x}+\\sqrt{12}=\\sqrt{75}$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式整数解"
+      ],
+      "level1_hint": "等式右边和左边的已知根式能否先化到同一根号？",
+      "level2_hint": "把 $12$ 与 $75$ 写成一个完全平方数乘 $3$。",
+      "level3_solution": "由 $\\sqrt{12}=2\\sqrt3$、$\\sqrt{75}=5\\sqrt3$，移项得到 $\\sqrt{x}=3\\sqrt3$。两边非负，可平方得 $x=27$。代回有 $\\sqrt{27}+\\sqrt{12}=3\\sqrt3+2\\sqrt3=5\\sqrt3$，故为唯一解。",
+      "answer": "$x=27$。",
+      "related_ids": [
+        "c01",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "变式 · 共轭因子的平方差不等于一",
+      "stem": "将 $\\frac1{\\sqrt7-\\sqrt5}$ 的分母有理化。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "此处共轭相乘后的常数分母是多少？",
+      "level2_hint": "写下 $\\sqrt7-\\sqrt5$ 的共轭因式，确认它大于零再同乘。",
+      "level3_solution": "分子分母同乘正数 $\\sqrt7+\\sqrt5$。分母乘积为 $7-5=2$，所以结果为 $(\\sqrt7+\\sqrt5)/2$。",
+      "answer": "$\\frac{\\sqrt7+\\sqrt5}{2}$。",
+      "related_ids": [
+        "e23",
+        "h04",
+        "h12"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "变式 · 根号下隔一比较两个和",
+      "stem": "比较 $\\sqrt{19}+\\sqrt{21}$ 与 $2\\sqrt{20}$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "两式同为正数，可直接比较平方。展开后哪一部分需要单独判断？",
+      "level2_hint": "把两个平方分别展开，先消掉相同的整数项。",
+      "level3_solution": "两边为正。左边平方是 $40+2\\sqrt{399}$，右边平方为 $80$。因 $399<400$，有 $\\sqrt{399}<20$，所以左边平方小于右边平方，原不等式成立。",
+      "answer": "$\\sqrt{19}+\\sqrt{21}<2\\sqrt{20}$。",
+      "related_ids": [
+        "h14",
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "专项入门 · 求一个根式分式的定义域",
+      "stem": "求 $\\frac{\\sqrt{x+2}}{\\sqrt{3-x}}$ 在实数范围内的定义域。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "实数定义域"
+      ],
+      "level1_hint": "两个根式一个在分子，一个在分母。它们各自可不可以为零？",
+      "level2_hint": "写出两个被开方数，并用一个非严格和一个严格不等式表示其限制。",
+      "level3_solution": "分子要求 $x+2\\ge0$，分母要求 $3-x>0$，二者交集为 $-2\\le x<3$。在 $x=-2$ 时分母 $\\sqrt5$ 非零，$x=3$ 时分母为零，所以只包含左端点。",
+      "answer": "$-2\\le x<3$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "w01",
+        "w05",
+        "w10"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "专项进阶 · 先统一根号再算系数",
+      "stem": "计算 $\\sqrt{50}-2\\sqrt8+\\sqrt{18}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "提取平方因子"
+      ],
+      "level1_hint": "三个被开方数能否都拆成一个平方和同一个剩余因子的积？",
+      "level2_hint": "把 $50,8,18$ 写成一个完全平方数乘 $2$，保留前面的负系数。",
+      "level3_solution": "先得 $\\sqrt{50}=5\\sqrt2$、$\\sqrt8=2\\sqrt2$、$\\sqrt{18}=3\\sqrt2$。原式等于 $(5-2\\cdot2+3)\\sqrt2=4\\sqrt2$。",
+      "answer": "$4\\sqrt2$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h10",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "专项综合 · 平方求解后排除异号根",
+      "stem": "求实数 $x$，使 $\\sqrt{x+5}=x-1$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式方程与回代"
+      ],
+      "level1_hint": "等式右边也必须非负吗？平方所得的所有候选都能回代吗？",
+      "level2_hint": "先列出两个由根式非负性带来的范围限制，再将两边平方。",
+      "level3_solution": "需 $x+5\\ge0$ 且 $x-1\\ge0$，故 $x\\ge1$。在这个范围内平方是等价的，得 $x+5=(x-1)^2$，即 $(x-4)(x+1)=0$。两个代数候选中 $-1$ 不在范围内。$x=4$ 时两边都是 $3$，所以只取 $4$。",
+      "answer": "$x=4$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "w19",
+        "w21",
+        "c01"
+      ]
+    },
+    {
+      "id": "e21",
+      "title": "专项入门 · 分母有理化后再乘开分子",
+      "stem": "化简 $\\frac{\\sqrt3}{\\sqrt7+\\sqrt3}$，使分母为有理数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "用哪一个非零因式能让分母成为平方差？",
+      "level2_hint": "把 $\\sqrt7+\\sqrt3$ 的共轭先写出，再将与原分母的乘积整理成整数。",
+      "level3_solution": "将分子分母同乘 $\\sqrt7-\\sqrt3>0$。分母为 $7-3=4$，分子为 $\\sqrt{21}-3$，所以结果为 $(\\sqrt{21}-3)/4$。",
+      "answer": "$\\frac{\\sqrt{21}-3}{4}$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h04",
+        "h12",
+        "h03"
+      ]
+    },
+    {
+      "id": "e22",
+      "title": "专项进阶 · 把非单位步长写在总系数上",
+      "stem": "计算 $\\sum_{k=1}^{6}\\frac1{\\sqrt{3k+1}+\\sqrt{3k+4}}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "相邻裂项"
+      ],
+      "level1_hint": "后一个根式会不会正好出现在下一项？",
+      "level2_hint": "先写出有理化后的一般项，再分别写下第一项和最后一项。",
+      "level3_solution": "因 $3k+4>3k+1>0$，分子分母同乘 $\\sqrt{3k+4}-\\sqrt{3k+1}$ 后，一般项为 $(\\sqrt{3k+4}-\\sqrt{3k+1})/3$。注意 $3k+4=3(k+1)+1$，相邻项抵消。首项的负项为 $-\\sqrt4/3$，末项的正项为 $\\sqrt{22}/3$，合为 $(\\sqrt{22}-2)/3$。",
+      "answer": "$\\frac{\\sqrt{22}-2}{3}$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "w22",
+        "h05",
+        "h04"
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "专项综合 · 分两次有理化三项根式分母",
+      "stem": "化简 $\\frac1{\\sqrt2+\\sqrt3-\\sqrt5}$，使分母为有理数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "共轭有理化与裂项",
+        "共轭成对"
+      ],
+      "level1_hint": "第一次作平方差以后，分母是否仍含一个根式？",
+      "level2_hint": "先把 $\\sqrt2+\\sqrt3$ 看成一项，与 $\\sqrt5$ 配成共轭，再检查得到的平方差。",
+      "level3_solution": "同乘正数 $\\sqrt2+\\sqrt3+\\sqrt5$ 后，分母为 $(\\sqrt2+\\sqrt3)^2-5=2\\sqrt6$。再将分子分母同乘非零的 $\\sqrt6$，分母为 $12$，分子为 $\\sqrt{12}+\\sqrt{18}+\\sqrt{30}=2\\sqrt3+3\\sqrt2+\\sqrt{30}$。",
+      "answer": "$\\frac{2\\sqrt3+3\\sqrt2+\\sqrt{30}}{12}$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h03",
+        "h04",
+        "h06"
+      ]
+    },
+    {
+      "id": "e31",
+      "title": "专项入门 · 选共同的六次方",
+      "stem": "比较 $\\sqrt[3]5$ 与 $\\sqrt3$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "哪个最小正整数次幂能同时消掉三次根和二次根？",
+      "level2_hint": "先确认两数为正，再把各自的六次方写成整数。",
+      "level3_solution": "两数为正。$\\sqrt[3]5$ 的六次方为 $5^2=25$，$\\sqrt3$ 的六次方为 $3^3=27$。正数上的六次方严格递增，故前者较小。",
+      "answer": "$\\sqrt[3]5<\\sqrt3$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h14",
+        "h07",
+        "h08"
+      ]
+    },
+    {
+      "id": "e32",
+      "title": "专项进阶 · 用共轭比较相邻平方根之差",
+      "stem": "设 $t\\ge0$，比较 $\\sqrt{t+1}-\\sqrt t$ 与 $\\sqrt{t+2}-\\sqrt{t+1}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "比较、放缩与取等",
+        "比较大小"
+      ],
+      "level1_hint": "两差能否同时写成分子为 $1$ 的分式？",
+      "level2_hint": "写出第一组差的共轭和，利用平方差先处理第一组。",
+      "level3_solution": "有理化后两差分别为 $1/(\\sqrt{t+1}+\\sqrt t)$ 和 $1/(\\sqrt{t+2}+\\sqrt{t+1})$。两分母均正，其中右式分母更大，故左式严格更大。当 $t=0$，第一分母为 $1$，结论也成立。",
+      "answer": "$\\sqrt{t+1}-\\sqrt t>\\sqrt{t+2}-\\sqrt{t+1}$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h14",
+        "h07",
+        "h08"
+      ]
+    },
+    {
+      "id": "e33",
+      "title": "专项综合 · 由两个根式的平方和找最大值",
+      "stem": "设 $a,b$ 为非负实数且 $a+b=4$。求 $\\sqrt{1+a}+\\sqrt{1+b}$ 的最大值，并写出取等条件。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "比较、放缩与取等",
+        "放缩与取等"
+      ],
+      "level1_hint": "两项根式的平方和是固定量。什么时候相加能最大？",
+      "level2_hint": "将两个根式记为 $u,v$，展开 $(u+v)^2$，再用 $(u-v)^2\\ge0$ 控制 $uv$。",
+      "level3_solution": "令 $u=\\sqrt{1+a},v=\\sqrt{1+b}$，则 $u,v>0$ 且 $u^2+v^2=2+a+b=6$。由 $(u-v)^2\\ge0$ 得 $2uv\\le u^2+v^2=6$，所以 $(u+v)^2=6+2uv\\le12$。故 $u+v\\le2\\sqrt3$，取等需 $u=v$，即 $a=b$，于是 $a=b=2$。代回得到 $2\\sqrt3$。",
+      "answer": "最大值 $2\\sqrt3$，在 $a=b=2$ 时取得。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "c02",
+        "h11",
+        "h13"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "二试挑战 · 得到所有整数根式分拆",
+      "stem": "设 $m$ 为正整数。求所有非负整数组成的有序数对 $(x,y)$，使 $\\sqrt{x}+\\sqrt{y}=m\\sqrt6$，并给出有序数对总数。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "核对定义域并化简根式",
+        "根式整数解"
+      ],
+      "level1_hint": "观察一个根式为零的边界。两者都为正时，怎样证明每个被开方数的平方因子之外只剩 $6$？",
+      "level2_hint": "把 $\\sqrt y$ 移到等号一边，再平方，尝试先判断 $\\sqrt{6x}$ 是否有理。",
+      "level3_solution": "从 $\\sqrt y=m\\sqrt6-\\sqrt x$ 平方得 $2m\\sqrt{6x}=6m^2+x-y$。因 $m$ 为非零整数，$\\sqrt{6x}$ 是有理数。非负整数若有有理的平方根，该根必为整数。若 $x>0$，用质因数指数的奇偶性判断，$6x$ 为完全平方等价于 $x=6j^2$，其中 $j$ 是正整数。若 $x=0$，可令 $j=0$。同样 $y=6k^2$，其中 $k$ 是非负整数。代回原式，得到 $j+k=m$，故 $j$ 可以在 $0$ 到 $m$ 之间任取，$k=m-j$。反过来这些数对直接代入都满足原式，且不同的 $j$ 给出不同的 $x$。端点 $j=0,m$ 都有效，$m=1$ 时恰只有这两个端点。",
+      "answer": "恰有 $m+1$ 个，全部为 $(6j^2,6(m-j)^2)$，其中 $j=0,1,\\ldots,m$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "v01"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "二试挑战 · 参数变号后重判最大值",
+      "stem": "设实数 $s\\ge-2$。对实数 $x\\ne0$，求 $F_s(x)=\\frac{\\sqrt{x^4+sx^2+1}-\\sqrt{x^4+1}}{x}$ 的最大值，并给出每种参数情形的全部取等点。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "比较、放缩与取等",
+        "放缩与取等"
+      ],
+      "level1_hint": "有理化后的符号由哪个乘积决定？正半轴与负半轴的大小是否相同？",
+      "level2_hint": "先用共轭将分子化成 $sx^2$ 除以一个正数，再在分母提出 $|x|$，保留外面的符号。",
+      "level3_solution": "设 $U=x^2+x^{-2}$，由 $(x-1/x)^2\\ge0$ 知 $U\\ge2$，等号当且仅当 $x=\\pm1$。因 $s\\ge-2$，有 $U+s\\ge0$，原式有意义，即使 $s=-2$ 且 $|x|=1$，第一个根号为零也允许。用共轭处理分子，有 $F_s(x)=sx/(\\sqrt{x^4+sx^2+1}+\\sqrt{x^4+1})$。后一个根式严格为正，因此分母不为零。提出 $|x|$ 后得 $F_s(x)=s(x/|x|)/(\\sqrt{U+s}+\\sqrt U)$。若 $s=0$，恒为零。若 $s\\ne0$，要达到最大值，须令 $x$ 与 $s$ 同号，使分子等于 $|s|$。此时分母随 $U$ 严格递增，最小在 $U=2$。故最大值为 $|s|/(\\sqrt{2+s}+\\sqrt2)=|\\sqrt{s+2}-\\sqrt2|$，且 $x=\\pm1$ 中仅和 $s$ 同号的一个取等。",
+      "answer": "最大值为 $|\\sqrt{s+2}-\\sqrt2|$。$s>0$ 时仅 $x=1$ 取等，$-2\\le s<0$ 时仅 $x=-1$ 取等，$s=0$ 时所有 $x\\ne0$ 都取等。",
+      "related_ids": [
+        "e33",
+        "h11",
+        "h13"
+      ]
+    }
+  ]
+}

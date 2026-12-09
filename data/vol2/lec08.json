@@ -1,0 +1,1526 @@
+{
+  "id": "lec08",
+  "title": "根式恒等变形",
+  "handout_summary": [
+    {
+      "title": "双重根式与主平方根",
+      "content": "先找两个非负数 $p,q$，让平方和为 $p+q$、交叉项为 $2\\sqrt{pq}$。将被开方数写成 $(\\sqrt p\\pm\\sqrt q)^2$ 后取其绝对值，再用 $p,q$ 的大小判断符号。"
+    },
+    {
+      "title": "共轭与裂项",
+      "content": "用 $(u+v)(u-v)=u^2-v^2$ 把根式分母化为有理数，或把每一项化成两个相邻根式之差。求最小的较大整数时，可用位于 $0$ 与 $1$ 之间的共轭幂夹住目标。"
+    },
+    {
+      "title": "以根式为整体，配方或降次",
+      "content": "含若干平方根的等式可以先把每个根记成一个非负量，再配成平方和。含实立方根的式子先求两个根的积，再用立方和差恒等式。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "handout-map",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 84,
+          "text": "根式的恒等变形\n知识互联网：根式的恒等变形分为“根式的化简与求值”“共轭根式”“根式的恒等变形”三个分支。"
+        },
+        {
+          "page": 84,
+          "image_path": "./assets/images/vol2/lec08/handout-map.webp",
+          "caption": "根式的恒等变形知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "handout-radicals-guide",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 根式的化简与求值",
+      "blocks": [
+        {
+          "page": 85,
+          "text": "1. 双重二次根式：形如 $\\sqrt{3-\\sqrt2}$，二次根式的被开方数（式）中含有二次根式的式子叫双重二次根式。"
+        },
+        {
+          "page": 85,
+          "text": "2. 多重二次根式：二次根式的被开方数（式）中含有多于一个二次根式的式子叫多重二次根式。双（多）重二次根式的解法：平方法、配方法、构造法、待定系数法。"
+        },
+        {
+          "page": 85,
+          "image_path": "./assets/images/vol2/lec08/handout-radicals-guide.webp",
+          "caption": "双重与多重二次根式的原书知识导航"
+        }
+      ],
+      "related_extension": "ext01",
+      "connection": "原书列出平方法、配方法、构造法和待定系数法。拓展示范如何用配方法确定外层平方根。"
+    },
+    {
+      "id": "reading-thales",
+      "book": "handout",
+      "kind": "reading",
+      "title": "西方理性数学的倡导者——泰勒斯",
+      "blocks": [
+        {
+          "page": 92,
+          "image_path": "./assets/images/vol2/lec08/reading-thales.webp",
+          "caption": "原书趣味阅读 · 西方理性数学的倡导者——泰勒斯"
+        },
+        {
+          "page": 92,
+          "text": "泰勒斯（公元前624－公元前547）是古希腊第一个享誉世界的学者，素有“科学之父”的美称。"
+        },
+        {
+          "page": 92,
+          "text": "泰勒斯出生在小亚细亚的米利都城的一个奴隶主贵族家庭，但是泰勒斯对自己家庭政治地位的显贵与富裕的生活并不留恋，唯独对科学的问题充满了好奇与兴趣，因此一生都将全部精力都投入到了哲学、数学与天文学等科学问题的研究之中。"
+        },
+        {
+          "page": 92,
+          "text": "年轻时泰勒斯曾经去埃及留学多年，在那里学到了许多几何学、天文学等方面的知识。他曾经利用在埃及学到的天文观测、几何测量的知识测量了金字塔的高度。他也到过两河流域的巴比伦，饱学了世界文明的先进文化。泰勒斯把这些数学知识带回希腊，在米利都创立了爱奥尼亚学派，成为古希腊著名的七大学派之首。"
+        },
+        {
+          "page": 92,
+          "text": "在泰勒斯之前，人们在认识大自然时，往往只满足于了解各类事物的具体特性的知识。而泰勒斯不满足于直观的感性的认识，更崇尚理性的抽象思维，要从多个个别事物的特点抽象出一般的知识。例如他在研究“等腰三角形的两底角相等”这个性质时，不是看一个特定的等腰三角形是否具有这个特性，而要看这是不是“所有的”等腰三角形都具有的性质。"
+        },
+        {
+          "page": 92,
+          "text": "在数学方面，泰勒斯还证明了不少平面几何方面的定理，例如“所有直径都平分圆周；三角形有两条边相等，则其所对的角也相等”，其实这些知识都是古埃及、古巴比伦人很早在实践中都已经知道的事实，但是他们并没有从理论上加以概括，并科学地去证明它。是泰勒斯把这些知识总结为一般性的命题，并严格地证明了它们，还在实践中广泛应用这些知识。他认为只有通过推理与证明的这样严格的方式才能保证获得的数学命题的正确性，才能使数学的理论具有的严密性和更广泛的可应用性。"
+        },
+        {
+          "page": 92,
+          "text": "古代东方人民积累的数学知识，主要是一些由经验中总结出来的计算公式。泰勒斯认为，这样得到的计算公式，用在某个问题里可能是正确的，用于解决另一个问题就不一定正确了，只有从理论上证明它们是普遍正确的以后，才能广泛地运用它们去解决实际问题"
+        },
+        {
+          "page": 92,
+          "note": "编校说明：泰勒斯的生卒年份通常作约数。测量金字塔以及把有关几何性质归给泰勒斯，见于后世记述；现存早期文献几乎没有记下他对这些性质的证明。原文“七大学派”也宜和古希腊传统称泰勒斯为“七贤”之一的说法区分。参见圣安德鲁斯大学 MacTutor 的 Thales 条目及美国数学协会 Convergence 的 Some Original Sources for Modern Tales of Thales。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "85–89",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "90–91",
+        "count": 7,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固 · 习题 1",
+        "pages": "62",
+        "count": 1,
+        "question_ids": [
+          "w01"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固 · 习题 2",
+        "pages": "62",
+        "count": 1,
+        "question_ids": [
+          "w02"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固 · 习题 3",
+        "pages": "63",
+        "count": 1,
+        "question_ids": [
+          "w03"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固 · 习题 4–6",
+        "pages": "63–64",
+        "count": 3,
+        "question_ids": [
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习 · 练习 1",
+        "pages": "65",
+        "count": 1,
+        "question_ids": [
+          "w07"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习 · 练习 2",
+        "pages": "65",
+        "count": 1,
+        "question_ids": [
+          "w08"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习 · 练习 3–5",
+        "pages": "66–67",
+        "count": 3,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11"
+        ],
+        "tier": "L2"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 84,
+        "last_page": 93,
+        "pages": [
+          {
+            "page": 84,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 8 讲题扉与知识互联网，列出根式的化简与求值、共轭根式、根式的恒等变形。",
+            "question_ids": [],
+            "content_ids": [
+              "handout-map"
+            ]
+          },
+          {
+            "page": 85,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块一根式的化简与求值，含双重、多重二次根式的知识导航和例 1、2。例 1 第（1）问原书缺待求式，题卡附编校说明。",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [
+              "handout-radicals-guide"
+            ]
+          },
+          {
+            "page": 86,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 3 的三个小问。",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 87,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块二共轭根式，经典例题 4–6。",
+            "question_ids": [
+              "h04",
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 88,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三根式的恒等变形，经典例题 7、8。",
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 9、10。",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 90,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练 1–4。",
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 91,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练 5–7。",
+            "question_ids": [
+              "h15",
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 92,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "原书阅读《西方理性数学的倡导者——泰勒斯》。",
+            "question_ids": [],
+            "content_ids": [
+              "reading-thales"
+            ]
+          },
+          {
+            "page": 93,
+            "kinds": [
+              "学习笔记页"
+            ],
+            "description": "学习笔记空白页，预留记录空间。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 61,
+        "last_page": 67,
+        "pages": [
+          {
+            "page": 61,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 8 讲题扉“根式的恒等变形”。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 1、2，共四个小问。",
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 3、4，共三个小问。",
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 5、6。",
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "补充练习",
+              "习题"
+            ],
+            "description": "补充练习 1、2。",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "补充练习",
+              "习题"
+            ],
+            "description": "补充练习 3、4。",
+            "question_ids": [
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "补充练习",
+              "习题"
+            ],
+            "description": "补充练习 5；本讲无独立答案页。",
+            "question_ids": [
+              "w11"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "双重根式配方先找和与积",
+      "motivation": "例 3 要把带两个根号的式子变成简单的加减。可以先从常数项和根式项的系数反推平方前的两个量。",
+      "derivation": "若被开方数可写成 $A\\pm2\\sqrt B$，且存在 $p,q\\ge0$ 使 $p+q=A,pq=B$，则 $A\\pm2\\sqrt B=(\\sqrt p\\pm\\sqrt q)^2$。取主平方根得 $\\sqrt{A+2\\sqrt B}=\\sqrt p+\\sqrt q$，以及 $\\sqrt{A-2\\sqrt B}=|\\sqrt p-\\sqrt q|$。若 $p\\ge q$，后者就等于 $\\sqrt p-\\sqrt q$；若 $p=q$，后者为零。",
+      "example": "化简 $\\sqrt{11-6\\sqrt2}$。把 $6\\sqrt2$ 看成 $2\\sqrt{18}$。取 $p=9,q=2$，有 $p+q=11,pq=18$，所以内层为 $(3-\\sqrt2)^2$；由于 $3>\\sqrt2$，原式等于 $3-\\sqrt2$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "把带步长的根式分母拆成差",
+      "motivation": "例 8 中相邻整数的平方根可首尾消去。将步长改为任意正数，同一结构只多一个比例系数。",
+      "derivation": "对 $j>0,d>0$，有 $(j+d)\\sqrt j+j\\sqrt{j+d}=\\sqrt j\\sqrt{j+d}(\\sqrt{j+d}+\\sqrt j)$。再用平方差 $(\\sqrt{j+d}-\\sqrt j)(\\sqrt{j+d}+\\sqrt j)=d$，得到 $\\frac1{(j+d)\\sqrt j+j\\sqrt{j+d}}=\\frac1d\\left(\\frac1{\\sqrt j}-\\frac1{\\sqrt{j+d}}\\right)$。若下一项从 $j+d$ 开始，中间的倒数根式消去。首末项的位置必须由题中的通项确定。",
+      "example": "求 $\\frac1{2\\sqrt1+\\sqrt2}+\\frac1{3\\sqrt2+2\\sqrt3}+\\frac1{4\\sqrt3+3\\sqrt4}$。取 $d=1$，分别拆为 $1-1/\\sqrt2$、$1/\\sqrt2-1/\\sqrt3$、$1/\\sqrt3-1/\\sqrt4$，相加得 $1-1/2=1/2$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "配方后锁定等号条件",
+      "motivation": "例 7 在根式代换后把条件改写为平方和。这样能同时说明解为何存在、为何只有这一组。",
+      "derivation": "例如对非负实数 $u,v$，等式 $u+v=2A\\sqrt u+2B\\sqrt v-(A^2+B^2)$ 等价于 $(\\sqrt u-A)^2+(\\sqrt v-B)^2=0$。平方和为零当且仅当每一个平方为零，所以必须 $\\sqrt u=A,\\sqrt v=B$。当 $A,B\\ge0$ 时可得到且只得到 $u=A^2,v=B^2$；若有一者小于零，就没有解，因为主平方根非负。",
+      "example": "解 $u+v=2\\sqrt u+4\\sqrt v-5$（$u,v\\ge0$）。它等价于 $(\\sqrt u-1)^2+(\\sqrt v-2)^2=0$，故 $u=1,v=4$。代回原等式左右均为 $5$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 根式给值与绝对值化简",
+      "stem": "（1）当 $x=\\frac{1+\\sqrt{1994}}2$ 的值。\n（2）当 $a=-\\frac1{2+\\sqrt5}$，求代数式 $\\frac{9-6a+a^2}{a-3}+\\frac{\\sqrt{a^2-2a+1}}{a^2-a}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "共轭根式",
+        "整体降次"
+      ],
+      "level1_hint": "第（1）问印出了哪个量？第（2）问的两个分子能写成什么平方？",
+      "level2_hint": "先标记第（1）问题面给出的 $x$。做第（2）问时，从 $a<0$ 出发写出 $a-1$ 的符号，并将两个分子配成平方。",
+      "level3_solution": "（1）编校说明：原书该小问仅印有“当 $x=\\frac{1+\\sqrt{1994}}2$ 的值”，中间没有待求的表达式。保留原文。只能确定题设给出的 $x$，无法确定其他待求量。\n（2）有理化得 $a=-\\frac{2-\\sqrt5}{4-5}=2-\\sqrt5<0$，所以 $a-3,a,a-1$ 均非零。第一项为 $(a-3)^2/(a-3)=a-3$。第二项的分子为 $\\sqrt{(a-1)^2}=|a-1|=1-a$，分母为 $a(a-1)$，相除等于 $-1/a$。题设给出 $1/a=-(2+\\sqrt5)$，于是 $a-3-1/a=(2-\\sqrt5)-3+(2+\\sqrt5)=1$。",
+      "answer": "（1）原书未写出待求量。题面给出的 $x$ 为 $\\frac{1+\\sqrt{1994}}2$。\n（2）$1$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 82 页（电子版第 85 页）",
+      "image_path": "./assets/images/vol2/lec08/h01.webp",
+      "related_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 把互为倒数的根式化成三次和",
+      "stem": "已知：$x=\\frac{\\sqrt3-\\sqrt2}{\\sqrt3+\\sqrt2}$，$y=\\frac{\\sqrt3+\\sqrt2}{\\sqrt3-\\sqrt2}$，求 $\\frac y{x^2}+\\frac x{y^2}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "共轭根式",
+        "立方和差"
+      ],
+      "level1_hint": "两个分式互为倒数，是否需要分别计算每一个高次幂？",
+      "level2_hint": "先乘 $x$ 与 $y$，再用共轭乘积为 $1$ 来求 $x+y$。",
+      "level3_solution": "两原分母均非零，且 $xy=1$，所以 $1/x=y,1/y=x$。所求等于 $y^3+x^3$。因为 $(\\sqrt3+\\sqrt2)(\\sqrt3-\\sqrt2)=1$，有 $x=(\\sqrt3-\\sqrt2)^2=5-2\\sqrt6$、$y=(\\sqrt3+\\sqrt2)^2=5+2\\sqrt6$，故 $x+y=10$。立方和为 $(x+y)^3-3xy(x+y)=1000-30=970$。",
+      "answer": "$970$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 82 页（电子版第 85 页）",
+      "image_path": "./assets/images/vol2/lec08/h02.webp",
+      "related_ids": [
+        "w01",
+        "w03",
+        "w06",
+        "w09"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 拆开双重根式并核对符号",
+      "stem": "（1）化简：$2\\sqrt{3-2\\sqrt2}+\\sqrt{17-12\\sqrt2}$。\n（2）化简：$\\frac1{4+\\sqrt{59+30\\sqrt2}}+\\frac1{3-\\sqrt{66-40\\sqrt2}}$。\n（3）化简：$\\sqrt{8+\\sqrt{63}}+\\sqrt{8-\\sqrt{63}}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方",
+        "共轭根式"
+      ],
+      "level1_hint": "面对带正负成对的根式，是逐项配方还是先求整个和的平方更方便？",
+      "level2_hint": "（1）把两个被开方数各与 $(\\sqrt p-\\sqrt q)^2$ 的展开式比较，分别列出 $p+q$ 与 $pq$。\n（2）分别列出两个内层被开方数对应的 $p+q$ 和 $pq$，再检查配方后平方根的正负。\n（3）把两个主平方根记为 $u,v$，先计算它们的平方和与平方之积。",
+      "level3_solution": "（1）有 $3-2\\sqrt2=(\\sqrt2-1)^2$，$17-12\\sqrt2=(3-2\\sqrt2)^2$。因 $\\sqrt2>1$ 且 $9>8$ 给出 $3>2\\sqrt2$，两个主平方根分别为 $\\sqrt2-1$ 与 $3-2\\sqrt2$。代入后根式项抵消，得 $1$。\n（2）展开平方可见 $59+30\\sqrt2=(5\\sqrt2+3)^2$，$66-40\\sqrt2=(5\\sqrt2-4)^2$。两括号均为正，故原分母是 $7+5\\sqrt2$ 与 $7-5\\sqrt2$。它们的乘积为 $49-50=-1$，都非零。通分后分子是 $14$，得到 $-14$。\n（3）因为 $8^2>63$ 且 $8>0$，两被开方数均正。设所求和为 $S>0$，则 $S^2=16+2\\sqrt{(8+\\sqrt{63})(8-\\sqrt{63})}=16+2\\sqrt{64-63}=18$，所以 $S=3\\sqrt2$。",
+      "answer": "（1）$1$。\n（2）$-14$。\n（3）$3\\sqrt2$。",
+      "source_ref": "讲义 · 例 3 · 印刷第 83 页（电子版第 86 页）",
+      "image_path": "./assets/images/vol2/lec08/h03.webp",
+      "related_ids": [
+        "e13",
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 用小于一的共轭幂夹出整数",
+      "stem": "求比 $(2+\\sqrt3)^4$ 大的最小整数。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭根式"
+      ],
+      "level1_hint": "哪个共轭幂很小，能把所求幂补成整数？",
+      "level2_hint": "先估计 $2-\\sqrt3$ 的大小范围，再尝试把两个共轭的四次幂加起来。",
+      "level3_solution": "有 $1<\\sqrt3<2$，从而 $0<2-\\sqrt3<1$。设 $A=(2+\\sqrt3)^4$，$B=(2-\\sqrt3)^4$。平方两次得 $A=(7+4\\sqrt3)^2=97+56\\sqrt3$、$B=97-56\\sqrt3$，所以 $A+B=194$。又 $0<B<1$，推出 $193<A<194$，故所求最小整数是 $194$。",
+      "answer": "$194$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 84 页（电子版第 87 页）",
+      "image_path": "./assets/images/vol2/lec08/h04.webp",
+      "related_ids": [
+        "v02",
+        "w01",
+        "w03",
+        "w09"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 用共轭乘积确定两个变量",
+      "stem": "已知实数 $x,y$ 满足 $(x-\\sqrt{x^2-2014})(y-\\sqrt{y^2-2014})=2014$，求 $3x^2-2y^2+3x-3y-2013$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭根式",
+        "整体降次"
+      ],
+      "level1_hint": "每一个根式因子与其共轭相乘时能消掉什么？",
+      "level2_hint": "把 $x-\\sqrt{x^2-2014}$ 乘以 $x+\\sqrt{x^2-2014}$，再和原条件中的乘积比较。",
+      "level3_solution": "设 $U=x-\\sqrt{x^2-2014}$，$V=y-\\sqrt{y^2-2014}$。由 $UV=2014$ 可知两者非零。共轭乘积给出 $U(x+\\sqrt{x^2-2014})=2014$，故 $V=x+\\sqrt{x^2-2014}$。同理 $U=y+\\sqrt{y^2-2014}$。因此 $2x=U+V=2y$，即 $x=y$。再把 $V=y-\\sqrt{y^2-2014}$ 和已知的 $V=x+\\sqrt{x^2-2014}$ 比较，得该平方根为零，故 $x=y=\\pm\\sqrt{2014}$，两个同号分支均满足题设。代入目标，得到 $2014-2013=1$。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 84 页（电子版第 87 页）",
+      "image_path": "./assets/images/vol2/lec08/h05.webp",
+      "related_ids": [
+        "w03",
+        "w01",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 多层共轭根式先求和的平方",
+      "stem": "化简：$\\sqrt{4-\\sqrt{10+2\\sqrt5}}+\\sqrt{4+\\sqrt{10+2\\sqrt5}}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方",
+        "共轭根式"
+      ],
+      "level1_hint": "两个外层根式的被开方数成对出现，它们相乘后怎样利用平方差？",
+      "level2_hint": "先把内层根式整体命名为 $t$，比较 $t^2$ 与 $16$，再考虑两外层根式之和的平方。",
+      "level3_solution": "令 $t=\\sqrt{10+2\\sqrt5}$。因 $\\sqrt5<3$，有 $0<t<4$，故两外层被开方数都为正。设两根的和为 $S$，有 $S^2=8+2\\sqrt{(4-t)(4+t)}=8+2\\sqrt{6-2\\sqrt5}$。由于 $6-2\\sqrt5=(\\sqrt5-1)^2$ 且 $\\sqrt5>1$，所以 $S^2=8+2(\\sqrt5-1)=6+2\\sqrt5=(1+\\sqrt5)^2$。取正平方根得所求。",
+      "answer": "$1+\\sqrt5$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 84 页（电子版第 87 页）",
+      "image_path": "./assets/images/vol2/lec08/h06.webp",
+      "related_ids": [
+        "h03",
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 用非负整体和平方和解条件",
+      "stem": "（1）若正数 $m,n$ 满足 $m+4\\sqrt{mn}-2\\sqrt m-4\\sqrt n+4n=3$，求 $\\frac{\\sqrt m+2\\sqrt n-8}{\\sqrt m+2\\sqrt n+2002}$ 的值。\n（2）设 $a,b,c$ 是实数，若 $a+b+c=2\\sqrt{a+1}+4\\sqrt{b+1}+6\\sqrt{c-2}-14$，求 $a,b,c$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "非负平方和",
+        "整体降次"
+      ],
+      "level1_hint": "第一问能否找到一个重复出现的非负整体？第二问怎样使每个根分别对应一个完全平方？",
+      "level2_hint": "（1）令 $t=\\sqrt m+2\\sqrt n$，先展开 $t^2$ 并说明 $t$ 的符号。\n（2）把三个主平方根记成非负变量，用它们的平方还原 $a,b,c$ 后代入原等式。",
+      "level3_solution": "（1）令 $t=\\sqrt m+2\\sqrt n>0$。由 $m,n>0$，$t^2=m+4\\sqrt{mn}+4n$，题设成为 $t^2-2t=3$，即 $(t-3)(t+1)=0$。负根 $-1$ 与 $t>0$ 矛盾，保留 $t=3$。例如 $m=n=1$ 可实现这个值。分母 $t+2002=2005$ 非零，于是所求为 $(3-8)/2005=-1/401$。\n（2）令 $u=\\sqrt{a+1},v=\\sqrt{b+1},w=\\sqrt{c-2}$，三者都非负。有 $a=u^2-1,b=v^2-1,c=w^2+2$。因此题设可写为 $u^2+v^2+w^2=2u+4v+6w-14$，即 $(u-1)^2+(v-2)^2+(w-3)^2=0$。平方均非负，所以 $u=1,v=2,w=3$，得到 $(a,b,c)=(0,3,11)$。三个根均有意义，代回原式两边皆为 $14$。",
+      "answer": "（1）$-\\frac1{401}$。\n（2）$a=0$，$b=3$，$c=11$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 85 页（电子版第 88 页）",
+      "image_path": "./assets/images/vol2/lec08/h07.webp",
+      "related_ids": [
+        "v03",
+        "w01",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 相邻平方根倒数差的长和",
+      "stem": "若 $\\frac1{2\\sqrt1+1\\cdot\\sqrt2}+\\frac1{3\\sqrt2+2\\sqrt3}+\\frac1{4\\sqrt3+3\\sqrt4}+\\cdots+\\frac1{(k+1)\\sqrt k+k\\sqrt{k+1}}=\\frac23$，求 $k$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项相消",
+        "共轭根式"
+      ],
+      "level1_hint": "分母中含 $j\\sqrt{j+1}$，怎样提取出两项共同的根式积？",
+      "level2_hint": "先在第 $j$ 项分母中因式分解，写成 $\\sqrt j\\sqrt{j+1}$ 乘一个根式和。",
+      "level3_solution": "按题面从第 $1$ 项加到第 $k$ 项，$k$ 是正整数。对每个正整数 $j$，原分母 $(j+1)\\sqrt j+j\\sqrt{j+1}=\\sqrt j\\sqrt{j+1}(\\sqrt{j+1}+\\sqrt j)$。利用 $(\\sqrt{j+1}-\\sqrt j)(\\sqrt{j+1}+\\sqrt j)=1$，该项等于 $1/\\sqrt j-1/\\sqrt{j+1}$。相加只剩 $1-1/\\sqrt{k+1}=2/3$。因此 $\\sqrt{k+1}=3$，$k=8$，且它代回确实给 $2/3$。",
+      "answer": "$k=8$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 85 页（电子版第 88 页）",
+      "image_path": "./assets/images/vol2/lec08/h08.webp",
+      "related_ids": [
+        "w09",
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 展开完全平方解释绝对值",
+      "stem": "证明：$\\sqrt{a^2+\\frac1{b^2}+\\frac{a^2}{(ab+1)^2}}=\\left|a+\\frac1b-\\frac a{ab+1}\\right|$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方",
+        "整体降次"
+      ],
+      "level1_hint": "右边为什么需要绝对值，平方后有哪些交叉项可能消去？",
+      "level2_hint": "先记下 $b$ 与 $ab+1$ 的非零条件，再把绝对值内的式子平方。",
+      "level3_solution": "在原式定义域内，设 $T=a+1/b-a/(ab+1)$。将 $T^2$ 展开，除了三个平方项，交叉项之和为 $2a/b-2(a+1/b)a/(ab+1)$。因为 $a+1/b=(ab+1)/b$，所以交叉项为 $2a/b-2a/b=0$。故 $T^2=a^2+b^{-2}+a^2/(ab+1)^2$。左边等于 $\\sqrt{T^2}=|T|$，等于右端。",
+      "answer": "当 $b\\ne0$ 且 $ab+1\\ne0$ 时，恒等式成立。",
+      "source_ref": "讲义 · 例 9 · 印刷第 86 页（电子版第 89 页）",
+      "image_path": "./assets/images/vol2/lec08/h09.webp",
+      "related_ids": [
+        "w05",
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 用立方差把奇数项首尾相消",
+      "stem": "定义 $f(x)=\\frac1{\\sqrt[3]{x^2+2x+1}+\\sqrt[3]{x^2-1}+\\sqrt[3]{x^2-2x+1}}$，求 $f(1)+f(3)+f(5)+\\cdots+f(999)$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和差",
+        "裂项相消"
+      ],
+      "level1_hint": "分母三项像哪个立方差公式里的因式？",
+      "level2_hint": "先把 $x^2+2x+1$ 与 $x^2-2x+1$ 配成平方，再把它们的实立方根写成某个量的平方。",
+      "level3_solution": "令 $u=\\sqrt[3]{x+1},v=\\sqrt[3]{x-1}$（实立方根）。实立方根在乘法下可合并，故分母为 $u^2+uv+v^2$。从 $u^3-v^3=2$ 得 $(u-v)(u^2+uv+v^2)=2$，说明分母非零，且 $f(x)=(u-v)/2$。对 $x=1,3,\\ldots,999$ 相加，得到 $\\frac12[(\\sqrt[3]2-\\sqrt[3]0)+(\\sqrt[3]4-\\sqrt[3]2)+\\cdots+(\\sqrt[3]{1000}-\\sqrt[3]{998})]=5$。",
+      "answer": "$5$。",
+      "source_ref": "讲义 · 例 10 · 印刷第 86 页（电子版第 89 页）",
+      "image_path": "./assets/images/vol2/lec08/h10.webp",
+      "related_ids": [
+        "w09",
+        "w02",
+        "w05",
+        "w06"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 两条二次关系降六次式",
+      "stem": "已知 $x=\\sqrt5+\\sqrt2$，求 $x^6-2\\sqrt2\\,x^5-3x^4-x^3+2\\sqrt5\\,x^2-4x+\\sqrt5$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "整体降次",
+        "共轭根式"
+      ],
+      "level1_hint": "把两个平方根分别移到左边平方，会得到哪些不同的二次关系？",
+      "level2_hint": "先由 $x-\\sqrt2=\\sqrt5$ 平方，识别高次式中能提出 $x^4$ 的一组。",
+      "level3_solution": "由 $(x-\\sqrt2)^2=5$ 得 $x^2-2\\sqrt2\\,x-3=0$，所以前面三项 $x^4(x^2-2\\sqrt2\\,x-3)$ 相消。由 $(x-\\sqrt5)^2=2$ 又得 $x^2-2\\sqrt5\\,x+3=0$，因此 $-x^3+2\\sqrt5\\,x^2=-x(x^2-2\\sqrt5\\,x)=3x$。余下 $3x-4x+\\sqrt5=\\sqrt5-x=-\\sqrt2$。",
+      "answer": "$-\\sqrt2$。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 87 页（电子版第 90 页）",
+      "image_path": "./assets/images/vol2/lec08/h11.webp",
+      "related_ids": [
+        "w01",
+        "w03",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 用立方差得到根式倒数",
+      "stem": "已知 $a=\\sqrt[3]4+\\sqrt[3]2+\\sqrt[3]1$，求 $\\frac3a+\\frac3{a^2}+\\frac1{a^3}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和差",
+        "整体降次"
+      ],
+      "level1_hint": "分母的三项和属于哪一个立方差因式？",
+      "level2_hint": "先令 $t=\\sqrt[3]2$，用 $t$ 写 $a$，再尝试乘一个一次式。",
+      "level3_solution": "令 $t=\\sqrt[3]2$，则 $t^3=2$ 且 $a=t^2+t+1>0$。由 $(t-1)(t^2+t+1)=t^3-1=1$，知 $1/a=t-1$。原式恰是 $(1+1/a)^3-1$，用 $1+1/a=t$ 代入，得 $t^3-1=1$。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 87 页（电子版第 90 页）",
+      "image_path": "./assets/images/vol2/lec08/h12.webp",
+      "related_ids": [
+        "h15",
+        "w01",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 三项完全平方化去外层根号",
+      "stem": "化简：$\\sqrt{2(6-2\\sqrt3-2\\sqrt5+\\sqrt{15})}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "双重根式配方"
+      ],
+      "level1_hint": "几个不同的根式项能否作为完整平方里的交叉项？",
+      "level2_hint": "先乘开根号中的外因子 $2$，将 $\\sqrt{15}$ 写成 $\\sqrt3\\sqrt5$。",
+      "level3_solution": "先把被开方数展开为 $12-4\\sqrt3-4\\sqrt5+2\\sqrt{15}$。考虑 $\\sqrt3,\\sqrt5,-2$ 的和平方：平方项的和是 $3+5+4=12$，两两交叉项恰是 $-4\\sqrt3,-4\\sqrt5,2\\sqrt{15}$。所以原式等于 $|\\sqrt3+\\sqrt5-2|$。因 $\\sqrt5>2$，绝对值内大于零，所得为 $\\sqrt3+\\sqrt5-2$。",
+      "answer": "$\\sqrt3+\\sqrt5-2$。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 87 页（电子版第 90 页）",
+      "image_path": "./assets/images/vol2/lec08/h13.webp",
+      "related_ids": [
+        "e12",
+        "w02",
+        "w05",
+        "w07"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 两对根式平方后判定等号",
+      "stem": "已知正数 $a,b$，且满足 $a\\sqrt{1-b^2}+b\\sqrt{1-a^2}=1$，求证：$a^2+b^2=1$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和",
+        "双重根式配方"
+      ],
+      "level1_hint": "题设的平方是否能与另一个平方凑成常数？",
+      "level2_hint": "分别记下 $u=\\sqrt{1-a^2},v=\\sqrt{1-b^2}$，展开 $(a^2+u^2)(b^2+v^2)$ 尝试分组。",
+      "level3_solution": "原式有意义，所以 $0<a,b\\le1$。令 $u=\\sqrt{1-a^2},v=\\sqrt{1-b^2}$。有 $(av+bu)^2+(uv-ab)^2=a^2v^2+b^2u^2+u^2v^2+a^2b^2=(a^2+u^2)(b^2+v^2)=1$。题设使 $(av+bu)^2=1$，故 $uv-ab=0$。平方后 $(1-a^2)(1-b^2)=a^2b^2$，展开消去 $a^2b^2$ 得 $a^2+b^2=1$。这里 $a,b$ 为正数，若有一个为 $1$，结论将迫使另一个为零，因此题设实际上不容纳这种端点。",
+      "answer": "$a^2+b^2=1$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 87 页（电子版第 90 页）",
+      "image_path": "./assets/images/vol2/lec08/h14.webp",
+      "related_ids": [
+        "w04",
+        "w02",
+        "w05",
+        "w07"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 5 · 拆成立方后消去根式项",
+      "stem": "化简：$\\sqrt[3]{20+14\\sqrt2}+\\sqrt[3]{20-14\\sqrt2}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "立方和差"
+      ],
+      "level1_hint": "常数项和含根号项如何由一个二项式立方得到？",
+      "level2_hint": "先展开 $(2+\\sqrt2)^3$，把常数项和含 $\\sqrt2$ 项分别归并。",
+      "level3_solution": "利用二项式立方，$(2+\\sqrt2)^3=8+12\\sqrt2+12+2\\sqrt2=20+14\\sqrt2$。把 $\\sqrt2$ 改为 $-\\sqrt2$ 同理得 $(2-\\sqrt2)^3=20-14\\sqrt2$。实立方根是实立方运算的反函数，故两项分别为 $2+\\sqrt2,2-\\sqrt2$，相加为 $4$。",
+      "answer": "$4$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 88 页（电子版第 91 页）",
+      "image_path": "./assets/images/vol2/lec08/h15.webp",
+      "related_ids": [
+        "c02",
+        "w06"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 6 · 通过非负平方唯一确定代入值",
+      "stem": "已知非零实数 $a,b$ 满足等式 $\\frac ba+\\frac ab+\\frac5{ab}=\\frac4b+\\frac2a$，求 $\\frac{b+\\sqrt a}{\\sqrt{3b+2\\sqrt a}}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和",
+        "双重根式配方"
+      ],
+      "level1_hint": "去分母以后，哪两个完全平方能同时承担全部二次项？",
+      "level2_hint": "用非零的 $ab$ 同乘原等式，把 $a$ 的项与 $b$ 的项分组。",
+      "level3_solution": "题设有 $ab\\ne0$，双方乘 $ab$ 得 $b^2+a^2+5=4a+2b$，即 $(a-2)^2+(b-1)^2=0$。实数的平方非负，故唯一可能为 $a=2,b=1$，两者非零且代回原等式成立。代入所求，分母 $\\sqrt{3+2\\sqrt2}=\\sqrt{(1+\\sqrt2)^2}=1+\\sqrt2>0$，恰与分子相等，故值为 $1$。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 拓展 6 · 印刷第 88 页（电子版第 91 页）",
+      "image_path": "./assets/images/vol2/lec08/h16.webp",
+      "related_ids": [
+        "w08",
+        "w02",
+        "w04",
+        "w05"
+      ]
+    },
+    {
+      "id": "h17",
+      "title": "拓展 7 · 含参数的实立方根和",
+      "stem": "若 $8a\\ge1$，求 $\\sqrt[3]{a+\\frac{a+1}{3}\\sqrt{\\frac{8a-1}3}}+\\sqrt[3]{a-\\frac{a+1}{3}\\sqrt{\\frac{8a-1}3}}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和差",
+        "整体降次"
+      ],
+      "level1_hint": "两个被开方数互为一对含根式的共轭，它们的积能否化成一个立方？",
+      "level2_hint": "先记下两个立方根的立方及其和，从差平方开始算它们的积。",
+      "level3_solution": "设两个实立方根分别为 $u,v$，令 $S=u+v$。条件使内层平方根有意义。由 $u^3+v^3=2a>0$，实立方严格递增给 $u>-v$，所以 $S>0$。再计算 $u^3v^3=a^2-(a+1)^2(8a-1)/27=(1-2a)^3/27$，故 $uv=(1-2a)/3$，也适用于 $a=1/2$ 时其中一项为零。由 $S^3=u^3+v^3+3uvS=2a+(1-2a)S$，得 $(S-1)(S^2+S+2a)=0$。由于 $S>0, a\\ge1/8$，第二因式为正，故 $S=1$。在起点 $a=1/8$，两个立方根都是 $1/2$，与结论一致。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 拓展 7 · 印刷第 88 页（电子版第 91 页）",
+      "image_path": "./assets/images/vol2/lec08/h17.webp",
+      "related_ids": [
+        "c02",
+        "w01",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 按二次关系降次和用共轭求参数",
+      "stem": "（1）若 $x=\\sqrt{17}-1$，求 $x^5+2x^4-17x^3-x^2+18x-16$ 的值。\n（2）设 $x=\\frac{\\sqrt{n+1}-\\sqrt n}{\\sqrt{n+1}+\\sqrt n}$，$y=\\frac{\\sqrt{n+1}+\\sqrt n}{\\sqrt{n+1}-\\sqrt n}$，$n$ 为自然数，如果 $2x^2+197xy+2y^2=1993$ 成立，求 $n$ 值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "整体降次",
+        "共轭根式"
+      ],
+      "level1_hint": "哪一部分可以由给定根式直接写成一个二次关系？两个互为倒数的式子能合成什么？",
+      "level2_hint": "（1）从 $x+1=\\sqrt{17}$ 开始平方，比较所得二次式与原多项式的高次三项。\n（2）先计算 $(\\sqrt{n+1}-\\sqrt n)(\\sqrt{n+1}+\\sqrt n)$，用这个积改写 $x,y$。",
+      "level3_solution": "（1）已知 $x+1=\\sqrt{17}$，平方得 $x^2+2x-16=0$。把待求式分成 $x^3(x^2+2x-16)-x(x^2+2x-16)+(x^2+2x-16)$，展开三个括号正好还原原式。这三部分都为零，结果为 $0$。\n（2）对 $n\\ge0$，两根式的和与差均为正，且 $(\\sqrt{n+1}-\\sqrt n)(\\sqrt{n+1}+\\sqrt n)=1$。因此 $xy=1$，并且 $x=(\\sqrt{n+1}-\\sqrt n)^2,y=(\\sqrt{n+1}+\\sqrt n)^2$，从而 $x+y=4n+2>0$。题设等价于 $2(x+y)^2+193=1993$，所以 $(x+y)^2=900$，取正值得 $x+y=30$。解得 $n=7$，是允许的自然数，代回得到 $1993$。",
+      "answer": "（1）$0$。\n（2）$n=7$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 60 页（电子版第 62 页）",
+      "image_path": "./assets/images/vol2/lec08/w01.webp",
+      "related_ids": [
+        "h11",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 拆成相邻根式差消去中间项",
+      "stem": "（1）化简：$\\sqrt{14+6\\sqrt5}-\\sqrt{14-6\\sqrt5}$。\n（2）化简：$\\sqrt{3-2\\sqrt2}+\\sqrt{5-2\\sqrt6}+\\sqrt{7-2\\sqrt{12}}+\\sqrt{9-2\\sqrt{20}}+\\sqrt{11-2\\sqrt{30}}+\\sqrt{13-2\\sqrt{42}}+\\sqrt{15-2\\sqrt{56}}+\\sqrt{17-2\\sqrt{72}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "双重根式配方",
+        "裂项相消"
+      ],
+      "level1_hint": "第（2）问根号内的常数和根式是否都来自相邻整数？",
+      "level2_hint": "（1）把两个被开方数分别和 $(\\sqrt p\\pm\\sqrt q)^2$ 的展开式比较，先列 $p+q,pq$。\n（2）按第 $j$ 项比较根号内的常数与 $j+(j+1)$，再比较根式项与两相邻主平方根的乘积。",
+      "level3_solution": "（1）两个被开方数分别为 $(3+\\sqrt5)^2,(3-\\sqrt5)^2$。因为 $3>\\sqrt5$，主平方根分别是 $3+\\sqrt5,3-\\sqrt5$，相减得到 $2\\sqrt5$。\n（2）从第 $j$ 项看，根号内为 $2j+1-2\\sqrt{j(j+1)}=(\\sqrt{j+1}-\\sqrt j)^2$，其中 $j=1,2,\\ldots,8$。由于 $\\sqrt{j+1}>\\sqrt j$，主平方根等于该差。八个差相加，中间的根式两两消去，只剩 $\\sqrt9-\\sqrt1=2$。",
+      "answer": "（1）$2\\sqrt5$。\n（2）$2$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 60 页（电子版第 62 页）",
+      "image_path": "./assets/images/vol2/lec08/w02.webp",
+      "related_ids": [
+        "v01",
+        "h03",
+        "h06",
+        "h08"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 共轭乘积固定时变量互为相反数",
+      "stem": "已知 $(x+\\sqrt{x^2+2014})(y+\\sqrt{y^2+2014})=2014$，求 $x^2-3xy-4y^2-6x-6y+58$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "共轭根式",
+        "整体降次"
+      ],
+      "level1_hint": "选择和原式互补的共轭因子时，乘积能得到哪个常数？",
+      "level2_hint": "分别写出两原因子的共轭乘积，再用题设的乘积把其中一个变量的因子换写。",
+      "level3_solution": "设 $X=x+\\sqrt{x^2+2014},Y=y+\\sqrt{y^2+2014}$。因 $\\sqrt{x^2+2014}>|x|$，有 $X>0$；同理 $Y>0$。由 $XY=2014$ 和共轭乘积 $X(\\sqrt{x^2+2014}-x)=2014$，得 $Y=\\sqrt{x^2+2014}-x$，同理 $X=\\sqrt{y^2+2014}-y$。两式相减写成 $X-Y=2x$、$Y-X=2y$，所以 $y=-x$。代入后平方项之和为 $x^2+3x^2-4x^2=0$，一次项也抵消，故为 $58$。",
+      "answer": "$58$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 61 页（电子版第 63 页）",
+      "image_path": "./assets/images/vol2/lec08/w03.webp",
+      "related_ids": [
+        "h05",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 主平方根代换与非负平方和",
+      "stem": "（1）已知 $x-2\\sqrt{xy}+y=0$（$x>0,y>0$），求 $\\frac{3x-\\sqrt{xy}+y}{5x+3\\sqrt{xy}-4y}$ 的值。\n（2）已知 $a+b+c-4=2\\sqrt{a-1}-4\\sqrt{b-2}+2\\sqrt{c-3}$，求 $abc$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和",
+        "整体降次"
+      ],
+      "level1_hint": "等式能否配成几个非负量的和为零？",
+      "level2_hint": "（1）先利用 $x,y$ 为正，展开 $(\\sqrt x-\\sqrt y)^2$ 与题设比较。\n（2）给三个主平方根分别取一个新字母，再用它们的平方重写 $a+b+c-4$。",
+      "level3_solution": "（1）对于正数 $x,y$，左边为 $(\\sqrt x-\\sqrt y)^2$，故 $\\sqrt x=\\sqrt y$，即 $x=y>0$。因此 $\\sqrt{xy}=x$，所求的分子是 $3x$，分母是 $4x\\ne0$，比值为 $3/4$。\n（2）令 $u=\\sqrt{a-1}$、$v=\\sqrt{b-2}$、$w=\\sqrt{c-3}$，均非负。于是 $a=u^2+1,b=v^2+2,c=w^2+3$。题设化为 $u^2+v^2+w^2+2=2u-4v+2w$，亦即 $(u-1)^2+v^2+4v+(w-1)^2=0$。每一项非负，因而 $u=w=1$、$v=0$。得 $a=2,b=2,c=4$，代回原式两边均为 $4$，所以 $abc=16$。",
+      "answer": "（1）$\\frac34$。\n（2）$16$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 61 页（电子版第 63 页）",
+      "image_path": "./assets/images/vol2/lec08/w04.webp",
+      "related_ids": [
+        "h07",
+        "h01",
+        "h05",
+        "h09"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 把相邻倒数平方化成相消和",
+      "stem": "计算：$\\sqrt{1+\\frac1{1^2}+\\frac1{2^2}}+\\sqrt{1+\\frac1{2^2}+\\frac1{3^2}}+\\sqrt{1+\\frac1{3^2}+\\frac1{4^2}}\\cdots\\sqrt{1+\\frac1{2013^2}+\\frac1{2014^2}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "双重根式配方",
+        "裂项相消"
+      ],
+      "level1_hint": "根号里已经有三个平方，哪些交叉项恰好可以互相抵消？",
+      "level2_hint": "先计算 $1/j-1/(j+1)$，再试着展开 $1+1/j-1/(j+1)$ 的平方。",
+      "level3_solution": "编校说明：原书省略号两侧未印加号。以下按前三项所示的加法延续。\n通项从 $j=1$ 到 $j=2013$。有 $1/j-1/(j+1)=1/[j(j+1)]$，所以展开 $(1+1/j-1/(j+1))^2$ 时，三个交叉项恰为 $2[1/j-1/(j+1)-1/(j(j+1))]=0$。因此第 $j$ 项等于 $1+1/j-1/(j+1)$，因为它大于零。加上 $2013$ 项得 $2013+1-1/2014=2014-1/2014$。",
+      "answer": "$2014-\\frac1{2014}$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 62 页（电子版第 64 页）",
+      "image_path": "./assets/images/vol2/lec08/w05.webp",
+      "related_ids": [
+        "w02",
+        "h03",
+        "h06",
+        "h08"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 三个正立方根分享同一个比例",
+      "stem": "设 $2012x^3=2013y^3=2014z^3$，$x,y,z$ 是正数，且有 $\\sqrt[3]{2012x^2+2013y^2+2014z^2}=\\sqrt[3]{2012}+\\sqrt[3]{2013}+\\sqrt[3]{2014}$，求 $\\frac1x+\\frac1y+\\frac1z$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "立方和差",
+        "整体降次"
+      ],
+      "level1_hint": "共同的立方量取立方根后，能否用一个正参数同时写出三个变量？",
+      "level2_hint": "先令 $r=\\sqrt[3]{2012x^3}$，用 $r$ 写出 $x,y,z$，再看看加权平方的系数如何变形。",
+      "level3_solution": "令 $r>0$ 为三个相等量的实立方根，$S=\\sqrt[3]{2012}+\\sqrt[3]{2013}+\\sqrt[3]{2014}>0$。则 $x=r/\\sqrt[3]{2012},y=r/\\sqrt[3]{2013},z=r/\\sqrt[3]{2014}$。例如 $2012x^2=r^2\\sqrt[3]{2012}$，所以三个二次项之和为 $r^2S$。给定等式变为 $\\sqrt[3]{r^2S}=S$，立方并除以正数 $S$ 得 $r^2=S^2$；由 $r,S>0$ 得 $r=S$。因此三个倒数相加为 $S/r=1$，并且上述正数 $x,y,z$ 确实满足题设。",
+      "answer": "$1$。",
+      "source_ref": "练习册 · 复习巩固 · 印刷第 62 页（电子版第 64 页）",
+      "image_path": "./assets/images/vol2/lec08/w06.webp",
+      "related_ids": [
+        "h12",
+        "h01",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "补充练习 · 练习 1 · 利用已知的和与差的平方",
+      "stem": "若 $x+y=\\sqrt{3\\sqrt5-\\sqrt2}$，$x-y=\\sqrt{3\\sqrt2-\\sqrt5}$，求 $xy$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "双重根式配方",
+        "整体降次"
+      ],
+      "level1_hint": "不分别求 $x,y$，能否从它们的和与差直接得到乘积？",
+      "level2_hint": "先选用 $(x+y)^2$ 与 $(x-y)^2$，把两式展开后相减。",
+      "level3_solution": "两个被开方数都是正数，因为 $45>2$ 和 $18>5$，所以题设给出了实数的和与差。由 $(x+y)^2-(x-y)^2=4xy$，把两式分别平方再相减，得到 $4xy=4\\sqrt5-4\\sqrt2$，从而 $xy=\\sqrt5-\\sqrt2$。",
+      "answer": "$\\sqrt5-\\sqrt2$。",
+      "source_ref": "练习册 · 补充练习 · 印刷第 63 页（电子版第 65 页）",
+      "image_path": "./assets/images/vol2/lec08/w07.webp",
+      "related_ids": [
+        "h06",
+        "h01",
+        "h03",
+        "h05"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "补充练习 · 练习 2 · 两边分别配成非负和与非正项",
+      "stem": "如果 $a+b-2\\sqrt{a-1}-4\\sqrt{b-2}=3\\sqrt{c-3}-\\frac c2-5$，求 $a+b+c$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和",
+        "整体降次"
+      ],
+      "level1_hint": "等式两边是否分别可以配成平方加同一个常数？",
+      "level2_hint": "先以三个平方根为新变量，写出原变量分别等于“平方加多少”。",
+      "level3_solution": "设 $u=\\sqrt{a-1},v=\\sqrt{b-2},w=\\sqrt{c-3}$，三者均非负。则 $a=u^2+1,b=v^2+2,c=w^2+3$。原式左边为 $u^2+v^2-2u-4v+3=(u-1)^2+(v-2)^2-2$；右边为 $3w-(w^2+3)/2-5=-(w-3)^2/2-2$。移项得 $(u-1)^2+(v-2)^2+(w-3)^2/2=0$，所以 $u=1,v=2,w=3$。回代得到 $(a,b,c)=(2,6,12)$，符合原始根式条件，两边均为 $-2$，故和为 $20$。",
+      "answer": "$20$。",
+      "source_ref": "练习册 · 补充练习 · 印刷第 63 页（电子版第 65 页）",
+      "image_path": "./assets/images/vol2/lec08/w08.webp",
+      "related_ids": [
+        "w04",
+        "h01",
+        "h05",
+        "h07"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 3 · 步长一的倒数根式相消",
+      "stem": "计算：$\\frac1{2\\sqrt1+1\\sqrt2}+\\frac1{3\\sqrt2+2\\sqrt3}+\\cdots+\\frac1{2025\\sqrt{2024}+2024\\sqrt{2025}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项相消",
+        "共轭根式"
+      ],
+      "level1_hint": "每一项分母都在相邻两个平方根之间，怎样让分式具备相消形式？",
+      "level2_hint": "把一般的分母按 $\\sqrt j\\sqrt{j+1}$ 分组，再乘根式和的共轭。",
+      "level3_solution": "第 $j$ 项的分母为 $\\sqrt j\\sqrt{j+1}(\\sqrt j+\\sqrt{j+1})$，其中 $j=1,\\ldots,2024$。因为两相邻平方根的平方相差 $1$，该项等于 $\\frac1{\\sqrt j}-\\frac1{\\sqrt{j+1}}$。逐项相消后剩下 $1-1/\\sqrt{2025}=1-1/45=44/45$。",
+      "answer": "$\\frac{44}{45}$。",
+      "source_ref": "练习册 · 补充练习 · 印刷第 64 页（电子版第 66 页）",
+      "image_path": "./assets/images/vol2/lec08/w09.webp",
+      "related_ids": [
+        "h08",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 4 · 步长二的倒数根式相消",
+      "stem": "计算：$\\frac1{3+\\sqrt3}+\\frac1{5\\sqrt3+3\\sqrt5}+\\frac1{7\\sqrt5+5\\sqrt7}+\\cdots+\\frac1{49\\sqrt{47}+47\\sqrt{49}}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项相消",
+        "共轭根式"
+      ],
+      "level1_hint": "这次相邻平方根的平方相差几？第一项是否也属于同一通项？",
+      "level2_hint": "先写第一项分母为 $3\\sqrt1+1\\sqrt3$，再尝试用步长为 $2$ 的一般项。",
+      "level3_solution": "第一项也可写成 $1/(3\\sqrt1+1\\sqrt3)$。令 $j$ 依次取 $1,3,\\ldots,47$。一般项分母为 $\\sqrt j\\sqrt{j+2}(\\sqrt j+\\sqrt{j+2})$。用 $(\\sqrt{j+2}-\\sqrt j)(\\sqrt{j+2}+\\sqrt j)=2$，该项等于 $\\tfrac12(1/\\sqrt j-1/\\sqrt{j+2})$。相邻差消去，留下 $\\tfrac12(1-1/\\sqrt{49})=3/7$。",
+      "answer": "$\\frac37$。",
+      "source_ref": "练习册 · 补充练习 · 印刷第 64 页（电子版第 66 页）",
+      "image_path": "./assets/images/vol2/lec08/w10.webp",
+      "related_ids": [
+        "e23",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 5 · 把三个根代换后分别配方",
+      "stem": "已知 $\\sqrt x+\\sqrt{y-1}+\\sqrt{z-2}=\\frac12(x+y+z)$，求 $x,y,z$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "非负平方和",
+        "整体降次"
+      ],
+      "level1_hint": "三个符号相同的平方根是否可以统一代换？",
+      "level2_hint": "记三个根为 $u,v,w$，先用它们改写右边的 $x+y+z$。",
+      "level3_solution": "令 $u=\\sqrt x,v=\\sqrt{y-1},w=\\sqrt{z-2}$，均非负。则 $x+y+z=u^2+v^2+w^2+3$。题设两边乘 $2$ 后移项得 $(u-1)^2+(v-1)^2+(w-1)^2=0$。故 $u=v=w=1$，推得 $(x,y,z)=(1,2,3)$。三个根式都有意义，原式两边均为 $3$，所以所求唯一。",
+      "answer": "$x=1$，$y=2$，$z=3$。",
+      "source_ref": "练习册 · 补充练习 · 印刷第 65 页（电子版第 67 页）",
+      "image_path": "./assets/images/vol2/lec08/w11.webp",
+      "related_ids": [
+        "e33",
+        "h01",
+        "h05",
+        "h07"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "两根配成正的平方因式",
+      "stem": "化简 $\\sqrt{9+4\\sqrt5}+\\sqrt{9-4\\sqrt5}$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方"
+      ],
+      "level1_hint": "怎样找两个平方数，使平方和是 $9$、交叉项是 $4\\sqrt5$？",
+      "level2_hint": "先列出 $(\\sqrt5+2)^2$ 和 $(\\sqrt5-2)^2$ 的展开式，再核对正负。",
+      "level3_solution": "$9\\pm4\\sqrt5=(\\sqrt5\\pm2)^2$。因 $\\sqrt5>2$，两个括号均为正，两个主平方根可分别写成 $\\sqrt5+2,\\sqrt5-2$，相加为 $2\\sqrt5$。",
+      "answer": "$2\\sqrt5$。",
+      "related_ids": [
+        "w02",
+        "h03",
+        "h06",
+        "h09"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "利用共轭幂跨过一个整数",
+      "stem": "求严格大于 $(3+2\\sqrt2)^3$ 的最小整数。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "共轭根式"
+      ],
+      "level1_hint": "怎样用一个小于一的共轭幂把含根式的数补成整数？",
+      "level2_hint": "先分辨 $3-2\\sqrt2$ 是正是负，再比较它与 $1$ 的大小。",
+      "level3_solution": "因为 $2<2\\sqrt2<3$，有 $0<3-2\\sqrt2<1$。二项式展开给出 $(3+2\\sqrt2)^3=99+70\\sqrt2$，$(3-2\\sqrt2)^3=99-70\\sqrt2$，和为 $198$。减去位于 $(0,1)$ 内的共轭立方，目标位于 $(197,198)$，所以最小整数是 $198$。",
+      "answer": "$198$。",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "两个平方根等式的唯一解",
+      "stem": "非负实数 $u,v$ 满足 $u+v=4\\sqrt u+6\\sqrt v-13$，求所有有序数对 $(u,v)$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和"
+      ],
+      "level1_hint": "给两个平方根各取一个新字母后，两个变量会不会仍然相乘？",
+      "level2_hint": "先令 $p=\\sqrt u,q=\\sqrt v$，把等式左边写成两个平方的和。",
+      "level3_solution": "令 $p=\\sqrt u,q=\\sqrt v$，则 $p,q$ 非负。题设等于 $p^2+q^2=4p+6q-13$，整理得 $(p-2)^2+(q-3)^2=0$。两个平方同时为零方能成立，因此 $u=2^2=4,v=3^2=9$。代入原式两边均为 $13$，所以数对确实可取。",
+      "answer": "$(u,v)=(4,9)$。",
+      "related_ids": [
+        "h07",
+        "h14",
+        "h16",
+        "w04"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "求和的根式配方",
+      "stem": "化简 $\\sqrt{7+4\\sqrt3}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方"
+      ],
+      "level1_hint": "哪两个非负数的平方和是 $7$，两数乘积的两倍是 $4\\sqrt3$？",
+      "level2_hint": "把根号内的 $7$ 拆成 $4+3$，同一个二项式的交叉项进行比较。",
+      "level3_solution": "由于 $7=4+3$ 且 $4\\sqrt3=2\\cdot2\\cdot\\sqrt3$，被开方数为 $(2+\\sqrt3)^2$。括号为正，故主平方根就是 $2+\\sqrt3$。",
+      "answer": "$2+\\sqrt3$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "w02",
+        "h03",
+        "h06",
+        "h09"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "核对差的符号再去根号",
+      "stem": "化简 $\\sqrt{12-4\\sqrt5}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "双重根式配方"
+      ],
+      "level1_hint": "把系数 $4$ 拆入两个带根号的因子以后，应该寻找怎样的和与积？",
+      "level2_hint": "先把 $4\\sqrt5$ 写成 $2\\sqrt{20}$，找两个和为 $12$、积为 $20$ 的数。",
+      "level3_solution": "由 $10+2=12$、$2\\sqrt{10\\cdot2}=4\\sqrt5$，得 $12-4\\sqrt5=(\\sqrt{10}-\\sqrt2)^2$。因为 $10>2$，两根式的差为正，所以主平方根等于 $\\sqrt{10}-\\sqrt2$。",
+      "answer": "$\\sqrt{10}-\\sqrt2$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h13",
+        "h03",
+        "h06",
+        "h09"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "先配方再取共轭分母",
+      "stem": "化简 $\\frac1{3+\\sqrt{7+4\\sqrt3}}+\\frac1{3+\\sqrt{7-4\\sqrt3}}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "双重根式配方",
+        "共轭根式"
+      ],
+      "level1_hint": "两个双重根式化简后是否会形成一对共轭的分母？",
+      "level2_hint": "先将两个被开方数分别尝试写成 $(2\\pm\\sqrt3)^2$。",
+      "level3_solution": "有 $7\\pm4\\sqrt3=(2\\pm\\sqrt3)^2$，且 $2>\\sqrt3$，两主平方根均可写为 $2\\pm\\sqrt3$。因此两个分母分别为 $5+\\sqrt3$ 与 $5-\\sqrt3$，都非零。通分的分子是两分母之和 $10$，分母乘积 $25-3=22$，故结果为 $5/11$。",
+      "answer": "$\\frac5{11}$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h03",
+        "h01",
+        "h02",
+        "h04"
+      ]
+    },
+    {
+      "id": "e21",
+      "title": "一个根式和的有理化",
+      "stem": "化简 $\\frac1{\\sqrt7+\\sqrt6}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "共轭根式",
+        "裂项相消"
+      ],
+      "level1_hint": "根式的和乘什么可以消掉交叉项？",
+      "level2_hint": "先写出分母两个根式的差，再计算和与差的积。",
+      "level3_solution": "分母为正。分子分母同乘 $\\sqrt7-\\sqrt6$，分母为 $7-6=1$，故结果为 $\\sqrt7-\\sqrt6$。",
+      "answer": "$\\sqrt7-\\sqrt6$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h08",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "e22",
+      "title": "步长一的根式倒数和",
+      "stem": "计算 $\\sum_{j=1}^{15}\\frac1{(j+1)\\sqrt j+j\\sqrt{j+1}}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "裂项相消"
+      ],
+      "level1_hint": "首项和末项的根号中分别是什么数？",
+      "level2_hint": "先尝试将一般项拆为 $j$ 与 $j+1$ 对应的两个倒数根式的差。",
+      "level3_solution": "一般项分母为 $\\sqrt j\\sqrt{j+1}(\\sqrt j+\\sqrt{j+1})$。因为平方差为 $1$，该项等于 $1/\\sqrt j-1/\\sqrt{j+1}$。从 $j=1$ 加到 $15$，只保留 $1-1/\\sqrt{16}=3/4$。",
+      "answer": "$\\frac34$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "w09",
+        "h08",
+        "h10",
+        "w02"
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "步长三的根式连加",
+      "stem": "计算 $\\sum_{j\\in\\{1,4,7,10,13\\}}\\frac1{(j+3)\\sqrt j+j\\sqrt{j+3}}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "裂项相消",
+        "共轭根式"
+      ],
+      "level1_hint": "步长改变后，拆分式前的系数是否也需要改？",
+      "level2_hint": "先将一般项分母提出 $\\sqrt j\\sqrt{j+3}$，然后计算两个根式的平方差。",
+      "level3_solution": "分母为 $\\sqrt j\\sqrt{j+3}(\\sqrt j+\\sqrt{j+3})$，而 $\\sqrt{j+3}-\\sqrt j$ 与最后的和相乘得 $3$。所以每项等于 $\\tfrac13(1/\\sqrt j-1/\\sqrt{j+3})$。由于下一项的起点正好增加 $3$，中间项相消，只剩 $\\tfrac13(1-1/\\sqrt{16})=1/4$。",
+      "answer": "$\\frac14$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "w10",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "e31",
+      "title": "一个根式的等号位置",
+      "stem": "实数 $u\\ge0$ 满足 $u-6\\sqrt u+9=0$，求 $u$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "非负平方和"
+      ],
+      "level1_hint": "左边的二次项和常数项可以是哪两个量的平方？",
+      "level2_hint": "先令 $p=\\sqrt u$，将等式写成关于 $p$ 的二次式。",
+      "level3_solution": "原等式为 $(\\sqrt u-3)^2=0$，所以 $\\sqrt u=3$，得 $u=9$。$9$ 非负且代入原式得 $9-18+9=0$。",
+      "answer": "$u=9$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "w11",
+        "h07",
+        "h14",
+        "h16"
+      ]
+    },
+    {
+      "id": "e32",
+      "title": "由两项平方判定一组取值",
+      "stem": "非负实数 $u,v$ 满足 $u+v=4\\sqrt u+2\\sqrt v-5$，求 $u,v$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "非负平方和"
+      ],
+      "level1_hint": "能否将常数 $5$ 分给两个完全平方？",
+      "level2_hint": "先把各自含 $u$、含 $v$ 的两项分开，再给每组配方。",
+      "level3_solution": "移项并配方得 $(\\sqrt u-2)^2+(\\sqrt v-1)^2=0$。两个实平方均不小于零，所以 $\\sqrt u=2,\\sqrt v=1$，得 $u=4,v=1$。代回左右均为 $5$。",
+      "answer": "$u=4$，$v=1$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "v03",
+        "h07",
+        "h14",
+        "h16"
+      ]
+    },
+    {
+      "id": "e33",
+      "title": "三个平方和对应三个原变量",
+      "stem": "非负实数 $u,v,w$ 满足 $u+v+w=2\\sqrt u+4\\sqrt v+8\\sqrt w-21$，求 $u,v,w$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "非负平方和",
+        "整体降次"
+      ],
+      "level1_hint": "三个根式的系数分别对应哪三个配方中心？",
+      "level2_hint": "把 $u,v,w$ 分组，记下每个根式前线性系数的一半。",
+      "level3_solution": "移项后分别配平方，常数 $21=1^2+2^2+4^2$，所以等式成为 $(\\sqrt u-1)^2+(\\sqrt v-2)^2+(\\sqrt w-4)^2=0$。三个平方都非负，必须同时为零。故得到 $u=1,v=4,w=16$，均非负，代回右边为 $2+8+32-21=21$，与左边一致。",
+      "answer": "$u=1$，$v=4$，$w=16$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "w11",
+        "h01",
+        "h05",
+        "h07"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "共轭幂上界的递推规律",
+      "stem": "（1）设整数 $m\\ge2$，正整数 $n\\ge1$，并令 $S_n=(m+\\sqrt{m^2-1})^n+(m-\\sqrt{m^2-1})^n$。证明严格大于 $(m+\\sqrt{m^2-1})^n$ 的最小整数是 $S_n$。\n（2）利用递推求 $m=2,n=6$ 时的这个最小整数。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "共轭根式",
+        "整体降次"
+      ],
+      "level1_hint": "哪条共同的二次关系能把两个共轭高次幂同时降次？",
+      "level2_hint": "先计算两个共轭量的和与积，然后给它们写出同一个首一二次方程。",
+      "level3_solution": "（1）设 $\\alpha=m+\\sqrt{m^2-1}$、$\\beta=m-\\sqrt{m^2-1}$。两者之和为 $2m$，乘积为 $1$，故都满足 $t^2-2mt+1=0$。分别乘各自的 $j$ 次幂再相加得 $S_{j+2}=2mS_{j+1}-S_j$（$j\\ge0$）。从 $S_0=2,S_1=2m$ 和整数 $m$ 得所有 $S_j$ 是整数。因为 $m\\ge2$，有 $\\alpha>1$ 且 $\\beta=1/\\alpha\\in(0,1)$，所以对 $n\\ge1$，$S_n-1<\\alpha^n=S_n-\\beta^n<S_n$。这就说明 $S_n$ 恰是严格大于目标量的最小整数。\n（2）$m=2$ 时，$S_0=2,S_1=4$，递推为 $S_{j+2}=4S_{j+1}-S_j$。逐项得到 $S_2=14,S_3=52,S_4=194,S_5=724,S_6=2702$，故所求为 $2702$。",
+      "answer": "（1）$S_n$，且 $S_0=2,S_1=2m,S_{j+2}=2mS_{j+1}-S_j$。\n（2）$2702$。",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "立方根和确定参数及唯一实根",
+      "stem": "（1）固定正实数 $p$。对每一个实数 $x$，令 $S=\\sqrt[3]{x+\\sqrt{x^2+p^3}}+\\sqrt[3]{x-\\sqrt{x^2+p^3}}$。求实数 $K$，使得对所有这样的 $x$，$S$ 都满足 $S^3+KS=2x$。\n（2）对第（1）问求出的 $K$，证明该方程对每个实数 $x$ 只有一个实数解，并确定 $S$ 的符号。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "立方和差",
+        "整体降次"
+      ],
+      "level1_hint": "两个实立方根的积能否直接从被开方数的乘积取得？",
+      "level2_hint": "先令两个实立方根为 $u,v$，计算 $u^3+v^3$ 和 $u^3v^3$，再展开 $(u+v)^3$。",
+      "level3_solution": "（1）令 $u,v$ 分别为题中两个实立方根。被开方数之和是 $2x$，积为 $x^2-(x^2+p^3)=-p^3$，于是 $u^3+v^3=2x,uv=-p$。因此 $S^3=(u+v)^3=2x-3pS$，$K=3p$ 对所有实数 $x$ 成立。若还有另一常数 $K$，则 $(K-3p)S=0$ 对所有 $x$ 成立。具体取 $x=1$，由已证 $S^3+3pS=2$ 知 $S\\ne0$，所以只能 $K=3p$。\n（2）令 $f(t)=t^3+3pt$。若 $t_2>t_1$，则 $f(t_2)-f(t_1)=(t_2-t_1)(t_2^2+t_2t_1+t_1^2+3p)>0$。括号为正是因为前三项之和为 $(t_2+t_1/2)^2+3t_1^2/4\\ge0$，又 $p>0$。所以 $f$ 严格递增，至多有一实根满足 $f(t)=2x$；第一问构造的 $S$ 已满足，故恰有一根。由于 $f(0)=0$，$S$ 的符号与 $x$ 相同。边界 $x=0$ 时两个立方根 $\\sqrt p$、$-\\sqrt p$ 的和为 $0$。",
+      "answer": "（1）$K=3p$。\n（2）$S$ 是唯一实根。$x>0$ 时 $S>0$，$x=0$ 时 $S=0$，$x<0$ 时 $S<0$。",
+      "related_ids": [
+        "h17",
+        "h01",
+        "h02",
+        "h05"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "把双重根式看成平方的平方根",
+      "when": "被开方数含平方根，且两项平方与交叉项的系数可以配出来。",
+      "content": "找使和、积对应的两个数，写成平方后取平方根，得到里面一次式的绝对值。再根据大小确定正负。两根和不易拆时，可先平方求和，最后用非负性决定取哪一个根。",
+      "question_ids": [
+        "h03",
+        "h06",
+        "h09",
+        "h13",
+        "h14",
+        "h16",
+        "w02",
+        "w05",
+        "w07",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "用共轭乘积处理整数部分和代数关系",
+      "when": "出现 $a+\\sqrt b$ 与 $a-\\sqrt b$，或已知带根式的乘积需要反推。",
+      "content": "先算共轭乘积，再用乘积换写倒数或另一因式。估计整数上界时证明共轭幂位于 $0$ 与 $1$ 之间，并说明和为整数。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h08",
+        "h11",
+        "w01",
+        "w03",
+        "w09",
+        "w10",
+        "v02",
+        "e13",
+        "e21",
+        "e23",
+        "c01"
+      ]
+    },
+    {
+      "title": "从给定根式获得低次恒等式",
+      "when": "根式给定而待求式次数较高，或出现重复的平方根、立方根整体。",
+      "content": "先移项再平方，从已知得到二次或三次关系。将高次式按这个关系分组、降次或用整体代换。使用平方变形解方程时保留原符号条件并回代。",
+      "question_ids": [
+        "h01",
+        "h05",
+        "h07",
+        "h09",
+        "h11",
+        "h12",
+        "h17",
+        "w01",
+        "w03",
+        "w04",
+        "w06",
+        "w07",
+        "w08",
+        "w11",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "移项后把各项配成非负平方",
+      "when": "含几个平方根的等式，且移项后可分离各变量。",
+      "content": "以各主平方根为非负变量做代换，再将二次项与一次项逐个配平方。平方和为零须每项都为零，并回代检查被开方数、分母和等号边界。",
+      "question_ids": [
+        "h07",
+        "h14",
+        "h16",
+        "w04",
+        "w08",
+        "w11",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "先拆成相邻根式的差",
+      "when": "出现根式差的倒数，或长和的相邻项之间有固定差。",
+      "content": "找相邻的根式 $u,v$，用 $v^2-u^2$ 或 $v^3-u^3$ 将每项写成差。明确首末项和项数，再消去中间项。",
+      "question_ids": [
+        "h08",
+        "h10",
+        "w02",
+        "w05",
+        "w09",
+        "w10",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "用立方和差同时处理两个实立方根",
+      "when": "被开方数成对出现，或若干立方根共享一个积或和。",
+      "content": "求两个实立方根的积与各自的立方，套用 $(u+v)^3=u^3+v^3+3uv(u+v)$。判定所得方程可取的实根，必要时单查重根、零根和端点。",
+      "question_ids": [
+        "h02",
+        "h10",
+        "h12",
+        "h15",
+        "h17",
+        "w06",
+        "c02"
+      ]
+    }
+  ]
+}
