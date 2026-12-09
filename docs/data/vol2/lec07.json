@@ -795,7 +795,7 @@
     {
       "id": "h07",
       "title": "例 7 · 先判符号再平方或化共轭",
-      "stem": "比较大小\n（1）$2+\\sqrt6\\ \\underline{\\hspace{1cm}}\\ \\sqrt3+\\sqrt7$；\n（2）$\\sqrt{10}+\\sqrt{12}\\ \\underline{\\hspace{1cm}}\\ 2\\sqrt{11}$；\n（3）$\\frac1{\\sqrt7-\\sqrt6}\\ \\underline{\\hspace{1cm}}\\ \\frac1{\\sqrt6-\\sqrt5}$；\n（4）$\\sqrt{15}-\\sqrt{13}\\ \\underline{\\hspace{1cm}}\\ \\sqrt{14}-\\sqrt{12}$；",
+      "stem": "比较大小\n（1）$2+\\sqrt6\\ \\underline{\\hspace{1cm}}\\ \\sqrt3+\\sqrt7$；\n（2）$\\sqrt{10}+\\sqrt{12}\\ \\underline{\\hspace{1cm}}\\ 2\\sqrt{11}$；\n（3）$\\frac1{\\sqrt7-\\sqrt6}\\ \\underline{\\hspace{1cm}}\\ \\frac1{\\sqrt6-\\sqrt5}$；\n（4）$\\sqrt{15}-\\sqrt{13}\\ \\underline{\\hspace{1cm}}\\ \\sqrt{14}-\\sqrt{12}$。",
       "origin_tag": "讲义原题",
       "tier": "L2",
       "model_tags": [

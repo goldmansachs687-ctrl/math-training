@@ -78,7 +78,7 @@ def check_questions(lecture, data, questions):
                 f"{lecture}/{qid} 缺有效同模型首题")
         target_id = related[0]
         tag_overlap = set(question["model_tags"]).intersection(questions[target_id]["model_tags"])
-        if not tag_overlap and not any({qid, target_id} <= group for group in groups):
+        if not tag_overlap:
             mismatched.append(f"{qid}→{target_id}")
         indices = subparts(question["stem"])
         if len(indices) > 1:

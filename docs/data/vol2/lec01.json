@@ -1092,7 +1092,7 @@
     {
       "id": "w06",
       "title": "基础练习 6 · 提共同括号",
-      "stem": "因式分解：$(a-b)(x-y)-(b-a)(x+y)$；",
+      "stem": "因式分解：$(a-b)(x-y)-(b-a)(x+y)$。",
       "origin_tag": "练习册原题",
       "tier": "L1",
       "model_tags": [

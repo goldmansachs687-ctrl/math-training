@@ -208,42 +208,48 @@
           "number": 10,
           "chapter": "二次方程篇章",
           "title": "判别式与韦达定理",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec10.json"
         },
         {
           "id": "lec11",
           "number": 11,
           "chapter": "二次方程篇章",
           "title": "方程的根",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec11.json"
         },
         {
           "id": "lec12",
           "number": 12,
           "chapter": "二次方程篇章",
           "title": "方程的构造",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec12.json"
         },
         {
           "id": "lec13",
           "number": 13,
           "chapter": "数论篇章",
           "title": "整除与同余",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec13.json"
         },
         {
           "id": "lec14",
           "number": 14,
           "chapter": "数论篇章",
           "title": "不定方程",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec14.json"
         },
         {
           "id": "lec15",
           "number": 15,
           "chapter": "数论篇章",
           "title": "高斯符号",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec15.json"
         }
       ]
     }
