@@ -160,21 +160,24 @@
           "number": 4,
           "chapter": "整式篇章",
           "title": "整式恒等变形",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec04.json"
         },
         {
           "id": "lec05",
           "number": 5,
           "chapter": "分式与根式篇章",
           "title": "分式运算技巧",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec05.json"
         },
         {
           "id": "lec06",
           "number": 6,
           "chapter": "分式与根式篇章",
           "title": "分式恒等变形",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol2/lec06.json"
         },
         {
           "id": "lec07",

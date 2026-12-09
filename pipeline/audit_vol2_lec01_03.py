@@ -46,9 +46,9 @@ def subparts(text):
     return list(dict.fromkeys(SUBPART.findall(MATH_SPAN.sub("", text))))
 
 
-def check_sources(lecture, data, questions, crops):
+def check_sources(lecture, data, questions, crops, source_counts=SOURCE_COUNTS):
     books = data["source_inventory"]["books"]
-    for book, (first, last, count, part_count) in SOURCE_COUNTS[lecture].items():
+    for book, (first, last, count, part_count) in source_counts[lecture].items():
         record = books[book]
         rows = record["pages"]
         require((record["first_page"], record["last_page"]) == (first, last) and
@@ -90,10 +90,19 @@ def check_questions(lecture, data, questions):
 
 def check_content(lecture, data, crops):
     images = set()
+    question_images = {
+        DOCS / question["image_path"][2:]
+        for question in data["questions"]
+        if question["origin_tag"] in BOOK_ORIGINS.values()
+    }
     math_spans = 0
     for location, value in walk_strings(data):
         spans = MATH_SPAN.findall(value)
         require(not MATH_EDGE.search(MATH_SPAN.sub("", value)), f"{lecture}{location} 的数学定界符未配对")
+        for span in spans:
+            if not span.startswith(("$$", r"\[")):
+                require(all(ord(char) >= 32 for char in span),
+                        f"{lecture}{location} 的行内公式含控制字符，检查 LaTeX 转义")
         math_spans += len(spans)
         if value.startswith("./assets/images/"):
             require(value.startswith(f"./assets/images/vol2/{lecture}/"), f"{lecture}{location} 图片位置错误")
@@ -102,7 +111,10 @@ def check_content(lecture, data, crops):
         require(image.is_file() and 0 < image.stat().st_size <= 150_000, f"图片缺失或超限：{image.name}")
         if image.suffix != ".svg":
             with Image.open(image) as picture:
-                picture.verify()
+                picture.load()
+                if image in question_images:
+                    darkest, lightest = picture.convert("L").getextrema()
+                    require(lightest - darkest >= 16, f"原题裁图疑似空白：{lecture}/{image.name}")
     require({image.stem for image in images if image.suffix == ".webp"} == set(crops),
             f"{lecture} 的裁图坐标与题库图片引用不一致")
     return len(images), max(image.stat().st_size for image in images), math_spans
@@ -119,7 +131,7 @@ def check_payload(path, expected):
     require(json.loads(packed) == expected, f"发布脚本未同步：{js_path.name}")
 
 
-def main():
+def main(source_counts=SOURCE_COUNTS):
     manifest = read_json(ROOT / "data" / "manifest.json")
     published = read_json(DOCS / "data" / "manifest.json")
     volume = next(volume for volume in manifest["volumes"] if volume["id"] == "vol2")
@@ -127,19 +139,19 @@ def main():
     expected_ids = [f"lec{number:02d}" for number in range(1, 16)]
     require([row["id"] for row in volume["lectures"]] == expected_ids, "第 2 期目录不全或讲次顺序错误")
     require(volume["chapter_start"] == published_volume["chapter_start"] == 4, "第 2 期原书章号须从第四章起")
-    require([row["id"] for row in volume["lectures"] if row["status"] == "ready"] == list(SOURCE_COUNTS),
-            "第 2 期已开放的讲次与本批不符")
+    ready = {row["id"] for row in volume["lectures"] if row["status"] == "ready"}
+    require(set(source_counts) <= ready, "第 2 期待验收的讲次尚未全部开放")
     check_payload(DOCS / "data" / "manifest.json", published)
     for entry, published_entry in zip(volume["lectures"], published_volume["lectures"], strict=True):
         lecture = entry["id"]
         require({key: value for key, value in published_entry.items() if key != "stats"} == entry,
                 f"{lecture} 发布目录不一致")
-        if lecture not in SOURCE_COUNTS:
+        if lecture not in source_counts:
             continue
         data = read_json(ROOT / "data" / "vol2" / f"{lecture}.json")
         crops = read_json(ROOT / "pipeline" / f"crops_vol2_{lecture}.json")
         questions = {q["id"]: q for q in data["questions"]}
-        check_sources(lecture, data, questions, crops)
+        check_sources(lecture, data, questions, crops, source_counts)
         check_questions(lecture, data, questions)
         image_count, max_size, span_count = check_content(lecture, data, crops)
         check_payload(DOCS / "data" / "vol2" / f"{lecture}.json", data)

@@ -1,0 +1,1929 @@
+{
+  "id": "lec05",
+  "title": "分式运算技巧",
+  "handout_summary": [
+    {
+      "title": "先定范围，再化简",
+      "content": "分母要非零，分式做除式时它本身也要非零。把分母因式分解之后再通分和约分，尤其检查被约掉的因式在原式中带来的禁值。"
+    },
+    {
+      "title": "裂项与待定系数",
+      "content": "若 $u,v$ 非零，则 $(u+v)/(uv)=1/u+1/v$，$(v-u)/(uv)=1/u-1/v$。分子不容易凑时，可先设未知分子，清分母后比较两边多项式系数。"
+    },
+    {
+      "title": "倒数关系与整体代换",
+      "content": "积除以和可以通过取倒数写成两个倒数的和。遇到 $t=x+x^{-1}$，可用 $x^2+x^{-2}=t^2-2$ 把高次式降为关于 $t$ 的式子。取倒数或除以变量前先检查非零。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-prestudy",
+      "book": "workbook",
+      "title": "预习笔记",
+      "sections": [
+        {
+          "id": "wb-fraction-definition",
+          "title": "一、分式的概念",
+          "blocks": [
+            {
+              "page": 30,
+              "image_path": "./assets/images/vol2/lec05/wb-fraction-def-table.webp",
+              "caption": "预习笔记 · 分式的概念表"
+            },
+            {
+              "page": 30,
+              "text": "分式的定义｜一般地，如果 $A,B$ 表示两个整式，并且 $B$ 中含有字母，那么式子 $\\frac{A}{B}$ 叫做分式，其中 $A$ 叫分子，$B$ 叫分母，$B\\ne0$。｜判断分式：① 原式中含有分数线；② 分母中含有字母且分母不等于 $0$；③ 必须要看原式的最初形式。\n分式有意义（或分式存在）的条件｜分式的分母不等于零即 $B\\ne0$。｜要使分式无意义，只需分式的分母等于 $0$。\n分式的值为 $0$｜$A=0$ 且 $B\\ne0$。｜考虑分式的值时，首先要满足的是分式的分母不等于 $0$。"
+            }
+          ]
+        },
+        {
+          "id": "wb-fraction-property",
+          "title": "二、分式的基本性质",
+          "blocks": [
+            {
+              "page": 30,
+              "image_path": "./assets/images/vol2/lec05/wb-fraction-property.webp",
+              "caption": "预习笔记 · 原书所列的分式基本性质"
+            },
+            {
+              "page": 30,
+              "text": "分式的分子、分母同时乘以或除以同一个不为零的数（或整式），分式的值不变，即 $\\frac AB=\\frac{A\\times B}{B\\times M}=\\frac{A\\div M}{B\\div M}$，其中 $A,B,M$ 为整式，且 $B\\ne0$，$M\\ne0$。"
+            },
+            {
+              "page": 30,
+              "note": "编校说明：原书中间一式的分子印作 $A\\times B$，按同乘 $M$ 应为 $A\\times M$。把整式约去后，原式分母以及约去的因子仍须按变形前的条件排除零值。"
+            }
+          ]
+        },
+        {
+          "id": "wb-fraction-operations",
+          "title": "三、分式的基本运算",
+          "blocks": [
+            {
+              "page": 30,
+              "image_path": "./assets/images/vol2/lec05/wb-fraction-ops-table.webp",
+              "caption": "预习笔记 · 分式的基本运算表"
+            },
+            {
+              "page": 30,
+              "text": "表题：分式的基本运算。\n分式的乘除｜分式的乘法：$\\frac ab\\cdot\\frac cd=\\frac{a\\cdot c}{b\\cdot d}$；分式的除法：$\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc=\\frac{a\\cdot d}{b\\cdot c}$；分式的乘方：$\\left(\\frac ab\\right)^n=\\frac{a^n}{b^n}$。\n分式的加减｜同分母分式相加减：$\\frac ac\\pm\\frac bc=\\frac{a\\pm b}{c}$；异分母分式相加减：$\\frac ab\\pm\\frac cd=\\frac{ad}{bd}\\pm\\frac{bc}{bd}=\\frac{ad\\pm bc}{bd}$。\n整数指数幂｜正整数指数幂：略；$0$ 指数幂：$a^0=1$（$a\\ne0$）；负整数指数幂：$a^{-p}=\\frac1{a^p}$（$a\\ne0$，$p$ 为正整数）。\n注：零指数幂及负整数指数幂都属于分式。"
+            },
+            {
+              "page": 30,
+              "note": "编校说明：乘除公式中的原分母均不为零，除法还要求除数 $c/d$ 不为零。原注旨在强调零指数幂和负整数指数幂会涉及非零底数；例如 $a^0$ 在 $a\\ne0$ 时等于整式 $1$，仍需保留 $a\\ne0$。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "handout-map",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 52,
+          "text": "分式运算技巧\n知识互联网：分式运算技巧分为“分式的计算与化简求值”“分式的拆分”“分式的应用”三个分支。"
+        },
+        {
+          "page": 52,
+          "image_path": "./assets/images/vol2/lec05/handout-map.webp",
+          "caption": "分式运算技巧知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "handout-split",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 分式的拆分",
+      "blocks": [
+        {
+          "page": 55,
+          "text": "分式计算技巧——分式的拆分"
+        },
+        {
+          "page": 55,
+          "text": "分式拆分的基本模型 $\\frac{a+b}{ab}=\\frac1a+\\frac1b$，这种模型在计算中运用十分广泛。而复杂的题型通常将这种形式包容在其中。如：$\\frac{b-c}{(a-b)(a-c)}$ 初看不符合基本模型，若对分子稍加变形则马上出现基本模型。$b-c=(a-c)-(a-b)$ 所以原式变为 $\\frac{(a-c)-(a-b)}{(a-b)(a-c)}=\\frac1{a-b}+\\frac1{c-a}$。"
+        },
+        {
+          "page": 55,
+          "image_path": "./assets/images/vol2/lec05/handout-split.webp",
+          "caption": "分式计算技巧——分式的拆分"
+        }
+      ],
+      "related_extension": "ext02",
+      "connection": "原书先通过凑分子拆分。拓展中可以用系数法系统地寻找可拆的分式。"
+    },
+    {
+      "id": "reading-diophantus",
+      "book": "handout",
+      "kind": "reading",
+      "title": "对代数学的发展起了重要作用的丢番图",
+      "blocks": [
+        {
+          "page": 62,
+          "image_path": "./assets/images/vol2/lec05/reading-diophantus.webp",
+          "caption": "对代数学的发展起了重要作用的丢番图 · 原书阅读页"
+        },
+        {
+          "page": 62,
+          "text": "丢番图（约公元 226 年——300 年）是著名的希腊数学家，他长期在亚历山大做数学研究工作。由于在丢番图的著作中，较少提及别的数学家，所以我们很难从他的著作中，判断他的准确生卒年份。"
+        },
+        {
+          "page": 62,
+          "text": "现在只是根据普赛勒斯写过一封信，提到阿纳托利厄斯（约公元 280 年）将他所著的关于埃及计算方法的小册子献给丢番图，因此两人应同时代或丢番图为稍早些。据此断定丢番图的活跃时期是公元 250 年前后。当时正是亚历山大城辉煌的年代，有很多数学新观念也是在那时形成的。"
+        },
+        {
+          "page": 62,
+          "text": "比较确切知道的是丢番图有两部著作，一是《算术》，大部分保存了下来；另一个是《多角数》，只有少部分留下来。另外在《算术》中几次提到过的是《推论集》，可能是若干数论问题的独立汇编，也可能是附属在《算术》中的失传部分。此外，伊安布利霍斯（约公元 250——约 330 年）所著《尼科马霍斯〈算术〉评注》一书的注释者还提到丢番图的另外一本书《分数算法》，是讨论有关分数计算方法的，可惜已失传。"
+        },
+        {
+          "page": 62,
+          "text": "《算术》是丢番图最重要的著作，也是代数史上的一部影响深远的著作。它在历史上影响之大可以和欧几里德《几何原本》一比高下。这书的序中说，全书共有 13 卷。保留至今天的只有 6 卷。相传其余 7 卷在 10 世纪以前已经失传。5 世纪时希帕提娅注释这部书，只注了 6 卷，这也许是其余各卷被人忽视最终失传的原因。"
+        },
+        {
+          "page": 62,
+          "note": "编校说明：原文所说“只有 6 卷”指长期已知的希腊文传本。另外四卷后来见于阿拉伯文译本，可参见 Jacques Sesiano 1982 年校注本《Books IV to VII of Diophantus’ Arithmetica》，DOI 10.1007/978-1-4613-8174-7。原文把丢番图生卒年列为约数，也保留了其中的推测口径。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "53–58",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "59–61",
+        "count": 8,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "基础练习",
+        "pages": "31–35",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 1 题",
+        "pages": "37",
+        "count": 1,
+        "question_ids": [
+          "w10"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 2 题",
+        "pages": "37",
+        "count": 1,
+        "question_ids": [
+          "w11"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 3 题",
+        "pages": "37",
+        "count": 1,
+        "question_ids": [
+          "w12"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 4 题",
+        "pages": "38",
+        "count": 1,
+        "question_ids": [
+          "w13"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 5 题",
+        "pages": "38–39",
+        "count": 1,
+        "question_ids": [
+          "w14"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固·第 6 题",
+        "pages": "39",
+        "count": 1,
+        "question_ids": [
+          "w15"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习·第 1 题",
+        "pages": "40",
+        "count": 1,
+        "question_ids": [
+          "w16"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习·第 2 题",
+        "pages": "40",
+        "count": 1,
+        "question_ids": [
+          "w17"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习·第 3 题",
+        "pages": "41",
+        "count": 1,
+        "question_ids": [
+          "w18"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习·第 4 题",
+        "pages": "41",
+        "count": 1,
+        "question_ids": [
+          "w19"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 52,
+        "last_page": 63,
+        "pages": [
+          {
+            "page": 52,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 5 讲题扉及知识互联网，列出计算与化简求值、拆分、应用三个分支。",
+            "question_ids": [],
+            "content_ids": [
+              "handout-map"
+            ]
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "例题"
+            ],
+            "description": "思维探究训练板块一，经典例题 1 的三问。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 2 的两问。",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 55,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二分式的拆分，含知识导航与经典例题 3、4。",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [
+              "handout-split"
+            ]
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 5，含书内完整仿例和两问。",
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三分式的应用，经典例题 6 和例题 7 的三问。",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "例题"
+            ],
+            "description": "经典例题 8、9。",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展 1–3。",
+            "question_ids": [
+              "h10",
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展 4 两问及拓展 5 的循环方程组。",
+            "question_ids": [
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展 6–8。",
+            "question_ids": [
+              "h15",
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "原书阅读《对代数学的发展起了重要作用的丢番图》。",
+            "question_ids": [],
+            "content_ids": [
+              "reading-diophantus"
+            ]
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "学习笔记页"
+            ],
+            "description": "学习笔记空白页，预留记录空间。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 29,
+        "last_page": 41,
+        "pages": [
+          {
+            "page": 29,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 5 讲题扉“分式运算技巧”。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 30,
+            "kinds": [
+              "预习笔记",
+              "知识导航"
+            ],
+            "description": "预习笔记三节，含概念表、基本性质及运算表。",
+            "question_ids": [],
+            "content_ids": [
+              "wb-fraction-definition",
+              "wb-fraction-property",
+              "wb-fraction-operations"
+            ]
+          },
+          {
+            "page": 31,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 1–3。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 32,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 4、5 及练习 6 第（1）至（3）问。",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 33,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 6 第（4）至（6）问续页，及练习 7。",
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 34,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 8 两问。",
+            "question_ids": [
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 35,
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "基础练习 9 三问。",
+            "question_ids": [
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 36,
+            "kinds": [
+              "答案页"
+            ],
+            "description": "基础练习 1–9 的书后答案校对页，用于复核答案、原式禁值和通分形式。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 1–3。",
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 4 三问及习题 5 第（1）问。",
+            "question_ids": [
+              "w13",
+              "w14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "复习巩固",
+              "习题"
+            ],
+            "description": "复习巩固习题 5 第（2）与（3）问续页及习题 6。",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "补充练习",
+              "习题"
+            ],
+            "description": "补充练习 1、2。",
+            "question_ids": [
+              "w16",
+              "w17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "补充练习",
+              "习题"
+            ],
+            "description": "补充练习 3、4。",
+            "question_ids": [
+              "w18",
+              "w19"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "约分留下的禁值和零点",
+      "motivation": "例 1 的因式约分能显著缩短算式。进一步求零点或解不等式时，需要带着约分以前的定义域。",
+      "derivation": "若 $D(x)\\ne0$ 且 $Q(x)\\ne0$，则 $\\frac{P(x)D(x)}{Q(x)D(x)}=\\frac{P(x)}{Q(x)}$。变形前的两个非零条件来自原分母。解 $\\frac{P(x)D(x)}{Q(x)D(x)}=0$ 时，应在 $D(x)Q(x)\\ne0$ 下求 $P(x)=0$；在等于零和不等式两种情形，所有原来禁值都必须排除。若外层还有除法，也要验证整个除式非零。",
+      "example": "求 $\\frac{x^2-4}{x-2}=0$ 的解。原分母要求 $x\\ne2$，分子分解为 $(x-2)(x+2)$，所以原定义域内左边等于 $x+2$。令 $x+2=0$ 得 $x=-2$，它使原分母为 $-4$。所求集合为 $\\{-2\\}$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "用系数定位部分分式",
+      "motivation": "例 5 通过比较系数找两个分式；分母含重因式时，每一个出现的因式幂次都可能贡献一个分式。",
+      "derivation": "给定 $r\\ne s$，求 $\\frac{ux+v}{(x-r)(x-s)}=\\frac A{x-r}+\\frac B{x-s}$。在 $x\\ne r,s$ 时同乘公分母，得到多项式恒等式 $ux+v=A(x-s)+B(x-r)$。比较系数可解 $A+B=u$、$-sA-rB=v$，也可把 $r,s$ 代入去分母后的多项式。若公分母为 $x^2(x-s)$，右边先设 $A/x+B/x^2+C/(x-s)$，去分母再比较二次、一次和常数项。",
+      "example": "将 $\\frac{5x+1}{(x-1)(x+2)}$ 拆分。去分母得到 $5x+1=A(x+2)+B(x-1)$。把 $x=1,-2$ 代入这个多项式等式，分别得 $6=3A$、$-9=-3B$，故所求为 $\\frac2{x-1}+\\frac3{x+2}$，适用 $x\\ne1,-2$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "倒数和控制正负幂",
+      "motivation": "例 7 的式子除以中间次幂会出现 $x+x^{-1}$。这个代换对更高次的正负幂之和也有效。",
+      "derivation": "设 $x\\ne0,t=x+x^{-1}$，令 $S_n=x^n+x^{-n}$（$n$ 为非负整数）。由乘法 $(x+x^{-1})(x^n+x^{-n})=S_{n+1}+S_{n-1}$，当 $n\\ge1$ 时 $S_{n+1}=tS_n-S_{n-1}$。从 $S_0=2,S_1=t$ 可得 $S_2=t^2-2,S_3=t^3-3t$。使用这些恒等式前仍要检查原来的分母和条件。",
+      "example": "若实数 $x$ 满足 $x+x^{-1}=-3$，则 $S_2=(-3)^2-2=7$，$S_3=(-3)\\cdot7-(-3)=-18$。因此 $x^3+x^{-3}=-18$，与 $x$ 取满足方程的哪一个根无关。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 约分与循环通分",
+      "stem": "（1）化简：$\\left[\\frac{a^2-b^2}{a^2+2ab+b^2}+\\frac{2}{ab}\\div\\left(\\frac1a+\\frac1b\\right)^2\\right]\\cdot\\frac2{a^2-b^2+2ab}$。\n（2）化简：$\\frac{x^3-1}{x^3+2x^2+2x+1}+\\frac{x^3+1}{x^3-2x^2+2x-1}-\\frac{2(x^2+1)}{x^2-1}$。\n（3）化简：$\\frac{a^2-(b-c)^2}{(a+c)^2-b^2}+\\frac{b^2-(c-a)^2}{(a+b)^2-c^2}+\\frac{c^2-(a-b)^2}{(b+c)^2-a^2}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "约分通分",
+        "循环对称"
+      ],
+      "level1_hint": "每个分母中有没有通过平方差或立方和差能提取的因式？",
+      "level2_hint": "第（1）问先算括号内两个倒数的和，并圈出原式中的分母和除式。",
+      "level3_solution": "（1）原式要求 $a,b,a+b,a^2-b^2+2ab$ 均非零。括号里的首项分母为 $(a+b)^2$，而 $\\frac1a+\\frac1b=\\frac{a+b}{ab}$，所以第二项等于 $\\frac{2ab}{(a+b)^2}$。合并后括号等于 $\\frac{a^2-b^2+2ab}{(a+b)^2}$，再乘最后一项约分。\n（2）两个三次分母分别为 $(x+1)(x^2+x+1)$、$(x-1)(x^2-x+1)$；两个二次因式在实数内无零点，所以 $x\\ne\\pm1$。立方和差分解后，前两项成为 $\\frac{x-1}{x+1}$ 和 $\\frac{x+1}{x-1}$。通分的分子为 $(x-1)^2+(x+1)^2=2(x^2+1)$，恰与末项抵消。\n（3）令 $S=a+b+c$。三个分母都是 $S$ 乘另外一个一次式，故 $S$ 及 $a+b-c,a+c-b,b+c-a$ 均非零。比如首项的分子为 $(a-b+c)(a+b-c)$，分母为 $S(a-b+c)$。相同的平方差分解用于另两项，分别得到 $(a+b-c)/S,(b+c-a)/S,(c+a-b)/S$，三个分子加起来是 $S$。",
+      "answer": "（1）$\\frac2{(a+b)^2}$，其中 $ab(a+b)(a^2-b^2+2ab)\\ne0$。\n（2）$0$，其中 $x\\ne\\pm1$。\n（3）$1$，其中 $a+b+c$、$a+b-c$、$a+c-b$、$b+c-a$ 均非零。",
+      "source_ref": "讲义 · 例 1 · 印刷第 50 页（电子版第 53 页）",
+      "image_path": "./assets/images/vol2/lec05/h01.webp",
+      "related_ids": [
+        "w09",
+        "w02",
+        "w03",
+        "w05"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 用二次条件或比值代入",
+      "stem": "（1）已知 $x^2-2=0$，求代数式 $\\frac{(x-1)^2}{x^2-1}+\\frac{x^2}{x+1}$ 的值。\n（2）已知 $\\frac xy=\\frac12$，求 $\\frac{2x}{x^2-2xy+y^2}\\cdot\\frac{x^2-y^2}{x+y}+\\frac{2y}{x-y}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "约分通分",
+        "整体换元"
+      ],
+      "level1_hint": "题设给出的平方或比值，在进一步约分后怎样用上？",
+      "level2_hint": "把第（1）问的 $x^2-1$ 先拆成两个一次因式，并核对条件不会取到这两个零点。",
+      "level3_solution": "（1）原式要求 $x\\ne\\pm1$。由 $x^2=2$ 得两个可能的实根都满足这个条件。从 $(x-1)^2/[(x-1)(x+1)]$ 约去 $x-1$，再加第二项得 $\\frac{x-1+x^2}{x+1}$。利用 $x^2=2$，分子成为 $x+1$，所以值为 $1$。\n（2）已知 $y\\ne0$ 且 $x=y/2$，因此 $x+y$、$x-y$ 都非零。平方差和完全平方分解后，前面的乘积等于 $2x/(x-y)$，全式等于 $2(x+y)/(x-y)$。代入 $x=y/2$ 得 $2(3y/2)/(-y/2)=-6$。",
+      "answer": "（1）$1$。\n（2）$-6$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 51 页（电子版第 54 页）",
+      "image_path": "./assets/images/vol2/lec05/h02.webp",
+      "related_ids": [
+        "w11",
+        "w02",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 相邻倒数逐项消去",
+      "stem": "化简：$\\frac1{x^2+3x+2}+\\frac1{x^2+5x+6}+\\frac1{x^2+7x+12}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数",
+        "约分通分"
+      ],
+      "level1_hint": "三个乘积分母是否像同一串连续数？",
+      "level2_hint": "先逐个分解三个二次分母，并标识相邻分母共用的因式。",
+      "level3_solution": "三个分母依次为 $(x+1)(x+2),(x+2)(x+3),(x+3)(x+4)$，故 $x\\ne-1,-2,-3,-4$。对相邻因式用 $\\frac1{(x+k)(x+k+1)}=\\frac1{x+k}-\\frac1{x+k+1}$。三个差相加，中间的分式各出现一次正号一次负号，只剩 $\\frac1{x+1}-\\frac1{x+4}=\\frac3{(x+1)(x+4)}$。",
+      "answer": "$\\frac3{(x+1)(x+4)}$，其中 $x\\ne-1,-2,-3,-4$。",
+      "source_ref": "讲义 · 例 3 · 印刷第 52 页（电子版第 55 页）",
+      "image_path": "./assets/images/vol2/lec05/h03.webp",
+      "related_ids": [
+        "v02",
+        "w02",
+        "w03",
+        "w06"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 同一个差的倒数成对抵消",
+      "stem": "化简：$\\frac{2a-b-c}{a^2-ab-ac+bc}+\\frac{2b-c-a}{b^2-ab-bc+ac}+\\frac{2c-a-b}{c^2-ac-bc+ab}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数",
+        "循环对称"
+      ],
+      "level1_hint": "把分子表达成分母两个一次因式的和会怎样？",
+      "level2_hint": "对首项把分母按含 $a$ 的项重新分组，先找它的两个一次因式。",
+      "level3_solution": "首个分母为 $(a-b)(a-c)$，其余分母按 $a,b,c$ 循环得到，所以三数两两不同。因为 $2a-b-c=(a-b)+(a-c)$，首项为 $1/(a-b)+1/(a-c)$。同法得到另外四个倒数。每一对有相反分母，例如 $1/(a-b)+1/(b-a)=0$，所以六项的和为 $0$。",
+      "answer": "$0$，其中 $a,b,c$ 两两不相等。",
+      "source_ref": "讲义 · 例 4 · 印刷第 52 页（电子版第 55 页）",
+      "image_path": "./assets/images/vol2/lec05/h04.webp",
+      "related_ids": [
+        "h12",
+        "w05",
+        "w08",
+        "w12"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 通分后比较一次项与常数项",
+      "stem": "（1）仿照例子解题：\n例子：若 $\\frac M{x+1}+\\frac N{x-1}=\\frac{1-5x}{x^2-1}$ 恒成立，求 $M,N$ 的值。\n解题过程如下：$\\because\\frac M{x+1}+\\frac N{x-1}=\\frac{1-5x}{x^2-1}$，$\\therefore M(x-1)+N(x+1)=1-5x$，\n则 $Mx-M+Nx+N=1-5x$，\n即 $Mx+Nx+N-M=-5x+1$，\n故 $(M+N)x+(N-M)=-5x+1$，\n$\\therefore\\begin{cases}M+N=-5\\\\N-M=1\\end{cases}$，解得：$\\begin{cases}M=-3\\\\N=-2\\end{cases}$。\n请你按照上面的方法解题：若 $\\frac M{x+2}-\\frac N{x-2}=\\frac{x-8}{x^2-4}$ 恒成立，求 $M,N$ 的值。\n（2）已知 $\\frac a{x+2}$ 与 $\\frac b{x-2}$ 的和等于 $\\frac{4x}{x^2-4}$，求 $a,b$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数"
+      ],
+      "level1_hint": "恒等式两边化成一次多项式后，哪些系数必须相等？",
+      "level2_hint": "先按第（1）问最后一个等式写出公分母，去分母时保留 $N$ 项之前的减号。",
+      "level3_solution": "（1）原式在 $x\\ne\\pm2$ 时作恒等式。乘 $(x+2)(x-2)$ 后得到 $M(x-2)-N(x+2)=x-8$，所以 $(M-N)x-2(M+N)=x-8$。该式在无穷多个实数 $x$ 处成立，必须逐项比较系数。于是 $M-N=1,M+N=4$，解得 $M=\\frac52,N=\\frac32$。回代得相同的一次系数与常数项，充分性成立。\n（2）对 $x\\ne\\pm2$，两边乘 $(x+2)(x-2)$ 得 $a(x-2)+b(x+2)=4x$。比较系数有 $a+b=4,2b-2a=0$，得 $a=b=2$。该组系数代回使分子恰为 $4x$。",
+      "answer": "（1）$M=\\frac52$，$N=\\frac32$。\n（2）$a=2$，$b=2$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 53 页（电子版第 56 页）",
+      "image_path": "./assets/images/vol2/lec05/h05.webp",
+      "related_ids": [
+        "w13",
+        "v02",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 三条积除以和的关系",
+      "stem": "已知 $a,b,c$ 为实数，且 $\\frac{ab}{a+b}=\\frac13$，$\\frac{bc}{b+c}=\\frac14$，$\\frac{ca}{c+a}=\\frac15$，求 $\\frac{abc}{ab+bc+ca}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "倒数法",
+        "循环对称"
+      ],
+      "level1_hint": "题设与所求式都以积作分子，取倒数后会出现什么结构？",
+      "level2_hint": "对第一条关系取倒数，并把 $(a+b)/(ab)$ 拆成两个倒数。",
+      "level3_solution": "题设三式均已定义且取值非零，所以 $a,b,c$ 和两两之和都非零。对三个等式取倒数，得到 $1/a+1/b=3$，$1/b+1/c=4$，$1/c+1/a=5$。相加后除以 $2$ 得 $1/a+1/b+1/c=6$。这等于 $(ab+bc+ca)/(abc)$；其值非零，所求式是它的倒数，为 $1/6$。由三式也可解得 $a=1/2,b=1,c=1/3$，满足原条件。",
+      "answer": "$\\frac16$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 54 页（电子版第 57 页）",
+      "image_path": "./assets/images/vol2/lec05/h06.webp",
+      "related_ids": [
+        "w19",
+        "w05",
+        "w08",
+        "w12"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 用倒数和控制高次和",
+      "stem": "（1）已知 $a+\\frac1a=5$，求 $\\frac{a^4+a^2+1}{a^2}$ 的值。\n（2）若 $x^2+4x+1=0$，求 $\\frac{x^4+19x^2+1}{2x^3+19x^2+2x}$ 的值。\n（3）若 $\\frac x{x^2-x+1}=\\frac17$，求 $\\frac{x^2}{x^4+x^2+1}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "整体换元",
+        "倒数法"
+      ],
+      "level1_hint": "哪里可以先除以同一个非零幂，使正、负指数同时出现？",
+      "level2_hint": "第（1）问把所求分子每一项分别除以 $a^2$，再寻找由已知式得到的关系。",
+      "level3_solution": "（1）由题设 $a\\ne0$，所以所求可以拆成 $a^2+1+a^{-2}$。将 $a+a^{-1}=5$ 两边平方，得 $a^2+a^{-2}=25-2=23$，加 $1$ 即 $24$。\n（2）题设方程常数项为 $1$，所以 $x\\ne0$。两边除以 $x$ 得 $t=x+x^{-1}=-4$。所求分子、分母同除 $x^2$ 后为 $\\frac{x^2+x^{-2}+19}{2t+19}$。因为 $x^2+x^{-2}=t^2-2=14$ 且 $2t+19=11\\ne0$，值为 $33/11=3$，适用于原方程的两根。\n（3）原等式右端非零，故 $x\\ne0$。乘分母并除以 $x$ 得 $x+x^{-1}=8$。所求分母除以 $x^2$ 后是 $x^2+x^{-2}+1=(x+x^{-1})^2-1=63$，所以所求分式有意义且等于 $1/63$。",
+      "answer": "（1）$24$。\n（2）$3$。\n（3）$\\frac1{63}$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 54 页（电子版第 57 页）",
+      "image_path": "./assets/images/vol2/lec05/h07.webp",
+      "related_ids": [
+        "w14",
+        "w04",
+        "w11",
+        "w15"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 识别重复出现的倒数和",
+      "stem": "化简分式：$\\left(x+\\frac1x\\right)^2-\\left[x+\\frac1x-\\frac1{1-x-\\frac1x}\\right]^2\\div\\frac{x^2+\\frac1{x^2}-x-\\frac1x+3}{x^2+\\frac1{x^2}-2x-\\frac2x+3}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "整体换元",
+        "约分通分"
+      ],
+      "level1_hint": "能否用同一个字母表示平方、嵌套括号及除式里的公共部分？",
+      "level2_hint": "先令 $t=x+1/x$，展开 $t^2$ 后用它替换除式里的 $x^2+x^{-2}$。",
+      "level3_solution": "令 $t=x+1/x$，必须有 $x\\ne0$。对实数 $x$，由 $t^2-4=(x-1/x)^2\\ge0$ 知 $t\\ne1$，而 $t^2-t+1=(t-1/2)^2+3/4>0$。用 $x^2+x^{-2}=t^2-2$ 改写除式，得 $(t^2-t+1)/(t-1)^2$，它有意义且非零。被除的平方括号为 $t-1/(1-t)=(t^2-t+1)/(t-1)$。平方后除以上述除式，恰为 $t^2-t+1$。外面的 $t^2$ 减它，结果是 $t-1=x+1/x-1$。",
+      "answer": "$x+\\frac1x-1$，其中实数 $x\\ne0$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 55 页（电子版第 58 页）",
+      "image_path": "./assets/images/vol2/lec05/h08.webp",
+      "related_ids": [
+        "e33",
+        "w02",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 利用周期平方和判定三数相等",
+      "stem": "已知 $(b-c)^2+(c-a)^2+(a-b)^2=(b+c-2a)^2+(c+a-2b)^2+(a+b-2c)^2$，求分式 $\\frac{(bc+1)(ca+1)(ab+1)}{(a^2+1)(b^2+1)(c^2+1)}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "循环对称"
+      ],
+      "level1_hint": "两边各有三个轮换的平方，展开以后同一种项会出现多少次？",
+      "level2_hint": "先展开左边三个平方，按 $a^2,b^2,c^2$ 和 $ab,bc,ca$ 两组归并。",
+      "level3_solution": "设 $S=(b-c)^2+(c-a)^2+(a-b)^2$、$T=a^2+b^2+c^2-ab-bc-ca$。展开左式得 $S=2T$；将右式的三个平方分别展开，平方项每个系数为 $6$，交叉项每个系数为 $-6$，所以右式等于 $6T=3S$。题设要求 $S=3S$，故 $S=0$。实数平方非负，因而 $a=b=c$。代入所求式，分母为 $(a^2+1)^3>0$ 且与分子相同，得 $1$。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 55 页（电子版第 58 页）",
+      "image_path": "./assets/images/vol2/lec05/h09.webp",
+      "related_ids": [
+        "w15",
+        "w05",
+        "w08",
+        "w12"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 先约分再选允许的代入值",
+      "stem": "先化简：$\\left(a-\\frac{2a-1}{a}\\right)\\div\\frac{1-a^2}{a^2+a}$，然后给 $a$ 选择一个你喜欢的数代入求值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "约分通分",
+        "定义域与符号"
+      ],
+      "level1_hint": "开放任选的数，哪些值在原式中必须排除？",
+      "level2_hint": "先把两个分式的分母和除式的分子能否为零逐一列出来。",
+      "level3_solution": "分母要求 $a\\ne0,-1$，除数非零还要求 $a\\ne1$。把前一个括号写成 $(a^2-2a+1)/a=(a-1)^2/a$，把除式用平方差拆成 $(1-a)(1+a)/[a(a+1)]=(1-a)/a$。按除法乘倒数，原式成为 $(a-1)^2/(1-a)=1-a$。可选 $a=2$，代入得 $-1$；任取其他允许值 $a$ 也可用 $1-a$ 求值。",
+      "answer": "化简为 $1-a$，其中 $a\\ne-1,0,1$。例如取 $a=2$，原式值为 $-1$。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 56 页（电子版第 59 页）",
+      "image_path": "./assets/images/vol2/lec05/h10.webp",
+      "related_ids": [
+        "e13",
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 同组分式加积的循环恒等式",
+      "stem": "化简：$\\frac{a-b}{a+b}+\\frac{b-c}{b+c}+\\frac{c-a}{c+a}+\\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "循环对称",
+        "约分通分"
+      ],
+      "level1_hint": "末项恰好是前三个分式的乘积，怎样靠乘积展开同时得到一次项和三次项？",
+      "level2_hint": "先为前三项分别取新字母，列出每一项加 $1$、用 $1$ 减它时的分子。",
+      "level3_solution": "令 $u=(a-b)/(a+b),v=(b-c)/(b+c),w=(c-a)/(c+a)$。原式等于 $u+v+w+uvw$。考虑 $(1+u)(1+v)(1+w)$ 和 $(1-u)(1-v)(1-w)$：前一个三个分子分别为 $2a,2b,2c$，后一个分别为 $2b,2c,2a$，公分母相同，因此两乘积相等。将两乘积展开后相减，只保留奇数次项，得 $2(u+v+w+uvw)=0$。这也允许 $abc=0$，因为没有约去这些字母。",
+      "answer": "$0$，其中 $a+b$、$b+c$、$c+a$ 均非零。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 56 页（电子版第 59 页）",
+      "image_path": "./assets/images/vol2/lec05/h11.webp",
+      "related_ids": [
+        "w12",
+        "w02",
+        "w03",
+        "w05"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 拆成相反数倒数并归并",
+      "stem": "化简：$\\frac{b-c}{a^2-ab-ac+bc}+\\frac{c-a}{b^2-ab-bc+ac}+\\frac{a-b}{c^2-ac-bc+ab}-\\frac2{a-b}-\\frac2{b-c}-\\frac2{c-a}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "循环对称",
+        "裂项与待定系数"
+      ],
+      "level1_hint": "前半段每一项能不能拆成后半段已经出现的倒数？",
+      "level2_hint": "先因式分解首个分母，再把 $b-c$ 写成对应两个一次因式的差。",
+      "level3_solution": "前面三个分母因式分解后分别为 $(a-b)(a-c),(b-a)(b-c),(c-a)(c-b)$。例如首项的分子 $b-c=(a-c)-(a-b)$，首项等于 $1/(a-b)-1/(a-c)$。按 $a,b,c$ 循环写三次，利用 $-1/(a-c)=1/(c-a)$，前三项之和恰为 $2/(a-b)+2/(b-c)+2/(c-a)$，与后三项相消。",
+      "answer": "$0$，其中 $a,b,c$ 两两不相等。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 56 页（电子版第 59 页）",
+      "image_path": "./assets/images/vol2/lec05/h12.webp",
+      "related_ids": [
+        "h04",
+        "w05",
+        "w08",
+        "w12"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 重复一次因式与三项裂项",
+      "stem": "（1）已知 $\\frac{2x^2+x-11}{x^2(x-1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x-1}$，其中 $A,B,C$ 为常数，求 $A+B+C$ 的值。\n（2）计算：$\\frac{x-1}{x^2+3x+2}-\\frac6{x^2-x-2}-\\frac{x-10}{x^2-4}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "裂项与待定系数",
+        "约分通分"
+      ],
+      "level1_hint": "出现一次因式的平方时，裂项里应同时保留哪些次幂？",
+      "level2_hint": "第（1）问选 $x^2(x-1)$ 作公分母，求出右边各项对应的分子。",
+      "level3_solution": "（1）在 $x\\ne0,1$ 上同乘 $x^2(x-1)$ 得 $2x^2+x-11=Ax(x-1)+B(x-1)+Cx^2$。整理右侧为 $(A+C)x^2+(B-A)x-B$，所以 $A+C=2,B-A=1,-B=-11$。解得 $B=11,A=10,C=-8$，和为 $13$。\n（2）三个分母分别是 $(x+1)(x+2),(x+1)(x-2),(x-2)(x+2)$。所以 $x\\ne-2,-1,2$。通分后三个分子合为 $(x-1)(x-2)-6(x+2)-(x-10)(x+1)$。逐项展开为 $(x^2-3x+2)-(6x+12)-(x^2-9x-10)=0$，故全式为零。",
+      "answer": "（1）$13$。\n（2）$0$，其中 $x\\ne-2,-1,2$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 57 页（电子版第 60 页）",
+      "image_path": "./assets/images/vol2/lec05/h13.webp",
+      "related_ids": [
+        "e23",
+        "w02",
+        "w03",
+        "w06"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 分式迭代中的大小顺序",
+      "stem": "解方程 $\\begin{cases}\\dfrac{2a^2}{1+a^2}=b\\\\[2pt]\\dfrac{2b^2}{1+b^2}=c\\\\[2pt]\\dfrac{2c^2}{1+c^2}=a\\end{cases}$，其中 $a\\ne0,b\\ne0,c\\ne0$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "循环对称",
+        "整体换元"
+      ],
+      "level1_hint": "把三条等式视为同一个函数反复作用，正数上的大小关系会变吗？",
+      "level2_hint": "先从三式判定 $a,b,c$ 的正负，再比较 $0<u<v$ 时两个对应分式的大小。",
+      "level3_solution": "三个分式的分子、分母均为正，所以 $a,b,c>0$。令 $f(t)=2t^2/(1+t^2)=2-2/(1+t^2)$。若 $0<u<v$，则 $1+u^2<1+v^2$，取倒数再减去即 $f(u)<f(v)$。若 $a<b$，由 $b=f(a),c=f(b),a=f(c)$ 得 $b<c<a$，与 $a<b$ 矛盾；若 $a>b$，则得 $b>c>a$，也矛盾。所以 $a=b$，进而 $c=f(b)=b$。把共同值 $t>0$ 代入 $2t^2/(1+t^2)=t$，得 $t(t-1)^2=0$。只能 $t=1$，代回三式均成立。",
+      "answer": "唯一实数解为 $(a,b,c)=(1,1,1)$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 57 页（电子版第 60 页）",
+      "image_path": "./assets/images/vol2/lec05/h14.webp",
+      "related_ids": [
+        "w15",
+        "w04",
+        "w05",
+        "w08"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 6 · 不求两个根，按条件降次",
+      "stem": "已知 $a^2-a-1=0$，且 $\\frac{2a^4-3xa^2+2}{a^3+2xa^2-a}=-\\frac{93}{112}$，求 $x$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "整体换元",
+        "约分通分"
+      ],
+      "level1_hint": "能否把分式里的四次项变成一个由 $a^2-a-1=0$ 确定的整体？",
+      "level2_hint": "先用 $a\\ne0$ 把二次条件两边除以 $a$，再把所求等式左边分子、分母同除 $a^2$。",
+      "level3_solution": "$a^2-a-1=0$ 的根非零，所以可写成 $a-1/a=1$。平方得 $a^2+a^{-2}=3$。把分式的分子、分母都除以 $a^2$，得到 $(6-3x)/(1+2x)$，需 $x\\ne-1/2$。去分母得 $112(6-3x)=-93(1+2x)$，即 $150x=765$，故 $x=51/10$。它允许，回代 $ (6-3x)/(1+2x) =-93/112$，且对满足题设的两个 $a$ 都有效。",
+      "answer": "$x=\\frac{51}{10}$。",
+      "source_ref": "讲义 · 拓展 6 · 印刷第 58 页（电子版第 61 页）",
+      "image_path": "./assets/images/vol2/lec05/h15.webp",
+      "related_ids": [
+        "e32",
+        "w02",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 7 · 三组线性分母的对称通分",
+      "stem": "化简：$\\frac{(y-x)(z-x)}{(x-2y+z)(x+y-2z)}+\\frac{(z-y)(x-y)}{(x+y-2z)(y+z-2x)}+\\frac{(x-z)(y-z)}{(y+z-2x)(x-2y+z)}$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "循环对称",
+        "约分通分"
+      ],
+      "level1_hint": "三个线性分母是否有一个特别简单的和？",
+      "level2_hint": "先分别给三个线性分母命名，求它们的和与其中任意两项的差。",
+      "level3_solution": "令 $p=x+y-2z,q=y+z-2x,r=z+x-2y$。有 $p+q+r=0$，而 $3(y-x)=q-r,3(z-x)=q-p,3(z-y)=r-p$。用这些关系把三个分子换成 $p,q,r$ 的差，通分到 $9pqr$。第一个分子为 $q(q-r)(q-p)$，第二个为 $r(r-p)(r-q)$，第三个为 $p(p-q)(p-r)$。例如 $q(q-r)(q-p)=q^3-q^2(r+p)+pqr=2q^3+pqr$，另外两项同理。分子和是 $2(p^3+q^3+r^3)+3pqr$。又因 $p+q+r=0$，由 $p^3+q^3+r^3-3pqr=(p+q+r)(p^2+q^2+r^2-pq-pr-qr)$ 得 $p^3+q^3+r^3=3pqr$。合并得 $9pqr$，在原式要求的 $pqr\\ne0$ 下，值为 $1$。",
+      "answer": "$1$，其中 $x+y-2z$、$y+z-2x$、$z+x-2y$ 均非零。",
+      "source_ref": "讲义 · 拓展 7 · 印刷第 58 页（电子版第 61 页）",
+      "image_path": "./assets/images/vol2/lec05/h16.webp",
+      "related_ids": [
+        "w12",
+        "w02",
+        "w03",
+        "w05"
+      ]
+    },
+    {
+      "id": "h17",
+      "title": "拓展 8 · 比值与其倒数的循环对称",
+      "stem": "若 $\\frac xa+\\frac yb+\\frac zc=1$，且 $\\frac ax+\\frac by+\\frac cz=0$，求 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}+\\frac{z^2}{c^2}$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "倒数法",
+        "循环对称"
+      ],
+      "level1_hint": "两个条件中的比值互为倒数，怎样由第二个条件得到两两乘积？",
+      "level2_hint": "先令 $u=x/a,v=y/b,w=z/c$，把第二个条件改写成这三个非零量的倒数之和。",
+      "level3_solution": "题设使 $a,b,c,x,y,z$ 都非零。设 $u=x/a,v=y/b,w=z/c$，则 $u+v+w=1$，$u^{-1}+v^{-1}+w^{-1}=0$。后式乘 $uvw$ 得 $uv+uw+vw=0$。所求为 $u^2+v^2+w^2=(u+v+w)^2-2(uv+uw+vw)=1$。",
+      "answer": "$1$。",
+      "source_ref": "讲义 · 拓展 8 · 印刷第 58 页（电子版第 61 页）",
+      "image_path": "./assets/images/vol2/lec05/h17.webp",
+      "related_ids": [
+        "h06",
+        "w05",
+        "w08",
+        "w12"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "基础练习 1 · 从原始分母辨认分式",
+      "stem": "下列式子：$\\frac1a$，$x-2$，$\\frac6m$，$\\frac b\\pi$，$\\frac z{x-y}$，$\\frac{a+6}{2b}$，$\\frac25mn$，$\\frac{x^2+2x+1}7$，$\\frac{a-b}{a+b}$ 中分式的个数是（　）。\nA. 4 个　B. 5 个　C. 6 个　D. 7 个",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号"
+      ],
+      "level1_hint": "所有看起来有分数线的式子，分母都含变量吗？",
+      "level2_hint": "依次抄出原式中的各个分母，区分圆周率这样的常数与可以取不同值的变量。",
+      "level3_solution": "按题中原始写法找分母含变量的有理式，符合的五项中分母依次为 $a,m,x-y,2b,a+b$，实际取值另需相应分母非零。$\\pi$ 和 $7$ 都是常数，$\\frac25mn$ 是常系数单项式，$x-2$ 是整式。故选 B。",
+      "answer": "B，5 个。分式为 $\\frac1a,\\frac6m,\\frac z{x-y},\\frac{a+6}{2b},\\frac{a-b}{a+b}$。",
+      "source_ref": "练习册 · 基础练习 1 · 印刷第 29 页（电子版第 31 页）",
+      "image_path": "./assets/images/vol2/lec05/w01.webp",
+      "related_ids": [
+        "w02",
+        "h10",
+        "v01",
+        "e11"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "基础练习 2 · 分母和除式同时受限",
+      "stem": "使代数式 $\\frac{x+3}{x-3}\\div\\frac{x+2}{x-4}$ 有意义的 $x$ 的值是________。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "除法右边的分式，仅仅有意义就够吗？",
+      "level2_hint": "先分别列出两处分母不能为零，再单独处理除式。",
+      "level3_solution": "第一项有意义要求 $x-3\\ne0$，第二项有意义要求 $x-4\\ne0$。第二项为除式，所以还要求 $\\frac{x+2}{x-4}\\ne0$，在已经排除 $x=4$ 的前提下这等价于 $x\\ne-2$。三项限制合在一起即答案。",
+      "answer": "$x\\ne-2$，且 $x\\ne3,4$。",
+      "source_ref": "练习册 · 基础练习 2 · 印刷第 29 页（电子版第 31 页）",
+      "image_path": "./assets/images/vol2/lec05/w02.webp",
+      "related_ids": [
+        "v01",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "基础练习 3 · 由里向外找嵌套分母",
+      "stem": "$x$ ________ 时，分式 $\\frac1{1+\\frac1{1+x}}$ 有意义？",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "这个分式一共有几层可能作除数的东西？",
+      "level2_hint": "先从里层 $1+x$ 开始，写下它不能取的值。",
+      "level3_solution": "最里层要求 $1+x\\ne0$。在这个条件下外层分母为 $1+\\frac1{1+x}=\\frac{x+2}{x+1}$，它不为零等价于 $x\\ne-2$。两层限制合并。",
+      "answer": "$x\\ne-1$ 且 $x\\ne-2$。",
+      "source_ref": "练习册 · 基础练习 3 · 印刷第 29 页（电子版第 31 页）",
+      "image_path": "./assets/images/vol2/lec05/w03.webp",
+      "related_ids": [
+        "e11",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "基础练习 4 · 对所有实数都没有分母零点",
+      "stem": "若不论 $x$ 为何值，分式 $\\frac1{x^2+2x+c}$ 总有意义，则 $c$ ________。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号",
+        "整体换元"
+      ],
+      "level1_hint": "二次分母的最低点在哪里，最低值为零时能否取等？",
+      "level2_hint": "把 $x^2+2x+c$ 配成一个平方加常数，再按常数的符号分类。",
+      "level3_solution": "分母配方得 $(x+1)^2+c-1$。当 $c>1$，各实数 $x$ 下均正；当 $c=1$，在 $x=-1$ 处为零；当 $c<1$，取 $x=-1\\pm\\sqrt{1-c}$ 都令分母为零。所以恰需 $c>1$。",
+      "answer": "$c>1$。",
+      "source_ref": "练习册 · 基础练习 4 · 印刷第 30 页（电子版第 32 页）",
+      "image_path": "./assets/images/vol2/lec05/w04.webp",
+      "related_ids": [
+        "c01",
+        "h02",
+        "h07",
+        "h08"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "基础练习 5 · 分母的平方和与三角形边长",
+      "stem": "$a,b,c$ 为 $\\triangle ABC$ 的三边，且分式 $\\frac{abc}{a^2+b^2+c^2-ab-bc-ac}$ 无意义，则 $\\triangle ABC$ 是________三角形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号",
+        "循环对称"
+      ],
+      "level1_hint": "从非负式的和等于零能推出哪些边长关系？",
+      "level2_hint": "先展开 $(a-b)^2+(b-c)^2+(a-c)^2$，与分母比较。",
+      "level3_solution": "无意义说明分母为零。这个二次式等于 $\\frac12[(a-b)^2+(b-c)^2+(a-c)^2]$，因为展开三个平方后二次项系数均为 $2$，三个交叉项系数均为 $-2$。实数平方非负，和为零只可能三项都为零，所以 $a=b=c$，三角形等边。反过来等边时分母确实为零。",
+      "answer": "等边。",
+      "source_ref": "练习册 · 基础练习 5 · 印刷第 30 页（电子版第 32 页）",
+      "image_path": "./assets/images/vol2/lec05/w05.webp",
+      "related_ids": [
+        "h09",
+        "h01",
+        "h04",
+        "h06"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "基础练习 6 · 逐问检查零点是否落在定义域",
+      "stem": "（1）当 $x$ 为何值时，下列分式的值为零？$\\frac{x+1}{x}$。\n（2）$\\frac{x^2-1}{x+1}$。\n（3）$\\frac{|x|-3}{x-3}$。\n（4）$\\frac{x^2+3}{x+7}$。\n（5）$\\frac{x^2+2x-3}{x-1}$。\n（6）$\\frac{x^2-4}{x^2+2x}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "分子为零时，什么情况会让这个候选值失效？",
+      "level2_hint": "第（1）问先列分子为零的方程，再把候选值代入原来分母。",
+      "level3_solution": "（1）分子在 $x=-1$ 时为零，该处原分母 $x=-1\\ne0$，所以 $x=-1$。\n（2）分子 $x^2-1=(x-1)(x+1)$ 的两个零点为 $1,-1$，原分母在 $x=-1$ 时为零，故只取 $x=1$。\n（3）令 $|x|=3$ 得 $x=3$ 或 $x=-3$。其中 $x=3$ 使分母为零，只有 $x=-3$。\n（4）分子 $x^2+3$ 对所有实数恒正，在定义域 $x\\ne-7$ 内从不取零，因此无解。\n编校说明：原书答案写作“无论 $x$ 为何值，分式的值都不为零”。此结论限于定义域；$x=-7$ 时原分式无意义。\n（5）分子 $x^2+2x-3=(x-1)(x+3)$，候选 $1,-3$。原分母不允许 $1$，所以解为 $-3$。\n（6）分子 $x^2-4=(x-2)(x+2)$ 的候选零点为 $2,-2$。分母 $x(x+2)$ 要求 $x\\ne0,-2$，因此只留 $x=2$。",
+      "answer": "（1）$x=-1$。\n（2）$x=1$。\n（3）$x=-3$。\n（4）无实数解。\n（5）$x=-3$。\n（6）$x=2$。",
+      "source_ref": "练习册 · 基础练习 6 · 印刷第 30–31 页（电子版第 32–33 页）",
+      "image_path": "./assets/images/vol2/lec05/w06.webp",
+      "related_ids": [
+        "e13",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "基础练习 7 · 分母的符号与不等式区间",
+      "stem": "（1）当 $x$ ________ 时，分式 $\\frac{x-1}{x^2+5}$ 的值为正数。\n（2）当 $x$ 满足 ________ 时，$\\frac{x+1}{x-2}<0$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "定义域与符号"
+      ],
+      "level1_hint": "怎样判断分母恒正或随 $x$ 变号？",
+      "level2_hint": "分别列出两问分子和分母的零点，特别记录哪些零点使原式无意义。",
+      "level3_solution": "（1）$x^2+5$ 对一切实数为正，所以正负只取决于 $x-1$；严格为正等价于 $x>1$，$x=1$ 时为零，不取。\n（2）原式要求 $x\\ne2$，为负当且仅当分子与分母异号。第一种情况 $x+1>0,x-2<0$ 给出 $-1<x<2$。第二种情况 $x+1<0,x-2>0$ 要求同时 $x<-1,x>2$，不可能。$x=-1$ 的值为零，也不纳入。",
+      "answer": "（1）$x>1$。\n（2）$-1<x<2$。",
+      "source_ref": "练习册 · 基础练习 7 · 印刷第 31 页（电子版第 33 页）",
+      "image_path": "./assets/images/vol2/lec05/w07.webp",
+      "related_ids": [
+        "e12",
+        "h10",
+        "v01",
+        "e11"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "基础练习 8 · 保留次数最高的公共因式",
+      "stem": "（1）通分：$\\frac{x+1}{x(x-1)}$，$\\frac{x}{x^2-1}$，$\\frac2{x^2-2x+1}$。\n（2）通分：$\\frac1{(a-b)(a-c)}$，$\\frac1{(b-c)(b-a)}$，$\\frac1{(c-a)(c-b)}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "约分通分",
+        "循环对称"
+      ],
+      "level1_hint": "重复的因式和相反号的因式怎样统一放到同一个分母？",
+      "level2_hint": "第（1）问先分解 $x^2-1$ 与 $x^2-2x+1$，记下每种因式出现的最高次数。",
+      "level3_solution": "（1）分母分别因式分解为 $x(x-1),(x-1)(x+1),(x-1)^2$。因此 $x\\ne0,1,-1$，最简公分母可取 $D=x(x+1)(x-1)^2$。三个分母各需补乘 $(x+1)(x-1),x(x-1),x(x+1)$，各自分子也乘对应因式，得到所列三式。\n（2）设 $D=(a-b)(b-c)(c-a)$。分母非零要求三数两两不同。把 $D$ 分别除以三个原始分母，得到补乘因式 $c-b,a-c,b-a$。例如首个分母中 $a-c=-(c-a)$，所以商为 $-(b-c)=c-b$。因此三个通分后的分子就是这三个补乘因式。",
+      "answer": "（1）$\\frac{(x+1)^2(x-1)}{x(x+1)(x-1)^2}$，$\\frac{x^2(x-1)}{x(x+1)(x-1)^2}$，$\\frac{2x(x+1)}{x(x+1)(x-1)^2}$，其中 $x\\ne0,1,-1$。\n（2）$\\frac{c-b}{(a-b)(b-c)(c-a)}$，$\\frac{a-c}{(a-b)(b-c)(c-a)}$，$\\frac{b-a}{(a-b)(b-c)(c-a)}$，其中 $a,b,c$ 两两不相等。",
+      "source_ref": "练习册 · 基础练习 8 · 印刷第 32 页（电子版第 34 页）",
+      "image_path": "./assets/images/vol2/lec05/w08.webp",
+      "related_ids": [
+        "h03",
+        "h01",
+        "h02",
+        "h04"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "基础练习 9 · 连乘连除与括号减项",
+      "stem": "（1）计算：$\\left(\\frac{x^2-y^2}{xy}\\right)^2\\div(x+y)\\cdot\\left(\\frac{x}{x-y}\\right)^3$。\n（2）计算：$\\frac a{a^2-2a}+\\frac1{3-a}\\div\\frac{2-a}{9-a^2}$。\n（3）计算：$\\left[\\frac2{3x}-\\frac2{x+y}\\left(\\frac{x+y}{3x}-x-y\\right)\\right]\\div\\frac{x-y}x$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "约分通分",
+        "定义域与符号"
+      ],
+      "level1_hint": "分式除法要先转成乘倒数，哪些式子必须保留非零条件？",
+      "level2_hint": "第（1）问先将 $x^2-y^2$ 分解，写明原乘、除因式的限制。",
+      "level3_solution": "（1）分母与除式要求 $xy(x+y)(x-y)\\ne0$。把 $x^2-y^2$ 写成 $(x+y)(x-y)$ 并平方，除 $x+y$ 即乘 $1/(x+y)$。再乘 $x^3/(x-y)^3$，约去 $x^2$、两个 $x-y$ 和一个 $x+y$，得到 $x(x+y)/[y^2(x-y)]$。\n（2）原分母为 $a(a-2),3-a,(3-a)(3+a)$，并且作为除式的分式还要求 $2-a\\ne0$，故 $a\\ne0,2,3,-3$。第一项约为 $1/(a-2)$。除法写成 $\\frac1{3-a}\\cdot\\frac{(3-a)(3+a)}{2-a}=\\frac{3+a}{2-a}$，再通分得 $-\\frac{a+2}{a-2}$。\n（3）原分母和除式要求 $x(x+y)(x-y)\\ne0$。小括号提出 $x+y$ 后为 $(x+y)(\\frac1{3x}-1)$，与外边的 $2/(x+y)$ 相乘即 $2/(3x)-2$。方括号化为 $2$，再乘除式倒数 $x/(x-y)$ 得所求。",
+      "answer": "（1）$\\frac{x(x+y)}{y^2(x-y)}$，其中 $xy(x+y)(x-y)\\ne0$。\n（2）$-\\frac{a+2}{a-2}$，其中 $a\\ne0,2,3,-3$。\n（3）$\\frac{2x}{x-y}$，其中 $x(x+y)(x-y)\\ne0$。",
+      "source_ref": "练习册 · 基础练习 9 · 印刷第 33 页（电子版第 35 页）",
+      "image_path": "./assets/images/vol2/lec05/w09.webp",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h08"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "习题 1 · 先定分式的定义域再约分",
+      "stem": "计算：$\\frac{2a-10}{9-6a+a^2}\\div(a^2-25)\\cdot\\frac{3a^2+15a}{5-a}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "约分通分",
+        "定义域与符号"
+      ],
+      "source_ref": "复习巩固 · 习题 1 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol2/lec05/w10.webp",
+      "level1_hint": "原式里哪些整式既要因式分解，还要排除零值？",
+      "level2_hint": "先圈出原分母和整式除数，再尝试把 $9-6a+a^2$ 写成完全平方。",
+      "level3_solution": "先检查原式：$9-6a+a^2=(a-3)^2$，$5-a$ 在分母，$a^2-25=(a-5)(a+5)$ 是除数，故 $a\\ne3,5,-5$。\n将除法改成乘倒数，得到 $\\frac{2(a-5)}{(a-3)^2}\\cdot\\frac1{(a-5)(a+5)}\\cdot\\frac{3a(a+5)}{5-a}$。在定义域内约去 $a-5$ 与 $a+5$，余下 $\\frac{6a}{(a-3)^2(5-a)}$。",
+      "answer": "$\\dfrac{6a}{(a-3)^2(5-a)}$（$a\\ne3,5,-5$）。",
+      "related_ids": [
+        "w09",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "习题 2 · 用已知二次式消元",
+      "stem": "已知：$x^2+3x-8=0$，求代数式 $\\frac1{x-2}\\cdot\\frac{x^2-4x+4}{x+1}-\\frac{x-1}{x+2}$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "约分通分",
+        "整体换元",
+        "定义域与符号"
+      ],
+      "source_ref": "复习巩固 · 习题 2 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol2/lec05/w11.webp",
+      "level1_hint": "小心分母的取值限制。通分后能否直接使用 $x^2+3x$ 的值？",
+      "level2_hint": "先把 $x^2-4x+4$ 因式分解，再标记可以约掉的因子。",
+      "level3_solution": "将 $2,-1,-2$ 分别代入 $x^2+3x-8$，得到 $2,-10,-10$，均不为零。因此满足题设的 $x$ 不会使原式的任一分母为零。\n因 $x^2-4x+4=(x-2)^2$，原式为 $\\frac{x-2}{x+1}-\\frac{x-1}{x+2}$。通分分子是 $(x-2)(x+2)-(x-1)(x+1)=(x^2-4)-(x^2-1)=-3$，分母为 $(x+1)(x+2)=x^2+3x+2$。由题设 $x^2+3x=8$，故分母为 $10$，结果是 $-3/10$。",
+      "answer": "$-\\dfrac3{10}$。",
+      "related_ids": [
+        "h02",
+        "h01",
+        "h03",
+        "h07"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "习题 3 · 循环三项成对抵消",
+      "stem": "化简：$\\frac{a^2-bc}{(a+b)(a+c)}+\\frac{b^2-ac}{(b+c)(b+a)}+\\frac{c^2-ab}{(c+a)(c+b)}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "循环对称",
+        "约分通分"
+      ],
+      "source_ref": "复习巩固 · 习题 3 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol2/lec05/w12.webp",
+      "level1_hint": "把三项都看成同一个式子的循环版本。哪些分母可以配对？",
+      "level2_hint": "先把第一项的分母展开，观察分子和分母的差，再寻找能约去的组合。",
+      "level3_solution": "先保留 $a+b,b+c,c+a$ 均非零。观察 $a(a+b)+a(a+c)-(a+b)(a+c)=a^2-bc$，所以第一项是 $\\frac{a}{a+c}+\\frac{a}{a+b}-1$。\n依次轮换字母，第二项是 $\\frac b{b+a}+\\frac b{b+c}-1$，第三项是 $\\frac c{c+b}+\\frac c{c+a}-1$。同分母配对，三组分别为 $(a+b)/(a+b)$、$(b+c)/(b+c)$、$(c+a)/(c+a)$，都等于 $1$。再减去三个 $1$，得 $0$。",
+      "answer": "$0$（$a+b,b+c,c+a$ 均非零）。",
+      "related_ids": [
+        "h11",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "习题 4 · 比较系数分解部分分式",
+      "stem": "（1）已知 $\\frac{3x^2-7x+2}{(x-1)(x+1)}=3+\\frac A{x-1}+\\frac B{x+1}$，其中 $A,B$ 为常数，求 $4A-2B$ 的值。\n（2）化 $\\frac{2x-1}{(x-1)(x-2)}$ 为部分分式。\n（3）将下列分式写成部分分式的和的形式：$\\frac{3x+4}{x^2-x-2}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数",
+        "约分通分"
+      ],
+      "source_ref": "复习巩固 · 习题 4 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol2/lec05/w13.webp",
+      "level1_hint": "两个互异一次因式的乘积作分母时，可以分成哪两项？",
+      "level2_hint": "第（1）问先通分消去分母，减掉整式部分对应的分子，再比较剩下的两项系数。",
+      "level3_solution": "（1）对 $x\\ne\\pm1$ 通分并乘 $(x-1)(x+1)$，整理为 $-7x+5=A(x+1)+B(x-1)$。这是多项式恒等式，比较一次项与常数项得 $A+B=-7$、$A-B=5$。解得 $A=-1,B=-6$，故 $4A-2B=8$。\n（2）设所求为 $\\frac{C}{x-1}+\\frac{D}{x-2}$，其中 $C,D$ 是待定常数。对 $x\\ne1,2$ 通分后有 $2x-1=C(x-2)+D(x-1)$。已化成多项式恒等式，故可令 $x=1$ 求得 $C=-1$，再令 $x=2$ 求得 $D=3$。代回便得原要求的和。\n（3）因 $x^2-x-2=(x-2)(x+1)$，设分解为 $\\frac{E}{x-2}+\\frac F{x+1}$，其中 $E,F$ 是待定常数。对 $x\\ne2,-1$ 通分后得 $3x+4=E(x+1)+F(x-2)$。在这条多项式恒等式中令 $x=2$，得 $E=10/3$；再令 $x=-1$，得 $F=-1/3$。",
+      "answer": "（1）$8$。\n（2）$-\\dfrac1{x-1}+\\dfrac3{x-2}$（$x\\ne1,2$）。\n（3）$\\dfrac{10}{3(x-2)}-\\dfrac1{3(x+1)}$（$x\\ne2,-1$）。",
+      "related_ids": [
+        "h05",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "习题 5 · 倒数幂和的递推",
+      "stem": "（1）若 $x+\\frac1x=3$，求 $\\frac{x^3+\\frac1{x^3}+7}{x^4+\\frac1{x^4}+3}$ 的值。\n（2）若 $x^2-13x+1=0$，则 $x^4+x^{-4}$ 的个位数字是（　）。A. $1$；B. $3$；C. $5$；D. $7$。\n（3）设 $\\frac{x}{x^2-mx+1}=1$，则 $\\frac{x^3}{x^6-m^3x^3+1}$ 的值是（　）。A. $1$；B. $\\frac1{m^2+3}$；C. $\\frac1{3m^2-2}$；D. $\\frac1{3m^2+1}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "倒数法",
+        "整体换元",
+        "定义域与符号"
+      ],
+      "source_ref": "复习巩固 · 习题 5 · 印刷第 36、37 页（PDF 第 38、39 页）",
+      "image_path": "./assets/images/vol2/lec05/w14.webp",
+      "level1_hint": "用 $x+x^{-1}$ 能写出哪些更高次的倒数幂和？",
+      "level2_hint": "第（1）问先展开 $(x+x^{-1})^2$。第（2）问先确认 $x$ 非零再除以 $x$。第（3）问把已知等式清除分母。",
+      "level3_solution": "（1）$x\\ne0$。立方公式给出 $x^3+x^{-3}=(x+x^{-1})^3-3(x+x^{-1})=27-9=18$。平方公式给出 $x^2+x^{-2}=3^2-2=7$，再平方得 $x^4+x^{-4}=7^2-2=47$。代回得 $(18+7)/(47+3)=1/2$，分母 $50$ 非零。\n（2）原方程常数项为 $1$，故根不为零。除以 $x$ 得 $x+x^{-1}=13$。于是 $x^2+x^{-2}=13^2-2=167$，再平方减去 $2$ 得 $x^4+x^{-4}=167^2-2=27887$，个位为 $7$。\n（3）题设分式等于 $1$，所以分母等于分子 $x$，且 $x\\ne0$。两边除以 $x$ 得 $x+x^{-1}=m+1$。目标分式的分子、分母同除以 $x^3$，分母变成 $x^3+x^{-3}-m^3=(m+1)^3-3(m+1)-m^3=3m^2-2$。在通常的实数范围内，$x+x^{-1}$ 的绝对值至少为 $2$，因此 $m\\ge1$ 或 $m\\le-3$，从而 $3m^2-2\\ge1$，目标分母有意义。",
+      "answer": "（1）$\\dfrac12$。\n（2）D，$7$。\n（3）C，$\\dfrac1{3m^2-2}$。",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h06",
+        "h08"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "习题 6 · 去中心化并检查零分母",
+      "stem": "已知 $x+y+z=3a$（$a\\ne0$），求 $\\frac{(x-a)(y-a)+(y-a)(z-a)+(z-a)(x-a)}{(x-a)^2+(y-a)^2+(z-a)^2}$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "整体换元",
+        "循环对称",
+        "定义域与符号"
+      ],
+      "source_ref": "复习巩固 · 习题 6 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol2/lec05/w15.webp",
+      "level1_hint": "三个括号里的式子相加，会发生什么？",
+      "level2_hint": "令 $u=x-a,v=y-a,w=z-a$，先利用已知关系算出 $u+v+w$，再决定用哪个乘法公式。",
+      "level3_solution": "设 $u=x-a,v=y-a,w=z-a$，于是 $u+v+w=x+y+z-3a=0$。展开 $(u+v+w)^2=0$ 得 $u^2+v^2+w^2+2(uv+vw+wu)=0$，所以 $uv+vw+wu=-\\frac12(u^2+v^2+w^2)$。\n在实数范围内，只要 $u,v,w$ 中有一个不为零，平方和便严格大于零，此时所求分式为 $-1/2$。若三者都为零，分母为零。\n\n编校说明：题干给出的 $a\\ne0$ 仍允许 $x=y=z=a$。因此应保留原题条件，并单独列出这一无定义情形。",
+      "answer": "若 $(x,y,z)\\ne(a,a,a)$，值为 $-\\dfrac12$；若 $x=y=z=a$，原式无定义。",
+      "related_ids": [
+        "h09",
+        "h01",
+        "h02",
+        "h04"
+      ]
+    },
+    {
+      "id": "w16",
+      "title": "练习 1 · 拆立方型分母并通分",
+      "stem": "化简：$\\frac a{a^3+a^2b+ab^2+b^3}+\\frac b{a^3-a^2b+ab^2-b^3}+\\frac1{a^2-b^2}-\\frac1{a^2+b^2}-\\frac{a^2+3b^2}{a^4-b^4}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "约分通分",
+        "循环对称"
+      ],
+      "source_ref": "补充练习 · 练习 1 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol2/lec05/w16.webp",
+      "level1_hint": "哪些分母含因式 $a^2+b^2$？哪些含 $a+b$ 或 $a-b$？",
+      "level2_hint": "把前两个三次分母各按前两项、后两项分组，提共同括号，再选公分母。",
+      "level3_solution": "设 $U=a^2+b^2$、$V=a^2-b^2$。前两个分母分别为 $(a+b)U$、$(a-b)U$，末项分母 $a^4-b^4=UV$。原式正好要求 $U,V$ 都非零。\n先合并前两项，得到 $\\frac{a(a-b)+b(a+b)}{UV}=\\frac{a^2+b^2}{UV}=\\frac1V$。与后三项一起通分，分子为 $2U-V-(a^2+3b^2)=2(a^2+b^2)-(a^2-b^2)-(a^2+3b^2)=0$，故结果为 $0$。",
+      "answer": "$0$（$a^2-b^2\\ne0$，$a^2+b^2\\ne0$）。",
+      "related_ids": [
+        "h11",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w17",
+      "title": "练习 2 · 约分前列出除数限制",
+      "stem": "化简 $\\left(\\frac1{a^2-ab+b^2}-\\frac{b-a}{a^3-b^3}\\right)\\div\\frac{a^4-a^2b^2-2b^4}{(a^6-b^6)-(a^4+a^2b^2+b^4)}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "约分通分",
+        "定义域与符号"
+      ],
+      "source_ref": "补充练习 · 练习 2 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol2/lec05/w17.webp",
+      "level1_hint": "原式的大括号和除数中，有没有可以彼此呼应的二次式？",
+      "level2_hint": "先用立方差分解 $a^3-b^3$。在约分前，把除数的分子和分母各设一道非零检查。",
+      "level3_solution": "记 $P=a^2-ab+b^2$、$Q=a^2+ab+b^2$ 和 $R=PQ=a^4+a^2b^2+b^4$。因 $a^3-b^3=(a-b)Q$，前面括号化为 $\\frac1P+\\frac1Q=\\frac{2(a^2+b^2)}R$。\n右边除数的分子是 $(a^2+b^2)(a^2-2b^2)$，分母是 $R(a^2-b^2)-R=R(a^2-b^2-1)$。对实数 $a,b$，$P,Q,a^2+b^2$ 都只有在 $a=b=0$ 时为零，而该点已由 $a\\ne b$ 排除。因此原式的条件恰是 $a\\ne b$、$a^2-b^2\\ne1$、$a^2\\ne2b^2$。\n在这些条件下，把除法改为乘倒数，约去 $R$ 与 $a^2+b^2$，得到 $\\frac{2(a^2-b^2-1)}{a^2-2b^2}$。",
+      "answer": "$\\dfrac{2(a^2-b^2-1)}{a^2-2b^2}$（实数 $a,b$ 满足 $a\\ne b$，$a^2-b^2\\ne1$，$a^2\\ne2b^2$）。",
+      "related_ids": [
+        "w09",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w18",
+      "title": "练习 3 · 统一因式与除法方向",
+      "stem": "化简：$\\frac{m^4-16}{m^4+4m^2+16}\\div\\frac{m^2+4}{m^3-8}\\times\\frac{m^2-2m+4}{m^2-4m+4}\\div(m+2)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "约分通分",
+        "定义域与符号"
+      ],
+      "source_ref": "补充练习 · 练习 3 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol2/lec05/w18.webp",
+      "level1_hint": "先找能在乘积中同时约去的成对二次因式。",
+      "level2_hint": "先把两个除号按从左到右的顺序改成乘倒数，再分别分解 $m^4-16$ 和 $m^3-8$。",
+      "level3_solution": "先分解 $m^3-8=(m-2)(m^2+2m+4)$、$m^2-4m+4=(m-2)^2$，而 $m^2+2m+4=(m+1)^2+3>0$、$m^2-2m+4=(m-1)^2+3>0$。它们乘积是 $m^4+4m^2+16$，处处为正。除数分子 $m^2+4$ 恒正，最后的除数 $m+2$ 必须非零，故原式恰需 $m\\ne\\pm2$。\n令 $A=m^2+2m+4,B=m^2-2m+4$。因 $m^4-16=(m-2)(m+2)(m^2+4)$，原式改成 $\\frac{(m-2)(m+2)(m^2+4)}{AB}\\cdot\\frac{(m-2)A}{m^2+4}\\cdot\\frac{B}{(m-2)^2}\\cdot\\frac1{m+2}=1$。",
+      "answer": "$1$（实数 $m\\ne-2,2$）。",
+      "related_ids": [
+        "w09",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "w19",
+      "title": "练习 4 · 取倒数建立线性方程组",
+      "stem": "已知 $\\frac{xy}{x+y}=1,\\frac{yz}{y+z}=2,\\frac{zx}{z+x}=3$，求 $x+y+z$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "倒数法",
+        "整体换元",
+        "循环对称"
+      ],
+      "source_ref": "补充练习 · 练习 4 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol2/lec05/w19.webp",
+      "level1_hint": "分子是积、分母是和，这三个等式两边取倒数后都会出现什么结构？",
+      "level2_hint": "先对第一个等式取倒数，再把 $(x+y)/(xy)$ 拆成两个分式。",
+      "level3_solution": "三个分式都有定义且均非零，因此 $x,y,z$ 均非零。设 $u=1/x,v=1/y,w=1/z$，两边取倒数，得 $u+v=1$、$v+w=1/2$、$w+u=1/3$。\n将第一、第三式相加再减去第二式，得 $2u=1+1/3-1/2=5/6$，所以 $u=5/12$。回代得 $v=7/12,w=-1/12$，于是 $x=12/5,y=12/7,z=-12$。三个和均不为零，取倒数的步骤可反推回原条件。最后 $x+y+z=12/5+12/7-12=(84+60-420)/35=-276/35$。",
+      "answer": "$-\\dfrac{276}{35}$。",
+      "related_ids": [
+        "h06",
+        "h01",
+        "h02",
+        "h04"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "约分后仍要排除三个值",
+      "stem": "化简 $\\frac{x^2-4}{x-2}\\div\\frac{x+2}{x-1}$，并写出原式定义域。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "整个除式也必须非零，你能找出它的零点吗？",
+      "level2_hint": "先分别写出原来两个分母不能取零的位置，再列除式非零条件。",
+      "level3_solution": "原分母排除 $x=2,1$，且除式的分子不得为零，再排除 $x=-2$。在这些条件下首项等于 $x+2$，乘除式的倒数 $(x-1)/(x+2)$，可约得 $x-1$。",
+      "answer": "$x-1$，其中 $x\\ne-2,1,2$。",
+      "related_ids": [
+        "w02",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "步长为二的裂项",
+      "stem": "化简 $\\frac2{(x+2)(x+4)}+\\frac2{(x+4)(x+6)}+\\frac2{(x+6)(x+8)}+\\frac2{(x+8)(x+10)}$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数"
+      ],
+      "level1_hint": "相邻的两个因式相差多少？",
+      "level2_hint": "先把 $1/(x+2)-1/(x+4)$ 通分，对照题中的第一项。",
+      "level3_solution": "各分母都非零给出 $x\\ne-2,-4,-6,-8,-10$。因为 $\\frac1{x+2}-\\frac1{x+4}=\\frac2{(x+2)(x+4)}$，可以同样拆开另外三项。相加时夹在中间的 $1/(x+4),1/(x+6),1/(x+8)$ 都消去，只剩 $\\frac1{x+2}-\\frac1{x+10}$，通分即得。",
+      "answer": "$\\frac8{(x+2)(x+10)}$，其中 $x\\ne-2,-4,-6,-8,-10$。",
+      "related_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h12"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "从二次方程得到倒数和",
+      "stem": "实数 $x$ 满足 $x^2-3x+1=0$，求 $\\frac{x^4+2x^2+1}{x^3+x}$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L3",
+      "model_tags": [
+        "整体换元",
+        "倒数法"
+      ],
+      "level1_hint": "两个多项式中都能看到哪一个完全相同的因式？",
+      "level2_hint": "把分子配成完全平方，分母提出一个 $x$，再对照原方程。",
+      "level3_solution": "二次方程的常数项为 $1$，所以两根都非零。由方程得 $x^2+1=3x$。分子等于 $(x^2+1)^2$，分母是 $x(x^2+1)$。在实数内 $x^2+1>0$，分式有意义，约分为 $(x^2+1)/x=3$。",
+      "answer": "$3$。",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h06",
+        "h08"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "嵌套分式的两处禁值",
+      "stem": "化简 $\\frac1{1-\\frac1{x-2}}$，并给出原式定义域。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "从里到外共有几个除法？",
+      "level2_hint": "先列内层 $x-2$ 非零，再对外层分母做通分。",
+      "level3_solution": "内层要求 $x\\ne2$。在此条件下外层分母 $1-1/(x-2)=(x-3)/(x-2)$，它非零又要求 $x\\ne3$。对外层分母取倒数得所求。",
+      "answer": "$\\frac{x-2}{x-3}$，其中 $x\\ne2,3$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "w03",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "不等式的端点和中间禁值",
+      "stem": "解不等式 $\\frac{x^2-9}{x-3}>0$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "化简后得出的区间里，会包含原式的禁值吗？",
+      "level2_hint": "先找原分母的零点，再将 $x^2-9$ 拆成两个一次因式。",
+      "level3_solution": "原式要求 $x\\ne3$。把分子分为 $(x-3)(x+3)$，在原定义域内左式等于 $x+3$。所以必须 $x>-3$，同时不能取 $x=3$；又是严格不等式，$x=-3$ 不取。",
+      "answer": "$(-3,3)\\cup(3,+\\infty)$。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "w07",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "零点恰好被原式排除",
+      "stem": "求 $\\frac{x^2-5x+6}{x-2}\\div\\frac{x-3}{x-4}=0$ 的全部实数解。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "除式的分子与分母分别带来怎样的禁值？",
+      "level2_hint": "把等式左边的两个分母与除式的分子写在一行，列出各自不能为零的条件。",
+      "level3_solution": "分母要求 $x\\ne2,4$，并且除式非零要求 $x\\ne3$。在原定义域内，首项分解后约为 $x-3$，再乘 $(x-4)/(x-3)$，左式等于 $x-4$。唯一候选 $x=4$ 恰使原来一处分母为零，因而没有解。",
+      "answer": "无实数解。",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h10",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "e21",
+      "title": "分母因式相差三",
+      "stem": "将 $\\frac1{(x-1)(x+2)}$ 拆成两个一次分母的分式之和或差。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数"
+      ],
+      "level1_hint": "两个一次因式作差会得到什么？",
+      "level2_hint": "先试算 $1/(x-1)-1/(x+2)$，把它通分。",
+      "level3_solution": "相减通分得 $\\frac1{x-1}-\\frac1{x+2}=\\frac{(x+2)-(x-1)}{(x-1)(x+2)}=\\frac3{(x-1)(x+2)}$。等式两边乘 $1/3$，得到所求拆分。",
+      "answer": "$\\frac13\\left(\\frac1{x-1}-\\frac1{x+2}\\right)$，其中 $x\\ne1,-2$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h12"
+      ]
+    },
+    {
+      "id": "e22",
+      "title": "在两个根处求拆分系数",
+      "stem": "将 $\\frac{3x+1}{x^2-1}$ 拆成两个一次分母的分式之和。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "裂项与待定系数"
+      ],
+      "level1_hint": "乘公分母之后，哪两个取值各能消掉一个待定数？",
+      "level2_hint": "先把 $x^2-1$ 分解，再设两个一次分式的未知常数分子。",
+      "level3_solution": "原式定义域为 $x\\ne\\pm1$。设拆分为 $A/(x-1)+B/(x+1)$，乘公分母得到 $3x+1=A(x+1)+B(x-1)$。这是多项式恒等式，可将 $x=1$ 代入得 $4=2A$，将 $x=-1$ 代入得 $-2=-2B$。所以 $A=2,B=1$，在原定义域上代回成立。",
+      "answer": "$\\frac2{x-1}+\\frac1{x+1}$，其中 $x\\ne\\pm1$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h05",
+        "h03",
+        "h04",
+        "h12"
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "含重因式的部分分式",
+      "stem": "把 $\\frac{x^2+4}{x^2(x-2)}$ 写成 $\\frac Ax+\\frac B{x^2}+\\frac C{x-2}$ 的形式。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "裂项与待定系数"
+      ],
+      "level1_hint": "若分母有 $x^2$，为什么要给 $1/x$ 及 $1/x^2$ 分别保留一个未知系数？",
+      "level2_hint": "用 $x^2(x-2)$ 乘等式两边，先约去右侧三个分母。",
+      "level3_solution": "在原定义域内去分母得 $x^2+4=Ax(x-2)+B(x-2)+Cx^2$，右边为 $(A+C)x^2+(B-2A)x-2B$。比较得 $A+C=1,B-2A=0,-2B=4$，故 $B=-2,A=-1,C=2$。代回并恢复原定义域。",
+      "answer": "$-\\frac1x-\\frac2{x^2}+\\frac2{x-2}$，其中 $x\\ne0,2$。",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h13",
+        "h03",
+        "h04",
+        "h05"
+      ]
+    },
+    {
+      "id": "e31",
+      "title": "倒数和与平方和",
+      "stem": "已知 $x+\\frac1x=4$，求 $x^2+\\frac1{x^2}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "整体换元",
+        "倒数法"
+      ],
+      "level1_hint": "平方后出现的交叉项是多少？",
+      "level2_hint": "把 $(x+1/x)^2$ 逐项展开，再代入已知和。",
+      "level3_solution": "题设要求 $x\\ne0$。将等式平方，有 $x^2+2+x^{-2}=16$，减 $2$ 得 $14$。两个实根都可用同样计算。",
+      "answer": "$14$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h06",
+        "h08"
+      ]
+    },
+    {
+      "id": "e32",
+      "title": "由倒数差求高次商",
+      "stem": "已知 $a-\\frac1a=2$，求 $\\frac{a^4+5a^2+1}{a^2}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "整体换元",
+        "倒数法"
+      ],
+      "level1_hint": "倒数差的平方与倒数和的平方，交叉项符号有何不同？",
+      "level2_hint": "先将所求分子的每一项除以 $a^2$，标出需要由已知式求出的整体。",
+      "level3_solution": "$a\\ne0$。已知式平方为 $(a-a^{-1})^2=a^2-2+a^{-2}=4$，故 $a^2+a^{-2}=6$。所求分子逐项除以 $a^2$ 后就是 $a^2+5+a^{-2}=11$。",
+      "answer": "$11$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h15",
+        "h02",
+        "h06",
+        "h07"
+      ]
+    },
+    {
+      "id": "e33",
+      "title": "倒数三次和除以二次和",
+      "stem": "实数 $x$ 满足 $x^2-5x+1=0$，求 $\\frac{x^3+x^{-3}}{x^2+x^{-2}}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "整体换元"
+      ],
+      "level1_hint": "哪些交叉项可以合并成已知的倒数和？",
+      "level2_hint": "先把二次方程除以非零的 $x$，形成 $x+x^{-1}$。",
+      "level3_solution": "由常数项 $1$ 知 $x\\ne0$。原方程除以 $x$ 得 $t=x+x^{-1}=5$。平方给出 $x^2+x^{-2}=t^2-2=23\\ne0$。立方展开有 $t^3=x^3+x^{-3}+3(x+x^{-1})$，故 $x^3+x^{-3}=125-15=110$，所求比值为 $110/23$。",
+      "answer": "$\\frac{110}{23}$。",
+      "extension_id": "ext03",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h08",
+        "h14"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "可去禁值与恒正的参数边界",
+      "stem": "（1）设 $k$ 为实数，$F_k(x)=\\frac{x^2-1}{x-1}\\div\\frac{x+1}{x-k}$。化简 $F_k(x)$ 并写出定义域。\n（2）求所有使如下性质成立的 $k$：每个满足 $x>0$ 且 $F_k(x)$ 有定义的 $x$，都有 $F_k(x)>0$。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "定义域与符号",
+        "约分通分"
+      ],
+      "level1_hint": "即使换成了一个一次式，某些点还能代入最初的算式吗？",
+      "level2_hint": "先逐项列原始分母和除式的非零条件，再考虑一次式在允许正数上的符号。",
+      "level3_solution": "（1）两个分母非零要求 $x\\ne1,k$；整个除式不能为零又要求 $x\\ne-1$。在该定义域上 $(x^2-1)/(x-1)=x+1$，再乘 $(x-k)/(x+1)$，得 $x-k$。当 $k=1$ 或 $k=-1$ 时，禁值集合中的重复元素只算一次。\n（2）如果 $k\\le0$，每个允许的 $x>0$ 都满足 $x-k\\ge x>0$。若 $k>0$，取 $x=\\min(k,1)/2$，则 $0<x<k$ 且 $x<1$，所以 $x$ 不等于任何禁值 $-1,1,k$。此时 $F_k(x)=x-k<0$，违背恒正性质。因此 $k\\le0$ 当且仅当题设性质成立。",
+      "answer": "（1）$F_k(x)=x-k$，定义域是 $\\mathbb R\\setminus\\{-1,1,k\\}$。\n（2）$k\\le0$。",
+      "related_ids": [
+        "v01",
+        "h01",
+        "h02",
+        "h03"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "倒数和分式的全值域",
+      "stem": "（1）设 $x>0$ 且 $x\\ne1$。求 $\\frac{x^2+x^{-2}+2}{x+x^{-1}-2}$ 的最小值，并求全部取等的 $x$。\n（2）求这个分式的全部可能值。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "整体换元",
+        "定义域与符号"
+      ],
+      "level1_hint": "分子能否写成与分母相关的一个完全平方？",
+      "level2_hint": "把 $x+x^{-1}-2$ 设为 $u$，先用 $(x-1)^2/x$ 判断 $u$ 的符号。",
+      "level3_solution": "（1）令 $u=x+x^{-1}-2=(x-1)^2/x>0$。分子为 $(x+x^{-1})^2=(u+2)^2$，所以原式等于 $(u+2)^2/u=u+4+4/u$。它减去 $8$ 等于 $(u-2)^2/u\\ge0$，而且等号恰要求 $u=2$。对应 $x+x^{-1}=4$，即 $x^2-4x+1=0$，两根 $2-\\sqrt3,2+\\sqrt3$ 均正且不等于 $1$。\n（2）设目标值为 $K\\ge8$。等式 $u+4+4/u=K$ 等价于 $u^2-(K-4)u+4=0$。其判别式 $(K-4)^2-16\\ge0$，两实根的和 $K-4>0$、积 $4>0$，所以可取到正根 $u$。再解 $x^2-(u+2)x+1=0$；因 $u+2>2$，判别式为正，两根的和与积均正，故两根均正；代入 $x=1$ 得 $-u\\ne0$，所以不取 $1$。因此每个 $K\\ge8$ 都可达到，而第（1）问已经排除 $K<8$。",
+      "answer": "（1）最小值 $8$，恰在 $x=2-\\sqrt3$ 或 $x=2+\\sqrt3$ 时取得。\n（2）$[8,+\\infty)$。",
+      "related_ids": [
+        "h08",
+        "h02",
+        "h07",
+        "h10"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "保留原分式的定义域",
+      "when": "出现最初分母、除式、负指数、分式取零或分式不等式时。",
+      "content": "在变形前列出每个分母非零和每个除式非零的条件。求零点或不等式时，同时比较分子零点、分母零点和区间内符号。约分后的新式仅在原式定义域内与原式相同。",
+      "question_ids": [
+        "h10",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w09",
+        "w10",
+        "w11",
+        "w14",
+        "w15",
+        "w17",
+        "w18",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "先因式分解，再约分或通分",
+      "when": "分母可提取公共因式、可用平方差或出现复合分式时。",
+      "content": "分解分子和分母，把除法改为乘倒数，再做整因式约分。做加减时选最简公分母，逐项补乘，并检查变形前的禁值。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h08",
+        "h10",
+        "h11",
+        "h13",
+        "h15",
+        "h16",
+        "w02",
+        "w03",
+        "w06",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w16",
+        "w17",
+        "w18",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "拆分分式或比较系数",
+      "when": "分母能拆成几个因式，分子接近因式的和、差，或题中给出恒等式待定常数时。",
+      "content": "先分解分母。若分子凑得出因式差，先写为几个简单分式。否则在每个因式或幂次上设待定系数，乘公分母后按幂次比较，最后验回原式。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h12",
+        "h13",
+        "w13",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "围绕题设选换元",
+      "when": "给出倒数和、二次方程、比值或同一结构多次出现时。",
+      "content": "将条件化为已经出现的整体，如先除以非零的 $x$ 或 $x^2$，再令 $t=x+1/x$。用 $x^2+x^{-2}=t^2-2$ 等关系换写所求式，并检验特殊取值。",
+      "question_ids": [
+        "h02",
+        "h07",
+        "h08",
+        "h14",
+        "h15",
+        "w04",
+        "w11",
+        "w14",
+        "w15",
+        "w19",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "共用一个周期内的对称关系",
+      "when": "三个变量按顺序轮换，或给出三个边差的平方关系时。",
+      "content": "选共同的和、差、积来缩短记号，观察相邻两项如何消去。平方和恒等式先展开核对，再利用平方非负推出等号条件。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h06",
+        "h09",
+        "h11",
+        "h12",
+        "h14",
+        "h16",
+        "h17",
+        "w05",
+        "w08",
+        "w12",
+        "w15",
+        "w16",
+        "w19"
+      ]
+    },
+    {
+      "title": "把积除以和改写成倒数和",
+      "when": "题设形如 $ab/(a+b)$，或多个含非零量的倒数和时。",
+      "content": "先凭题设确认分子、分母非零，再整体取倒数得到 $1/a+1/b$。相加数量关系或乘各量的乘积，按所求式重新组织。",
+      "question_ids": [
+        "h06",
+        "h07",
+        "h17",
+        "w14",
+        "w19",
+        "v03",
+        "e31",
+        "e32"
+      ]
+    }
+  ]
+}
