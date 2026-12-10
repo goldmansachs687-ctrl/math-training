@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="277" viewBox="0 0 882 277">
+<style>text{font:16px system-ui,sans-serif} path,polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="882" height="277" fill="white"/>
+<polyline points="21.15,132 275.64,132" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="141,223.8 141,32.55" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="90,132 159.36,54.48 192,132 122.64,209.52 90,132" stroke="#2661c7" stroke-width="3"/>
+<circle cx="90" cy="132" r="3.8" fill="#253451"/>
+<text x="95" y="153" fill="#253451" text-anchor="start">A</text>
+<circle cx="159.36" cy="54.48" r="3.8" fill="#253451"/>
+<text x="164.36" y="45.48" fill="#253451" text-anchor="start">M</text>
+<circle cx="192" cy="132" r="3.8" fill="#253451"/>
+<text x="197" y="153" fill="#253451" text-anchor="start">B</text>
+<circle cx="122.64" cy="209.52" r="3.8" fill="#253451"/>
+<text x="127.64" y="230.52" fill="#253451" text-anchor="start">N</text>
+<text x="141" y="257" fill="#253451" text-anchor="middle">AMBN</text>
+<polyline points="314.15,132 568.64,132" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="434,223.8 434,32.55" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="383,132 485,132 452.36,54.48 350.36,54.48 383,132" stroke="#b04476" stroke-width="3"/>
+<circle cx="383" cy="132" r="3.8" fill="#253451"/>
+<text x="388" y="153" fill="#253451" text-anchor="start">A</text>
+<circle cx="485" cy="132" r="3.8" fill="#253451"/>
+<text x="490" y="153" fill="#253451" text-anchor="start">B</text>
+<circle cx="452.36" cy="54.48" r="3.8" fill="#253451"/>
+<text x="457.36" y="45.48" fill="#253451" text-anchor="start">M</text>
+<circle cx="350.36" cy="54.48" r="3.8" fill="#253451"/>
+<text x="355.36" y="45.48" fill="#253451" text-anchor="start">P</text>
+<text x="434" y="257" fill="#253451" text-anchor="middle">ABMP</text>
+<polyline points="607.15,132 861.64,132" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="727,223.8 727,32.55" stroke="#becce2" stroke-width="1.5"/>
+<polyline points="676,132 778,132 847.36,54.48 745.36,54.48 676,132" stroke="#087969" stroke-width="3"/>
+<circle cx="676" cy="132" r="3.8" fill="#253451"/>
+<text x="681" y="153" fill="#253451" text-anchor="start">A</text>
+<circle cx="778" cy="132" r="3.8" fill="#253451"/>
+<text x="783" y="153" fill="#253451" text-anchor="start">B</text>
+<circle cx="847.36" cy="54.48" r="3.8" fill="#253451"/>
+<text x="852.36" y="45.48" fill="#253451" text-anchor="start">Q</text>
+<circle cx="745.36" cy="54.48" r="3.8" fill="#253451"/>
+<text x="750.36" y="45.48" fill="#253451" text-anchor="start">M</text>
+<text x="727" y="257" fill="#253451" text-anchor="middle">ABQM</text>
+</svg>

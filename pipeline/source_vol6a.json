@@ -1,0 +1,159 @@
+{
+  "id": "vol6a",
+  "title": "第 6 期上册",
+  "chapter_start": 16,
+  "books": {
+    "handout": "01.初中数学竞赛-第6期上册（讲义）.pdf",
+    "workbook": "02.初中数学竞赛-第6期上册（练习册）.pdf"
+  },
+  "page_coverage": {
+    "handout": [
+      4,
+      103
+    ],
+    "workbook": [
+      5,
+      67
+    ]
+  },
+  "lectures": {
+    "lec01": {
+      "chapter": "函数篇章",
+      "title": "二次函数的性质和图象变换",
+      "pages": {
+        "handout": [
+          4,
+          19
+        ],
+        "workbook": [
+          5,
+          20
+        ]
+      },
+      "counts": {
+        "handout": [
+          19,
+          35
+        ],
+        "workbook": [
+          23,
+          37
+        ]
+      }
+    },
+    "lec02": {
+      "chapter": "函数篇章",
+      "title": "二次函数的图象特征",
+      "pages": {
+        "handout": [
+          20,
+          27
+        ],
+        "workbook": [
+          21,
+          28
+        ]
+      },
+      "counts": {
+        "handout": [
+          10,
+          13
+        ],
+        "workbook": [
+          9,
+          18
+        ]
+      }
+    },
+    "lec03": {
+      "chapter": "函数篇章",
+      "title": "二次函数的最值",
+      "pages": {
+        "handout": [
+          28,
+          37
+        ],
+        "workbook": [
+          29,
+          35
+        ]
+      },
+      "counts": {
+        "handout": [
+          13,
+          22
+        ],
+        "workbook": [
+          11,
+          16
+        ]
+      }
+    },
+    "lec04": {
+      "chapter": "函数篇章",
+      "title": "用函数的观点看方程和不等式",
+      "pages": {
+        "handout": [
+          38,
+          55
+        ],
+        "workbook": [
+          36,
+          42
+        ]
+      },
+      "counts": {
+        "handout": [
+          21,
+          46
+        ],
+        "workbook": [
+          13,
+          13
+        ]
+      }
+    },
+    "lec05": {
+      "chapter": "三角函数篇章",
+      "title": "三角函数",
+      "pages": {
+        "handout": [
+          56,
+          73
+        ],
+        "workbook": [
+          43,
+          53
+        ]
+      }
+    },
+    "lec06": {
+      "chapter": "三角函数篇章",
+      "title": "利用三角函数解几何题",
+      "pages": {
+        "handout": [
+          74,
+          89
+        ],
+        "workbook": [
+          54,
+          60
+        ]
+      }
+    },
+    "lec07": {
+      "chapter": "圆综合篇章",
+      "title": "四点共圆的判定",
+      "pages": {
+        "handout": [
+          90,
+          103
+        ],
+        "workbook": [
+          61,
+          67
+        ]
+      }
+    }
+  }
+}

@@ -46,6 +46,10 @@ from check_vol5_lec12 import verify_lec12 as verify_vol5_lec12
 from check_vol5_lec13 import verify_lec13 as verify_vol5_lec13
 from check_vol5_lec14 import verify_lec14 as verify_vol5_lec14
 from check_vol5_lec15 import verify_lec15 as verify_vol5_lec15
+from check_vol6a_lec01 import verify_lec01 as verify_vol6a_lec01
+from check_vol6a_lec02 import verify_lec02 as verify_vol6a_lec02
+from check_vol6a_lec03 import verify_lec03 as verify_vol6a_lec03
+from check_vol6a_lec04 import verify_lec04 as verify_vol6a_lec04
 from check_original import verify as check_original, verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -153,6 +157,10 @@ LECTURE_CHECKS = {
     ("vol5", "lec13"): verify_vol5_lec13,
     ("vol5", "lec14"): verify_vol5_lec14,
     ("vol5", "lec15"): verify_vol5_lec15,
+    ("vol6a", "lec01"): verify_vol6a_lec01,
+    ("vol6a", "lec02"): verify_vol6a_lec02,
+    ("vol6a", "lec03"): verify_vol6a_lec03,
+    ("vol6a", "lec04"): verify_vol6a_lec04,
 }
 
 
