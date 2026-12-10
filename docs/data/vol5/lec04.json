@@ -1,0 +1,1182 @@
+{
+  "id": "lec04",
+  "title": "相似三角形综合",
+  "handout_summary": [
+    {
+      "title": "对应角与相似链",
+      "content": "标明角的顶点和两条边，再按对应顺序写出两个相似三角形。必要时通过中间三角形传递比例。"
+    },
+    {
+      "title": "垂足与点积",
+      "content": "先选两条垂直方向作轴。垂足在目标直线上，且垂足连回原点的向量与直线方向点积为零。"
+    },
+    {
+      "title": "等边或正方形的转角",
+      "content": "用同一方向的固定角度旋转已知边。检测向量的端点和方向后再比较长度及夹角。"
+    },
+    {
+      "title": "边上分点与截距",
+      "content": "用同一组基准边表示位置，联立直线方程，再把坐标比换成题目中的边长比。"
+    },
+    {
+      "title": "平行截线与共高面积",
+      "content": "先辨识共高、共底或相似关系，作精确面积分割。相似比是长度之比，面积比需平方。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 36,
+              "image_path": "./assets/images/vol5/lec04/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 36,
+              "text": "第 4 讲 · 相似三角形综合"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 45,
+          "image_path": "./assets/images/vol5/lec04/map01.webp",
+          "caption": "讲义第 04 讲讲次题扉与知识互联网"
+        },
+        {
+          "page": 45,
+          "text": "第 4 讲 · 相似三角形综合\n相似三角形综合分为一线三等角模型、相似综合应用。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "课堂思维训练 · 一线三等角模型",
+      "blocks": [
+        {
+          "page": 46,
+          "image_path": "./assets/images/vol5/lec04/guide01.webp",
+          "caption": "原书知识导航与两个板块的标题"
+        },
+        {
+          "page": 46,
+          "text": "板块一 一线三等角模型\n一线三等角模型：如图在直线$BD$上，有三个相等的角$\\angle1=\\angle2=\\angle3$，易证明$\\triangle ABC\\sim\\triangle CDE$，这就是一线三等角的模型。其中$\\angle1,\\angle2,\\angle3$可以是锐角、钝角，也可以是直角，当$\\angle1=\\angle2=\\angle3$时，这个模型就是上节课同学们所学习的三垂直相似模型。故一线三等角的相似模型可以看成三垂直相似模型的拓展延伸。\n注：一线三等奖的相似模型，多应用于函数动点问题。"
+        },
+        {
+          "page": 46,
+          "note": "编校说明：图中的三个角相等给出$\\angle B=\\angle D$，且直线上有$\\angle BCA+\\angle ACE+\\angle ECD=180^\\circ$，因此$\\angle BAC=\\angle ECD$，从而两三角形相似。原文“当$\\angle1=\\angle2=\\angle3$时”还须补充“三角均为$90^\\circ$”；“一线三等奖”应为“一线三等角”。"
+        },
+        {
+          "page": 47,
+          "text": "板块二 相似综合运用"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "三个火枪手的博弈",
+      "blocks": [
+        {
+          "page": 52,
+          "image_path": "./assets/images/vol5/lec04/reading01.webp",
+          "caption": "原书关于三人概率模型的阅读"
+        },
+        {
+          "page": 52,
+          "text": "设想有两位枪手甲和丙，他们在进行一场生死决斗，甲的枪法比较准，命中率有80%，而丙的枪法比较差，命中率只有40%，如果两个人隔着一段距离，同时朝对方开枪射击，最后谁获胜的可能性大？不用说，当然是枪法更好的甲。\n如果我们让决斗游戏更刺激一些，变为三人游戏，另外一个枪手乙也加入，乙的枪法中游，比甲差一些，比丙好一些，命中率为60%，决斗规则还是三人同时射出一发子弹，情况又会如何呢？\n你或许觉着三人中生存机会最大的应该是甲，其次是乙，获胜机会最小的是丙。但结果可能令你大吃一惊，三个人中最容易活下来的是丙。\n这是因为三人同时射击时，每一个枪手的枪口只能瞄准另外两个人中的一个，如果三人之间没有任何协议，每个人自然会朝另外两个人中威胁更大的人开枪，比如说，在乙看来，甲丙二人中，如果第一轮先把甲干掉，剩下实力较弱的丙，下一轮和他单挑对自己有利。三人博弈的结果是乙和丙都会朝枪法最好的甲射击，而甲则会朝乙射击，最后计算下来，首轮过后，甲活下来的概率为24%，乙只有20%，丙却是100%。当然，如果甲或乙有一人活下来，决斗还可能会在剩下的两人中进行第二轮（此时甲活下来的概率为13%，乙只有6%，丙却高达78%），毫无疑问，丙成为这种决斗方式大赢家的可能性最大。\n本来甲和乙都做出了对自己有利的选择，把枪口瞄准了应该瞄准的人，但是结果却事与愿违，甲和乙多半会互相击中对方，“鹬蚌相争，渔翁得利”，让本来最水的丙成为赢家。\n这是一个经典的“三个火枪手”的博弈论模型，从中我们可以学到的一招是：如果你是丙，实力很弱，将要与一个强敌甲大战一场，必然凶多吉少，一个办法是拉另外一个强敌乙进来，把两方决斗变成三方决斗，局势一下子变乱了，本来对自己悲催的局面就可以得到根本扭转。"
+        },
+        {
+          "page": 52,
+          "note": "编校说明：此处讨论虚构概率游戏。第一轮的三个概率默认独立判定。若每轮仍独立、三人均留下时沿用第一轮规则、只剩两人时继续相互判定，那么第一轮结束后甲乙都留下、仅甲留下、仅乙留下、都未留下的概率依次为$0.048,0.192,0.152,0.608$。按这四个互斥状态求第二轮结束的留存率，甲、乙、丙分别为$12.672\\%,10.08\\%,75.52\\%$。原书没有给出足以推出其第二轮数值的后续规则。留存率也不能直接当作最终获胜率。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "45–48",
+        "count": 7,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "49–50",
+        "count": 4,
+        "question_ids": [
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "35–36",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "37–39",
+        "count": 7,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 45,
+        "last_page": 53,
+        "pages": [
+          {
+            "page": 45,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 46,
+            "kinds": [
+              "课堂思维训练 · 一线三等角模型",
+              "例题"
+            ],
+            "description": "课堂思维训练 · 一线三等角模型；例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 47,
+            "kinds": [
+              "课堂思维训练 · 一线三等角模型",
+              "例题"
+            ],
+            "description": "课堂思维训练 · 一线三等角模型；例题",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 48,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "三个火枪手的博弈"
+            ],
+            "description": "三个火枪手的博弈",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "学习笔记空白页"
+            ],
+            "description": "学习笔记空白页",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 36,
+        "last_page": 41,
+        "pages": [
+          {
+            "page": 36,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w10",
+              "w11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "截线和任意分点的倒数关系",
+      "motivation": "原题用中线得到两个截距倒数的平均式。若把中点移向其中一侧，左右系数也随之改变。",
+      "derivation": "设直线$PQ$交$\\triangle ABC$的边$AB,AC$于$P,Q$，记$p=AP/AB,q=AQ/AC$。若$M$是$BC$上满足$BM/BC=s$的点，$N=AM\\cap PQ$，记$t=AN/AM$。以$\\overrightarrow{AB},\\overrightarrow{AC}$作基准，有$M=(1-s,s)$，$N=(t(1-s),ts)$。代入$PQ$的方程$x/p+y/q=1$，得$1/t=(1-s)/p+s/q$。",
+      "example": "若$p=1/2,q=3/4,s=1/2$，则$1/t=1+2/3=5/3$，所以$AN/AM=3/5$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例1 · 中垂线与线段乘积",
+      "tier": "L2",
+      "model_tags": [
+        "对应角与相似链",
+        "垂足与点积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，设$P$是等边$\\triangle ABC$的边$BC$上任一点，连$AP$，作$AP$的中垂线交$AB,AC$于$M,N$。证明：$BP\\cdot PC=BM\\cdot CN$。",
+      "level1_hint": "中垂线上任一点到$A,P$等距。",
+      "level2_hint": "设$BP=t\\cdot BC$。用到$A,P$的平方距离相等求$BM/BC$，再从$C$对称计算。",
+      "level3_solution": "设$BC=s$，$BP=ts$。取$B=(0,0),C=(s,0),A=(s/2,\\sqrt3s/2),P=(ts,0)$。设$BM=ms$，则$M=mA$。将$|M-A|^2=|M-P|^2$展开，得到$m(2-t)=1-t^2$，故$BM/s=(1-t^2)/(2-t)$。从$C$按同一过程，分点比变为$1-t$，得$CN/s=(1-(1-t)^2)/(1+t)=t(2-t)/(1+t)$。两式相乘并乘$s^2$，得$t(1-t)s^2=BP\\cdot PC$。$t=0,1$时两边同为零。",
+      "answer": "$BP\\cdot PC=BM\\cdot CN$。",
+      "source_ref": "讲义 · 例1 · 印刷第 45 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol5/lec04/h01.webp",
+      "related_ids": [
+        "w04",
+        "w06",
+        "w01"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例2 · 三对相似及交点间距",
+      "tier": "L3",
+      "model_tags": [
+        "对应角与相似链",
+        "边上分点与截距"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$M$为线段$AB$的中点，$AE$与$BD$交于点$C$，$\\angle DME=\\angle A=\\angle B=\\alpha$，且$DM$交$AC$于$F$，$ME$交$BC$于$G$。\n（1）写出图中三对相似三角形，并证明其中的一对。\n（2）请连接$FG$，如果$\\alpha=45^\\circ$，$AB=4\\sqrt2$，$AF=3$，求$FG$的长。",
+      "level1_hint": "在直线$AB$的下方用$\\angle DME$及两个剩余角。",
+      "level2_hint": "$\\triangle AMF\\sim\\triangle BGM$可求$BG$，再计算$FC,GC$。",
+      "level3_solution": "（1）三对为$\\triangle AMF\\sim\\triangle BGM,\\ \\triangle AME\\sim\\triangle MFE,\\ \\triangle BMD\\sim\\triangle MGD$。证第一对：$\\angle MAF=\\angle MBG=\\alpha$。设$\\angle AMF=u$，则沿$AB$下方的平角得$\\angle BMG=180^\\circ-u-\\alpha$。所以在$\\triangle BMG$中$\\angle BGM=u=\\angle AMF$，第一对相似。第二对由$\\angle MAE=\\angle FME$和两三角形在$E$处的同角得到。第三对由$\\angle MBD=\\angle GMD$和在$D$处的同角得到。\n（2）在$\\triangle ABC$中，$\\angle A=\\angle B=45^\\circ$，故$\\angle ACB=90^\\circ$且$AC=BC=AB/\\sqrt2=4$。$\\triangle AMF\\sim\\triangle BGM$给出$BG/AM=BM/AF$，所以$BG=(2\\sqrt2)^2/3=8/3$。图中$FC=4-3=1,GC=4-8/3=4/3$，最后由直角三角形$FCG$得$FG=\\sqrt{1+(4/3)^2}=5/3$。",
+      "answer": "（1）$\\triangle AMF\\sim\\triangle BGM,\\ \\triangle AME\\sim\\triangle MFE,\\ \\triangle BMD\\sim\\triangle MGD$，证明见解析。\n（2）$FG=\\frac53$。",
+      "source_ref": "讲义 · 例2 · 印刷第 46 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol5/lec04/h02.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol5/lec04/h02-construction.svg",
+          "caption": "连接蓝色线段 FG，得到在 C 处为直角的三角形 FCG。",
+          "alt": "按第二小问的长度画出原图，蓝色线段连接 F、G，在 C 处标出直角。"
+        }
+      ],
+      "related_ids": [
+        "w01",
+        "w05",
+        "e12"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例3 · 梯形双腰与相似传递",
+      "tier": "L2",
+      "model_tags": [
+        "对应角与相似链",
+        "边上分点与截距"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，梯形$ABCD$中，$AB\\parallel CD$，$AB>CD$，$N,M$分别是腰$AD,CB$上的点，已知$\\angle DAM=\\angle CBN$。求证：$\\angle DMA=\\angle CNB$。",
+      "level1_hint": "延长两条腰交于$O$。",
+      "level2_hint": "先用$\\triangle AOM\\sim\\triangle BON$求$AM/BN$，再连接到$AD/BC$。",
+      "level3_solution": "延长$AD,BC$交于$O$，由$AB>CD$知$D,C$在$OA,OB$的内部。$\\angle OAM=\\angle OBN$由题设给出，$\\angle AOM=\\angle BON$是两腰夹角，所以$\\triangle AOM\\sim\\triangle BON$，得到$AM/BN=AO/BO$。由$CD\\parallel AB$，$\\triangle ODC\\sim\\triangle OAB$，从相似比相减可知$AD/BC=AO/BO$。故$AD/BC=AM/BN$，又夹角$\\angle DAM=\\angle CBN$，所以$\\triangle ADM\\sim\\triangle BCN$，结论成立。",
+      "answer": "$\\angle DMA=\\angle CNB$。",
+      "source_ref": "讲义 · 例3 · 印刷第 46 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol5/lec04/h03.webp",
+      "related_ids": [
+        "w01",
+        "w05",
+        "e12"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例4 · 等腰三角形中的两个垂足性质",
+      "tier": "L3",
+      "model_tags": [
+        "垂足与点积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图，在等腰$\\triangle ABC$中，$AB=AC$，$AD\\perp BC$于$D$，$E$是$AD$中点，过$D$作$DF\\perp BE$于$F$，连结$AF,FC$，证明：$AF\\perp FC$。\n（2）如图，已知等腰$\\triangle ABC$中，$AB=AC$，$D$为$BC$中点，$DE\\perp AC$于$E$，$F$是$DE$中点，求证：$AF\\perp BE$。",
+      "level1_hint": "以底边中点$D$为原点。",
+      "level2_hint": "第一问由$DF\\perp BE$表示$F$的平方长度。第二问由$DE\\perp AC$表示$E$的平方长度。",
+      "level3_solution": "（1）设$D=(0,0),A=(0,h),B=(-b,0),C=(b,0)$，其中$b,h>0$，$E=(0,h/2)$。用点名表示位置向量。$F$在$BE$上且$DF$垂直于$BE$，故$F\\cdot F=F\\cdot B=F\\cdot E$，于是$F\\cdot C=-F\\cdot F$，$F\\cdot A=2F\\cdot F$。再用$A\\cdot C=0$，展开$(A-F)\\cdot(C-F)$得零，即所证。\n（2）沿用坐标，现有$F=E/2$，且$DE\\perp AC$和$E\\in AC$使得$E\\cdot E=A\\cdot E=C\\cdot E$。由$B=-C$和$A\\cdot B=0$，展开$(A-F)\\cdot(E-B)$得$A\\cdot E-E\\cdot E/2+E\\cdot B/2=0$，故$AF\\perp BE$。",
+      "answer": "（1）$AF\\perp FC$。\n（2）$AF\\perp BE$。",
+      "source_ref": "讲义 · 例4 · 印刷第 47 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol5/lec04/h04.webp",
+      "related_ids": [
+        "w02",
+        "w03",
+        "w08"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例5 · 三个相邻等边三角形的交线",
+      "tier": "L3",
+      "model_tags": [
+        "边上分点与截距",
+        "等边或正方形的转角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在直线$l$的同侧有三个相邻的等边三角形$\\triangle ABC,\\triangle ADE,\\triangle AFG$，且$G,A,B$都在直线$l$上，设这个三角形边长分别为$a,b,c$，连结$GD$交$AE$于$N$，连$BN$交$AC$于$L$，求$AL$的长。",
+      "level1_hint": "分别沿$AB,AC$取两个单位方向。",
+      "level2_hint": "$AE$沿两单位向量之差，先用$GD$求$AN$，再用$BN$求$AL$。",
+      "level3_solution": "以$A$为原点，沿$AB,AC$分别取单位向量$\\mathbf u,\\mathbf v$。按等边三角形的$60^\\circ$关系，$B=a\\mathbf u,D=b\\mathbf v,G=-c\\mathbf u$，而$AE$沿单位方向$\\mathbf v-\\mathbf u$。设$AN=n$。因$N=-c(1-t)\\mathbf u+bt\\mathbf v=n(\\mathbf v-\\mathbf u)$，其中$t=GN/GD$，比较两系数得$n=c(1-t)=bt$，即$n=bc/(b+c)$。同理把$L=(1-s)a\\mathbf u+sn(\\mathbf v-\\mathbf u)$写在$AC$上，其中$s=BL/BN$。令$\\mathbf u$的系数为零得$s=a/(a+n)$，故$AL=sn=abc/(ab+ac+bc)$。\n编校说明：原文“这个三角形边长分别”依次指所列的三个等边三角形。",
+      "answer": "$AL=\\frac{abc}{ab+ac+bc}$。",
+      "source_ref": "讲义 · 例5 · 印刷第 47 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol5/lec04/h05.webp",
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例6 · 等边双三角形的交叠六边形",
+      "tier": "L3",
+      "model_tags": [
+        "对应角与相似链",
+        "等边或正方形的转角",
+        "边上分点与截距"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$\\triangle PQR$与$\\triangle P'Q'R'$是两个全等的等边三角形，六边形$ABCDEF$的边长分别记为$AB=a_1,BC=b_1,CD=a_2,DE=b_2,EF=a_3,FA=b_3$，求证：$a_1^2+a_2^2+a_3^2=b_1^2+b_2^2+b_3^2$。",
+      "level1_hint": "利用两个大三角形周长相等，先证明六边形两组交替边的总长相等。",
+      "level2_hint": "六个外尖角三角形彼此相似。沿六边形绕一圈，两组交替向量分别按$120^\\circ$排布，向量和互为相反向量。",
+      "level3_solution": "图中大三角形在六边形外各有三个小三角形。其中$\\triangle PAB$、$\\triangle QCD$、$\\triangle REF$由两组边的方向各转$120^\\circ$给出相同的角，故相似。另三个小三角形也分别相似，且$\\triangle P'FA$的顶角$P'$与$P$都为$60^\\circ$，在$A$处又同为两交线的对顶角，故六个小三角形有同一形状。记两腰长度之和与底边之比为$k>1$，记$X=a_1+a_2+a_3,Y=b_1+b_2+b_3$。两个全等大三角形的周长分别为$kX+Y$与$X+kY$，所以$X=Y$。沿六边形的边走一圈，三条$a_i$边的向量和与三条$b_i$边的向量和互为相反向量。每组三个方向相隔$120^\\circ$，故前者长度平方为$\\sum a_i^2-\\sum_{i<j}a_i a_j=(3\\sum a_i^2-X^2)/2$，后者为$(3\\sum b_i^2-Y^2)/2$。这两式相等，且$X=Y$，故所证成立。",
+      "answer": "$a_1^2+a_2^2+a_3^2=b_1^2+b_2^2+b_3^2$。",
+      "source_ref": "讲义 · 例6 · 印刷第 48 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol5/lec04/h06.webp",
+      "related_ids": [
+        "w01",
+        "w05",
+        "w11"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例7 · 两条等角线确定中点轴反射",
+      "tier": "L3",
+      "model_tags": [
+        "对应角与相似链",
+        "垂足与点积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，已知$\\triangle ABC$中，$D$是$BC$中点，在$AC$上取一点$E$，使得$\\angle EBC=\\angle CAD$，在$AB$上取一点$F$，使得$\\angle FCB=\\angle BAD$，$BE,CF$交于点$G$，连结$AD,DG$。求证：$\\angle ADC=\\angle GDB$。",
+      "level1_hint": "把$D$放在原点并把$BD$作为长度单位。",
+      "level2_hint": "用角的点积与叉积关系写出$BG,CG$两条直线，消元后可得$DG$的反射方向。",
+      "level3_solution": "令$D=(0,0),B=(-1,0),C=(1,0),A=(u,v),G=(x,y)$，其中$v,y>0$。置$K=u^2+v^2$。设$\\alpha=\\angle CAD$，在$A$处沿$AC,AD$的向量点积为$K-u$，行列式绝对值为$v$，故$\\cos\\alpha:\\sin\\alpha=(K-u):v$。在$B$处，$\\angle GBC=\\alpha$，由$\\overrightarrow{BG}=(x+1,y)$得到$(K-u)y=v(x+1)$。同理$\\angle GCB=\\angle BAD$给出$(K+u)y=v(1-x)$。相减得到$vx=-uy$。于是$\\overrightarrow{DG}=(y/v)(-u,v)$与$\\overrightarrow{DA}$关于$BC$的中垂线成镜像。两条底边射线$DC,DB$也成镜像，故$\\angle ADC=\\angle GDB$。",
+      "answer": "$\\angle ADC=\\angle GDB$。",
+      "source_ref": "讲义 · 例7 · 印刷第 48 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol5/lec04/h07.webp",
+      "related_ids": [
+        "w04",
+        "w06",
+        "w01"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "拓展1 · 平行四边形中的面积分割",
+      "tier": "L2",
+      "model_tags": [
+        "平行截线与共高面积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，平行四边形$ABCD$的面积是$60$，$E,F$分别是$AB,BC$的中点，$AF$与$DE,DB$分别交于$G,H$，求四边形$EBHG$的面积。",
+      "level1_hint": "用$\\overrightarrow{BC},\\overrightarrow{BA}$为两条坐标基准。",
+      "level2_hint": "把$\\triangle ABF$减去上方$\\triangle AEG$与下方$\\triangle BFH$。",
+      "level3_solution": "以$B$为原点，沿$\\overrightarrow{BC}$与$\\overrightarrow{BA}$取单位坐标，得$A=(0,1),C=(1,0),D=(1,1),E=(0,1/2),F=(1/2,0)$。直线$AF$为$y=1-2x$，与$DE$的$y=(x+1)/2$交于$G=(1/5,3/5)$，与$BD$的$y=x$交于$H=(1/3,1/3)$。在这组坐标中单位方格对应实际面积60。因此$S_{ABF}=60/4=15$，$S_{AEG}=(1/2)(1/2)(1/5)\\cdot60=3$，$S_{BFH}=(1/2)(1/2)(1/3)\\cdot60=5$。相减得$S_{EBHG}=7$。",
+      "answer": "$7$。",
+      "source_ref": "讲义 · 拓展1 · 印刷第 49 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol5/lec04/h08.webp",
+      "related_ids": [
+        "e11",
+        "e13",
+        "w07"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "拓展2 · 截线梯形的四块面积",
+      "tier": "L3",
+      "model_tags": [
+        "平行截线与共高面积",
+        "对应角与相似链"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在$\\triangle ABC$中，$DE\\parallel BC$，已知$S_{\\triangle ODE}=n^2$，$S_{\\triangle BOD}=mn$（$m>n$），其中$O$为$BE$和$CD$的交点，求$S_{BCED}$和$S_{\\triangle ADE}$。",
+      "level1_hint": "先在共高的$\\triangle BOD,\\triangle EOD$中求$BO/OE$。",
+      "level2_hint": "用$\\triangle BOC\\sim\\triangle EOD$补齐梯形，再比较$\\triangle ADE$与$\\triangle ABC$。",
+      "level3_solution": "因$\\triangle BOD$和$\\triangle EOD$对$BE$所在直线共高，$BO/OE=mn/n^2=m/n$。又$\\triangle BOC\\sim\\triangle EOD$，所以$BC/DE=m/n>1$且$S_{\\triangle BOC}=m^2$。同高的$\\triangle BDE,\\triangle CDE$面积相等，各减去共同的$\\triangle ODE$，便有$S_{\\triangle COE}=mn$，所以梯形面积为$m^2+2mn+n^2=(m+n)^2$。设$S_{\\triangle ADE}=T$。由$\\triangle ADE\\sim\\triangle ABC$，得$T/(T+(m+n)^2)=n^2/m^2$，解得$T=n^2(m+n)/(m-n)$。图中面积为正、$DE<BC$，由$m>n$及$m/n>1$可知$m>n>0$。",
+      "answer": "$S_{BCED}=(m+n)^2$，$S_{\\triangle ADE}=\\frac{n^2(m+n)}{m-n}$。",
+      "source_ref": "讲义 · 拓展2 · 印刷第 49 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol5/lec04/h09.webp",
+      "related_ids": [
+        "w07",
+        "v01",
+        "w13"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展3 · 等边三角形中的60度垂足角",
+      "tier": "L3",
+      "model_tags": [
+        "垂足与点积",
+        "等边或正方形的转角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$D$为等边$\\triangle ABC$的边$BC$上一点，已知$BD=1,CD=2$，$CH\\perp AD$于点$H$，连结$BH$。试证：$\\angle BHD=60^\\circ$。",
+      "level1_hint": "令$BC$水平，按等边三角形求出$A$的坐标。",
+      "level2_hint": "把$\\overrightarrow{DC}$投影到$\\overrightarrow{DA}$，再计算$\\overrightarrow{HB},\\overrightarrow{HD}$夹角的余弦。",
+      "level3_solution": "置$B=(0,0),C=(3,0),D=(1,0)$，则$A=(3/2,3\\sqrt3/2)$。设$\\mathbf u=\\overrightarrow{DA}$，有$\\mathbf u\\cdot\\mathbf u=7$，$\\overrightarrow{DC}\\cdot\\mathbf u=1$。垂足$H=D+\\mathbf u/7=(15/14,3\\sqrt3/14)$。故$\\overrightarrow{HB}=(-15,-3\\sqrt3)/14,\\ \\overrightarrow{HD}=(-1,-3\\sqrt3)/14$。两向量点积为$42/196$，长度的乘积是$\\sqrt{252\\cdot28}/196=84/196$，故$\\cos\\angle BHD=1/2$。因此所求角为$60^\\circ$。",
+      "answer": "$\\angle BHD=60^\\circ$。",
+      "source_ref": "讲义 · 拓展3 · 印刷第 50 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol5/lec04/h10.webp",
+      "related_ids": [
+        "w09",
+        "w10",
+        "v02"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展4 · 中线上的截距调和式",
+      "tier": "L3",
+      "model_tags": [
+        "边上分点与截距",
+        "平行截线与共高面积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$AM$是$\\triangle ABC$的中线，并交$BC$于$M$点，任意作一条直线分别交$AB,AC$于$P,Q$点。求证：$\\frac{AB}{AP}+\\frac{AC}{AQ}=\\frac{2AM}{AN}$。",
+      "level1_hint": "用$\\overrightarrow{AB},\\overrightarrow{AC}$作坐标基准。",
+      "level2_hint": "在这组坐标下$M$的两坐标相等，$PQ$有截距式。",
+      "level3_solution": "以$A$为原点，沿$\\overrightarrow{AB},\\overrightarrow{AC}$取坐标基准，令$p=AP/AB,q=AQ/AC$。按图$P=(p,0),Q=(0,q)$，所以$PQ$的方程为$x/p+y/q=1$。图示$N=AM\\cap PQ$，设$t=AN/AM$。因$M=(1/2,1/2)$，故$N=(t/2,t/2)$。代入得$(t/2)(1/p+1/q)=1$，即$\\frac{AB}{AP}+\\frac{AC}{AQ}=\\frac{2AM}{AN}$。\n编校说明：原文没在题干中定义$N$，按图是$PQ$与中线$AM$的交点。这里$P,Q$在两边上且均不取$A$。若推广到边所在的直线，应使用有向截距并保证交点存在。",
+      "answer": "$\\frac{AB}{AP}+\\frac{AC}{AQ}=\\frac{2AM}{AN}$。",
+      "source_ref": "讲义 · 拓展4 · 印刷第 50 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol5/lec04/h11.webp",
+      "related_ids": [
+        "e11",
+        "e13",
+        "w01"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第1题 · 同侧三角形的两次相似",
+      "tier": "L1",
+      "model_tags": [
+        "对应角与相似链",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知，$B$是$AC$中点，$D,E$在$AC$的同侧，且$\\angle ADB=\\angle CBE,\\ \\angle DAB=\\angle BCE$，求证：$\\angle ADB=\\angle BDE$。",
+      "level1_hint": "先比较$\\triangle ADB,\\triangle CBE$。",
+      "level2_hint": "利用直线$AC$上$B$处的平角找到$\\angle DBE$，再作夹角相等的相似。",
+      "level3_solution": "由两对已知角得$\\triangle ADB\\sim\\triangle CBE$，于是$DB/BE=AB/CE=BC/CE$。设$\\angle ADB=\\theta,\\angle DAB=\\alpha$，则$\\angle ABD=180^\\circ-\\theta-\\alpha$。因$A,B,C$共线且$D,E$在同侧，$\\angle DBE=180^\\circ-\\angle ABD-\\angle EBC=\\alpha=\\angle BCE$。由$DB/BE=BC/CE$及这对夹角得到$\\triangle DBE\\sim\\triangle BCE$。所以$\\angle BDE=\\angle CBE=\\angle ADB$。",
+      "answer": "$\\angle ADB=\\angle BDE$。",
+      "source_ref": "练习册 · 复习巩固第1题 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol5/lec04/w01.webp",
+      "related_ids": [
+        "h02",
+        "h03",
+        "h06"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第2题 · 变动分点下的第一垂足性质",
+      "tier": "L1",
+      "model_tags": [
+        "垂足与点积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在$\\triangle ABC$中，$AD\\perp BC$于$D$，$E$是$AD$上一点，且满足$AE:ED=CD:DB$，过$D$作$DF\\perp BE$于$F$，连结$AF,FC$。证明：$AF\\perp FC$。",
+      "level1_hint": "取$D$作原点、$BC$作横轴。",
+      "level2_hint": "$DF\\perp BE$同时给出$F\\cdot B=F\\cdot E=F\\cdot F$。",
+      "level3_solution": "取$D=(0,0),B=(-b,0),C=(c,0),E=(0,e),A=(0,h)$，$b,c,e>0$，$h/e=1+c/b$。以下用点名表示位置向量。$DF\\perp BE$且$F\\in BE$，故$F\\cdot B=F\\cdot E=F\\cdot F$。又$C=-(c/b)B,A=(1+c/b)E$，所以$F\\cdot A+F\\cdot C=F\\cdot F$。再以$A\\cdot C=0$展开$(A-F)\\cdot(C-F)$，结果等于零，故$AF\\perp FC$。",
+      "answer": "$AF\\perp FC$。",
+      "source_ref": "练习册 · 复习巩固第2题 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol5/lec04/w02.webp",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h07"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第3题 · 变动分点下的第二垂足性质",
+      "tier": "L1",
+      "model_tags": [
+        "垂足与点积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知$\\triangle ABC$中，$AD\\perp BC$于$D$，$DE\\perp AC$于$E$，$F$是$DE$上一点，且满足$DF:FE=CD:BD$，求证$AF\\perp BE$。",
+      "level1_hint": "把$F$写为$E$的位置向量的固定倍数。",
+      "level2_hint": "从$DE\\perp AC$得$A\\cdot E=C\\cdot E=E\\cdot E$。",
+      "level3_solution": "取$D$为原点，设$B=(-b,0),C=(c,0),A=(0,h)$，其中$b,c,h>0$。记$\\lambda=c/(b+c)$，分点比给出$F=\\lambda E$。由$DE\\perp AC$可得$A\\cdot E=C\\cdot E=E\\cdot E$，这里点名表示位置向量。又$A\\cdot B=0$，$B=-(b/c)C$，所以$(A-F)\\cdot(E-B)=|E|^2(1-\\lambda-\\lambda b/c)=0$。因此$AF\\perp BE$。",
+      "answer": "$AF\\perp BE$。",
+      "source_ref": "练习册 · 复习巩固第3题 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol5/lec04/w03.webp",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h07"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第4题 · 垂心和垂足构成相似",
+      "tier": "L1",
+      "model_tags": [
+        "对应角与相似链",
+        "垂足与点积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，锐角$\\triangle ABC$中，$AD,BE,CF$是三条高，$DM\\perp BE$于$M$，$DN\\perp CF$于$N$。求证：$\\triangle DMN\\sim\\triangle ABC$。",
+      "level1_hint": "把三高交点$H$标出来。",
+      "level2_hint": "$D,M,H,N$在以$DH$为直径的圆上，用同弦所对的角转移顶点。",
+      "level3_solution": "设三高交于$H$。$\\angle DMH=\\angle DNH=90^\\circ$，故$D,M,H,N$共圆。由于$\\triangle ABC$是锐角三角形，$H$在$D$正上方，$B,C$在底边$BC$，所以从$H$看，$M,N$分别位于射线$HB,HC$上：这两条射线与$HD$成锐角，垂足沿相应的正向。于是$\\angle DMN=\\angle DHN$，这是$AD$与$CF$所夹的锐角，等于$\\angle ABC$。同理$\\angle DNM=\\angle DHM=\\angle ACB$，故两三角形相似。",
+      "answer": "$\\triangle DMN\\sim\\triangle ABC$。",
+      "source_ref": "练习册 · 复习巩固第4题 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol5/lec04/w04.webp",
+      "related_ids": [
+        "h01",
+        "h07",
+        "h02"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第5题 · 角平分线分边后的根式",
+      "tier": "L1",
+      "model_tags": [
+        "对应角与相似链",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在$\\mathrm{Rt}\\triangle ABC$中，$\\angle C=90^\\circ$，$BC=2AC$，$AD$是$\\angle BAC$的平分线，求证：$AB+2BD=5AC$。",
+      "level1_hint": "以$AC$作为长度单位。",
+      "level2_hint": "用角平分线定理表示$BD$，再化简含$\\sqrt5$的式子。",
+      "level3_solution": "设$AC=a$，则$BC=2a$，勾股定理给$AB=\\sqrt5a$。由角平分线定理，$BD/DC=AB/AC=\\sqrt5$，故$BD=2a\\sqrt5/(1+\\sqrt5)$。因此$AB+2BD=a(\\sqrt5+4\\sqrt5/(1+\\sqrt5))=a(\\sqrt5+\\sqrt5(\\sqrt5-1))=5a$，即所证。",
+      "answer": "$AB+2BD=5AC$。",
+      "source_ref": "练习册 · 复习巩固第5题 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol5/lec04/w05.webp",
+      "related_ids": [
+        "h02",
+        "h03",
+        "h06"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第6题 · 角平分线上的垂足与两比值",
+      "tier": "L1",
+      "model_tags": [
+        "垂足与点积",
+        "对应角与相似链"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，直角三角形$ABC$中，$\\angle C=90^\\circ$，$BD$是角平分线，$CE\\perp BD$于$E$。求证：\n（1）$\\frac{AB}{AC}=\\frac{BD}{2CE}$。\n（2）$\\frac{BC}{AB}=\\frac{BE^2-DE^2}{BD^2}$。",
+      "level1_hint": "设$\\angle CBD=\\theta$，使$\\angle ABC=2\\theta$。",
+      "level2_hint": "由直角三角形写出$CE,BE$，再用$BE+DE=BD$。",
+      "level3_solution": "（1）从$\\mathrm{Rt}\\triangle BCD$得$BC=BD\\cos\\theta$，从$\\mathrm{Rt}\\triangle BCE$得$CE=BC\\sin\\theta$。所以$BD/(2CE)=1/(2\\sin\\theta\\cos\\theta)=1/\\sin(2\\theta)=AB/AC$。\n（2）再由$\\mathrm{Rt}\\triangle BCE$得$BE=BC\\cos\\theta=BD\\cos^2\\theta$，与$DE=BD-BE=BD\\sin^2\\theta$相减平方，得到$(BE^2-DE^2)/BD^2=\\cos^4\\theta-\\sin^4\\theta=\\cos(2\\theta)=BC/AB$。",
+      "answer": "（1）$\\frac{AB}{AC}=\\frac{BD}{2CE}$。\n（2）$\\frac{BC}{AB}=\\frac{BE^2-DE^2}{BD^2}$。",
+      "source_ref": "练习册 · 复习巩固第6题 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol5/lec04/w06.webp",
+      "related_ids": [
+        "h01",
+        "h07",
+        "h04"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "补充练习第1题 · 等边三角形截出相似与双空",
+      "tier": "L3",
+      "model_tags": [
+        "对应角与相似链",
+        "平行截线与共高面积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，边长为1的等边$\\triangle ABC$，$BC$上有一点$D$，$BD=\\frac13$，$AC$上有一点$E$，$\\angle ADE=60^\\circ$，则$EC=$____，$S_{\\triangle ADE}=$____。",
+      "level1_hint": "找$\\triangle ADE$与$\\triangle ACD$的两个对应角。",
+      "level2_hint": "得到$AE=AD^2/AC$，再选$AC$作面积计算的底边方向。",
+      "level3_solution": "因$E$在$AC$上，$\\angle DAE=\\angle CAD$。又$\\angle ADE=\\angle ACD=60^\\circ$，故$\\triangle ADE\\sim\\triangle ACD$，于是$AE=AD^2/AC$。在$\\triangle ACD$中，$AC=1,CD=2/3$，余弦定理给$AD^2=1+(2/3)^2-2\\cdot(2/3)\\cos60^\\circ=7/9$。所以第一空$EC=1-7/9=2/9$。$\\triangle ADE$与$\\triangle ADC$对直线$AC$共高，故第二空$S_{\\triangle ADE}=(7/9)S_{\\triangle ADC}=(7/9)(2/3)(\\sqrt3/4)=7\\sqrt3/54$。",
+      "answer": "$EC=\\frac29$，$S_{\\triangle ADE}=\\frac{7\\sqrt3}{54}$。",
+      "source_ref": "练习册 · 补充练习第1题 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol5/lec04/w07.webp",
+      "related_ids": [
+        "h09",
+        "v01",
+        "h01"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "补充练习第2题 · 正方形边上的等长分点",
+      "tier": "L3",
+      "model_tags": [
+        "垂足与点积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，正方形$ABCD$中，$E,F$分别为$AD,AB$边上一点，且满足$AE=AF$，$AG\\perp BE$于$G$，连结$CG,FG$，求证：$CG\\perp FG$。",
+      "level1_hint": "让正方形两条邻边作为坐标轴。",
+      "level2_hint": "$G$在$BE$上给出截距式。垂足条件又让$G\\cdot G=G\\cdot B$。",
+      "level3_solution": "设$A=(0,0),B=(a,0),C=(a,a),E=(0,t),F=(t,0)$，其中$0<t\\le a$。写$G=(x,y)$。$G\\in BE$给出$tx+ay=at$，由$AG\\perp BE$有$G\\cdot G=G\\cdot B=ax$。展开$(C-G)\\cdot(F-G)$，得到$at-(a+t)x-ay+ax=at-tx-ay=0$，所以$CG\\perp FG$。\n编校说明：若$E=F=A$，则$G=F$，图中的$FG$不构成直线。所求垂直以两线存在为前提。",
+      "answer": "$CG\\perp FG$。",
+      "source_ref": "练习册 · 补充练习第2题 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol5/lec04/w08.webp",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h07"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习第3题 · 共中点的两个正三角形",
+      "tier": "L3",
+      "model_tags": [
+        "等边或正方形的转角",
+        "垂足与点积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，$\\triangle ABC$和$\\triangle A'B'C'$均为正三角形，$BC$和$B_1C_1$的中点均为$D$。求证$AA_1\\perp CC_1$。",
+      "level1_hint": "沿两段半底边分别转$90^\\circ$得到对应的高。",
+      "level2_hint": "取逆时针旋转算子$J$，图中的两个顶点都在同向旋转的一侧。",
+      "level3_solution": "以共同的中点$D$为原点，记$J$为逆时针旋转$90^\\circ$。按图，两条半底边$\\overrightarrow{DC},\\overrightarrow{DC_1}$分别旋转后指向$\\overrightarrow{DA},\\overrightarrow{DA_1}$，而等边三角形的高均为该半底边长的$\\sqrt3$倍。因此$\\overrightarrow{DA}=\\sqrt3J(\\overrightarrow{DC})$，$\\overrightarrow{DA_1}=\\sqrt3J(\\overrightarrow{DC_1})$。相减得到$\\overrightarrow{AA_1}=\\sqrt3J(\\overrightarrow{CC_1})$，故所求垂直。\n编校说明：原文先写撇号，之后用下标$1$，两种标记按图指同一组顶点。两三角形按图的同向顶点次序取点，且对应连线须存在。",
+      "answer": "$AA_1\\perp CC_1$。",
+      "source_ref": "练习册 · 补充练习第3题 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol5/lec04/w09.webp",
+      "related_ids": [
+        "h10",
+        "v02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第4题 · 共顶点正方形的三条连线",
+      "tier": "L3",
+      "model_tags": [
+        "等边或正方形的转角",
+        "垂足与点积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，大正方形$ABCD$及小正方形$AEFG$共顶点$A$，连$BE,CF,DG$，求$BE:CF:DG$。",
+      "level1_hint": "同时把两正方形从$A$出发的对应边转$90^\\circ$。",
+      "level2_hint": "令$\\mathbf v=\\overrightarrow{BE}$，则$\\overrightarrow{DG}=J(\\mathbf v)$，且$\\overrightarrow{CF}=\\mathbf v+J(\\mathbf v)$。",
+      "level3_solution": "以$A$为原点，设$J$是逆时针旋转$90^\\circ$。从$D=J(B),G=J(E)$得$\\overrightarrow{DG}=J(E-B)$。又$C=B+D,F=E+G$，所以$\\overrightarrow{CF}=(E-B)+J(E-B)$。两个相加向量等长且垂直，故$CF=\\sqrt2\\,BE$，同时$DG=BE$。两正方形大小不同保证$BE$非零。",
+      "answer": "$BE:CF:DG=1:\\sqrt2:1$。",
+      "source_ref": "练习册 · 补充练习第4题 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol5/lec04/w10.webp",
+      "related_ids": [
+        "h10",
+        "v02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第5题 · 外作正三角形的两个中心角",
+      "tier": "L3",
+      "model_tags": [
+        "等边或正方形的转角",
+        "对应角与相似链"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，从$\\triangle ABC$向外作正$\\triangle ACE$和正$\\triangle BCF$，$O_1,O_2$分别依次是正三角形的中心，$D$是$AB$中点，求证：$\\angle EDO_1=\\angle FDO_2$。",
+      "level1_hint": "以$D$为原点，用$A$与$B$的位置向量互为相反向量。",
+      "level2_hint": "分别把外作顶点写成$60^\\circ$旋转。尝试将$DO_1$与$DF$比较、将$DO_2$与$DE$比较。",
+      "level3_solution": "以$D$为原点，记$A,C$的位置向量为$\\mathbf a,\\mathbf c$，故$B=-\\mathbf a$。令$J$表示逆时针旋转$90^\\circ$。按图向外转$60^\\circ$得$E=(\\mathbf a+\\mathbf c)/2+(\\sqrt3/2)J(\\mathbf c-\\mathbf a)$，$F=(\\mathbf c-\\mathbf a)/2-(\\sqrt3/2)J(\\mathbf c+\\mathbf a)$。用正三角形中心是三个顶点的平均，计算得到$O_1=(\\mathbf a+\\mathbf c+E)/3=J(F)/\\sqrt3$，$O_2=(-\\mathbf a+\\mathbf c+F)/3=-J(E)/\\sqrt3$。于是把射线$DF,DO_2$同时逆时针转$90^\\circ$，分别得到$DO_1,DE$的方向，夹角不变。",
+      "answer": "$\\angle EDO_1=\\angle FDO_2$。",
+      "source_ref": "练习册 · 补充练习第5题 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol5/lec04/w11.webp",
+      "related_ids": [
+        "h06",
+        "h05",
+        "h10"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "补充练习第6题 · 平行四边形两垂足的截线",
+      "tier": "L3",
+      "model_tags": [
+        "垂足与点积",
+        "边上分点与截距"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知平行四边形$ABCD$，$C$在边$AD,AB$上的射影分别是$M,N$，$NM$延长后与$BD$延长线交于$P$，求证：$PC\\perp AC$。",
+      "level1_hint": "沿$\\overrightarrow{AB},\\overrightarrow{AD}$取坐标基准。",
+      "level2_hint": "两个垂足给出截距，$BD$上的点满足两个坐标相加为1。",
+      "level3_solution": "以$A$为原点，设$\\mathbf u=\\overrightarrow{AB},\\mathbf v=\\overrightarrow{AD},s=\\mathbf u\\cdot\\mathbf v$，则$C=\\mathbf u+\\mathbf v$。按投影，$N=(1+s/|\\mathbf u|^2)\\mathbf u=n\\mathbf u$，$M=(1+s/|\\mathbf v|^2)\\mathbf v=m\\mathbf v$。设$P=x\\mathbf u+y\\mathbf v$，$P\\in BD$给出$x+y=1$。若$n,m\\ne0$，$P\\in NM$又给$x/n+y/m=1$。两式相减并约去$s$得$x/(|\\mathbf u|^2+s)+y/(|\\mathbf v|^2+s)=0$。由$x-1=-y,y-1=-x$，可直接算出$(P-C)\\cdot C=-y(|\\mathbf u|^2+s)-x(|\\mathbf v|^2+s)=0$，从而$PC\\perp AC$。\n编校说明：题图要求两直线有唯一交点，因此$s=0$时$N=B,M=D$、直线重合的情形不适用。若只按题图明确的延长线交点，两个垂足都不为$A$。若将某一垂足的端点$A$纳入且仍取直线交点，例如$N=A$，则$P=D$且$PC\\parallel AB\\perp AC$。$M=A$同理。",
+      "answer": "$PC\\perp AC$。",
+      "source_ref": "练习册 · 补充练习第6题 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol5/lec04/w12.webp",
+      "related_ids": [
+        "h04",
+        "h01",
+        "h07"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "补充练习第7题 · 两次投影后的面积比",
+      "tier": "L3",
+      "model_tags": [
+        "平行截线与共高面积",
+        "垂足与点积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知在$\\mathrm{Rt}\\triangle ABC$中，$\\angle C=90^\\circ$，$BC=1,AC=2$，$CD\\perp AB,\\ DE\\perp BC,\\ DF\\perp AC$，求$S_{\\triangle BEF}:S_{\\triangle AEF}$。",
+      "level1_hint": "让$CA,CB$分别成为坐标轴。",
+      "level2_hint": "先求$D$，再从$E,F$的坐标分别确定面积的底和高。",
+      "level3_solution": "置$C=(0,0),A=(2,0),B=(0,1)$，则$AB$为$x+2y=2$。从原点作垂线的方向为$(1,2)$，故$D=(2/5,4/5)$。于是$E=(0,4/5),F=(2/5,0)$。$\\triangle BEF$以$BE$为底，面积为$(1-4/5)(2/5)/2=1/25$。$\\triangle AEF$以$AF$为底，面积为$(2-2/5)(4/5)/2=16/25$。两面积之比为$1:16$。",
+      "answer": "$1:16$。",
+      "source_ref": "练习册 · 补充练习第7题 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol5/lec04/w13.webp",
+      "related_ids": [
+        "h08",
+        "h09",
+        "h11"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "梯形中由面积倒推上底",
+      "tier": "L2",
+      "model_tags": [
+        "平行截线与共高面积",
+        "对应角与相似链"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "在梯形$BCED$中，$BC\\parallel DE$，对角线$BE,CD$相交于$O$，且$S_{\\triangle BOC}=36,S_{\\triangle DOE}=9$。求$BC:DE$以及$S_{\\triangle BOD}$。",
+      "level1_hint": "平行底边给出两个相似三角形。",
+      "level2_hint": "面积比开平方得到边长比，再用对角线上的共高面积。",
+      "level3_solution": "$\\triangle BOC\\sim\\triangle EOD$，面积比为$36:9=4:1$，故线段比$BC:DE=BO:OE=2:1$。$\\triangle BOD$和$\\triangle EOD$相对于$BE$共高，面积比同为$2:1$，所以$S_{\\triangle BOD}=2\\cdot9=18$。",
+      "answer": "$BC:DE=2:1$，$S_{\\triangle BOD}=18$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h09",
+        "w07",
+        "h08"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "45度旋转形成三条长度",
+      "tier": "L2",
+      "model_tags": [
+        "等边或正方形的转角",
+        "垂足与点积"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "平面内的两个非零向量$\\mathbf u,\\mathbf v$等长，$\\mathbf v$由$\\mathbf u$逆时针转$90^\\circ$得到。若$|\\mathbf u+\\mathbf v|=6$，求$|\\mathbf u|$与$\\mathbf u+\\mathbf v$和$\\mathbf u$所夹角。",
+      "level1_hint": "两个向量可作为等腰直角三角形的两条直角边。",
+      "level2_hint": "长度平方用点积展开，角用等腰直角三角形求。",
+      "level3_solution": "设共同长度为$r>0$，因二者垂直，有$|\\mathbf u+\\mathbf v|^2=|\\mathbf u|^2+|\\mathbf v|^2=2r^2$。故$r=\\sqrt{36/2}=3\\sqrt2$。和向量是两向量围出的正方形的一条对角线，在夹角内部平分$90^\\circ$角，故所求夹角为$45^\\circ$。",
+      "answer": "$|\\mathbf u|=3\\sqrt2$，夹角为$45^\\circ$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h10",
+        "w09",
+        "w10"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "中线交点的长度比",
+      "tier": "L2",
+      "model_tags": [
+        "边上分点与截距",
+        "平行截线与共高面积"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "在$\\triangle ABC$中，$M$为$BC$中点，$P,Q$分别在$AB,AC$上，$AP/AB=1/3,AQ/AC=2/3$。令$N=AM\\cap PQ$，求$AN/AM$。",
+      "level1_hint": "用两个截距的倒数取平均。",
+      "level2_hint": "点$N$沿中线前进一段时，两坐标同时按同一比例变化。",
+      "level3_solution": "以$A$为原点、两边为坐标基准。$PQ$满足$3x+\\frac32y=1$。若$AN/AM=t$，则$N=(t/2,t/2)$，代入有$3t/2+3t/4=1$，故$t=4/9$。",
+      "answer": "$\\frac49$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h08",
+        "h11",
+        "h02"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "三等分点的斜线截距",
+      "tier": "L2",
+      "model_tags": [
+        "边上分点与截距",
+        "对应角与相似链"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "在$\\triangle ABC$中，$M$在$BC$上且$BM=BC/3$。直线$PQ$交两边$AB,AC$于$P,Q$，且$AP=AB/2,AQ=AC/4$。若$N=AM\\cap PQ$，求$AN/AM$。",
+      "level1_hint": "把$M$的坐标写成$(2/3,1/3)$。",
+      "level2_hint": "$N=tM$，用直线$PQ$的方程求$t$。",
+      "level3_solution": "以$\\overrightarrow{AB},\\overrightarrow{AC}$作基准，$P=(1/2,0),Q=(0,1/4)$，故$PQ$为$2x+4y=1$。若$t=AN/AM$，则$N=(2t/3,t/3)$，代入得到$8t/3=1$，所以$t=3/8$。",
+      "answer": "$\\frac38$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h02",
+        "h03",
+        "h06"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "由交点反求截线位置",
+      "tier": "L3",
+      "model_tags": [
+        "边上分点与截距",
+        "平行截线与共高面积"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "在$\\triangle ABC$中，$BM:MC=1:2$。$P,Q$在$AB,AC$上，满足$AP/AB=1/2$。若$N=AM\\cap PQ$且$AN/AM=3/7$，求$AQ/AC$及$S_{\\triangle APQ}/S_{\\triangle ABC}$。",
+      "level1_hint": "先找$N$的两个坐标。",
+      "level2_hint": "用直线截距式反求$Q$，再用从同一个顶点出发的两边比例求面积比。",
+      "level3_solution": "以两边向量作基准，则$M=(2/3,1/3)$，$N=(2/7,1/7)$。若$q=AQ/AC$，直线$PQ$为$2x+y/q=1$。代入$N$，得$4/7+1/(7q)=1$，故$q=1/3$。以$\\angle PAQ=\\angle BAC$求面积，公共角的正弦约去，面积比为$(AP/AB)(AQ/AC)=1/6$。",
+      "answer": "$AQ/AC=\\frac13$，$S_{\\triangle APQ}/S_{\\triangle ABC}=\\frac16$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h08",
+        "h11",
+        "h02"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "由边翼面积和顶角面积恢复全图",
+      "tier": "L4",
+      "model_tags": [
+        "平行截线与共高面积",
+        "对应角与相似链"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "$\\triangle ABC$内取$D\\in AB,E\\in AC$，使$DE\\parallel BC$，$BE,CD$交于$O$。已知$S_{\\triangle BOD}=24,S_{\\triangle ADE}=27$，且$DE:BC=3:5$。三项数据是否相容？若把$S_{\\triangle ADE}$改为相容的数，求这一数及$S_{\\triangle ABC}$。",
+      "level1_hint": "用相似写出$\\triangle ODE$、$\\triangle ADE$的面积。",
+      "level2_hint": "两个内三角形的面积能先确定梯形，再把梯形视为大三角形减去顶端小三角形。",
+      "level3_solution": "由$\\triangle ODE\\sim\\triangle OCB$可得$OE/OB=3/5$。用$D$到$BE$的公共高，得$S_{\\triangle DOE}=24\\cdot3/5=72/5$。于是$S_{\\triangle BOC}=(72/5)(5/3)^2=40$，另一侧$S_{\\triangle COE}=24$（同底$DE$的两个三角形各减去$S_{\\triangle DOE}$）。所以梯形面积为$40+24+24+72/5=512/5$。又$\\triangle ADE\\sim\\triangle ABC$，顶端面积占全图$9/25$，梯形占$16/25$。全图面积为$(512/5)(25/16)=160$，顶端为$160\\cdot9/25=288/5$。这与27不同，因此给出的三项数据不相容。",
+      "answer": "三项数据不相容。应改为$S_{\\triangle ADE}=\\frac{288}{5}$，此时$S_{\\triangle ABC}=160$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h09",
+        "w07",
+        "v01"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "同底截线的交点分割面积",
+      "tier": "L4",
+      "model_tags": [
+        "边上分点与截距",
+        "平行截线与共高面积"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "在$\\triangle ABC$中，$M$为$BC$中点。点$P,Q$分别在$AB,AC$上，$N=AM\\cap PQ$。已知$AN=\\frac25 AM$且$S_{\\triangle APQ}=\\frac3{16}S_{\\triangle ABC}$。求$AP/AB,AQ/AC$的所有可能有序对，再求$PN:NQ$。",
+      "level1_hint": "设两截距的比值为$p,q$，一个条件给出倒数和，另一个给出乘积。",
+      "level2_hint": "先解关于$p,q$的和与积，再按$N$的坐标比较$PN,NQ$。",
+      "level3_solution": "设$p=AP/AB,q=AQ/AC$。以$A$为原点、两边为基准，$N=(1/5,1/5)$，故截距式给$(1/5)(1/p+1/q)=1$。由面积式得$pq=3/16$，于是$p+q=15/16$。代入二次式$X^2-(15/16)X+3/16=0$，两根为$(15-\\sqrt{33})/32,(15+\\sqrt{33})/32$，均在$(0,1)$内，故任一先后次序均可。为求比值，记$\\lambda=PN/PQ$，则$N=(1-\\lambda)P+\\lambda Q$，两坐标相等给出$(1-\\lambda)p=\\lambda q$，所以$PN:NQ=p:q$。",
+      "answer": "令$r=(15-\\sqrt{33})/32,\\ s=(15+\\sqrt{33})/32$。$(AP/AB,AQ/AC)$为$(r,s)$或$(s,r)$，相应的$PN:NQ$为$r:s$或$s:r$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h08",
+        "h11",
+        "e11"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "对应角与相似链",
+      "when": "三等角、平行截线、给定同角",
+      "content": "标明角的顶点和两条边，再按对应顺序写出两个相似三角形。必要时通过中间三角形传递比例。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h06",
+        "h07",
+        "h09",
+        "w01",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w11",
+        "v01",
+        "e12",
+        "c01"
+      ]
+    },
+    {
+      "title": "垂足与点积",
+      "when": "中垂线、两次投影、已知垂直",
+      "content": "先选两条垂直方向作轴。垂足在目标直线上，且垂足连回原点的向量与直线方向点积为零。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h07",
+        "h10",
+        "w02",
+        "w03",
+        "w04",
+        "w06",
+        "w08",
+        "w09",
+        "w10",
+        "w12",
+        "w13",
+        "v02"
+      ]
+    },
+    {
+      "title": "等边或正方形的转角",
+      "when": "含多个等边三角形或正方形",
+      "content": "用同一方向的固定角度旋转已知边。检测向量的端点和方向后再比较长度及夹角。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h10",
+        "w09",
+        "w10",
+        "w11",
+        "v02"
+      ]
+    },
+    {
+      "title": "边上分点与截距",
+      "when": "中线、分点比、辅助交点",
+      "content": "用同一组基准边表示位置，联立直线方程，再把坐标比换成题目中的边长比。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h08",
+        "h11",
+        "w01",
+        "w02",
+        "w03",
+        "w05",
+        "w08",
+        "w12",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "平行截线与共高面积",
+      "when": "求面积或由面积倒推线段",
+      "content": "先辨识共高、共底或相似关系，作精确面积分割。相似比是长度之比，面积比需平方。",
+      "question_ids": [
+        "h08",
+        "h09",
+        "h11",
+        "w07",
+        "w13",
+        "v01",
+        "e11",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

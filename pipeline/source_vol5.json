@@ -1,0 +1,281 @@
+{
+  "id": "vol5",
+  "title": "第 5 期",
+  "chapter_start": 13,
+  "books": {
+    "handout": "03.初中数学竞赛-第5期（讲义）.pdf",
+    "workbook": "04.初中数学竞赛-第5期（练习册）.pdf"
+  },
+  "page_coverage": {
+    "handout": [
+      4,
+      195
+    ],
+    "workbook": [
+      3,
+      131
+    ]
+  },
+  "lectures": {
+    "lec01": {
+      "chapter": "相似篇章",
+      "title": "比例线段与相似三角形的判定",
+      "pages": {
+        "handout": [
+          4,
+          17
+        ],
+        "workbook": [
+          3,
+          22
+        ]
+      },
+      "counts": {
+        "handout": [
+          12,
+          21
+        ],
+        "workbook": [
+          23,
+          48
+        ]
+      }
+    },
+    "lec02": {
+      "chapter": "相似篇章",
+      "title": "相似模型（一）",
+      "pages": {
+        "handout": [
+          18,
+          31
+        ],
+        "workbook": [
+          23,
+          29
+        ]
+      },
+      "counts": {
+        "handout": [
+          16,
+          27
+        ],
+        "workbook": [
+          16,
+          17
+        ]
+      }
+    },
+    "lec03": {
+      "chapter": "相似篇章",
+      "title": "相似模型（二）",
+      "pages": {
+        "handout": [
+          32,
+          44
+        ],
+        "workbook": [
+          30,
+          35
+        ]
+      },
+      "counts": {
+        "handout": [
+          13,
+          25
+        ],
+        "workbook": [
+          11,
+          14
+        ]
+      }
+    },
+    "lec04": {
+      "chapter": "相似篇章",
+      "title": "相似三角形综合",
+      "pages": {
+        "handout": [
+          45,
+          53
+        ],
+        "workbook": [
+          36,
+          41
+        ]
+      },
+      "counts": {
+        "handout": [
+          11,
+          13
+        ],
+        "workbook": [
+          13,
+          14
+        ]
+      }
+    },
+    "lec05": {
+      "chapter": "相似篇章",
+      "title": "Menelaus定理与Ceva定理",
+      "pages": {
+        "handout": [
+          54,
+          67
+        ],
+        "workbook": [
+          42,
+          47
+        ]
+      },
+      "counts": {
+        "handout": [
+          17,
+          22
+        ],
+        "workbook": [
+          12,
+          12
+        ]
+      }
+    },
+    "lec06": {
+      "chapter": "圆篇章",
+      "title": "圆的基本性质",
+      "pages": {
+        "handout": [
+          68,
+          83
+        ],
+        "workbook": [
+          48,
+          64
+        ]
+      }
+    },
+    "lec07": {
+      "chapter": "圆篇章",
+      "title": "直线与圆的位置关系",
+      "pages": {
+        "handout": [
+          84,
+          96
+        ],
+        "workbook": [
+          65,
+          71
+        ]
+      }
+    },
+    "lec08": {
+      "chapter": "圆篇章",
+      "title": "圆幂定理",
+      "pages": {
+        "handout": [
+          97,
+          107
+        ],
+        "workbook": [
+          72,
+          77
+        ]
+      }
+    },
+    "lec09": {
+      "chapter": "圆篇章",
+      "title": "圆与圆的位置关系",
+      "pages": {
+        "handout": [
+          108,
+          120
+        ],
+        "workbook": [
+          78,
+          83
+        ]
+      }
+    },
+    "lec10": {
+      "chapter": "圆篇章",
+      "title": "圆中的全等与相似",
+      "pages": {
+        "handout": [
+          121,
+          131
+        ],
+        "workbook": [
+          84,
+          89
+        ]
+      }
+    },
+    "lec11": {
+      "chapter": "函数篇章",
+      "title": "坐标系与函数初步",
+      "pages": {
+        "handout": [
+          132,
+          146
+        ],
+        "workbook": [
+          90,
+          105
+        ]
+      }
+    },
+    "lec12": {
+      "chapter": "函数篇章",
+      "title": "一次函数的图象和性质",
+      "pages": {
+        "handout": [
+          147,
+          160
+        ],
+        "workbook": [
+          106,
+          111
+        ]
+      }
+    },
+    "lec13": {
+      "chapter": "函数篇章",
+      "title": "一次函数与一次方程和不等式",
+      "pages": {
+        "handout": [
+          161,
+          169
+        ],
+        "workbook": [
+          112,
+          118
+        ]
+      }
+    },
+    "lec14": {
+      "chapter": "函数篇章",
+      "title": "反比例函数",
+      "pages": {
+        "handout": [
+          170,
+          184
+        ],
+        "workbook": [
+          119,
+          125
+        ]
+      }
+    },
+    "lec15": {
+      "chapter": "函数篇章",
+      "title": "一次函数与反比例函数综合",
+      "pages": {
+        "handout": [
+          185,
+          195
+        ],
+        "workbook": [
+          126,
+          131
+        ]
+      }
+    }
+  }
+}

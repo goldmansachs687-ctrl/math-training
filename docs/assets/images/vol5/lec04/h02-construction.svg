@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 248" role="img" aria-labelledby="title desc">
+  <title id="title">例2的辅助线 FG</title>
+  <desc id="desc">连接 F 和 G。原题的两条交线相交于 C，FCG 为直角三角形。</desc>
+  <rect width="256" height="248" fill="white"/>
+  <g fill="none" stroke="#57677a" stroke-width="1.65" stroke-linecap="round">
+    <path d="M32 32H208M32 32 208 208M208 32 76 164M120 32 76 164M120 32 208 208"/>
+    <path d="M114 114 120 108 126 114" stroke="#116998"/>
+  </g>
+  <path d="M98 98 149.33 90.67" stroke="#1684b5" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#223447" font-family="sans-serif" font-size="14" font-weight="600">
+    <text x="24" y="24">A</text><text x="117" y="24">M</text><text x="212" y="28">B</text>
+    <text x="86" y="99">F</text><text x="156" y="93">G</text><text x="119" y="138">C</text>
+    <text x="64" y="179">D</text><text x="211" y="222">E</text>
+  </g>
+</svg>

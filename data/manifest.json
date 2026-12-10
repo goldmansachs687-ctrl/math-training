@@ -449,6 +449,123 @@
           "data_path": "./data/vol4b/lec08.json"
         }
       ]
+    },
+    {
+      "id": "vol5",
+      "title": "第 5 期",
+      "chapter_start": 13,
+      "lectures": [
+        {
+          "id": "lec01",
+          "number": 1,
+          "chapter": "相似篇章",
+          "title": "比例线段与相似三角形的判定",
+          "status": "ready",
+          "data_path": "./data/vol5/lec01.json"
+        },
+        {
+          "id": "lec02",
+          "number": 2,
+          "chapter": "相似篇章",
+          "title": "相似模型（一）",
+          "status": "ready",
+          "data_path": "./data/vol5/lec02.json"
+        },
+        {
+          "id": "lec03",
+          "number": 3,
+          "chapter": "相似篇章",
+          "title": "相似模型（二）",
+          "status": "ready",
+          "data_path": "./data/vol5/lec03.json"
+        },
+        {
+          "id": "lec04",
+          "number": 4,
+          "chapter": "相似篇章",
+          "title": "相似三角形综合",
+          "status": "ready",
+          "data_path": "./data/vol5/lec04.json"
+        },
+        {
+          "id": "lec05",
+          "number": 5,
+          "chapter": "相似篇章",
+          "title": "Menelaus定理与Ceva定理",
+          "status": "ready",
+          "data_path": "./data/vol5/lec05.json"
+        },
+        {
+          "id": "lec06",
+          "number": 6,
+          "chapter": "圆篇章",
+          "title": "圆的基本性质",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec07",
+          "number": 7,
+          "chapter": "圆篇章",
+          "title": "直线与圆的位置关系",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec08",
+          "number": 8,
+          "chapter": "圆篇章",
+          "title": "圆幂定理",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec09",
+          "number": 9,
+          "chapter": "圆篇章",
+          "title": "圆与圆的位置关系",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec10",
+          "number": 10,
+          "chapter": "圆篇章",
+          "title": "圆中的全等与相似",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec11",
+          "number": 11,
+          "chapter": "函数篇章",
+          "title": "坐标系与函数初步",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec12",
+          "number": 12,
+          "chapter": "函数篇章",
+          "title": "一次函数的图象和性质",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec13",
+          "number": 13,
+          "chapter": "函数篇章",
+          "title": "一次函数与一次方程和不等式",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec14",
+          "number": 14,
+          "chapter": "函数篇章",
+          "title": "反比例函数",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec15",
+          "number": 15,
+          "chapter": "函数篇章",
+          "title": "一次函数与反比例函数综合",
+          "status": "coming_soon"
+        }
+      ]
     }
   ]
 }

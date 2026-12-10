@@ -1,0 +1,1731 @@
+{
+  "id": "lec02",
+  "title": "相似模型（一）",
+  "handout_summary": [
+    {
+      "title": "平行截线",
+      "content": "按角度确认顶点对应，用同一比例换算相应底、腰、高。"
+    },
+    {
+      "title": "共点线束",
+      "content": "两条被截线平行时用统一位似；不平行时给射线设置坐标参数。"
+    },
+    {
+      "title": "角平分线比例",
+      "content": "使用内外角平分线定理。区分图上内点、外点及有向长度。"
+    },
+    {
+      "title": "三平行与交叉线",
+      "content": "两组相似中分别列出底边两段的份额，相加等于一。"
+    },
+    {
+      "title": "内接正方形与矩形",
+      "content": "以平行底边的横截线确定上方小三角形，用相似表示宽、高。"
+    },
+    {
+      "title": "坐标与共线",
+      "content": "沿底边和垂向等合适方向取坐标，联立直线；使用有向差区分点序。"
+    },
+    {
+      "title": "相似与面积",
+      "content": "保持对应高，用面积比例和相似合并条件，正值及图形位置须同时核实。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview18",
+      "book": "handout",
+      "kind": "map",
+      "title": "相似模型（一） · 知识互联网",
+      "blocks": [
+        {
+          "page": 18,
+          "image_path": "./assets/images/vol5/lec02/overview18.webp",
+          "caption": "相似模型（一） · 知识互联网"
+        },
+        {
+          "page": 18,
+          "text": "平行模型、平行模型的拓展应用。"
+        }
+      ]
+    },
+    {
+      "id": "guide19",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 平行与线束模型",
+      "blocks": [
+        {
+          "page": 19,
+          "image_path": "./assets/images/vol5/lec02/guide19.webp",
+          "caption": "板块一 · 平行与线束模型"
+        },
+        {
+          "page": 19,
+          "text": "一、平行模型。由三角形一边的平行线构成的相似模型，主要分为“A”字模型与“8”字模型。注：可以通过三角形一边平行线的性质（比例线段），而不用相似三角形来解题。\n“A”字型：在 $\\triangle ABC$ 中，$D,E$ 分别是 $AB,AC$ 上的点，且满足 $DE\\parallel BC$（$\\angle ADE=\\angle B$）时，$\\triangle ADE\\sim\\triangle ABC$，有 $AD/AB=AE/AC=DE/BC$，$AD\\cdot AC=AE\\cdot AB$。\n“8”字型：在 $\\triangle ABC$ 中，$D,E$ 分别是 $AB,AC$ 反向延长线上的点，且满足 $DE\\parallel BC$（$\\angle ADE=\\angle B$）时，$\\triangle ADE\\sim\\triangle ABC$，有 $AD/AB=AE/AC=DE/BC$，$AD\\cdot AC=AE\\cdot AB$。\n二、线束模型。过一点的三条直线截两条平行线，截得的线段对应成比例。如图所示，$EF\\parallel BC$，直线 $BE,MN,CF$ 交于一点 $A$，则有 $EN/NF=BM/MC$。"
+        }
+      ]
+    },
+    {
+      "id": "guide24",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 平行模型的拓展应用",
+      "blocks": [
+        {
+          "page": 24,
+          "image_path": "./assets/images/vol5/lec02/guide24.webp",
+          "caption": "板块二 · 平行模型的拓展应用"
+        },
+        {
+          "page": 24,
+          "text": "一、角平分线定理。可以通过平行模型证明角平分线定理。\n（1）（内角平分线定理）如图，$AD$ 是 $\\triangle ABC$ 的角平分线，则 $AB/AC=BD/CD$。\n（2）（外角平分线定理）如图，$\\angle BAC$ 的外角平分线交对边 $BC$ 的延长线于 $D$，则 $AB/AC=BD/CD$。\n二、三平行模型。如图，已知 $AB\\parallel EF\\parallel CD$，则有 $1/AB+1/CD=1/EF$。"
+        },
+        {
+          "page": 24,
+          "note": "外角平分线有有限交点时适用第二式；等腰导致外角平分线平行于底边。三平行式按原图 $E$ 位于两条交叉线段内部，$F$ 位于底段内部。"
+        }
+      ]
+    },
+    {
+      "id": "reading30",
+      "book": "handout",
+      "kind": "reading",
+      "title": "无尽割草机",
+      "blocks": [
+        {
+          "page": 30,
+          "text": "提问：要有多大一个草坪才能让割草的速度赶不上草长的速度？\n回答：根据伊利诺伊香槟分校（UIUC）的 Turfgrass Extension and Outreach 项目的规范，每次割草都需要割去草茎三分之一的高度。\n草长得快慢取决于天气的差别，但我们不妨假设草每天长 0.2 英寸（约 5 毫米）。这个数字来自于爱荷华州 Yard and Garden Extension 项目中发布的《Mowing Your Lawn》文件。（我个人觉得这个项目的参与人员故意与 UIUC 的成员在竞争）\n普通的手推式除草剂在较快的步行速度下每秒能够给 1 平方米不到一点的草坪除草。如果你从早上八点连续干到晚上六点，你能完成 2.5 万平方米的除草面积。为了把草皮的高度保持在 4 英寸，你每十天就需要除一次草。如果你除草的频率高一点或者低一点，那么你家的草坪就有可能要遭殃——更坏的情况是让 UIUC 的人士不高兴。\n如果你每天除草 10 小时，那么在剪过的草的高度再度超标之前你可以完成 0.25 平方千米的除草工作。也就是说如果整个梵蒂冈城屋里屋外都被多年生黑麦草所覆盖，你有能力保证半座城的草坪整整洁洁高度不超标。\n如果你有更大更快的除草机，你就能包管更大的区域。在每小时前进 12 英里的速度下，一个加大版的轮式除草机可以完成最多 2 平方千米区域的除草工作，这差不多是一头成年美洲豹活动区域面积的 0.5% 到 1%。\n2010 年 Bobby Cleveland 驾驶着轮式除草机以超过 96 英里的时速打破了世界纪录。Bobby 这么干的原因之一在于英国除草机驾驶员 Don Wales 早些时候从他手中夺去了最快除草机的荣誉，Bobby 这次又把世界第一赢了回来。\n不过现在这个世界第一又不在美国人手里了，因为在前几年《Top Gear》杂志委托本田公司为他们打造了一台更快的除草机。几个月前，这个屁股喷着火焰的除草机在法国的一条测试赛道上跑出了超过 100 英里的时速。建造这台怪物的人声称它能跑到每小时 130 英里。虽然这台除草机还是能除草（用的是定制的机械装置），但为了安全起见，它在以最高速度运行时修剪器被拆了下来。\n有了 Top Gear 的神级除草机，我们能打理的草坪最大能有多大？\n假设我们先把安全性抛之脑后，把修剪器再装回去，再假设在以最高速度运行时一下能除 2 米宽的草。\n又如果这台除草机 24 小时不停地除草……\n……那么它差不多刚好能把一头成年美洲豹的整个活动范围内的草打理完。"
+        },
+        {
+          "page": 30,
+          "image_path": "./assets/images/vol5/lec02/reading30.webp",
+          "caption": "无尽割草机"
+        },
+        {
+          "page": 30,
+          "note": "编校说明：原文保留“手推式除草剂”。据上下文指手推式除草机。每十天长高 2 英寸，割去割前高度的三分之一后剩 4 英寸，对应割前 6 英寸。按宽 2 米、速度每小时 130 英里，连续 240 小时理论面积约 100.4 平方千米，忽略重叠、转弯和停机。"
+        }
+      ]
+    },
+    {
+      "id": "workbook23",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 23,
+          "image_path": "./assets/images/vol5/lec02/workbook23.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 23,
+          "text": "2　相似模型（一）。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "20–26",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "27–29",
+        "count": 8,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "24–26",
+        "count": 8,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "27–29",
+        "count": 8,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 18,
+        "last_page": 31,
+        "pages": [
+          {
+            "page": 18,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲导图",
+            "question_ids": [],
+            "content_ids": [
+              "overview18"
+            ]
+          },
+          {
+            "page": 19,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "平行与线束模型原文及图表",
+            "question_ids": [],
+            "content_ids": [
+              "guide19"
+            ]
+          },
+          {
+            "page": 20,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 21,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 22,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 23,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 24,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "角平分线、三平行模型原文及例题",
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": [
+              "guide24"
+            ]
+          },
+          {
+            "page": 25,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 26,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 27,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h09",
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 28,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h12",
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 29,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书例题或拓展、对应配图",
+            "question_ids": [
+              "h15",
+              "h16"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 30,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "无尽割草机",
+            "question_ids": [],
+            "content_ids": [
+              "reading30"
+            ]
+          },
+          {
+            "page": 31,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "笔记区，无正文或题目",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 23,
+        "last_page": 29,
+        "pages": [
+          {
+            "page": 23,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题",
+            "question_ids": [],
+            "content_ids": [
+              "workbook23"
+            ]
+          },
+          {
+            "page": 24,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 25,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 26,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 27,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w09",
+              "w10",
+              "w11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 28,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 29,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w15",
+              "w16"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "平行截宽决定内接矩形",
+      "motivation": "三角形里有边平行于原底的矩形。",
+      "derivation": "底宽 $b$、原高 $h$ 的三角形，在距底 $x$ 处的截宽是 $b(h-x)/h$。宽度若等于高度，就得到内接正方形。",
+      "example": "$b=12,h=6$ 时正方形边长为 $4$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "内角与外角的底边坐标",
+      "motivation": "同一个角的内外角平分线交底边所在直线。",
+      "derivation": "底边从 $B=0$ 到 $C=a$，令 $r=AB/AC>0$。内分横坐标为 $ar/(r+1)$，外分有向横坐标为 $ar/(r-1)$（当 $r\\ne1$）。",
+      "example": "$a=6,r=2$ 时，内分点在 $x=4$，外分点在 $x=12$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "三平行的中间截线",
+      "motivation": "两条平行线段的端点交叉连接，取中间平行截段。",
+      "derivation": "若外侧两段为 $p,q$，则中间段 $x$ 由 $x/p+x/q=1$ 给出；等式来自两组相似。",
+      "example": "$p=4,q=12$ 时，中间段为 $3$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 平行框架中的相似与线段",
+      "stem": "（1）如图，$AB\\parallel CD,AE\\parallel FD$，$AE,FD$ 分别交 $BC$ 于点 $G,H$，则图中共有相似三角形 ______ 对。\n（2）在 $\\triangle ABC$ 中，$M$ 是 $AC$ 边的中点，$P$ 为 $AM$ 上一点，过 $P$ 作 $PK\\parallel AB$ 交 $BM$ 于 $X$、交 $BC$ 于 $K$。若 $PX=2,XK=3$，则 $AB=$ ______。",
+      "answer": "（1）$6$。（2）$8$。",
+      "level1_hint": "每个三角形的三条边来自哪些方向？",
+      "level2_hint": "把两段平行截线分别放进两个相似模型中。",
+      "level3_solution": "（1）由三组直线 $AB,CD$、$AE,FD$ 与 $BC$ 各取一条，图中组成的非退化三角形只有 $\\triangle ABG,\\triangle FBH,\\triangle ECG,\\triangle DCH$。它们的对应边方向相同，按两角相等两两相似，故有 $\\binom42=6$ 对。\n（2）有 $PK=PX+XK=5$。在 $\\triangle MAB$ 与 $\\triangle M P X$ 中对应用 $PX\\parallel AB$ 得 $MP/MA=PX/AB$。又 $PK/AB=CP/CA=(CM+MP)/(2MA)=(1+MP/MA)/2$。代入后得 $PK=(AB+PX)/2$，所以 $AB=10-2=8$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "平行截线",
+        "共点线束"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 19 页（PDF 第 20 页）",
+      "image_path": "./assets/images/vol5/lec02/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 用坐标求两组交线上的长度",
+      "stem": "（1）已知正方形 $ABCD$ 的边长为 $1$，$E$ 为 $BC$ 边的延长线上一点，$CE=1$，连接 $AE$，与 $CD$ 交于点 $F$，连接 $BF$ 并延长与线段 $DE$ 交于点 $G$，则 $BG$ 的长为（　）。A. $\\frac{\\sqrt6}{3}$　B. $\\frac{\\sqrt5}{3}$　C. $\\frac{2\\sqrt6}{3}$　D. $\\frac{2\\sqrt5}{3}$\n（2）矩形 $ABCD$ 的边长 $AD=3,AB=2$，$E$ 为 $AB$ 的中点，$F$ 在线段 $BC$ 上，且 $BF:FC=1:2$。$AF$ 分别与 $DE,DB$ 交于点 $M,N$，则 $MN=$（　）。A. $\\frac{3\\sqrt5}7$　B. $\\frac{5\\sqrt5}{14}$　C. $\\frac{9\\sqrt5}{28}$　D. $\\frac{11\\sqrt5}{28}$",
+      "answer": "（1）D，$\\frac{2\\sqrt5}{3}$。（2）C，$\\frac{9\\sqrt5}{28}$。",
+      "level1_hint": "沿矩形的两条相邻边取坐标轴。",
+      "level2_hint": "在同一个斜线上的两点，找到横坐标之差就能求距离。",
+      "level3_solution": "（1）取 $B=(0,0),A=(0,1),C=(1,0),D=(1,1),E=(2,0)$。直线 $AE$ 给 $F=(1,1/2)$。联立 $BF$ 的 $y=x/2$ 和 $DE$ 的 $y=2-x$ 得 $G=(4/3,2/3)$。由距离公式得 $BG=2\\sqrt5/3$。\n（2）取 $B=(0,0),A=(0,2),D=(3,2),C=(3,0)$，由题设得 $E=(0,1),F=(1,0)$。$AF$ 的方程为 $y=2-2x$，$DE$ 为 $y=1+x/3$，$DB$ 为 $y=2x/3$。交点 $M,N$ 的横坐标分别为 $3/7,3/4$。它们在斜率 $-2$ 的直线上，因此距离为 $\\sqrt{1+(-2)^2}(3/4-3/7)=9\\sqrt5/28$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 19 页（PDF 第 20 页）",
+      "image_path": "./assets/images/vol5/lec02/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 内接方形和矩形统一用水平截宽",
+      "stem": "（1）$\\triangle ABC$ 中，正方形 $EFGH$ 的两个顶点 $E,F$ 在 $BC$ 上，另两个顶点 $G,H$ 分别在 $AC,AB$ 上。$BC=15,BC$ 边上的高 $AD=10$，求 $S_{EFGH}$。\n（2）如图，矩形 $EFGH$ 内接于 $\\triangle ABC$，$F,E$ 在 $BC$ 边上，$G,H$ 分别在 $AB,AC$ 上，$AN\\perp BC$ 于 $N$，交 $GH$ 于 $M$。若矩形周长为 $24,BC=12,AM=7$，求矩形 $EFGH$ 的面积。\n（3）如图，已知 $\\triangle ABC$ 中，$AC=3,BC=4,\\angle C=90^\\circ$，四边形 $DEGF$ 为正方形，其中 $D,E$ 在边 $AC,BC$ 上，$F,G$ 在 $AB$ 上，求正方形的边长。",
+      "answer": "（1）$36$。（2）$35$。（3）$\\frac{60}{37}$。",
+      "level1_hint": "找出与原三角形相似的顶部小三角形。",
+      "level2_hint": "矩形必须有正宽和正高，解出的整数根也要回代检验。",
+      "level3_solution": "（1）设正方形边长为 $x$。上方小三角形与 $\\triangle ABC$ 相似，对应底和高给 $x/15=(10-x)/10$，得 $x=6$，面积为 $36$。\n（2）设矩形的水平宽为 $x$，则高 $12-x>0$，所以 $AN=19-x$。由 $GH\\parallel BC$，水平宽度与顶点到平行线的高成比例，故 $x/12=7/(19-x)$。得 $(x-7)(x-12)=0$，$x=12$ 使高为零，故只取 $x=7$，高为 $5$，面积 $35$。\n（3）由勾股定理 $AB=5$。以 $AC,BC$ 和以 $AB$、其上的高分别计算三角形面积，所以斜边上的高为 $12/5$。设正方形边长为 $x$，相似给 $x/5=(12/5-x)/(12/5)$。解得 $x=60/37$，在 $0<x<12/5$ 内。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线",
+        "相似与面积"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 20 页（PDF 第 21 页）",
+      "image_path": "./assets/images/vol5/lec02/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 从同一顶点看两条平行线",
+      "stem": "（1）在三角形中，如果 $EF\\parallel BC$，如图 1，证明 $EP:PQ:QF=BM:MN:NC$；如图 2，证明 $EP:PQ:QF=CN:NM:MB$。\n（2）如图，$E$ 为 $\\triangle ABC$ 边 $AB$ 上一点，过 $E$ 点做 $BC$ 的平行线交 $AC$ 于 $F$。连接 $BF,CE$ 交于点 $O$，连接 $AO$ 并延长交 $BC$ 于 $D$，交 $EF$ 于 $G$。求证：$BD=CD$。\n（3）如图，在四边形 $ABCD$ 中，$AC$ 与 $BD$ 相交于点 $O$。直线 $\\ell$ 平行于 $BD$，且与 $AB,DC,BC,AD$ 及 $AC$ 的延长线分别相交于点 $M,N,R,S$ 和 $P$。求证：$PM\\cdot PN=PR\\cdot PS$。",
+      "answer": "（1）两图各有题给的三段比例。（2）$BD=CD$。（3）$PM\\cdot PN=PR\\cdot PS$。",
+      "level1_hint": "过同一点的射线交两平行线，所有分段有同一缩放比例。",
+      "level2_hint": "分别按图判断位似的端点对应，必要时改变线段顺序。",
+      "level3_solution": "（1）以 $A$ 为位似中心，$BC$ 被映到平行线 $EF$，比例是两条线到 $A$ 的距离之比。图 1 中位似的比例为正，$B,M,N,C$ 依次对应 $E,P,Q,F$。图 2 两线分居 $A$ 两侧，位似的比例为负，依图 $C,N,M,B$ 依次对应 $E,P,Q,F$。每一段都乘同一长度比例，得证。\n（2）分别以 $A$ 和 $O$ 为中心考虑把线段 $BC$ 映到线段 $EF$ 的位似。第二个位似交换端点次序，但都将 $BC$ 的中点 $D_0$ 映到 $EF$ 的中点 $G_0$。所以 $A,O$ 同在直线 $D_0G_0$ 上，必有题设的 $D=D_0$。\n（3）以 $A$ 为顶点，$B,O,D$ 在 $\\ell$ 上的对应点为 $M,P,S$，所以 $PM/PS=BO/DO$。以 $C$ 为顶点，$B,O,D$ 对应 $R,P,N$，所以 $PR/PN=BO/DO$。两式相等，交叉相乘即得。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "共点线束",
+        "平行截线",
+        "三平行与交叉线"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "e31",
+        "e32"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 21–22 页（PDF 第 22–23 页）",
+      "image_path": "./assets/images/vol5/lec02/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 交叉线和高生成角平分线",
+      "stem": "如图，$H$ 是 $\\triangle ABC$ 的高 $AD$ 上的任一点，$BH,CH$ 分别交 $AC,AB$ 于 $E,F$。\n（1）求证：$\\angle EDH=\\angle FDH$。\n（2）求证：三角形的垂心是其垂足三角形的内心。",
+      "answer": "（1）按图中互异点构造，$\\angle EDH=\\angle FDH$。（2）锐角三角形中成立。",
+      "level1_hint": "将原图高线置于纵轴。",
+      "level2_hint": "用横纵坐标之比比较两条射线与高线的夹角。",
+      "level3_solution": "（1）按图 $D$ 在线段 $BC$ 内，取 $D=(0,0),A=(0,a),H=(0,h),B=(-b,0),C=(c,0)$，其中 $0<h<a$，$b,c>0$。联立 $BH$ 和 $AC$ 的方程，得 $E$ 的横坐标和纵坐标之比为 $bc(a-h)/(ah(b+c))$。具体地，$x_E=bc(a-h)/(ab+ch)$，$y_E=ah(b+c)/(ab+ch)$；同理交换 $B,C$ 后得到 $-x_F/y_F$ 为同一值。两条射线分别在高线两侧，与 $DH$ 所成的锐角正切相等，故所求角相等。\n（2）若 $\\triangle ABC$ 为锐角三角形，取 $H$ 为垂心，则 $E,F$ 是另外两条高的垂足。第（1）问说明 $DH$ 平分 $\\angle EDF$，在其余两条高处同样可知 $EH,FH$ 是垂足三角形的内角平分线，因此 $H$ 是内心。\n编校说明：第（1）问须理解为原图中的非退化位置，若 $H=D$ 或 $H=A$ 会出现未定义的角。第（2）问原文缺“锐角”；直角三角形的垂足三角形退化，钝角三角形的垂心在原三角形外，结论不能照搬。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与共线",
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "w11",
+        "w14",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 22 页（PDF 第 23 页）",
+      "image_path": "./assets/images/vol5/lec02/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 角平分线作比与等腰圆构造",
+      "stem": "（1）$I$ 是 $\\triangle ABC$ 内角平分线的交点，$AI$ 交对应边于 $D$ 点。求证：$\\frac{AI}{ID}=\\frac{AB+AC}{BC}$。\n（2）若 $PA=PB,\\angle APB=2\\angle ACB$，$AC$ 与 $PB$ 相交于点 $D$，且 $PB=4,PD=3$。求 $AD\\cdot DC$ 的值。",
+      "answer": "（1）$\\frac{AI}{ID}=\\frac{AB+AC}{BC}$。（2）$7$。",
+      "level1_hint": "分别找出两个三角形里的角平分线。",
+      "level2_hint": "第二问的两倍角提示先用等长半径构造圆。",
+      "level3_solution": "（1）在 $\\triangle ABD$ 中，$BI$ 平分 $\\angle ABD$，故 $AI/ID=AB/BD$。在 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，所以 $BD/DC=AB/AC$。由此 $BD/BC=AB/(AB+AC)$，代入即得。\n（2）以 $P$ 为圆心、$PB$ 为半径作圆，$A,B$ 在圆上。按图 $C$ 和 $P$ 在直线 $AB$ 同侧，且 $\\angle ACB$ 等于弦 $AB$ 对的圆周角 $\\angle APB/2$，因此 $C$ 也在圆上。过 $P,D$ 的直线交圆于 $B$ 与其对径点 $B_1$，$DB=4-3=1$，$DB_1=4+3=7$。两弦 $AC,BB_1$ 交于内部点 $D$，相交弦的乘积相等给 $AD\\cdot DC=DB\\cdot DB_1=7$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "角平分线比例",
+        "平行截线"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 23–24 页（PDF 第 24–25 页）",
+      "image_path": "./assets/images/vol5/lec02/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 三条平行线的调和关系",
+      "stem": "如图，$AB\\parallel EF\\parallel CD$。\n（1）求证：$\\frac1{AB}+\\frac1{CD}=\\frac1{EF}$。\n（2）已知 $AD+BC=240,BD=100,EC+ED=192$，求 $DF$ 的值。",
+      "answer": "（1）$\\frac1{AB}+\\frac1{CD}=\\frac1{EF}$。（2）$80$。",
+      "level1_hint": "从底边两端分别出发找小三角形。",
+      "level2_hint": "把两段对边的公共比例写成两者和的比例。",
+      "level3_solution": "（1）按图 $\\triangle DFE\\sim\\triangle DBA$，故 $EF/AB=DF/DB$；$\\triangle BFE\\sim\\triangle BDC$，故 $EF/CD=BF/BD$。两式相加，右边为 $(DF+BF)/BD=1$，再除以 $EF$ 得结论。\n（2）由于 $AB\\parallel CD$，两线交于 $E$ 的 $\\triangle AEB,\\triangle DEC$ 相似，得到 $AE/ED=BE/EC$。从而 $ED/AD=EC/BC=(ED+EC)/(AD+BC)=192/240=4/5$。再由平行截线 $DF/DB=DE/DA$，故 $DF=100\\cdot4/5=80$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "e31",
+        "e32",
+        "w15",
+        "w16"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 24 页（PDF 第 25 页）",
+      "image_path": "./assets/images/vol5/lec02/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 梯形交点的横线长度",
+      "stem": "（1）如图，在梯形 $ABCD$ 中，$AD\\parallel BC$，对角线 $AC,BD$ 交于点 $O$，点 $E$ 在 $AB$ 上，且 $EO\\parallel BC$。已知 $AD=3,BC=6$，求 $EO$ 的长。\n（2）如图，在梯形 $ABCD$ 中，$AD\\parallel BC,AD=a,BC=b$，$E,F$ 分别是 $AD,BC$ 的中点，$AF$ 交 $BE$ 于 $P$，$CE$ 交 $DF$ 于 $Q$，求 $PQ$ 的长。",
+      "answer": "（1）$2$。（2）$\\frac{ab}{a+b}$。",
+      "level1_hint": "先用上下底比较交点两侧的对角线段。",
+      "level2_hint": "把两块小梯形的交点看成从 $E$ 向两边同比例截得。",
+      "level3_solution": "（1）$\\triangle AOD\\sim\\triangle COB$，所以 $AO:OC=AD:BC=1:2$。又 $EO\\parallel BC$ 得 $EO/BC=AO/AC=1/3$，故 $EO=2$。\n（2）$AE=ED=a/2,BF=FC=b/2$。在梯形 $ABFE$ 中由两底平行得 $EP/PB=a/b$，同理在梯形 $EFCD$ 中 $EQ/QC=a/b$。所以 $EP/EB=EQ/EC=a/(a+b)$，从而 $PQ\\parallel BC$，并且 $PQ/BC=EP/EB$。得 $PQ=ab/(a+b)$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线",
+        "共点线束"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "e31",
+        "e32"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 25 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol5/lec02/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 正方形顶点落在斜边上",
+      "stem": "如图，已知在 $\\mathrm{Rt}\\triangle ABC$ 中，斜边 $AB$ 的长为 $35$，正方形 $CDEF$ 内接于 $\\triangle ABC$，且其边长为 $12$，则 $\\triangle ABC$ 的周长为 ______。",
+      "answer": "$84$。",
+      "level1_hint": "将斜边上的正方形顶点表示成两个直角坐标。",
+      "level2_hint": "结合直角边乘积和两边平方和，求两边之和。",
+      "level3_solution": "令 $CA=x,CB=y$，将两直角边放在坐标轴上。正方形的对顶点 $E=(12,12)$ 在斜边上，代入截距式得到 $12/x+12/y=1$，所以 $xy=12(x+y)$。设 $s=x+y>0$，则由勾股定理 $s^2-24s=35^2$，解得 $s=49$ 或 $-25$，后一根不合长度条件。故周长为 $49+35=84$。也可由两组平行线相似得到同一截距关系。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "w10",
+        "w09",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 26 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 从两翼面积反求正方形及总面积",
+      "stem": "正方形 $DEFM$ 内接于 $\\triangle ABC$，$\\angle A=90^\\circ$，$S_{\\triangle CEF}=1,S_{\\triangle BDM}=4$，求 $\\triangle ABC$ 的面积。",
+      "answer": "$\\frac{49}{5}$。",
+      "level1_hint": "两翼的三角形都以正方形边长为高。",
+      "level2_hint": "正交的两腰方向让两翼底长的乘积等于边长的平方。",
+      "level3_solution": "令正方形边长为 $x$，由两翼的面积得 $BM=8/x,CF=2/x$。$AB\\perp AC$，按图分别以 $BD,CE$ 表示其方向，两斜率的乘积为 $-x^2/(BM\\cdot CF)=-1$。故 $x^4=16$，取正值得 $x=2$，于是 $BM=4,CF=1,BC=7$。由 $DE\\parallel BC$，设总高为 $H$，则 $2/7=(H-2)/H$，解得 $H=14/5$，从而总面积 $7\\cdot14/10=49/5$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "相似与面积",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "w10",
+        "w03",
+        "c01",
+        "w09"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 26 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 平行截线上的中点恒等式",
+      "stem": "如图，已知 $D,E$ 分别是 $\\triangle ABC$ 的边 $BC,AB$ 上的点，$AD,CE$ 交于 $F$，$BF,DE$ 交于 $G$。过 $G$ 作 $BC$ 的平行线分别交 $AB,CE,AC$ 于 $M,H,N$。求证：$GH=NH$。",
+      "answer": "$GH=NH$。",
+      "level1_hint": "采用以 $BC$ 和 $BE$ 为方向的坐标。",
+      "level2_hint": "把 $GH=NH$ 写成三点横坐标的中点等式。",
+      "level3_solution": "以 $\\overrightarrow{BC},\\overrightarrow{BE}$ 为坐标基底，写 $B=(0,0),C=(1,0),E=(0,1),A=(0,a),D=(d,0)$，其中 $a>1,0<d<1$。联立 $CE$ 的 $y=1-x$ 和 $AD$ 的 $y=a(1-x/d)$，得 $BF$ 的斜率 $a(1-d)/(d(a-1))$。将其与 $DE$ 的 $y=1-x/d$ 联立，得到 $G=(g,t)$，其中 $g=d(a-1)/(2a-ad-1)$、$t=a(1-d)/(2a-ad-1)$。同一水平截线给 $H=(1-t,t),N=(1-t/a,t)$。由 $g+(2-1/a)t=1$ 知 $H=(G+N)/2$；同一直线上中点将两段平分，比例坐标还原后仍成立。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与共线",
+        "共点线束",
+        "平行截线"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "w09",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 26 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 将延长线上的两段改写成相反的坐标",
+      "stem": "如图，已知 $\\triangle ABC$ 中，$AD,BE,CF$ 交于 $G$，$FH\\parallel AD$，$FH$ 延长后与 $ED$ 的延长线交于 $K$，求证：$FH=HK$。",
+      "answer": "$FH=HK$。",
+      "level1_hint": "令 $AD$ 平行于纵轴，$BC$ 为横轴。",
+      "level2_hint": "求 $F$ 的横坐标后到 $DE$ 上取同横坐标的点。",
+      "level3_solution": "按图以 $D$ 为原点，以 $DC,DA$ 为坐标方向，取 $A=(0,1),B=(-1,0),C=(c,0),G=(0,g)$，其中 $c>0,0<g<1$。直线 $AB$ 的方程为 $y=x+1$，而 $CG$ 为 $y=g(1-x/c)$，所以 $F$ 的横、纵坐标为 $c(g-1)/(c+g),\\,g(1+c)/(c+g)$。同理联立 $BG$ 的 $y=g(x+1)$ 与 $AC$ 的 $y=1-x/c$，可得 $DE$ 的斜率为 $g(1+c)/(c(1-g))$。因 $FH\\parallel AD$，点 $K$ 与 $F$ 有同一横坐标，代入 $DE$ 得 $K$ 的纵坐标恰为 $F$ 的相反数。$H$ 的纵坐标为零，所以 $H$ 是 $FK$ 中点。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与共线",
+        "共点线束"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 27 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 5 · 内外角平分线的倒数和",
+      "stem": "已知：$AD,AE$ 分别为 $\\triangle ABC$ 的内、外角平分线，求证：$\\frac1{BD}+\\frac1{BE}=\\frac2{BC}$。",
+      "answer": "按图 $E$ 在 $BC$ 越过 $C$ 的延长线上，$\\frac1{BD}+\\frac1{BE}=\\frac2{BC}$。",
+      "level1_hint": "先把内、外角平分线的两组比例写出来。",
+      "level2_hint": "外分使用两线段的差，内分使用两线段的和。",
+      "level3_solution": "设 $AB=c,AC=b,BC=a$。按图 $E$ 在 $BC$ 越过 $C$ 的延长线上，故 $c>b$。内角平分线定理给 $BD/DC=c/b$，所以 $BD=ac/(c+b)$。外角平分线定理给 $BE/CE=c/b$，利用 $BE-CE=a$，得 $BE=ac/(c-b)$。两段取倒数相加为 $2c/(ac)=2/a$。\n编校说明：若 $AB=AC$ 则外角平分线平行于 $BC$，无有限交点 $E$；若 $E$ 越过 $B$，使用普通正长度时第二项应改为相减。题设结论按原图点序成立。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "角平分线比例",
+        "共点线束"
+      ],
+      "related_ids": [
+        "w11",
+        "w13",
+        "w14",
+        "e23"
+      ],
+      "source_ref": "讲义 · 拓展 5 · 印刷第 27 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 6 · 角平分线长度的平方关系",
+      "stem": "已知 $AD$ 是 $\\triangle ABC$ 中 $\\angle A$ 的平分线，求证：$AD^2=AB\\cdot AC-BD\\cdot DC$。",
+      "answer": "$AD^2=AB\\cdot AC-BD\\cdot DC$。",
+      "level1_hint": "将两三角形在 $D$ 处的角看成互为补角。",
+      "level2_hint": "各乘另一侧的底段后相加，再使用角平分线比。",
+      "level3_solution": "设 $AD=x,BD=m,DC=n,AB=c,AC=b$。在 $\\triangle ADB,\\triangle ADC$ 中分别用余弦定理。因为 $\\angle ADB$ 与 $\\angle ADC$ 互补，前一个等式乘 $n$、后一个乘 $m$ 后相加，含余弦的项抵消，给 $nc^2+mb^2=(m+n)(x^2+mn)$。由角平分线定理 $m/n=c/b$，其左边等于 $(m+n)bc$。除以正数 $m+n$，即得 $x^2=bc-mn$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "角平分线比例",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "w11",
+        "w14",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "讲义 · 拓展 6 · 印刷第 27 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 7 · 重复交线法画三等分与四等分",
+      "stem": "（1）阅读下列材料，补全证明过程。已知：如图，矩形 $ABCD$ 中，$AC,BD$ 相交于点 $O$，$OE\\perp BC$ 于 $E$。连结 $DE$ 交 $OC$ 于点 $F$，作 $FG\\perp BC$ 于 $G$。求证：点 $G$ 是线段 $BC$ 的一个三等分点。\n（2）请你依照上面的画法，在原图上画出 $BC$ 的一个四等分点。",
+      "answer": "（1）$CG=BC/3$。（2）连接 $DG$ 交 $AC$ 于 $J$，过 $J$ 作 $JN\\perp BC$ 于 $N$，得 $CN=BC/4$。",
+      "level1_hint": "先用对角线的交点确定 $E$。",
+      "level2_hint": "下一轮把三等分点当作第一轮中点的位置重复画法。",
+      "level3_solution": "（1）以 $BC$ 为横轴，横向、纵向分别以矩形的对应边长为单位，取 $A=(0,1),B=(0,0),C=(1,0),D=(1,1)$。由对角线平分，$E=(1/2,0)$。$AC$ 的方程为 $y=1-x$，$DE$ 为 $y=2x-1$，解得 $F$ 的横坐标为 $2/3$，故 $G$ 在从 $B$ 到 $C$ 的三分之二处。\n（2）把上一轮用的 $E$ 换成 $G$，连接 $DG$ 交 $AC$ 于 $J$，作 $JN\\perp BC$ 于 $N$。现在 $DG$ 的方程是 $y=3x-2$，联立 $y=1-x$ 得 $x_J=3/4$，所以 $N$ 到 $C$ 的距离为四分之一段 $BC$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "w09",
+        "w12",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 拓展 7 · 印刷第 28 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol5/lec02/h15.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol5/lec02/h15-quarter.png",
+          "caption": "依次得到三等分点 G 和四等分点 N",
+          "alt": "先以底边中点 E 作 DE，与对角线 AC 相交后投影得 G；再以 G 作 DG，与 AC 相交后投影得 N，CN 为底边四分之一。"
+        }
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 8 · 三平行线的倒数关系转为面积",
+      "stem": "如图，$AD\\parallel FE\\parallel CB$，求证：$\\frac1{S_{\\triangle AEC}}=\\frac1{S_{\\triangle ADC}}+\\frac1{S_{\\triangle ABC}}$。",
+      "answer": "$\\frac1{S_{\\triangle AEC}}=\\frac1{S_{\\triangle ADC}}+\\frac1{S_{\\triangle ABC}}$。",
+      "level1_hint": "把三个面积放在同一个两平行线距离之下。",
+      "level2_hint": "同一条中间线能在两个平行模型中写出比例。",
+      "level3_solution": "设两条外侧平行线的距离为 $h$。$\\triangle ADC,\\triangle ABC$ 的面积分别为 $AD\\cdot h/2,BC\\cdot h/2$。由于 $F$ 在 $AC$ 上，$\\triangle AEC$ 可拆为 $\\triangle AEF,\\triangle CEF$，两三角形以 $EF$ 为公共底，高的和为 $h$，所以面积为 $EF\\cdot h/2$。又 $\\triangle AEF\\sim\\triangle ABC$ 与 $\\triangle CFE\\sim\\triangle CAD$，给出 $EF/BC=AF/AC,EF/AD=CF/AC$。相加得 $1/EF=1/BC+1/AD$，两边乘 $2/h$ 即得。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "三平行与交叉线",
+        "相似与面积",
+        "平行截线"
+      ],
+      "related_ids": [
+        "w15",
+        "w16",
+        "e33",
+        "w03"
+      ],
+      "source_ref": "讲义 · 拓展 8 · 印刷第 28 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol5/lec02/h16.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 等腰三角形中的倒数比例",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=AC,AD\\perp BC,CG\\parallel AB$。$BG$ 分别交 $AD,AC$ 于 $E,F$。若 $\\frac{EF}{BE}=\\frac ab$，那么 $\\frac{GE}{BE}$ 等于 ______。",
+      "answer": "$\\frac ba$。",
+      "level1_hint": "利用等腰三角形顶点到中点的垂线定轴。",
+      "level2_hint": "将三个交点到 $E$ 的线段长转写成横坐标差。",
+      "level3_solution": "用 $BD=CD$ 作长度单位，取 $B=(-1,0),C=(1,0),D=(0,0),A=(0,h)$。设 $BG$ 方程为 $y=k(x+1)$，则 $E=(0,k)$。$AC$ 为 $y=h(1-x)$，过 $C$ 的平行线 $CG$ 为 $y=h(x-1)$，联立分别得 $x_F=(h-k)/(h+k),x_G=(h+k)/(h-k)$。沿同一直线的线段之比等于相应的横坐标差之比，按图 $0<k<h$，因此 $EF/BE=x_F$，$GE/BE=x_G$，二者互为倒数。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h02",
+        "h11",
+        "h15",
+        "c02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol5/lec02/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 原书公式和文字错排",
+      "stem": "在 $\\triangle DMC$ 中，点 $\\angle DCM=45^\\circ$ 为 $\\angle APM=\\angle CAP+\\angle ACP=\\angle ACD+\\angle ACP=\\angle DCM=45^\\circ$ 延长线上一点，$S_1$，点 $S_2$ 是为 $x$ 上一点，且 $2x$，连接 $S_1$ 交 $S_2$ 于点 $a$。若 $a$，则 $ABCD$ 的值为 ______。",
+      "answer": "无法由原书辨认出一个完整可解的条件和待求量。",
+      "level1_hint": "先将正文中的点名与图上标注逐一对应。",
+      "level2_hint": "检查每个数量条件和填空要求是否给出了可辨认的对象。",
+      "level3_solution": "编校说明：本题原文将角度等式嵌入点的位置描述，也未交代 $x,2x,a,S_1,S_2$ 的含义，“若 $a$”后没有完整条件。配图只标出 $A,B,C,D,E,F$，无法和正文中的 $M,P,S_1,S_2$ 等点对应。“$ABCD$ 的值”也没有说明是长度、面积或比值。保留原乱码和原图；仅从图中可确认的共线、交叉关系无法确定任何唯一的数量答案。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h02",
+        "h11",
+        "h15",
+        "c02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol5/lec02/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 用三个面积反推正方形边长",
+      "stem": "如图，正方形 $OPQR$ 内接于 $\\triangle ABC$，已知 $S_{\\triangle AOR}=1,S_{\\triangle BOP}=3,S_{\\triangle CRQ}=1$，那么正方形 $OPQR$ 的边长是（　）。A. $\\sqrt2$　B. $\\sqrt3$　C. $2$　D. $3$",
+      "answer": "C，$2$（按文字的内接正方形意义）。",
+      "level1_hint": "用面积之和先表示正方形两侧的底边残段。",
+      "level2_hint": "比较顶端小三角形和整体的宽度、高度。",
+      "level3_solution": "设边长为 $x$，按文字中三个三角形的名称放置 $P,Q$ 在底边 $BC$ 上，$O,R$ 分别在 $AB,AC$ 上。左右小三角形的高都是 $x$，所以 $BP+QC=2(3+1)/x=8/x$。设顶端小三角形的高为 $h$，由 $OR\\parallel BC$ 得 $x/(x+8/x)=h/(h+x)$，即 $h=x^3/8$。而小三角形面积 $xh/2=1$，故 $x^4=16$，取正值得 $x=2$。\n编校说明：原页配图重复了上一题，图中缺少 $O,P,Q,R$。上述解答依题意重新确定各顶点的位置。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线",
+        "相似与面积"
+      ],
+      "related_ids": [
+        "h03",
+        "e11",
+        "e12",
+        "h10"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol5/lec02/w03.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol5/lec02/w03-corrected-diagram.png",
+          "caption": "按习题文字重绘的内接正方形",
+          "alt": "正方形 OPQR 在三角形内，O、R 分别在左右腰上，P、Q 在底边上，第三区域的图形关系与题给的三个三角形面积吻合。"
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 固定宽高比的内接矩形",
+      "stem": "如图，矩形 $DEFG$ 内接于 $\\triangle ABC$，已知 $EF=2DE,BC=a$，$\\triangle ABC$ 的高 $AH=h$，则 $DE$ 的长为（　）。A. $\\frac h2$　B. $\\frac{ah}{a+h}$　C. $\\frac{ah}{a+2h}$　D. $\\frac a4$",
+      "answer": "C，$\\frac{ah}{a+2h}$。",
+      "level1_hint": "令矩形高为 $x$，把宽和顶部剩下的高都表示出来。",
+      "level2_hint": "同一顶点到两条平行线的垂距与截宽成比例。",
+      "level3_solution": "设 $DE=x$，则矩形宽为 $EF=DG=2x$，顶端小三角形高为 $h-x$。$DG\\parallel BC$，从同一顶点 $A$ 测得的对应宽、高成比例，故 $2x/a=(h-x)/h$。整理得 $(a+2h)x=ah$，解得 $x=ah/(a+2h)$。因 $a,h>0$，所得 $x$ 确在零与总高之间。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h03",
+        "e11",
+        "e12",
+        "e13"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 23 页（PDF 第 25 页）",
+      "image_path": "./assets/images/vol5/lec02/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 两次平行截线产生平方关系",
+      "stem": "如图，$\\triangle ABC$ 中，$D$ 为 $BC$ 边上一点，$E$ 为 $AB$ 边上一点，连结 $AD,CE$ 交于点 $R$。过 $R$ 作 $PS\\parallel BC$，与 $AB$ 交于点 $P$、与 $DE$ 交于点 $Q$、与 $AC$ 交于点 $S$。求证：$PR^2=PQ\\cdot PS$。",
+      "answer": "$PR^2=PQ\\cdot PS$。",
+      "level1_hint": "令 $R$ 的横纵坐标分别为 $r,t$。",
+      "level2_hint": "同时利用 $R$ 落在 $AD,CE$ 两条直线。",
+      "level3_solution": "按图用 $BC$、$BE$ 的方向取坐标，设 $B=(0,0),C=(1,0),D=(d,0),E=(0,1),A=(0,a)$。若 $R=(r,t)$，则 $CE$ 给 $r=1-t$，$AD$ 给 $t=a(1-r/d)$，所以 $r/d=1-t/a$。截线上的各点横坐标为 $P:0,Q:d(1-t)=dr,S:1-t/a=r/d$。因此沿同一水平线取横坐标差，有 $PQ\\cdot PS=(dr)(r/d)=r^2=PR^2$（按 $BC$ 为横向单位，恢复原单位时两端均乘其平方）。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线",
+        "共点线束",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "h11",
+        "h04",
+        "h08",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 23 页（PDF 第 25 页）",
+      "image_path": "./assets/images/vol5/lec02/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 与一条边平行的非等比截线",
+      "stem": "如图，$M,N$ 为 $\\triangle ABC$ 边 $BC$ 上的两点，且满足 $BM=MN=NC$。一条平行于 $AC$ 的直线分别交 $AB,AM$ 和 $AN$ 的延长线于点 $D,E$ 和 $F$。求证：$EF=3DE$。",
+      "answer": "$EF=3DE$。",
+      "level1_hint": "用三等分点写出各条射线的方向。",
+      "level2_hint": "取沿 $AC$ 的平行线参数不变，使纵坐标差直接给线段比。",
+      "level3_solution": "以 $A$ 为原点，$\\overrightarrow{AB},\\overrightarrow{AC}$ 为坐标基底。则 $B=(1,0),C=(0,1),M=(2/3,1/3),N=(1/3,2/3)$。平行于 $AC$ 的截线第一坐标固定为 $u$。$AB,AM,AN$ 的第二坐标分别为零、第一坐标的一半、第一坐标的两倍，故 $D=(u,0),E=(u,u/2),F=(u,2u)$。两段均沿 $AC$ 的方向，所以 $EF/DE=(2u-u/2)/(u/2)=3$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "共点线束",
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h11",
+        "h04",
+        "h08",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 23 页（PDF 第 25 页）",
+      "image_path": "./assets/images/vol5/lec02/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 两条角平分线的等长截段",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle B$ 的平分线交 $AC$ 于 $D$，$\\angle C$ 的平分线交 $AB$ 于 $E$，且 $BE=CD$。求证：$AB=AC$。",
+      "answer": "$AB=AC$。",
+      "level1_hint": "分别写 $CD,BE$ 占各自整边的比例。",
+      "level2_hint": "把等式化为关于第三边的因式分解。",
+      "level3_solution": "设 $BC=a,AC=b,AB=c$。由 $BD$ 为角平分线，$AD/DC=c/a$，所以 $CD=ab/(a+c)$。由 $CE$ 为角平分线，$AE/EB=b/a$，所以 $BE=ac/(a+b)$。等长给 $b(a+b)=c(a+c)$，移项并因式分解为 $(b-c)(a+b+c)=0$。三边和正，故 $b=c$，所求成立。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "v02",
+        "e21"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol5/lec02/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固 · 习题 8 · 一百二十度的角平分线与面积",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle BAC=120^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$。求证：$\\frac1{AD}=\\frac1{AB}+\\frac1{AC}$。",
+      "answer": "$\\frac1{AD}=\\frac1{AB}+\\frac1{AC}$。",
+      "level1_hint": "将三角形面积写成两边乘夹角正弦的一半。",
+      "level2_hint": "整角和两个半角具有相同的正弦值。",
+      "level3_solution": "以两边和夹角的正弦表示面积，有 $2S_{ABC}=AB\\cdot AC\\sin120^\\circ$。按角平分线拆成两个三角形，又有 $2S_{ABC}=AD(AB+AC)\\sin60^\\circ$。因为 $\\sin120^\\circ=\\sin60^\\circ>0$，消去正弦后得 $AB\\cdot AC=AD(AB+AC)$。两边除以三段正长度的乘积，化为所求倒数关系。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "角平分线比例",
+        "相似与面积"
+      ],
+      "related_ids": [
+        "h03",
+        "h05",
+        "h06",
+        "v02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 8 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol5/lec02/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 1 · 垂线长条件引出的黄金比例",
+      "stem": "如图，射线 $AM,BN$ 都垂直于线段 $AB$，点 $E$ 为 $AM$ 上一点。过点 $A$ 作 $BE$ 的垂线 $AC$ 分别交 $BE,BN$ 于点 $F,C$。过点 $C$ 作 $AM$ 的垂线 $CD$，垂足为 $D$。若 $CD=CF$，则 $\\frac{AE}{AD}=$ ______。",
+      "answer": "$\\frac{\\sqrt5-1}{2}$。",
+      "level1_hint": "用直角条件将 $AE$ 代换成另外两边的量。",
+      "level2_hint": "把垂足产生的 $CF$ 写成在斜边方向上的投影。",
+      "level3_solution": "设 $A=(0,h),B=(0,0),D=(d,h),C=(d,0),E=(e,h)$，其中 $h,d,e>0$。$AC\\perp BE$ 给 $de=h^2$，所以所求比 $e/d=h^2/d^2$。点 $F$ 是 $B$ 到 $AC$ 的垂足，$CF$ 是 $\\overrightarrow{CB}$ 向 $\\overrightarrow{CA}$ 的投影，故 $CF=d^2/\\sqrt{d^2+h^2}$。由 $CF=CD=h$ 得 $h^2(d^2+h^2)=d^4$。设 $z=h^2/d^2>0$，则 $z^2+z=1$，取正解即得。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h11",
+        "h15",
+        "c02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 2 · 三块方形和两斜率的乘积",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 内有边长分别为 $a,b,c$ 的三个小正方形，则 $a,b,c$ 满足的关系是（　）。A. $b=a+c$　B. $b=ac$　C. $b^2=a^2+c^2$　D. $b=2a-2c$",
+      "answer": "A，$b=a+c$。",
+      "level1_hint": "取底边作横轴，由相邻方块角点读两腰的斜率。",
+      "level2_hint": "直角条件把两组斜率连成一个乘积方程。",
+      "level3_solution": "把底边 $AB$ 摆平。左边斜线经过左方形的左上角与中方形的左上角，两点的水平距离是 $a$，竖直距离是 $b-a$，故斜率为 $(b-a)/a$。右边同理其斜率的绝对值为 $(b-c)/c$。两边在 $C$ 垂直，所以 $(b-a)(b-c)=ac$。展开为 $b(b-a-c)=0$，而 $b>0$，故 $b=a+c$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "内接正方形与矩形",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 3 · 中点连线是外伸射线夹角的平分线",
+      "stem": "$M,N$ 分别是矩形的边 $AD,BC$ 的中点，在边 $CD$ 的延长线上取点 $P$，$PM$ 交对角线 $AC$ 于 $Q$。证明：$NM$ 平分 $\\angle PNQ$。",
+      "answer": "按原图 $P$ 在 $CD$ 越过 $D$ 的一侧，$NM$ 平分 $\\angle PNQ$。",
+      "level1_hint": "用矩形中点确定水平线 $MN$。",
+      "level2_hint": "比较两条经过 $N$ 的线的斜率符号和绝对值。",
+      "level3_solution": "取 $A=(0,0),B=(w,0),C=(w,2h),D=(0,2h)$，其中 $w,h>0$。令 $P=(-p,2h)$，$p>0$，则 $M=(0,h),N=(w,h)$。联立 $PM$ 的 $y=h-hx/p$ 与 $AC$ 的 $y=2hx/w$，得 $x_Q=wp/(w+2p),y_Q=2hp/(w+2p)$。计算 $NP$ 的斜率为 $-h/(w+p)$，$NQ$ 的斜率为 $h/(w+p)$。两射线均向左，分居水平射线 $NM$ 两侧且与其夹角相等，故得证。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与共线",
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h14",
+        "h05",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol5/lec02/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 4 · 对称方向给互补角",
+      "stem": "梯形 $ABCD$ 中，对角线 $AC$ 和腰 $BC$ 相等，$M$ 是底边 $AB$ 的中点，$P$ 是腰 $AD$ 延长线上的点，$PM$ 交 $BD$ 于 $N$。求证：$\\angle ACP+\\angle BCN=180^\\circ$。",
+      "answer": "$\\angle ACP+\\angle BCN=180^\\circ$。",
+      "level1_hint": "等腰关系给 $C$ 在 $AB$ 的垂直平分线上。",
+      "level2_hint": "比较 $CP,CN$ 两向量在水平线两侧的斜率。",
+      "level3_solution": "取 $A=(-1,0),B=(1,0),M=(0,0)$。由 $AC=BC$ 知 $C=(0,h)$，令 $D=(d,h)$。按图 $P$ 在 $AD$ 越过 $D$ 的延长线上，设 $P=(p,th)$，其中 $t>1,p=-1+t(d+1)$。由于 $N$ 同时在 $PM,BD$ 上，写作 $(\\lambda p,\\lambda th)$ 后，$BD$ 的方程给 $\\lambda p=1+(d-1)\\lambda t$，所以 $\\lambda=1/(2t-1)>0$。于是 $\\overrightarrow{CP}=(p,(t-1)h)$，$\\overrightarrow{CN}=\\lambda(p,-(t-1)h)$。关于过 $C$ 的水平线反射时，前者变为与后者同向，而 $\\overrightarrow{CA}$ 变成与 $\\overrightarrow{CB}$ 反向。因此 $\\angle ACP$ 等于 $\\angle BCN$ 的补角。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h11",
+        "h15",
+        "c02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 5 · 三四五三角形的平分线截长",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$CD$ 是 $\\angle C$ 的平分线，且 $CA=3,CB=4$。求 $AD$ 的长。",
+      "answer": "$\\frac{15}{7}$。",
+      "level1_hint": "先用两条直角边确定原来的底边长度。",
+      "level2_hint": "把角平分线定理的两段比改写为占整边的份额。",
+      "level3_solution": "直角三角形的斜边 $AB=\\sqrt{3^2+4^2}=5$。因为 $CD$ 平分 $\\angle ACB$，由角平分线定理可知 $AD/DB=CA/CB=3/4$。所以 $AD$ 占整条斜边的 $3/(3+4)=3/7$，最终 $AD=5\\cdot3/7=15/7$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h13",
+        "h14",
+        "e23",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 6 · 内外分点中点的边长平方比",
+      "stem": "已知：$AD,AE$ 分别为 $\\triangle ABC$ 的内、外角平分线，$M$ 为 $DE$ 的中点，求证：$\\frac{AB^2}{AC^2}=\\frac{BM}{CM}$。",
+      "answer": "$\\frac{AB^2}{AC^2}=\\frac{BM}{CM}$（外角平分线有有限交点时）。",
+      "level1_hint": "在 $BC$ 上建立有向坐标。",
+      "level2_hint": "先求内外两个分点的坐标，再按中点公式取平均。",
+      "level3_solution": "设 $B,C$ 的有向坐标分别为 $0,a$，$r=AB/AC$。内外角平分线定理分别给 $x_D=ar/(r+1),x_E=ar/(r-1)$；后一项若为负，即表示 $E$ 越过 $B$。两坐标的平均为 $x_M=ar^2/(r^2-1)$，而 $x_M-a=a/(r^2-1)$。故普通线段比 $BM/CM=|x_M|/|x_M-a|=r^2$。若 $r=1$ 则外角平分线平行于 $BC$，没有有限的 $E$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "角平分线比例",
+        "坐标与共线"
+      ],
+      "related_ids": [
+        "h14",
+        "h05",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol5/lec02/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "补充练习 · 练习 7 · 梯形两个交点的连线",
+      "stem": "已知：如图，在梯形 $ABCD$ 中，$AB\\parallel CD$，$M$ 是 $AB$ 的中点，分别连接 $AC,BD,MD,MC$，且 $AC$ 与 $MD$ 交于点 $E$，$DB$ 与 $MC$ 交于点 $F$。\n（1）求证：$EF\\parallel CD$。\n（2）若 $AB=a,CD=b$，求 $EF$ 的长。",
+      "answer": "（1）$EF\\parallel CD$。（2）$\\frac{ab}{a+2b}$。",
+      "level1_hint": "在两个上下底分别为半条上底及整条下底的梯形里找相似。",
+      "level2_hint": "两个交点到 $M$ 的分点比例相同，即可得到平行。",
+      "level3_solution": "（1）由 $AM\\parallel CD$，$\\triangle AEM\\sim\\triangle CED$，所以 $ME/ED=AM/CD$。由 $BM\\parallel CD$，$\\triangle BFM\\sim\\triangle DFC$，所以 $MF/FC=BM/CD$。中点条件 $AM=BM$ 给 $ME/MD=MF/MC$；在 $\\triangle MDC$ 中，由对应边成比例和公共夹角知 $\\triangle MEF\\sim\\triangle MDC$，故 $EF\\parallel CD$。\n（2）由上一问的比例，$ME/MD=AM/(AM+CD)=(a/2)/(a/2+b)=a/(a+2b)$。故 $EF=CD\\cdot ME/MD=ab/(a+2b)$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线",
+        "三平行与交叉线"
+      ],
+      "related_ids": [
+        "h16",
+        "e33",
+        "h04",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 7 · 印刷第 27 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol5/lec02/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "补充练习 · 练习 8 · 交叉拉线的高度",
+      "stem": "如图，工地上竖立着两根电线杆 $AB,CD$，它们相距 $15$ 米，分别自杆上高出地面 $4$ 米、$6$ 米的 $A,C$ 处，向两侧地面上的 $E$ 和 $D$、$B$ 和 $F$ 处用钢丝绳拉紧，以固定电线杆。那么钢丝绳 $AD$ 与 $BC$ 的交点 $P$ 离地面的高度为多少米？",
+      "answer": "$\\frac{12}{5}$ 米（$2.4$ 米）。",
+      "level1_hint": "过两条钢丝的交点作竖直方向的第三条平行线。",
+      "level2_hint": "从地面的两个端点分别取一对相似三角形。",
+      "level3_solution": "过 $P$ 向地面 $BD$ 作垂线，垂足为 $K$，令高 $PK=x$。$PK$ 与两个杆平行，在 $\\triangle DBA$ 中有 $x/4=DK/DB$，在 $\\triangle BDC$ 中有 $x/6=BK/BD$。相加得 $x/4+x/6=1$，解得 $x=12/5$ 米。水平距离 $15$ 米同时出现在两个比例的分母，相加后抵消。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h16",
+        "e33",
+        "h04",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 8 · 印刷第 27 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol5/lec02/w16.webp"
+    },
+    {
+      "id": "v01",
+      "title": "同高截线比例",
+      "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，$D,E$ 分别在 $AB,AC$ 上。若 $AD:DB=2:3$ 且 $BC=25$，求 $DE$。",
+      "answer": "$10$。",
+      "level1_hint": "先比较小三角形顶点到两条不同平行线的斜段。",
+      "level2_hint": "对应边之比等于上面一段占总边长的份额。",
+      "level3_solution": "由于 $DE\\parallel BC$，对应的内错角或同位角相等，所以 $\\triangle ADE\\sim\\triangle ABC$。条件给 $AD/AB=2/(2+3)=2/5$，因此对应底边满足 $DE/BC=2/5$。代入 $BC=25$，得到 $DE=25\\cdot2/5=10$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "平行截线"
+      ],
+      "related_ids": [
+        "h03",
+        "h04",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "中点与内角平分线的区别",
+      "stem": "在 $\\triangle ABC$ 中，$AB=6,AC=9,BC=10$，点 $D$ 为内角平分线 $AD$ 与 $BC$ 的交点。求 $BD$。",
+      "answer": "$4$。",
+      "level1_hint": "题中给出的是角平分线。",
+      "level2_hint": "先写两段比，再用两段和。",
+      "level3_solution": "内角平分线定理给 $BD/DC=AB/AC=6/9=2/3$。因为 $D$ 在 $BC$ 内，$BD+DC=10$，所以 $BD$ 占全边的 $2/(2+3)=2/5$。乘以总长 $10$ 得 $BD=4$，此时 $DC=6$，与题给的两个边长比例一致。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "两根竖杆间交叉线的高度",
+      "stem": "同一水平地面上有两根竖杆，杆高分别为 $6,12$。把每根杆的顶端与另一根杆的下端连接，求两线交点到地面的距离。",
+      "answer": "$4$。",
+      "level1_hint": "过交点作一条与两杆平行的线。",
+      "level2_hint": "两对相似给两段底距，合起来是完整底距。",
+      "level3_solution": "设交点到地面的高为 $x$，从交点向地面放置一根竖线。三条竖线平行，从两个底端分别作相似三角形比较截高，可知交点投影将两杆的底距分为全距的 $x/6$ 和 $x/12$。这两个份额加起来是 $1$，于是 $x/6+x/12=1$，解得 $x=4$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "三平行与交叉线"
+      ],
+      "related_ids": [
+        "h04",
+        "h07",
+        "h08",
+        "e31"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "三角形里的内接方形",
+      "stem": "三角形底长 $b=12$，高 $h=6$。一正方形的底边落在三角形底边上，上方两个顶点分别在两条侧边上。求该正方形边长。",
+      "answer": "$4$。",
+      "level1_hint": "用原高减去正方形边长。",
+      "level2_hint": "比较小三角形与整个三角形的对应高和底。",
+      "level3_solution": "设正方形边长为 $x$，其上方截线平行于底边，顶端小三角形以 $x$ 为底、以 $6-x$ 为高。由相似，$x/12=(6-x)/6$。整理得 $(12+6)x=12\\cdot6$，据此 $x=4$，满足 $0<x<6$，所以确为非退化内接方形。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h03",
+        "w03",
+        "w04",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "三角形里的内接方形",
+      "stem": "三角形底长 $b=18$，高 $h=9$。一正方形的底边落在三角形底边上，上方两个顶点分别在两条侧边上。求该正方形边长。",
+      "answer": "$6$。",
+      "level1_hint": "用原高减去正方形边长。",
+      "level2_hint": "比较小三角形与整个三角形的对应高和底。",
+      "level3_solution": "设正方形边长为 $x$，其上方截线平行于底边，顶端小三角形以 $x$ 为底、以 $9-x$ 为高。由相似，$x/18=(9-x)/9$。整理得 $(18+9)x=18\\cdot9$，据此 $x=6$，满足 $0<x<9$，所以确为非退化内接方形。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h03",
+        "w03",
+        "w04",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "三角形里的内接方形",
+      "stem": "三角形底长 $b=20$，高 $h=5$。一正方形的底边落在三角形底边上，上方两个顶点分别在两条侧边上。求该正方形边长。",
+      "answer": "$4$。",
+      "level1_hint": "用原高减去正方形边长。",
+      "level2_hint": "比较小三角形与整个三角形的对应高和底。",
+      "level3_solution": "设正方形边长为 $x$，其上方截线平行于底边，顶端小三角形以 $x$ 为底、以 $5-x$ 为高。由相似，$x/20=(5-x)/5$。整理得 $(20+5)x=20\\cdot5$，据此 $x=4$，满足 $0<x<5$，所以确为非退化内接方形。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "内接正方形与矩形",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h03",
+        "w03",
+        "w04",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "内外两个分点的距离",
+      "stem": "$\\triangle ABC$ 的 $BC=6$，$AB:AC=2:1$。设 $\\angle A$ 的内、外角平分线分别交底线于 $D,E$。求 $BD,BE$。",
+      "answer": "$BD=4,BE=12$。",
+      "level1_hint": "内分线段取和，外分线段取差。",
+      "level2_hint": "由两条边的长短判断延长方向。",
+      "level3_solution": "内分条件为 $BD/DC=2$ 且 $BD+DC=6$，所以 $BD=6\\cdot2/(2+1)=4$。因为 $AB>AC$，外分点 $E$ 位于从 $B$ 向 $C$ 延伸越过 $C$ 的一侧，故 $BE-CE=6$。外分条件 $BE/CE=2$ 给 $BE=6\\cdot2/(2-1)=12$，符合图形中内外两个分点的范围。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "内外两个分点的距离",
+      "stem": "$\\triangle ABC$ 的 $BC=8$，$AB:AC=3:1$。设 $\\angle A$ 的内、外角平分线分别交底线于 $D,E$。求 $BD,BE$。",
+      "answer": "$BD=6,BE=12$。",
+      "level1_hint": "内分线段取和，外分线段取差。",
+      "level2_hint": "由两条边的长短判断延长方向。",
+      "level3_solution": "内分条件为 $BD/DC=3$ 且 $BD+DC=8$，所以 $BD=8\\cdot3/(3+1)=6$。因为 $AB>AC$，外分点 $E$ 位于从 $B$ 向 $C$ 延伸越过 $C$ 的一侧，故 $BE-CE=8$。外分条件 $BE/CE=3$ 给 $BE=8\\cdot3/(3-1)=12$，符合图形中内外两个分点的范围。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "内外两个分点的距离",
+      "stem": "$\\triangle ABC$ 的 $BC=12$，$AB:AC=2:1$。设 $\\angle A$ 的内、外角平分线分别交底线于 $D,E$。求 $BD,BE$。",
+      "answer": "$BD=8,BE=24$。",
+      "level1_hint": "内分线段取和，外分线段取差。",
+      "level2_hint": "由两条边的长短判断延长方向。",
+      "level3_solution": "内分条件为 $BD/DC=2$ 且 $BD+DC=12$，所以 $BD=12\\cdot2/(2+1)=8$。因为 $AB>AC$，外分点 $E$ 位于从 $B$ 向 $C$ 延伸越过 $C$ 的一侧，故 $BE-CE=12$。外分条件 $BE/CE=2$ 给 $BE=12\\cdot2/(2-1)=24$，符合图形中内外两个分点的范围。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "角平分线比例"
+      ],
+      "related_ids": [
+        "h13",
+        "h14",
+        "w11",
+        "w13"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "三平行的新增截距",
+      "stem": "平面内两条不共线的平行线段 $AB,CD$ 的长度分别为 $4,12$。交叉连接 $AD,BC$，交点为 $E$。过 $E$ 作与两段平行的直线，交 $BD$ 于 $F$，且 $F$ 位于 $BD$ 内。求 $EF$。",
+      "answer": "$EF=3$。",
+      "level1_hint": "找由 $B$ 和 $D$ 分别射出的两个平行模型。",
+      "level2_hint": "两段底线的比例相加为一。",
+      "level3_solution": "设 $EF=x$。因 $EF\\parallel AB\\parallel CD$，以 $D$ 和 $B$ 为顶点得到的两对相似三角形给 $x/4=DF/DB$ 与 $x/12=BF/BD$。把这两个比式相加，右端为整段 $BD$ 比自身，因此 $1=x/4+x/12$。解得 $x=3$，其值小于任一外侧线段长度。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h04",
+        "h07",
+        "h08",
+        "h16"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "三平行的新增截距",
+      "stem": "平面内两条不共线的平行线段 $AB,CD$ 的长度分别为 $6,12$。交叉连接 $AD,BC$，交点为 $E$。过 $E$ 作与两段平行的直线，交 $BD$ 于 $F$，且 $F$ 位于 $BD$ 内。求 $EF$。",
+      "answer": "$EF=4$。",
+      "level1_hint": "找由 $B$ 和 $D$ 分别射出的两个平行模型。",
+      "level2_hint": "两段底线的比例相加为一。",
+      "level3_solution": "设 $EF=x$。因 $EF\\parallel AB\\parallel CD$，以 $D$ 和 $B$ 为顶点得到的两对相似三角形给 $x/6=DF/DB$ 与 $x/12=BF/BD$。把这两个比式相加，右端为整段 $BD$ 比自身，因此 $1=x/6+x/12$。解得 $x=4$，其值小于任一外侧线段长度。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h04",
+        "h07",
+        "h08",
+        "h16"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "三平行的新增截距",
+      "stem": "平面内两条不共线的平行线段 $AB,CD$ 的长度分别为 $10,15$。交叉连接 $AD,BC$，交点为 $E$。过 $E$ 作与两段平行的直线，交 $BD$ 于 $F$，且 $F$ 位于 $BD$ 内。求 $EF$。",
+      "answer": "$EF=6$。",
+      "level1_hint": "找由 $B$ 和 $D$ 分别射出的两个平行模型。",
+      "level2_hint": "两段底线的比例相加为一。",
+      "level3_solution": "设 $EF=x$。因 $EF\\parallel AB\\parallel CD$，以 $D$ 和 $B$ 为顶点得到的两对相似三角形给 $x/10=DF/DB$ 与 $x/15=BF/BD$。把这两个比式相加，右端为整段 $BD$ 比自身，因此 $1=x/10+x/15$。解得 $x=6$，其值小于任一外侧线段长度。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "三平行与交叉线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h16",
+        "w15",
+        "w16",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "内接矩形何时面积最大",
+      "stem": "三角形底长为 $24$，高度为 $12$，高的垂足在底边内部。一矩形下边落在底边上，上方两顶点在两条侧边上，求最大面积及矩形宽和高。",
+      "answer": "最大面积 $72$，宽 $12$、高 $6$。",
+      "level1_hint": "先将宽写成高的一次式。",
+      "level2_hint": "将面积配方并检查等号点能否实际构造。",
+      "level3_solution": "设矩形高为 $x$，其顶部截线宽由相似得到 $24(12-x)/12=24-2x$。面积为 $S=x(24-2x)=72-2(x-6)^2$，因 $0<x<12$，有 $S\\le72$，等号恰在 $x=6$ 取得。此时宽为 $12$。高的垂足位于底边内，使顶部截线的投影仍在底边上，所求矩形可以实际放入。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "内接正方形与矩形",
+        "相似与面积"
+      ],
+      "related_ids": [
+        "h10",
+        "h03",
+        "w03",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "重复投影得到任意等分点",
+      "stem": "单位正方形的顶点依次为 $A=(0,1),B=(0,0),C=(1,0),D=(1,1)$。$X_2$ 是 $BC$ 中点。由 $X_n$ 作线 $DX_n$，与 $AC$ 交于 $Y_n$，将 $Y_n$ 垂直投影到 $BC$ 得 $X_{n+1}$。证明 $CX_n=1/n$。",
+      "answer": "对所有整数 $n\\ge2$，$CX_n=1/n$。",
+      "level1_hint": "令底边分点的横坐标为 $x_n$。",
+      "level2_hint": "求下一次的横坐标后，改用到 $C$ 的距离的倒数。",
+      "level3_solution": "若 $X_n=(x_n,0)$，则线 $DX_n$ 的方程可写为 $x=x_n+(1-x_n)y$。同时在 $AC$ 上有 $y=1-x$，联立得交点横坐标 $x_{n+1}=1/(2-x_n)$。令 $d_n=CX_n=1-x_n$，则 $d_{n+1}=d_n/(1+d_n)$，等价于 $1/d_{n+1}=1/d_n+1$。因 $d_2=1/2$，归纳得 $d_n=1/n$，每一步 $0<d_n<1$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "坐标与共线",
+        "平行截线"
+      ],
+      "related_ids": [
+        "h11",
+        "h15",
+        "w09",
+        "w12"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "平行截线",
+      "when": "两直线平行，顶点到它们构成相似三角形。",
+      "content": "按角度确认顶点对应，用同一比例换算相应底、腰、高。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h06",
+        "h07",
+        "h08",
+        "h11",
+        "h15",
+        "h16",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w09",
+        "w12",
+        "w15",
+        "w16",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "共点线束",
+      "when": "从同一个点出发的数条直线截两条直线或确定交点。",
+      "content": "两条被截线平行时用统一位似；不平行时给射线设置坐标参数。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h08",
+        "h11",
+        "h12",
+        "h13",
+        "w05",
+        "w06"
+      ]
+    },
+    {
+      "title": "角平分线比例",
+      "when": "给出角平分线和底边分段。",
+      "content": "使用内外角平分线定理。区分图上内点、外点及有向长度。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h13",
+        "h14",
+        "w07",
+        "w08",
+        "w11",
+        "w13",
+        "w14",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "三平行与交叉线",
+      "when": "三条平行线段之间有交叉相连的线。",
+      "content": "两组相似中分别列出底边两段的份额，相加等于一。",
+      "question_ids": [
+        "h04",
+        "h07",
+        "h08",
+        "h16",
+        "w15",
+        "w16",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "内接正方形与矩形",
+      "when": "三角形里内接正方形或矩形。",
+      "content": "以平行底边的横截线确定上方小三角形，用相似表示宽、高。",
+      "question_ids": [
+        "h03",
+        "h09",
+        "h10",
+        "w03",
+        "w04",
+        "w10",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "坐标与共线",
+      "when": "需要确定交点、垂足或中点。",
+      "content": "沿底边和垂向等合适方向取坐标，联立直线；使用有向差区分点序。",
+      "question_ids": [
+        "h02",
+        "h05",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h14",
+        "h15",
+        "w01",
+        "w02",
+        "w05",
+        "w06",
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w14",
+        "c02"
+      ]
+    },
+    {
+      "title": "相似与面积",
+      "when": "从面积知道底、高或需要计算图形总面积。",
+      "content": "保持对应高，用面积比例和相似合并条件，正值及图形位置须同时核实。",
+      "question_ids": [
+        "h03",
+        "h10",
+        "h16",
+        "w03",
+        "w08",
+        "c01"
+      ]
+    }
+  ]
+}

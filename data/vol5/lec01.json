@@ -1,0 +1,1844 @@
+{
+  "id": "lec01",
+  "title": "比例线段与相似三角形的判定",
+  "knowledge_guide": [
+    {
+      "id": "handout-guide",
+      "book": "handout",
+      "title": "课堂思维训练 · 知识导航",
+      "sections": [
+        {
+          "id": "guide07",
+          "title": "板块一 比例线段",
+          "blocks": [
+            {
+              "page": 7,
+              "text": "课堂思维训练\n板块一　比例线段\n一、三角形一边的平行线的性质：平行于三角形一边的直线截其他两边所在的直线，截得的对应线段成比例。\n二、平行线分线段成比例定理：三条平行线截两条直线，截得的对应线段成比例。"
+            },
+            {
+              "page": 7,
+              "image_path": "./assets/images/vol5/lec01/guide07.webp",
+              "caption": "板块一 比例线段"
+            }
+          ]
+        },
+        {
+          "id": "guide09",
+          "title": "板块二 相似的基本概念与性质",
+          "blocks": [
+            {
+              "page": 9,
+              "text": "一、相似三角形的概念：对应角相等，对应边成比例的三角形叫做相似三角形。如图，$\\triangle ABC$ 与 $\\triangle A'B'C'$ 相似，记作 $\\triangle ABC\\sim\\triangle A'B'C'$，符号 $\\sim$ 读作“相似于”。\n二、相似三角形的性质：① 对应角相等。② 对应边成比例。③ 对应边上的中线、高线和对应角的平分线成比例，都等于相似比。④ 周长的比等于相似比。⑤ 面积的比等于相似比的平方。"
+            },
+            {
+              "page": 9,
+              "image_path": "./assets/images/vol5/lec01/guide09.webp",
+              "caption": "板块二 相似的基本概念与性质"
+            }
+          ]
+        },
+        {
+          "id": "guide11",
+          "title": "板块三 相似的判定",
+          "blocks": [
+            {
+              "page": 11,
+              "text": "相似三角形的判定\n1. 两角对应相等，两个三角形相似。\n2. 两边对应成比例，且夹角相等，两个三角形相似。\n3. 三边对应成比例，两个三角形相似。\n4. 直角三角形斜边与一直角边对应成比例。"
+            },
+            {
+              "page": 11,
+              "image_path": "./assets/images/vol5/lec01/guide11.webp",
+              "caption": "板块三 相似的判定"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workbook-preview",
+      "book": "workbook",
+      "title": "预习模块",
+      "sections": [
+        {
+          "id": "preview04",
+          "title": "比例的基本性质与比例线段",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "一、比例的性质\n（1）基本性质：$\\frac ab=\\frac cd\\Longleftrightarrow ad=bc$（$bd\\ne0$）。示例：$\\frac x2=\\frac y3\\Longleftrightarrow3x=2y$。\n（2）反比定理：$\\frac ab=\\frac cd\\Longleftrightarrow\\frac ba=\\frac dc$（$abcd\\ne0$）。示例：$\\frac x2=\\frac y3\\Longleftrightarrow\\frac2x=\\frac3y$（$xy\\ne0$）。\n（3）更比定理：$\\frac ab=\\frac cd\\Longleftrightarrow\\frac ac=\\frac bd$ 或 $\\frac db=\\frac ca$（$abcd\\ne0$）。示例：$\\frac x2=\\frac y3\\Longleftrightarrow\\frac xy=\\frac23$ 或 $\\frac yx=\\frac32$（$xy\\ne0$）。\n（4）合比定理：$\\frac ab=\\frac cd\\Longleftrightarrow\\frac{a+b}b=\\frac{c+d}d$（$bd\\ne0$）。示例：$\\frac xy=\\frac23\\Longleftrightarrow\\frac{x+y}y=\\frac{2+3}3$（$y\\ne0$）。\n（5）分比定理：$\\frac ab=\\frac cd\\Longleftrightarrow\\frac{a-b}b=\\frac{c-d}d$（$bd\\ne0$）。示例：$\\frac yx=\\frac32\\Longleftrightarrow\\frac{y-x}x=\\frac{3-2}2$（$x\\ne0$）。\n（6）合分比定理：$\\frac ab=\\frac cd\\Longleftrightarrow\\frac{a+b}{a-b}=\\frac{c+d}{c-d}$（$bd\\ne0,\\ a\\ne b,\\ c\\ne d$）。示例：$\\frac xy=\\frac23\\Longleftrightarrow\\frac{x+y}{x-y}=\\frac{2+3}{2-3}$（$y\\ne0,\\ x\\ne y$）。\n（7）等比定理：$\\frac{a_1}{b_1}=\\frac{a_2}{b_2}=\\cdots=\\frac{a_n}{b_n}=k$，若 $b_1+b_2+\\cdots+b_n\\ne0$，则 $\\frac{a_1+a_2+\\cdots+a_n}{b_1+b_1+\\cdots+b_n}=k$（原式）。示例：已知 $\\frac2x=\\frac3y=\\frac4z$，则当 $x+y+z\\ne0$ 时 $\\frac2x=\\frac3y=\\frac4z=\\frac{2+3+4}{x+y+z}$。\n二、成比例的线段\n1. 比例的项：在比例式 $a:b=c:d$（即 $\\frac ab=\\frac cd$）中，$a,d$ 称为比例外项，$b,c$ 称为比例内项，$d$ 称为第四比例项。特别地，在比例式 $a:b=b:c$（即 $\\frac ab=\\frac bc$）中，$b$ 称为 $a,c$ 的比例中项，满足 $b^2=ac$。\n2. 线段的比：在同一长度单位下量得的两条线段的长度的比，叫做这两条线段的比，简称为线段比。\n3. 比例线段：对于四条线段 $a,b,c,d$，如果其中两条线段的比与另两条线段的比相等，那么这四条线段叫做成比例线段，记为 $\\frac ab=\\frac cd$（或 $a:b=c:d$），简称为比例线段。\n4. 黄金分割：如图，若线段 $AB$ 上一点 $C$ 把线段 $AB$ 分成两条线段 $AC$ 和 $BC$（$AC>BC$），且使 $AC$ 是 $AB$ 和 $BC$ 的比例中项（即 $AC^2=AB\\cdot BC$），则称线段 $AB$ 被点 $C$ 黄金分割。点 $C$ 叫线段 $AB$ 的黄金分割点，其中 $AC=\\frac{\\sqrt5-1}{2}AB\\approx0.618AB$，$BC=\\frac{3-\\sqrt5}{2}AB\\approx0.382AB$，$AC$ 与 $AB$ 的比叫做黄金比。对于线段 $AB$ 而言，黄金分割点有两个，$\\frac{\\text{较长线段}}{\\text{整条线段}}=\\frac{\\text{较短线段}}{\\text{较长线段}}=\\frac{\\sqrt5-1}2$。"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol5/lec01/preview04-table.webp",
+              "caption": "比例的性质与示例剖析原表"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol5/lec01/preview04-golden.webp",
+              "caption": "黄金分割点位置原图"
+            },
+            {
+              "page": 4,
+              "note": "编校说明：等比定理原表分母重复写了 $b_1$，第二项应为 $b_2$。式中每个 $b_i$ 须非零，合并分母须非零。更比定理示例右栏原印 $\\frac yx=\\frac32$，与左栏相符，第一条更比是 $\\frac xy=\\frac23$。"
+            }
+          ]
+        },
+        {
+          "id": "preview05",
+          "title": "黄金图形与三角形一边的平行线",
+          "blocks": [
+            {
+              "page": 5,
+              "text": "黄金矩形：短边与长边之比为 $\\frac{\\sqrt5-1}2$（图中 $\\frac{BC}{AB}=\\frac{\\sqrt5-1}2$）。\n黄金三角形（正五角星）：两种图示等腰三角形顶角分别为 $36^\\circ$ 与 $108^\\circ$。底边与腰之比或腰与底边之比为 $\\frac{\\sqrt5-1}2$。\n黄金梯形：上底和两条腰相等，对角线与下底相等，上底与下底之比为 $\\frac{\\sqrt5-1}2$（图中 $\\frac{DC}{AB}=\\frac{\\sqrt5-1}2$）。\n平行线分线段成比例\n一、三角形一边的平行线性质及判定\n1. 三角形一边的平行线性质定理：平行于三角形一边的直线截其他两边所在的直线，截得的对应线段成比例。$EF\\parallel BC\\Rightarrow\\frac{AE}{AB}=\\frac{AF}{AC}$ 或 $\\frac{EB}{AB}=\\frac{FC}{AC}$ 或 $\\frac{AE}{EB}=\\frac{AF}{FC}$。\n2. 三角形一边的平行线性质定理推论：平行于三角形一边的直线截其他两边所在的直线，截得的三角形的三边与原三角形的三边对应成比例。$EF\\parallel BC\\Rightarrow\\frac{AE}{AB}=\\frac{AF}{AC}=\\frac{EF}{BC}$。\n3. 三角形一边的平行线判定定理：如果一条直线截三角形的两边所得的对应线段成比例，那么这条直线平行于三角形的第三边。\n4. 三角形一边的平行线判定推论：如果一条直线截三角形两边的延长线（这两边的延长线在第三边的同侧）所得的对应线段成比例，那么这条直线平行于三角形的第三边。定理与推论图表：$\\frac{AE}{AB}=\\frac{AF}{AC}$ 或 $\\frac{AE}{EB}=\\frac{AF}{FC}$ 或 $\\frac{EB}{AB}=\\frac{FC}{AC}\\Rightarrow EF\\parallel BC$。"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol5/lec01/preview05-golden.webp",
+              "caption": "黄金矩形、黄金三角形及黄金梯形原表"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol5/lec01/preview05-parallel.webp",
+              "caption": "三角形一边的平行线性质及判定原表"
+            }
+          ]
+        },
+        {
+          "id": "preview06",
+          "title": "平行线分线段与相似图形的性质",
+          "blocks": [
+            {
+              "page": 6,
+              "text": "二、平行线分线段成比例\n1. 平行线分线段成比例定理：三条平行线截两条直线，截得的对应线段成比例。如图，$AB\\parallel CD\\parallel EF$，则 $\\frac{AC}{CE}=\\frac{BD}{DF}$，$\\frac{CE}{AC}=\\frac{DF}{BD}$，$\\frac{AC}{AE}=\\frac{BD}{BF}$，$\\frac{CE}{AE}=\\frac{DF}{BF}$。若将 $AC$ 称为上，$CE$ 称为下，$AE$ 称为全，上述比例式可以形象地表示为 $\\frac{\\text{上}}{\\text{下}}=\\frac{\\text{上}}{\\text{下}}$、$\\frac{\\text{下}}{\\text{上}}=\\frac{\\text{下}}{\\text{上}}$、$\\frac{\\text{上}}{\\text{全}}=\\frac{\\text{上}}{\\text{全}}$、$\\frac{\\text{下}}{\\text{全}}=\\frac{\\text{下}}{\\text{全}}$。\n相似的概念、性质与判定\n一、相似图形\n1. 相似形：具有相同形状的图形叫做相似形。相似形仅是形状相同，大小不一定相同。相似图形之间的互相变换称为相似变换。\n2. 相似图形的特性：两个相似图形的对应角相等，对应边成比例。\n3. 相似比：两个相似图形对应边的比例叫做相似比。全等形的相似比是 1。“全等形”一定是“相似形”，“相似形”不一定是“全等形”。\n二、相似三角形的概念：对应角相等、对应边成比例的三角形叫做相似三角形。如图，$\\triangle ABC$ 与 $\\triangle A'B'C'$ 相似，记作 $\\triangle ABC\\sim\\triangle A'B'C'$，符号 $\\sim$ 读作“相似于”。\n三、相似三角形的性质（适用于所有相似形）：① 相似三角形的对应角相等。② 相似三角形的对应边成比例。③ 对应边上的中线、高线和对应角的平分线成比例，都等于相似比。④ 周长的比等于相似比。⑤ 面积的比等于相似比的平方。"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol5/lec01/preview06-parallel.webp",
+              "caption": "三条平行线截两条直线的两种位置"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol5/lec01/preview06-triangles.webp",
+              "caption": "相似三角形的对应顶点"
+            }
+          ]
+        },
+        {
+          "id": "preview07",
+          "title": "相似三角形的判定",
+          "blocks": [
+            {
+              "page": 7,
+              "text": "四、相似三角形的判定\n0. 预备定理：平行于三角形一边的直线和其他两边（或两边的延长线）相交，所截得的三角形与原三角形相似。\n1. 如果一个三角形的两个角与另一个三角形的两个角对应相等，那么这两个三角形相似。可简单地说成：两角对应相等，两个三角形相似。\n2. 如果一个三角形的两边和另一个三角形的两边对应成比例，并且夹角相等，那么这两个三角形相似。可简单地说成：两边对应成比例，且夹角相等，两个三角形相似。\n3. 如果一个三角形的三条边与另一个三角形的边对应成比例，那么这两个三角形相似。可简单地说成：三边对应成比例，两个三角形相似。\n4. 直角三角形相似的判定：（1）一对锐角相等（常用）。（2）两条直角边对应成比例。（3）斜边与一直角边对应成比例。\n5. 等腰三角形相似的判定：（1）一对顶角或者底角相等。（2）腰和底对应成比例，则两个等腰三角形相似。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "chapter05",
+      "title": "第十三章 相似篇章",
+      "blocks": [
+        {
+          "page": 5,
+          "text": "Similar\n第十三章　相似篇章\n第01讲　比例线段与相似三角形的判定\n第02讲　相似模型（一）\n第03讲　相似模型（二）\n第04讲　相似三角形综合\n第05讲　Menelaus定理与Ceva定理"
+        },
+        {
+          "page": 5,
+          "image_path": "./assets/images/vol5/lec01/chapter05.webp",
+          "caption": "第十三章 相似篇章"
+        }
+      ],
+      "book": "handout",
+      "kind": "map"
+    },
+    {
+      "id": "map06",
+      "title": "比例线段与相似三角形",
+      "blocks": [
+        {
+          "page": 6,
+          "text": "比例线段与相似三角形\n知识互联网：比例线段；相似的基本概念与性质；相似三角形的判定。"
+        },
+        {
+          "page": 6,
+          "image_path": "./assets/images/vol5/lec01/map06.webp",
+          "caption": "比例线段与相似三角形"
+        }
+      ],
+      "book": "handout",
+      "kind": "map"
+    },
+    {
+      "id": "reading16",
+      "title": "混沌 Chaos",
+      "blocks": [
+        {
+          "page": 16,
+          "text": "洪水、地震、旱灾、疫病，远古先民遇到这些灾难时，只有束手无策，而这些灾难来得又是如此突然。于是，预测未来的冲动就深深地植根于人类内在的渴望。卜筮、占星、巫祝，这都是先民掌握自己命运的天真尝试。\n但天真的尝试有时是理性分析的开始。从占星脱胎而来的天文学，在17世纪初，第谷和开普勒的努力，向人们揭示了天体运动的某些规律。原来一度象征着天意那些不可捉摸的星辰，在天文学家的努力下，渐渐褪下神秘的面纱。\n牛顿则将对自然的探索推上了新的台阶。原本人们以为，处于众神居所的天体，必定不受凡尘俗世规则的束缚。但牛顿力学与万有引力理论却说明，天体和苹果都遵守着同一套物理规则，万物平等。有了牛顿力学，再加上他和莱布尼兹发明的微积分，人类似乎拥有了梦寐以求的预言未来的能力。自此，人们对科学愈加重视，冀望有朝一日摸清自然的规律，从而预知甚至改变未来。\n为了达到这个目的，数学家发展了一整套数学工具。他们将微积分拓展到多维空间，甚至一般的流形，用以描述更加多变的模型。计算工具也从原来的常微分方程拓展到偏微分方程，而计算的不仅是数字，还有向量。时至今天，在这些模型的基础上，人们对自然规律的数学探索已经演化为数学的重要分支之一：动力系统。\n但知道规律并不代表能预见将来。\n举个例子，桌球的物理规律并不复杂，牛顿力学足以解释。但要从桌球开局的一击推断球的最后分布，却是难上加难。\n这其中有两重原因。\n第一，虽然理论上，如果知道击球的准确力度，就能精确计算出之后每个时刻每个球的位置和速度，但桌上的球数目众多，之间所有可能的碰撞实在难以预计。所以，虽然理论上的计算是可行的，但实际操作中却是困难的。这就是多个客体相互影响所带来的复杂性。\n第二，从日常经验中，我们知道即使击球的力度稍有改变，或者球的摆放稍有差异，甚至是桌布上的一点点灰尘导致的偏离，也会给击球的结果造成非常大的影响。换句话说，桌球这个动力系统对于微小的扰动是敏感的。\n微小的扰动可能给系统带来巨大的影响，这种敏感性的学名，就叫混沌。用“差以毫厘，谬以千里”来描述这种现象，恐怕是再合适不过了。\n最简单而引人注目的混沌，莫过于三体运动。仅仅三颗星体的运动，就能变得复杂而眩目。这种复杂曾令数学家们在百年间困惑不已。如果只有两个天体，那么一切是多么简单，18世纪的伯努利就已解出了运动的所有可能轨迹，用合适的坐标，就能用简单的曲线描述。但仅仅是多了一个天体，就要等到19世纪的庞加莱，才给出了差强人意的答案：没有漂亮的解（正式术语是三体系统是不可积的）。这并非因为人类的智慧所限，而是从本质上来说，三个天体之间的运动轨迹不可能用简单的式子表达。自然并不像原来期盼的那么简单，它的复杂性令人绝望。\n但正是这种复杂性孕育了无数可能。并非所有三体系统都不可理解，通过合适的构造，我们可以得到一些会沿着既定曲线运转的系统。通过合适地安排速度和位置，我们也可以使其中一颗星体按照任意给定的顺序探访其余两颗星体。但这些系统是如此脆弱，一点点扰动就会打破微妙的平衡，后果可能是其中一颗星体被抛射出去，从此分道扬镳。实际上，我们连我们所在的太阳系的稳定性都不清楚，不知道数百万年后，木星和土星的巨大质量会不会将其它行星，包括地球，抛射到广袤的恒星间空间中。这种事情曾经发生过，而由于混沌，我们不可能完全确定这不会再度发生。混沌，似乎代表了无尽的不确定性，以及所带来的恐惧，就像我们的先祖曾感受过的那样。\n最后，我们引用法国博物学家布丰的话作结。对于混沌，也许这是再适合不过的描写。\n“一切相互影响，因为时间，一切将会相遇。而在自由延伸的空间，以及无限延续的运动中，所有物质缠绕着，幻作所有形状，映出所有轮廓。一切且近且远，且聚且散，且合且离，且生且死。而这全因那些或吸引或排斥的力，只有它们是永恒的。它们不知疲倦地摇摆着，使宇宙焕出活力，成为一座舞台，用不断重生的实物演着常新的戏码。”"
+        },
+        {
+          "page": 16,
+          "image_path": "./assets/images/vol5/lec01/reading16.webp",
+          "caption": "混沌 Chaos"
+        }
+      ],
+      "book": "handout",
+      "kind": "reading"
+    },
+    {
+      "id": "cover03",
+      "title": "练习册 · 比例线段与相似三角形",
+      "blocks": [
+        {
+          "page": 3,
+          "text": "第 1 讲　比例线段与相似三角形"
+        },
+        {
+          "page": 3,
+          "image_path": "./assets/images/vol5/lec01/cover03.webp",
+          "caption": "练习册 · 比例线段与相似三角形"
+        }
+      ],
+      "book": "workbook",
+      "kind": "map"
+    }
+  ],
+  "handout_summary": [
+    {
+      "title": "平行截线与面积证明",
+      "content": "可先找共有高或共有底的三角形，借面积把两组分段配对。有中点的题可用两条原边作坐标单位，把同线长度比化成参数差。"
+    },
+    {
+      "title": "比例式与分段参数",
+      "content": "把等比量写成参数倍数，沿同一直线利用和差关系。线段长度取正值，实数比例式进入运算前检查分母。"
+    },
+    {
+      "title": "相似比、周长比与面积比",
+      "content": "相似比为 $k$，对应周长比为 $k$，面积比为 $k^2$。反推边长时取正平方根。多块面积可统一成同一底边或同一高下的份额。"
+    },
+    {
+      "title": "相似判定与对应顶点",
+      "content": "先按角或边确定对应次序，检查是角角、边角边或三边成比例。对应顺序未指定时，要枚举所有可行对应并去重。"
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "平行截线与面积证明",
+      "when": "图中有成组平行线、梯形、等高三角形或平行四边形时。",
+      "content": "可先找共有高或共有底的三角形，借面积把两组分段配对。有中点的题可用两条原边作坐标单位，把同线长度比化成参数差。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h09",
+        "w04",
+        "w09",
+        "w10",
+        "w11",
+        "w14",
+        "w18",
+        "v01",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "比例式与分段参数",
+      "when": "已知中点、截比或比例中项时。",
+      "content": "把等比量写成参数倍数，沿同一直线利用和差关系。线段长度取正值，实数比例式进入运算前检查分母。",
+      "question_ids": [
+        "h02",
+        "h08",
+        "w01",
+        "w02",
+        "w03",
+        "w12",
+        "w13",
+        "v02",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "相似比、周长比与面积比",
+      "when": "从周长、面积或网格形状还原对应长度时。",
+      "content": "相似比为 $k$，对应周长比为 $k$，面积比为 $k^2$。反推边长时取正平方根。多块面积可统一成同一底边或同一高下的份额。",
+      "question_ids": [
+        "h04",
+        "h10",
+        "h11",
+        "h12",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    },
+    {
+      "title": "相似判定与对应顶点",
+      "when": "已知对应角、边长比或题目要求穷尽相似情况时。",
+      "content": "先按角或边确定对应次序，检查是角角、边角边或三边成比例。对应顺序未指定时，要枚举所有可行对应并去重。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w15",
+        "w16",
+        "w17",
+        "w23",
+        "v03",
+        "c02"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "比例式的代数结构",
+      "motivation": "区分比例中的等式、定义域及线段的正值条件。",
+      "derivation": "共同比值可写成 $t$，逐个消去分母后，用已知总和或分段关系决定 $t$。若分母为零，该比值没有定义。比例中项应先求平方方程，再检查取值范围。",
+      "example": "$a:b=c:d$ 且 $bd\\ne0$ 时，可化为 $a=tb,c=td$，所以在 $b+d\\ne0$ 时 $(a+c)/(b+d)=t$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "平行截线的分段参数",
+      "motivation": "把不同位置的长度转到能够直接比较的同一组比例。",
+      "derivation": "平行线使两条截线上的对应段成比例。若题中出现一对平行边，优先检查能否匹配两个顶角对顶的三角形。连续套用时保留公共分数。",
+      "example": "过 $AB$ 上点 $E$ 作 $EF\\parallel BC$，则 $AE/AB=AF/AC=EF/BC$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "由局部面积反推出全图",
+      "motivation": "比例分割可以让多个不同大小的图形共享同一个面积单位。",
+      "derivation": "用对应边的长度比确定相似比，再用它的平方进行面积换算。三角形还有同底等高或同高面积成底边比的关系。",
+      "example": "若一对位似三角形面积比为 $4:25$，且位似方向已定，则两对应边的长度比为 $2:5$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 用面积法证明平行截线比例",
+      "stem": "已知 $l_1\\parallel l_2\\parallel l_3$，用面积法证明：$\\dfrac{AB}{BC}=\\dfrac{DE}{EF}$。图中两条截线分别在 $l_1,l_2,l_3$ 上依次交于 $A,B,C$ 和 $D,E,F$。",
+      "answer": "$\\dfrac{AB}{BC}=\\dfrac{DE}{EF}$。",
+      "level3_solution": "以 $BE$ 为公共底边。由于 $A,D$ 在平行线 $l_1$ 上，$S_{ABE}=S_{DBE}$。同样，$C,F$ 在 $l_3$ 上，$S_{CBE}=S_{FBE}$。又 $\\triangle ABE,\\triangle CBE$ 以 $AB,BC$ 为底时有共同的高，故 $AB/BC=S_{ABE}/S_{CBE}$。以 $DE,EF$ 为底的对应两三角形有共同的高，得 $DE/EF=S_{DBE}/S_{FBE}$。代入两组等面积关系，结论成立。",
+      "level1_hint": "选择 $BE$ 为公共底边。",
+      "level2_hint": "两条截线也能作为两对三角形的底边。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "w04",
+        "w09"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 7 页",
+      "image_path": "./assets/images/vol5/lec01/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 平行四边形与三角形的四组比例",
+      "stem": "（1）如图，已知在平行四边形 $ABCD$ 中，$M$ 为 $AB$ 的中点，$DM,DB$ 分别交 $AC$ 于 $P,Q$ 两点，则 $AP:PQ:QC=$______。\n（2）如图，$\\triangle ABC$ 中，$D$ 为 $BC$ 边的中点，延长 $AD$ 至 $E$，延长 $AB$ 交 $CE$ 的延长线于 $P$。若 $AD=2DE$，求证：$AP=3AB$。\n（3）如图，已知在平行四边形 $ABCD$ 中，$E,F$ 分别为边 $AB,AD$ 上的点，$EF$ 与对角线 $AC$ 交于点 $P$。若 $\\dfrac{AE}{BE}=\\dfrac12$，$F$ 是 $AD$ 的中点，求 $\\dfrac{AP}{PC}$ 的值。\n（4）如图所示，平行四边形 $ABCD$ 的对角线交于 $O$，$OE$ 交 $BC$ 于 $E$，交 $AB$ 的延长线于 $F$。若 $AB=a,BC=b,BF=c$，求 $BE$。",
+      "answer": "（1）$2:1:3$。\n（2）$AP=3AB$。\n（3）$\\dfrac14$。\n（4）$\\dfrac{bc}{a+2c}$。",
+      "level3_solution": "（1）$AB\\parallel CD$，所以 $\\triangle APM\\sim\\triangle CPD$，有 $AP/PC=AM/CD=1/2$，即 $AP=AC/3$。对角线互相平分给出 $AQ=AC/2$，于是三段占 $AC$ 的份额为 $1/3,1/6,1/2$，比为 $2:1:3$。\n（2）把 $A$ 当原点，以 $\\overrightarrow{AB},\\overrightarrow{AC}$ 为两条坐标单位向量，则 $B=(1,0),C=(0,1)$。$D=(1/2,1/2)$，由 $AD=2DE$ 且 $E$ 在 $AD$ 的延长线上得 $E=(3/4,3/4)$。直线 $CE$ 的参数点为 $(3t/4,1-t/4)$，与 $AB$ 相交时纵坐标为 0，得到 $t=4$、$P=(3,0)$，故 $AP=3AB$。\n（3）以 $A$ 为原点、$\\overrightarrow{AB},\\overrightarrow{AD}$ 为单位向量。$C=(1,1)$，$E=(1/3,0)$，$F=(0,1/2)$。直线 $EF$ 上 $3x+2y=1$，$AC$ 上 $x=y$，故交于 $(1/5,1/5)$。因此 $AP=AC/5$，比例为 $1/4$。\n（4）沿用（3）的单位向量，$O=(1/2,1/2)$，$F=(1+c/a,0)$，$E$ 的第一坐标是 1。直线 $FO$ 上从 $F$ 到 $E$ 的参数是 $(c/a)/(1/2+c/a)=2c/(a+2c)$，故 $E$ 的第二坐标是 $c/(a+2c)$。乘上边 $BC$ 的长度即得 $BE=bc/(a+2c)$。",
+      "level1_hint": "图中有平行边和中点，尝试用原来的两条相邻边作为坐标基线。",
+      "level2_hint": "不需要两条基线垂直，用同一直线上的参数表示长度比。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 7、8 页",
+      "image_path": "./assets/images/vol5/lec01/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 中位线与比例恒等式",
+      "stem": "（1）已知 $P$ 为平行四边形 $ABCD$ 边 $BC$ 上任意一点，$DP$ 交 $AB$ 的延长线于 $Q$ 点，求证：$\\dfrac{BC}{BP}-\\dfrac{AB}{BQ}=1$。\n（2）已知：$P$ 为 $\\triangle ABC$ 的中位线 $MN$ 上任意一点，$BP,CP$ 的延长线分别交对边 $AC,AB$ 于 $D,E$，求证：$\\dfrac{AD}{DC}+\\dfrac{AE}{EB}=1$。\n编校说明：第（1）问须 $P$ 在线段 $BC$ 内部。$P=B$ 时分母为零，$P=C$ 时交点不存在。第（2）问的端点可按图中等式直接代入。",
+      "answer": "（1）$\\dfrac{BC}{BP}-\\dfrac{AB}{BQ}=1$。\n（2）$\\dfrac{AD}{DC}+\\dfrac{AE}{EB}=1$。",
+      "level3_solution": "（1）因为 $BQ\\parallel DC$，且 $B,P,C$ 共线、$D,P,Q$ 共线，有 $\\triangle PBQ\\sim\\triangle PCD$，故 $AB/BQ=CD/BQ=PC/BP$。于是左边为 $(BC-PC)/BP=1$。\n（2）以 $A$ 为原点，$\\overrightarrow{AB},\\overrightarrow{AC}$ 为坐标单位向量。图中 $M=(1/2,0),N=(0,1/2)$，设 $P=((1-t)/2,t/2)$，$0\\le t\\le1$。令 $B$ 到 $P$ 的直线交第一坐标为 0 的 $AC$，求得参数 $2/(1+t)$，故 $D=(0,t/(1+t))$，$AD/DC=t$。同理沿 $CP$ 到第二坐标为 0 的 $AB$，参数为 $2/(2-t)$，故 $E=((1-t)/(2-t),0)$，$AE/EB=1-t$。两比相加为 1，端点 $t=0,1$ 也适用。",
+      "level1_hint": "第（1）问找一对相似三角形；第（2）问把 $P$ 写成 $MN$ 上的分点。",
+      "level2_hint": "与 $P$ 同高的平行线能把两个比例转成同一单位长度的份额。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "w04",
+        "w09"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 8、9 页",
+      "image_path": "./assets/images/vol5/lec01/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 相似对应三角形的面积比",
+      "stem": "（1）如图，梯形 $ABCD$ 中，$AD\\parallel BC$，两条对角线 $AC,BD$ 相交于 $O$，若 $S_{\\triangle AOD}:S_{\\triangle COB}=1:9$，那么 $S_{\\triangle BOC}:S_{\\triangle DOC}=$______。\n（2）如图，$\\triangle ABC$ 被 $DE,FG$ 分成面积相等的三部分，即 $S_1=S_2=S_3$，且 $DE\\parallel FG\\parallel BC$，则 $DE:FG:BC$ 等于（　　）。A. $1:2:3$。B. $1:\\sqrt2:\\sqrt3$。C. $1:\\sqrt3:\\sqrt6$。D. $1:2:\\sqrt3$。\n（3）如图，$P$ 是 $\\triangle ABC$ 内一点，过 $P$ 分别作直线平行于 $\\triangle ABC$ 的各边，所成的小三角形 $t_1,t_2,t_3$ 的面积分别是 4、9 和 49，则 $S_{ABC}=$______。",
+      "answer": "（1）$3:1$。\n（2）B，$1:\\sqrt2:\\sqrt3$。\n（3）$144$。",
+      "level3_solution": "（1）由两底平行，$\\triangle AOD\\sim\\triangle COB$，故 $OD/OB=1/3$。而 $\\triangle BOC,\\triangle DOC$ 以 $OB,OD$ 为底时，对底所在直线有共同的高，所以其面积比为 $OB:OD=3:1$。\n（2）$\\triangle ADE,\\triangle AFG,\\triangle ABC$ 互相相似，对应面积为 $S_1,S_1+S_2,S_1+S_2+S_3$，比为 $1:2:3$。对应边之比取正平方根，得到选项 B。\n（3）用 $\\overrightarrow{AB},\\overrightarrow{AC}$ 作单位向量，设 $P=(x,y)$，则 $x>0,y>0,x+y<1$。三条过 $P$ 的平行线在此坐标中是 $X=x,Y=y,X+Y=x+y$，它们与边界 $X=0,Y=0,X+Y=1$ 围成三个与原三角形相似的小三角形。其缩放比例分别为 $x,y,1-x-y$，总和为 1。设大三角形面积为 $S$，面积开平方之和给出 $2+3+7=\\sqrt S$，所以 $S=144$。",
+      "level1_hint": "对应边的比与面积的比在哪一步需要开平方？",
+      "level2_hint": "第三问用过同一个内点的三条平行线，找三个缩放因子之和。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "w19",
+        "w20"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 10 页",
+      "image_path": "./assets/images/vol5/lec01/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 角角与边角边的组合判定",
+      "stem": "（1）如图，已知 $\\angle BAD=\\angle BCE$，$\\angle ABD=\\angle CBE$，求证：$\\triangle ABC\\sim\\triangle DBE$。\n（2）如图，$\\triangle ABC$ 中，$\\angle ABC=60^\\circ$，点 $P$ 是 $\\triangle ABC$ 内一点，使得 $\\angle APB=\\angle BPC=\\angle CPA$，$PA=8,PC=6$，则 $PB=$______。\n（3）$\\triangle ABC$ 为等腰直角三角形，$BD\\cdot CE=\\dfrac12 BC^2$，求证：$\\triangle ACE$ 与 $\\triangle ABD$ 相似。图示 $D,B,C,E$ 依次共线，直角在 $A$。",
+      "answer": "（1）$\\triangle ABC\\sim\\triangle DBE$。\n（2）$4\\sqrt3$。\n（3）$\\triangle ACE\\sim\\triangle DBA$，即两题示三角形相似。",
+      "level3_solution": "（1）由两对已知角相等，$\\triangle ABD\\sim\\triangle CBE$，所以 $AB/BC=BD/BE$。由图 $\\angle ABC=\\angle ABD+\\angle DBC$，$\\angle DBE=\\angle DBC+\\angle CBE$，两角相等。两组夹角边之比相等，故按边角边判定有 $\\triangle ABC\\sim\\triangle DBE$。\n（2）绕点 $P$ 的三个角相等，故都为 $120^\\circ$。设 $\\angle ABP=t$，则 $\\angle PBC=60^\\circ-t$。由 $\\triangle APB$ 内角和，$\\angle PAB=60^\\circ-t=\\angle PBC$。两对角相等得 $\\triangle APB\\sim\\triangle BPC$，于是 $PA/PB=PB/PC$。所以 $PB^2=8\\cdot6=48$，取正根得 $4\\sqrt3$。\n（3）$BC$ 是斜边、$AB=AC$，故 $AB\\cdot AC=BC^2/2=BD\\cdot CE$，即 $AC/BD=CE/BA$。图中的 $\\angle ACE=\\angle DBA=135^\\circ$ 是两组对应边的夹角。按边角边相似，$\\triangle ACE\\sim\\triangle DBA$。",
+      "level1_hint": "第一问先找已知两对角对应的两个小三角形。",
+      "level2_hint": "第三问从 $AB^2=AC^2=BC^2/2$ 获得夹等角的边比。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 11 页",
+      "image_path": "./assets/images/vol5/lec01/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 等腰直角图中的角度比较",
+      "stem": "（1）如图，已知等腰 $\\mathrm{Rt}\\triangle ABC$ 中，$BC$ 为斜边，$D,E$ 分别为 $AB,AC$ 上的点，且 $BD=\\dfrac13 AB,AE=\\dfrac13 AC$，求证：$\\angle ADE=\\angle EBC$。\n（2）如图所示，在等腰直角 $\\triangle ABC$ 中，$\\angle C=90^\\circ,AC=BC,BE=ED=CF$，求 $\\angle CEF+\\angle CAD$。",
+      "answer": "（1）$\\angle ADE=\\angle EBC$。\n（2）$45^\\circ$。",
+      "level3_solution": "（1）$AE=AC/3$，$AD=2AB/3$，而 $AB=AC$，故 $\\tan\\angle ADE=1/2$。同时 $\\angle EBC=45^\\circ-\\angle ABE$，$\\tan\\angle ABE=1/3$。由正切差角式得到 $\\tan\\angle EBC=(1-1/3)/(1+1/3)=1/2$，两角都是锐角，故相等。\n（2）设两直角边都长 $l$，令 $BE=ED=CF=t$，由图 $0<t<l/2$。则 $CE=l-t,CD=l-2t$。两角的正切分别为 $t/(l-t),(l-2t)/l$。其乘积小于 1，所以两锐角的和仍是锐角。和角正切的分子乘以 $l(l-t)$ 后为 $l^2-2lt+2t^2$，分母乘以同一量也为 $l^2-2lt+2t^2$，因此和角正切为 1，所求和为 $45^\\circ$。",
+      "level1_hint": "把向水平或竖直边的倾角写出正切。",
+      "level2_hint": "第二问设 $AC=BC=l$，相等小线段为 $t$，注意 $0<t<l/2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 12 页",
+      "image_path": "./assets/images/vol5/lec01/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 并排三个正方形的两角之和",
+      "stem": "如图，已知三个边长相等的正方形相邻并排，求 $\\angle EBF+\\angle EBG$。",
+      "answer": "$45^\\circ$。",
+      "level3_solution": "令每个正方形的边长为 1。从 $B$ 到 $F$，水平走 3、竖直走 1，从 $B$ 到 $G$，水平走 2、竖直走 1。所以两角的正切分别为 $1/3,1/2$，乘积小于 1，它们的和是锐角。由正切和角公式，和角的正切是 $(1/3+1/2)/(1-1/6)=1$，因此两角之和为 $45^\\circ$。",
+      "level1_hint": "边长取 1，则 $F,G$ 的高度相同。",
+      "level2_hint": "把两角的正切相加并用和角公式。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 12 页",
+      "image_path": "./assets/images/vol5/lec01/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 角平分线与两组和差",
+      "stem": "在 $\\triangle ABC$ 中，$AD$ 是角平分线，若 $AB+BD=25,AC-CD=4$，求 $AD$。",
+      "answer": "$10$。",
+      "level3_solution": "记 $AB=b,AC=c,BD=m,CD=n$，则角平分线定理给出 $m/n=b/c$。以 $D$ 为原点、$DC$ 为横轴，设 $A=(x,y)$，比较 $b^2=(x+m)^2+y^2$ 与 $c^2=(x-n)^2+y^2$，得到 $nb^2+mc^2=(m+n)(AD^2+mn)$。又设 $m=kb,n=kc$，则左边除以 $m+n$ 等于 $bc$。因此 $AD^2=bc-mn=(b+m)(c-n)$，末步用 $mc=bn$。由已知 $AD^2=25\\cdot4=100$，故 $AD=10$。",
+      "level1_hint": "角平分线定理给出 $BD/CD=AB/AC$。",
+      "level2_hint": "用 $BD,CD$ 加权展开从 $A$ 到两底端的距离平方。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 13 页",
+      "image_path": "./assets/images/vol5/lec01/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 等距截点的梯形底边比",
+      "stem": "如图，在梯形 $ABCD$ 中，一直线分别交 $BA,DC$ 的延长线于 $E,J$，分别交 $AD,BD,AC,BC$ 于 $F,G,H,I$，已知 $EF=FG=GH=HI=IJ$，求 $\\dfrac{AB}{CD}$ 的值。",
+      "answer": "$\\dfrac12$。",
+      "level3_solution": "以 $E$ 为原点，水平单位向量沿 $AB$，另一单位向量沿 $EF$。设 $A=(a,0),B=(b,0),D=(d,5),C=(c,5)$。$F$ 是 $AD$ 上纵坐标为 1、横坐标为 0 的点，故 $4a+d=0$。$G$ 在 $BD$ 上纵坐标为 2，故 $3b+2d=0$。$H$ 在 $AC$ 上纵坐标为 3，故 $2a+3c=0$。由此得 $d=-4a,b=8a/3,c=-2a/3$，末点 $I$ 也满足 $b+4c=0$。所以 $AB=5|a|/3$、$CD=10|a|/3$，其比为 $1/2$。",
+      "level1_hint": "以截线为一条坐标轴，以底边方向为另一条坐标轴。",
+      "level2_hint": "$E,F,G,H,I,J$ 的纵坐标可依次取 $0,1,2,3,4,5$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "w04",
+        "w09"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 14 页",
+      "image_path": "./assets/images/vol5/lec01/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 从三边和读取相似比",
+      "stem": "如图，已知 $\\triangle ABC$ 与 $\\triangle DEF$ 相似，且相似比为 $k$，则 $k=$______。图中 $ABC$ 三边为 $a,b,c$，$DEF$ 三边为 $a+b,a+c,b+c$。",
+      "answer": "$\\dfrac12$。",
+      "level3_solution": "记 $\\triangle ABC$ 的周长为 $p=a+b+c$，则 $\\triangle DEF$ 的周长为 $(a+b)+(a+c)+(b+c)=2p$。相似三角形的周长之比等于对应边长之比，由题目先列 $ABC$ 再列 $DEF$ 的顺序得 $k=p/(2p)=1/2$。",
+      "level1_hint": "周长之比等于相似比。",
+      "level2_hint": "逐一比较对应边没有必要，先把三个边长相加。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "w19",
+        "w20"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 14 页",
+      "image_path": "./assets/images/vol5/lec01/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 连续取中点的第十个面积",
+      "stem": "如图，小明作出了边长为 1 的第 1 个正 $\\triangle A_1B_1C_1$，算出了正 $\\triangle A_1B_1C_1$ 的面积。然后分别取 $\\triangle A_1B_1C_1$ 三边的中点 $A_2,B_2,C_2$，作出了第 2 个正 $\\triangle A_2B_2C_2$，算出了正 $\\triangle A_2B_2C_2$ 的面积。用同样的方法，做出了第 3 个正 $\\triangle A_3B_3C_3$，算出了正 $\\triangle A_3B_3C_3$ 的面积…，由此可得，第 10 个正 $\\triangle A_{10}B_{10}C_{10}$ 的面积是______。",
+      "answer": "$\\dfrac{\\sqrt3}{2^{20}}$。",
+      "level3_solution": "把边长记为 $s_j$。相邻两层的边都是上一层的中位线，所以 $s_{j+1}=s_j/2$。初始 $s_1=1$，到第十层缩小九次，故 $s_{10}=2^{-9}$。边长为 $s$ 的正三角形高为 $\\sqrt3s/2$，面积为 $\\sqrt3s^2/4$。代入得到第十层面积为 $\\sqrt3/2^{20}$。",
+      "level1_hint": "中位线长为上一层相应边长的一半。",
+      "level2_hint": "从第 1 层到第 10 层，共缩小 9 次。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "w19",
+        "w20"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 15 页",
+      "image_path": "./assets/images/vol5/lec01/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 梯形对角线与顶部的面积",
+      "stem": "如图，$\\triangle ABC$ 中，$DE\\parallel BC$，已知 $S_{\\triangle OBC}=n^2,S_{\\triangle BOD}=mn$（$n>m$），其中 $O$ 为 $BE$ 和 $CD$ 的交点，求 $S_{BCED}$ 和 $S_{\\triangle ADE}$。",
+      "answer": "$S_{BCED}=(m+n)^2$，$S_{\\triangle ADE}=\\dfrac{m^2(m+n)}{n-m}$。",
+      "level3_solution": "$\\triangle BOD,\\triangle BOC$ 以 $OD,OC$ 为底时有相同的高，所以 $OD/OC=m/n$。由 $DE\\parallel BC$，$\\triangle ODE\\sim\\triangle OCB$，因此 $DE/BC=m/n$、$S_{ODE}=m^2$。又 $\\triangle BCD,\\triangle BCE$ 以 $BC$ 为底且等高，减去共同的 $\\triangle BOC$ 得 $S_{BOD}=S_{COE}=mn$。所以梯形面积是 $n^2+2mn+m^2=(m+n)^2$。最后 $\\triangle ADE\\sim\\triangle ABC$，两面积比为 $m^2/n^2$，用它除以 $1-m^2/n^2$ 并乘梯形面积，得到 $m^2(m+n)/(n-m)$。",
+      "level1_hint": "先用同高面积比较求出 $OD/OC$。",
+      "level2_hint": "两个交叉三角形面积相等，整梯形面积可写为完全平方。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "w19",
+        "w20"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 15 页",
+      "image_path": "./assets/images/vol5/lec01/h12.webp"
+    },
+    {
+      "id": "w01",
+      "title": "练习 1 · 比例基本性质、等比和分类",
+      "stem": "（1）如果 $a:b=c:d$，则下列成立的等式是（　　）。A. $\\dfrac{a+b}{c}=\\dfrac{c+d}{c}$。B. $\\dfrac{a-c}{c}=\\dfrac{b-d}{b}$。C. $\\dfrac{a+c}{c}=\\dfrac{b+d}{d}$。D. $\\dfrac{a-c}{a}=\\dfrac{b-d}{d}$。\n（2）已知 $\\dfrac x2=\\dfrac y3=\\dfrac z4$，则 $\\dfrac{x-y+3z}{3x-y}=$______。\n（3）设，则 $\\dfrac ab=\\dfrac cd=\\dfrac ef=\\dfrac14$______。\n（4）已知 $\\dfrac{b+c}{a}=\\dfrac{a+c}{b}=\\dfrac{a+b}{c}=k$，则 $k=$______。\n编校说明：第（3）问原书印作“设，则”，也未印出空格所求式，以下提供可由现存条件推出的关系。各题中的分式须有定义。",
+      "answer": "（1）C。\n（2）$\\dfrac{11}{3}$。\n（3）所求式缺失，填空无法唯一确定。可推出 $a=b/4,c=d/4,e=f/4$。\n（4）实数情形 $k=2$ 或 $-1$（若 $a,b,c$ 都为正，只能为 2）。",
+      "level3_solution": "（1）由 $a:b=c:d$ 得 $ad=bc$，故在相应分式有定义时 $a/c=b/d$。各加 1 即是 C。例取 $(a,b,c,d)=(2,4,1,2)$，其余三项均不成立。\n（2）设 $x=2t,y=3t,z=4t$。原分式有定义要求 $t\\ne0$，代入得到 $(2t-3t+12t)/(6t-3t)=11/3$。\n（3）原书缺失所问的表达式。由实际印出的比例只能确认 $a=b/4,c=d/4,e=f/4$。例如若所求是 $(a+c+e)/(b+d+f)$，且 $b+d+f\\ne0$，该式等于 $1/4$；原题未限定为此式。\n（4）记 $T=a+b+c$，则 $T=(k+1)a=(k+1)b=(k+1)c$。若 $k+1=0$，条件化为 $T=0$，例如 $(1,1,-2)$ 符合。否则 $a=b=c\\ne0$，代入得 $k=2$，且取 $(1,1,1)$ 可以达到。",
+      "level1_hint": "把比例式改写成对应量等比例的参数表达。",
+      "level2_hint": "第（4）问先设 $T=a+b+c$，再讨论 $T=0$。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "练习册 · 预习测试 1 · PDF 第 8 页",
+      "image_path": "./assets/images/vol5/lec01/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "练习 2 · 比例尺、线段比例中项与黄金分割",
+      "stem": "（1）在比例尺为 $1:5000$ 的地图上，量得甲、乙两地的距离为 $25\\,\\mathrm{cm}$，则甲、乙两地间的实际距离为______。\n（2）已知线段 $a=4,b=16$，线段 $c$ 是 $a,b$ 的比例中项，那么 $c$ 等于（　　）。A. 10。B. 8。C. $-8$。D. $\\pm8$。\n（3）如图，$C$ 是 $AB$ 的黄金分割点，且 $AC>BC,BG=AB$，以 $CA$ 为边的正方形的面积为 $S_1$，以 $BC,BG$ 为边的矩形的面积为 $S_2$，则 $S_1$______$S_2$（填“$>$”“$<$”或“$=$”）。",
+      "answer": "（1）$1250\\,\\mathrm m$。\n（2）B，8。\n（3）$=$。",
+      "level3_solution": "（1）比例尺 $1:5000$ 表示每 1 厘米对应实际 5000 厘米。因此实际为 $25\\times5000=125000$ 厘米，即 $1250$ 米。\n（2）线段比例中项有 $c^2=ab=64$，因为为线段长度，取正根 $c=8$，故 B。\n（3）由黄金分割定义，长段 $AC$ 是 $AB$ 与短段 $BC$ 的比例中项，所以 $AC^2=AB\\cdot BC$。而 $BG=AB$，从而 $S_1=AC^2=BC\\cdot BG=S_2$。",
+      "level1_hint": "按单位换算比例尺，将黄金分割定义写成平方等式。",
+      "level2_hint": "比例中项是线段时长度必须为正。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "练习册 · 预习测试 2 · PDF 第 8 页",
+      "image_path": "./assets/images/vol5/lec01/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "练习 3 · 数的比例中项和琴弦黄金分割",
+      "stem": "（1）已知两个数 $a=3,b=27$，则它们的比例中项为______。\n（2）如图，乐器上的一根弦 $AB=80\\,\\mathrm{cm}$，两个端点 $A,B$ 固定在乐器面板上，支撑点 $C$ 是靠近点 $B$ 的黄金分割点（即 $AC$ 是 $AB$ 与 $BC$ 的比例中项），支撑点 $D$ 是靠近点 $A$ 的黄金分割点，则 $AC=$______$\\mathrm{cm}$，$DC=$______$\\mathrm{cm}$。\n编校说明：第（1）问用的是“两个数”。若按线段长度的约定只取正值。",
+      "answer": "（1）$9$ 或 $-9$（只取正比例中项时为 9）。\n（2）$40(\\sqrt5-1)$，$80(\\sqrt5-2)$。",
+      "level3_solution": "（1）设比例中项为 $c$，则 $3/c=c/27$，故 $c^2=81$。代入可知正负 9 都满足比例式；若当作线段长度才舍负根。\n（2）设 $AC=x$ 厘米，$BC=80-x$ 厘米。黄金分割给出 $x^2=80(80-x)$，解得位于 $(0,80)$ 的根 $x=40(\\sqrt5-1)$。由两个黄金分割点的镜像关系，$AD=BC=80-x$，且 $D$ 在 $A,C$ 之间。故 $DC=x-(80-x)=80(\\sqrt5-2)$ 厘米。",
+      "level1_hint": "两处都可以用比例中项的平方等于两个端项的积。",
+      "level2_hint": "靠近两端的两个黄金分割点关于线段中点对称。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "练习册 · 预习测试 3 · PDF 第 9 页",
+      "image_path": "./assets/images/vol5/lec01/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "练习 4 · 截线的长度与对应比例辨析",
+      "stem": "（1）已知：如图，$l_1\\parallel l_2\\parallel l_3,AB=3,BC=5,DF=12$，则 $DE=$______，$EF=$______。\n（2）如图，已知 $DE\\parallel BC,EF\\parallel AB$，则下列比例式中错误的是（　　）。A. $\\dfrac{AD}{AB}=\\dfrac{AE}{AC}$。B. $\\dfrac{CE}{CF}=\\dfrac{EA}{FB}$。C. $\\dfrac{DE}{BC}=\\dfrac{EF}{AB}$。D. $\\dfrac{EF}{AB}=\\dfrac{CF}{CB}$。",
+      "answer": "（1）$DE=\\dfrac92$，$EF=\\dfrac{15}2$。\n（2）C。",
+      "level3_solution": "（1）由平行线分线段成比例定理，$DE:EF=AB:BC=3:5$。而 $DE+EF=DF=12$，所以 $DE=12\\cdot3/8=9/2$，$EF=12\\cdot5/8=15/2$。\n（2）令 $t=AE/AC$。$\\triangle ADE\\sim\\triangle ABC$ 给出 $AD/AB=DE/BC=t$。$\\triangle CEF\\sim\\triangle CAB$ 给出 $EF/AB=CF/CB=CE/CA=1-t$。同时 $FB/CB=t=EA/CA$，故 A、B、D 恒成立。C 把 $t$ 与 $1-t$ 当成总相等，只有 $t=1/2$ 时才成立，故选 C。",
+      "level1_hint": "平行线截出的相邻线段比相同。",
+      "level2_hint": "把 $AE/AC$ 记作一个参数，再用互补份额找错误比例。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 4 · PDF 第 9 页",
+      "image_path": "./assets/images/vol5/lec01/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "练习 5 · 方格图、相似多边形与尺度辨析",
+      "stem": "（1）已知四边形如图所示，那么下列图中与它相似的是（　　）。选项 A、B、C、D 见原图。\n（2）下列命题正确的是（　　）。A. 有一个角对应相等的平行四边形都相似。B. 对应边成比例的两个平行四边形相似。C. 有一个角对应相等的两个等腰梯形相似。D. 有一个角对应相等的两个菱形相似。\n（3）一个矩形剪去一个宽为边长的正方形后，所剩下的矩形与原矩形相似，则原矩形的宽与长的比是（　　）。A. $\\dfrac{\\sqrt5-1}{2}$。B. $\\dfrac23$。C. $\\dfrac{3-\\sqrt5}{2}$。D. $\\dfrac{\\sqrt5+1}{2}$。\n（4）若把 $\\triangle ABC$ 的各边扩大到原来的 3 倍后，得到 $\\triangle A'B'C'$，则下列结论错误的是（　　）。A. $\\triangle ABC\\sim\\triangle A'B'C'$。B. $\\triangle ABC$ 与 $\\triangle A'B'C'$ 的面积比为 $\\dfrac13$。C. $\\triangle ABC$ 与 $\\triangle A'B'C'$ 的对应角相等。D. $\\triangle ABC$ 与 $\\triangle A'B'C'$ 的相似比为 $\\dfrac13$。",
+      "answer": "（1）A。\n（2）D。\n（3）A。\n（4）B。",
+      "level3_solution": "（1）用格长为单位，按循环顺序给原四边形的一组坐标为 $(0,0),(2,0),(1,2),(0,1)$。顺时针旋转 $90^\\circ$ 或逆时针旋转 $90^\\circ$ 后调整朝向，再放大 2 倍并平移：例如逆时针旋转得到 $(0,0),(0,4),(-4,2),(-2,0)$，这与 A 的网格图一致。其余三个图的直角邻边或斜边不能同时按同一比例对应。\n（2）A 可用不同比例的两个矩形反驳。B 可用边长相同而角不同的正方形和菱形反驳。C 的等腰梯形仍可改变底边长的比值。D 的边在各自菱形中全等，且一个角确定其余各角，故对应角相等、边成比例。\n（3）令长为 1、宽为 $r$，$0<r<1$。剩下的矩形边长为 $r,1-r$。若保持长宽对应为 $1\\leftrightarrow1-r,r\\leftrightarrow r$，比例相等会要求 $r=0$。只能交换方向，故 $r^2=1-r$，得到 $r=(\\sqrt5-1)/2$。\n（4）三边同比放大得到相似，原图与新图的相似比为 $1/3$，对应角相等，面积比为 $(1/3)^2=1/9$。所以 B 错误。",
+      "level1_hint": "网格中可从图形的直角开始匹配相邻边。",
+      "level2_hint": "矩形剪去正方形后，长短边的对应方向会交换。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 预习测试 5 · PDF 第 10 页",
+      "image_path": "./assets/images/vol5/lec01/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "练习 6 · 顶点顺序与斜边比例",
+      "stem": "（1）如图，已知 $\\triangle ACD\\sim\\triangle ABC$，下列各式正确的是（　　）。A. $\\dfrac{AD}{AB}=\\dfrac{AC}{AB}=\\dfrac{CD}{BC}$。B. $\\dfrac{AD}{AC}=\\dfrac{AC}{AB}=\\dfrac{CD}{BC}$。C. $\\dfrac{AD}{CD}=\\dfrac{AB}{AC}=\\dfrac{CD}{BC}$。D. $\\dfrac{AD}{AB}=\\dfrac{AB}{AC}=\\dfrac{CD}{BC}$。\n（2）如图，在平行四边形 $ABCD$ 中，$AB=9,AD=6$，$E$ 是 $AD$ 的中点，在 $AB$ 上取一点 $F$，使 $\\triangle CFB\\sim\\triangle CDE$，则 $BF=$______。\n（3）如图所示，正方形网格上有顶点落在格点上的 $\\triangle ABC$ 和 $\\triangle DEF$，已知 $\\triangle ABC\\sim\\triangle DEF$，则 $\\angle BAC=$______度，$\\triangle ABC$ 和 $\\triangle DEF$ 的周长比为______，面积比为______。",
+      "answer": "（1）B。\n（2）2。\n（3）$135$，$\\sqrt{10}:2$，$5:2$。",
+      "level3_solution": "（1）依次对应 $A\\leftrightarrow A,C\\leftrightarrow B,D\\leftrightarrow C$，故 $AD/AC=AC/AB=CD/BC$，是 B。\n（2）由 $BF\\parallel CD,BC\\parallel DE$ 且图中射线方向成对相反，$\\angle CBF=\\angle CDE$。相似式又有 $\\angle CBF=\\angle CED$，所以 $CE=CD=9$。由相似式 $BF/DE=CB/CE=6/9$，$DE=3$，故 $BF=2$。\n（3）从图上看 $DF$ 水平向左，$DE$ 向右上各一格，所以 $\\angle FDE=135^\\circ$，它对应 $\\angle BAC$。$BC=5$、$EF=\\sqrt{3^2+1^2}=\\sqrt{10}$，故周长比 $5:\\sqrt{10}=\\sqrt{10}:2$。相似比平方给出面积比 $25:10=5:2$。",
+      "level1_hint": "按相似式的顶点顺序，不要仅凭图形朝向匹配。",
+      "level2_hint": "第（2）问结合平行关系还可确定 $CE=CD$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 预习测试 6 · PDF 第 11 页",
+      "image_path": "./assets/images/vol5/lec01/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 7 · 网格定位与矩形相似的两种对应",
+      "stem": "（1）如图，$A,B,C,P,Q$、甲、乙、丙、丁都是方格纸中的格点，如果 $\\triangle RPQ\\sim\\triangle ABC$，那么点 $R$ 应该是甲、乙、丙、丁四点中的（　　）。A. 甲。B. 乙。C. 丙。D. 丁。\n（2）如图，在矩形 $ABCD$ 中，$AB=4,AD=10$，点 $P$ 在边 $BC$ 上，若 $\\triangle ABP$ 与 $\\triangle DCP$ 相似，则 $\\triangle APD$ 一定是（　　）。A. 直角三角形。B. 等腰三角形。C. 等腰直角三角形。D. 等腰三角形或直角三角形。",
+      "answer": "（1）B，乙。\n（2）D。",
+      "level3_solution": "（1）$PQ=6$ 格、$BC=3$ 格，故相似比为 2。用图上的方格向右、向下为正，从 $B$ 到 $A$ 的步数为 $(1,-3)$，将 $BC$ 向右的方向转到 $PQ$ 向下的方向时，该位移变成 $(3,1)$。放大 2 倍后，从 $P$ 到 $R$ 向右 6 格、向下 2 格，正是乙。另一侧的对称像在 $PQ$ 左侧，不是给出的候选。\n（2）设 $BP=x,PC=10-x$。相似时，若 $AB$ 对应 $DC$，两直角边比为 1，故 $BP=PC$，从而 $AP=DP$。若 $AB$ 对应 $CP$，则 $BP\\cdot PC=AB\\cdot DC=16$，解得 $x=2$ 或 8。此时 $PA,PD$ 从 $P$ 出发的向量为 $(-x,4),(10-x,4)$，内积 $16-x(10-x)=0$，故 $AP\\perp DP$。所以可为等腰三角形或直角三角形，选 D。",
+      "level1_hint": "第一问先读出 $PQ:BC$，第二问比较两个直角三角形的直角边。",
+      "level2_hint": "两条直角边可能保持顺序对应，也可能互换。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 预习测试 7 · PDF 第 12 页",
+      "image_path": "./assets/images/vol5/lec01/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 8 · 相似切线的计数与网格面积极值",
+      "stem": "（1）如图，在 $\\triangle ABC$ 中，$D,E$ 分别为 $AB,AC$ 边上的点，且 $\\angle AED=\\angle B,AD=3,AC=6,DB=5$，则 $AE$ 的长度为（　　）。A. $\\dfrac94$。B. $\\dfrac52$。C. $\\dfrac{18}5$。D. 4。\n（2）点 $P$ 是锐角 $\\triangle ABC$ 中 $AB$ 边上的一点（$A,B$ 两点除外），过点 $P$ 作直线截 $\\triangle ABC$ 所得三角形与原三角形相似，满足这样条件的直线最多有______条。\n（3）如图，正方形 $ABCD$ 的边长为 2，$AE=BE,MN=1$，线段 $MN$ 的两端点在 $CB,CD$ 上滑动，当 $CM=$______时，$\\triangle AED$ 与以 $M,N,C$ 为顶点的三角形相似。\n（4）如图，$\\triangle ABC$ 中，$DE\\parallel BC,\\angle ACD=\\angle B$，则图中共有______对相似三角形。\n（5）如图，由边长为 1 的 25 个小正方形组成的正方形网格上有一个 $\\triangle ABC$，在网格上画出一个与 $\\triangle ABC$ 相似且面积最大的 $\\triangle A_1B_1C_1$，使它的三个顶点都落在小正方形的顶点上，则 $\\triangle A_1B_1C_1$ 的最大面积为______。\n编校说明：第（4）问配图为通常的非直角情形。若只依据题面且允许 $\\angle C=90^\\circ$，相似对数增加。",
+      "answer": "（1）D，4。\n（2）4 条。\n（3）$\\dfrac1{\\sqrt5}$ 或 $\\dfrac2{\\sqrt5}$。\n（4）按图 4 对。若 $\\angle C=90^\\circ$，则 10 对。\n（5）5。",
+      "level3_solution": "（1）由题给角和公共的 $\\angle A$，有 $\\triangle AED\\sim\\triangle ABC$。于是 $AE/AB=AD/AC=1/2$，而 $AB=3+5=8$，所以 $AE=4$。\n（2）截得的三角形要么保留 $A$，要么保留 $B$。固定 $A$ 时，其余两个角可保持顺序或互换，分别在 $AC$ 上至多确定一个截点；固定 $B$ 同理，故最多 4 条。取 $AB=6,AC=5,BC=4,AP=7/2,BP=5/2$，原三角形锐角且三边不等。保留 $A$ 时两截点到 $A$ 的距离分别为 $AP\\cdot AC/AB$ 和 $AP\\cdot AB/AC$，均在 $(0,5)$。保留 $B$ 时分别为 $BP\\cdot BC/AB$ 和 $BP\\cdot AB/BC$，均在 $(0,4)$，两组各为不同点。两组直线切到不同的边，故四条均可得到。\n（3）$\\triangle AED$ 的两直角边为 1 和 2，斜边为 $\\sqrt5$。$\\triangle MCN$ 的斜边是 $MN=1$，所以其两直角边为 $1/\\sqrt5,2/\\sqrt5$，都不超过正方形边长 2。$CM$ 可以对应任一条，故有两个值。\n（4）图中有 $ABC,ADE,ACD,BCD,CDE$ 五个三角形。前三个由平行及题给角得到两两相似，共 3 对。后两个因 $DE\\parallel BC$ 且 $\\angle ACD=\\angle B$，得到 $\\triangle CDE\\sim\\triangle BCD$，再有 1 对。设 $\\angle A,\\angle B,\\angle C$ 分别为 $a,b,c$，两组角的多重集合分别是 $\\{a,b,c\\}$ 和 $\\{a+b,b,c-b\\}$，相同必须 $c=a+b=90^\\circ$（$b>0$）。此时五个全相似，共 10 对。\n（5）原三角形可平移为 $A=(0,0),B=(1,1),C=(1,3)$，最长边 $AC=\\sqrt{10}$，面积为 1。$5\\times5$ 网格中两点最远为 $5\\sqrt2$，故相似面积放大倍率至多 $(5\\sqrt2/\\sqrt{10})^2=5$。取 $(0,0),(3,1),(5,5)$，三边平方依次为 $10,20,50$，恰是原三边平方的五倍，三个点均在网格中，故达到面积 5。",
+      "level1_hint": "每种顶点对应都要检查，重合的直线只计一次。",
+      "level2_hint": "最后一问用网格对角线限制最长边，再构造达到上界的格点。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 预习测试 8 · PDF 第 13、14 页",
+      "image_path": "./assets/images/vol5/lec01/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 9 · 交错截线中的分段比",
+      "stem": "如图，直线 $l_1\\parallel l_2,AF:FB=2:3,BC:CD=2:1$，则 $AE:EC$ 是（　　）。A. $5:2$。B. $4:1$。C. $2:1$。D. $3:2$。",
+      "answer": "C，$2:1$。",
+      "level3_solution": "取 $C$ 为原点，$\\overrightarrow{CD},\\overrightarrow{CA}$ 为两个单位向量，则 $A=(0,1),B=(-2,0),D=(1,0)$。按 $AF:FB=2:3$ 得 $F=(-4/5,3/5)$。从 $D$ 向 $F$ 前进 $5/9$ 全程时第一坐标为 0，所以 $E=(0,1/3)$。于是在 $AC$ 上 $AE:EC=(2/3):(1/3)=2:1$。",
+      "level1_hint": "以 $CD$ 的方向和 $CA$ 的方向为坐标方向。",
+      "level2_hint": "给 $F$ 和 $D$ 写坐标，直线 $FD$ 与 $AC$ 的交点就是 $E$。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 9 · PDF 第 14 页",
+      "image_path": "./assets/images/vol5/lec01/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "习题 1 · 两次平行截线的平方关系",
+      "stem": "如图，在 $\\triangle ABC$ 中，$DG\\parallel EC,EG\\parallel BC$，求证：$AE^2=AB\\cdot AD$。",
+      "answer": "$AE^2=AB\\cdot AD$。",
+      "level3_solution": "由 $DG\\parallel EC$，$\\triangle ADG\\sim\\triangle AEC$，故 $AD/AE=AG/AC$。由 $EG\\parallel BC$，$\\triangle AEG\\sim\\triangle ABC$，故同一个比 $AG/AC=AE/AB$。消去共同的比得 $AD/AE=AE/AB$，交叉相乘即得所求。",
+      "level1_hint": "先用 $EG\\parallel BC$，再用 $DG\\parallel EC$。",
+      "level2_hint": "两个相似式中的共同分数是 $AG/AC$。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 15 页",
+      "image_path": "./assets/images/vol5/lec01/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "习题 2 · 中点和截线交点反求边长",
+      "stem": "如图，已知点 $D$ 为 $\\triangle ABC$ 中 $AC$ 边的中点，$AE\\parallel BC$，$DE$ 交 $AB$ 于点 $G$，交 $BC$ 的延长线于点 $F$。若 $\\dfrac{BG}{GA}=\\dfrac31,BC=8$，求 $AE$ 的长。",
+      "answer": "$AE=4$。",
+      "level3_solution": "$AE\\parallel CF$，且 $E,D,F$ 共线，$A,D,C$ 共线，于是 $\\triangle ADE\\sim\\triangle CDF$。由 $AD=DC$ 得 $AE=CF$。又 $\\triangle AGE\\sim\\triangle BGF$，故 $AE/BF=AG/BG=1/3$。结合 $BF=BC+CF=8+AE$，解得 $3AE=8+AE$，所以 $AE=4$。",
+      "level1_hint": "$D$ 的中点条件使得 $AE$ 和 $CF$ 有同一长度。",
+      "level2_hint": "对以 $G$ 为顶点的两三角形用相似。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 15 页",
+      "image_path": "./assets/images/vol5/lec01/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "习题 3 · 中线分点与延长线截比",
+      "stem": "如图，$BD=CD,AE:DE=1:2$，延长 $BE$ 交 $AC$ 于 $F$，且 $AF=4\\,\\mathrm{cm}$，求 $AC$ 的长。",
+      "answer": "$20\\,\\mathrm{cm}$。",
+      "level3_solution": "以 $A$ 为原点，以 $\\overrightarrow{AB},\\overrightarrow{AC}$ 为单位向量，则 $D=(1/2,1/2)$。因 $AE:DE=1:2$，$E=(1/6,1/6)$。从 $B=(1,0)$ 到 $E$ 的直线可写成 $(1-5t/6,t/6)$。设第一坐标为 0，解得 $t=6/5$，所以 $F=(0,1/5)$，即 $AF=AC/5$。代入 $AF=4\\,\\mathrm{cm}$ 得 $AC=20\\,\\mathrm{cm}$。",
+      "level1_hint": "以 $A$ 为原点，沿两边写 $D,E$ 的分点坐标。",
+      "level2_hint": "在 $BE$ 的直线上计算交到 $AC$ 时的参数。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 16 页",
+      "image_path": "./assets/images/vol5/lec01/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "习题 4 · 三等分底边如何分割中线",
+      "stem": "在 $\\triangle ABC$ 中，底边 $BC$ 上的两点 $E,F$ 把 $BC$ 三等分，$BM$ 是 $AC$ 上的中线，$AE,AF$ 分别交 $BM$ 于 $G,H$ 两点，求证：$BG:GH:HM=5:3:2$。图中 $B,E,F,C$ 依次共线。",
+      "answer": "$BG:GH:HM=5:3:2$。",
+      "level3_solution": "取 $B$ 为原点，$\\overrightarrow{BC},\\overrightarrow{BA}$ 为单位向量，则 $A=(0,1),C=(1,0),M=(1/2,1/2)$。$E=(1/3,0),F=(2/3,0)$，所以 $AE$ 上的点可写成 $(t/3,1-t)$，与 $BM$ 交于 $G=(1/4,1/4)$。同理 $AF$ 上的点为 $(2t/3,1-t)$，交 $BM$ 于 $H=(2/5,2/5)$。沿 $BM$ 三个分段的比例因此是 $1/2:(4/5-1/2):(1-4/5)=5:3:2$。",
+      "level1_hint": "以三角形边向量作为单位向量。",
+      "level2_hint": "$M$ 恰为 $(1/2,1/2)$，所以中线上的坐标相等。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 16 页",
+      "image_path": "./assets/images/vol5/lec01/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "习题 5 · 等腰直角三角形的垂线截段",
+      "stem": "已知等腰直角 $\\triangle ABC$ 中，$E,D$ 分别为直角边 $BC,AC$ 上的点，且 $CE=CD$，过 $C,D$ 分别作 $AE$ 的垂线，交斜边 $AB$ 于 $L,K$。求证：$BL=LK$。",
+      "answer": "$BL=LK$。",
+      "level3_solution": "取 $C=(0,0),A=(1,0),B=(0,1)$，设 $D=(t,0),E=(0,t)$，$0\\le t\\le1$。垂直于 $AE$ 的方向向量为 $(t,1)$。$AB$ 上 $x+y=1$。从 $C$ 沿这个方向与 $AB$ 相交，交点 $L$ 的横坐标为 $t/(1+t)$；从 $D$ 作平行线，交点 $K$ 的横坐标为 $t+t(1-t)/(1+t)=2t/(1+t)$。沿直线 $AB$，距离与横坐标差成同一比例，故 $B,L,K$ 的相邻两段相等。",
+      "level1_hint": "取直角边作为坐标轴，设直角边长为单位 1。",
+      "level2_hint": "垂直于 $AE$ 的方向向量可取 $(t,1)$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 16 页",
+      "image_path": "./assets/images/vol5/lec01/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "习题 6 · 五组相似判定与三角形计数",
+      "stem": "（1）如图，$\\angle C=\\angle E=90^\\circ,AC=3,BC=4,AE=2$，则 $AD=$______。\n（2）如图，在 $\\triangle ABC$ 中，$AD\\perp BC$ 于 $D$，$CE\\perp AB$ 于 $E$，$\\triangle ABC$ 的面积是 $\\triangle BDE$ 面积的 4 倍，$AC=6$，则 $DE=$______。\n（3）如图，$P$ 为线段 $AB$ 上一点，$AD$ 与 $BC$ 交于点 $E$，$\\angle CPD=\\angle A=\\angle B$，$BC$ 交 $PD$ 于 $F$，$AD$ 交 $PC$ 于 $G$，则图中相似的三角形有（　　）。A. 1 对。B. 2 对。C. 3 对。D. 4 对。\n（4）如图，在直角梯形 $ABCD$ 中，$AB=7,AD=2,BC=3$，如果边 $AB$ 上的点 $P$ 使得以 $P,A,D$ 为顶点的三角形与以 $P,B,C$ 为顶点的三角形相似，求 $AP$ 的长。\n（5）如图，$D$ 为 $\\triangle ABC$ 边 $AB$ 上的一点，满足 $AC^2=AD\\cdot AB$，求证：$\\angle ACD=\\angle B$。\n编校说明：第（3）问一般位置可得到选项 C。在额外的特殊角度下还会产生更多相似对，题面没有明确排除。",
+      "answer": "（1）$\\dfrac{10}3$。\n（2）3。\n（3）按图示一般位置 C，3 对。仅凭原文字条件可有更多。\n（4）$1,\\dfrac{14}5,6$。\n（5）$\\angle ACD=\\angle B$。",
+      "level3_solution": "（1）两直角三角形还具有 $A$ 处相等的对顶角，故 $\\triangle ACB\\sim\\triangle AED$。$AB=\\sqrt{3^2+4^2}=5$，$AD/AB=AE/AC=2/3$，所以 $AD=10/3$。\n（2）设 $\\angle ABC=\\theta$。由垂足条件 $BD=AB\\cos\\theta,BE=BC\\cos\\theta$，两对对应边之比相同，且夹角 $\\theta$ 相同，故 $\\triangle BDE\\sim\\triangle BAC$。两者面积比为 $1:4$，故 $DE/AC=1/2$，所以 $DE=3$。\n（3）按图令 $\\alpha=\\angle A$，$\\delta=\\angle DPB$，于是 $PC$ 的方向角为 $\\delta+\\alpha$。按图的射线次序，以角的集合记录九个非退化三角形：$ABE$ 为 $\\{\\alpha,\\alpha,180^\\circ-2\\alpha\\}$；$APG,BPF$ 为 $\\{\\alpha,\\delta,180^\\circ-\\delta-\\alpha\\}$；$APD,GPD$ 为 $\\{\\alpha,180^\\circ-\\delta,\\delta-\\alpha\\}$；$BPC,CFP$ 为 $\\{\\alpha,\\delta+\\alpha,180^\\circ-\\delta-2\\alpha\\}$；$CEG$ 为 $\\{2\\alpha,\\delta,180^\\circ-\\delta-2\\alpha\\}$；$DEF$ 为 $\\{2\\alpha,\\delta-\\alpha,180^\\circ-\\delta-\\alpha\\}$。一般情况下只有上述三对角谱相同。若取 $A=(0,0),B=(1,0),P=(3/8,0)$，并取 $\\alpha=30^\\circ,\\delta=60^\\circ$，五条直线仍按图相交；此时角谱为 $(30,30,120)$ 的有三个，$(30,60,90)$ 的有五个，等边的有一个，因而共有 13 对，说明题面的缺口。\n（4）设 $AP=x$，则 $BP=7-x$，且 $0<x<7$。直角在 $A,B$；直角边对应可为 $x/(7-x)=2/3$，解出 $14/5$。也可为 $x/3=2/(7-x)$，解出 $x=1$ 或 6。三个值都在允许范围，并使两直角边分别成比例。\n（5）从已知得到 $AC/AB=AD/AC$，又 $\\angle CAD=\\angle BAC$。两边与夹角对应，故 $\\triangle ACD\\sim\\triangle ABC$，得到对应角 $\\angle ACD=\\angle ABC$。",
+      "level1_hint": "按角的对应顺序核验第五问。",
+      "level2_hint": "第三问把斜线与 $AB$ 所成的方向角参数化，再看每组角谱。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 17、18 页",
+      "image_path": "./assets/images/vol5/lec01/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "习题 7 · 等腰结构与四十五度的乘积",
+      "stem": "（1）如图，在 $\\triangle ABC$ 中，点 $D$ 是 $BC$ 边上的中点，且 $AD=AC,DE\\perp BC$，交 $BA$ 于点 $E$，$EC$ 与 $AD$ 相交于点 $F$。求证：$\\triangle ABC\\sim\\triangle FCD$。\n（2）在等腰 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC,\\angle DAE=45^\\circ$，若 $BC=10$，求 $BE\\cdot CD$。按图 $B,D,E,C$ 依次共线。",
+      "answer": "（1）$\\triangle ABC\\sim\\triangle FCD$。\n（2）$50$。",
+      "level3_solution": "（1）因为 $D$ 是 $BC$ 的中点并且 $DE\\perp BC$，所以 $E$ 在 $BC$ 的垂直平分线上，即 $EB=EC$，得 $\\angle ABC=\\angle FCD$。又 $AD=AC$，故 $\\angle ACB=\\angle ADC=\\angle FDC$。两对角相等即可判定所需相似。\n（2）取 $B=(0,0),C=(10,0),A=(5,5)$，令 $D=(d,0),E=(e,0)$。向量 $\\overrightarrow{AD},\\overrightarrow{AE}$ 的内积为 $(d-5)(e-5)+25$，行列式为 $5(e-d)>0$。夹角为 $45^\\circ$ 时二者相等，所以 $5(e-d)=(d-5)(e-5)+25$，整理为 $e(10-d)=50$，正是 $BE\\cdot CD$。",
+      "level1_hint": "第（1）问由垂直平分线得到 $EB=EC$。",
+      "level2_hint": "第（2）问把斜边放到横轴上，用两个向量的内积和垂直面积。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 7 · PDF 第 18、19 页",
+      "image_path": "./assets/images/vol5/lec01/w16.webp"
+    },
+    {
+      "id": "w17",
+      "title": "习题 8 · 等边三角形的交错对应边",
+      "stem": "如图，等边 $\\triangle ABC$ 中，$AD=\\dfrac13 AC$，$E$ 为 $AB$ 中点，求证：$BD=2ED$。",
+      "answer": "$BD=2ED$。",
+      "level3_solution": "记边长为 $s$。则 $BC=s,CD=2s/3,AE=s/2,AD=s/3$，所以 $BC/AE=CD/AD=2$。对应的夹角 $\\angle BCD$ 和 $\\angle EAD$ 都为 $60^\\circ$，故 $\\triangle BCD\\sim\\triangle EAD$。由第三对对应边得 $BD/ED=2$。",
+      "level1_hint": "以 $AC$ 为边长单位 $s$，比较 $CD$ 与 $AD$。",
+      "level2_hint": "将 $\\triangle BCD$ 与 $\\triangle DAE$ 的夹角 $60^\\circ$ 放在同一对应位置。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 8 · PDF 第 19 页",
+      "image_path": "./assets/images/vol5/lec01/w17.webp"
+    },
+    {
+      "id": "w18",
+      "title": "练习 1 · 由等高面积推导全部比例",
+      "stem": "如图，$E,F$ 分别是 $\\triangle ABC$ 边 $AB$ 与 $AC$ 上的点，且 $EF\\parallel BC$，用面积法证明：$\\dfrac{EF}{BC}=\\dfrac{AE}{AB}=\\dfrac{AF}{AC}$。",
+      "answer": "$\\dfrac{EF}{BC}=\\dfrac{AE}{AB}=\\dfrac{AF}{AC}$。",
+      "level3_solution": "以 $BC$ 为公共底，由 $EF\\parallel BC$ 得 $S_{EBC}=S_{FBC}$，所以 $S_{AEC}=S_{ABF}$。由于 $S_{AEC}/S_{ABC}=AE/AB$、$S_{ABF}/S_{ABC}=AF/AC$，两段比例相等，记为 $t$。另有 $S_{AEF}/S_{ABF}=AE/AB=t$，所以 $S_{AEF}/S_{ABC}=t^2$。记 $A$ 到 $EF,BC$ 的高度为 $h,H$。三角形 $AEF,BEF$ 以 $EF$ 为底的面积比为 $h/(H-h)$，以 $AE,BE$ 为底则为 $AE/BE$，所以 $h/H=AE/AB=t$。代回 $S_{AEF}/S_{ABC}=(EF/BC)(h/H)$，得到 $EF/BC=t$。",
+      "level1_hint": "$\\triangle EBC,\\triangle FBC$ 有共同的底 $BC$ 和相同的高。",
+      "level2_hint": "再分别以 $AB,AC,EF$ 为底计算面积份额。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 20 页",
+      "image_path": "./assets/images/vol5/lec01/w18.webp"
+    },
+    {
+      "id": "w19",
+      "title": "练习 2 · 共线双中点与三角形面积",
+      "stem": "如图，已知正方形 $ABCD$ 的边长是 $5\\,\\mathrm{cm}$，$EF=FG,FD=DG$，求 $\\triangle ECG$ 的面积。图中 $E,B,C$ 与 $E,F,D,G$ 各自依次共线，$F$ 在 $AB$ 边上。",
+      "answer": "$50\\,\\mathrm{cm}^2$。",
+      "level3_solution": "取 $B=(0,0),C=(5,0),D=(5,5)$，则 $F$ 的横坐标是 0。由于 $D$ 是 $FG$ 的中点，$G$ 的横坐标为 10。$F$ 又是 $EG$ 的中点，故 $E=(-10,0)$，$EC=15$。点 $D$ 在从 $E$ 到 $G$ 的全程 $3/4$ 处，故 $G$ 的纵坐标是 $5\\cdot4/3=20/3$。以 $EC$ 为底，面积为 $(15\\cdot20/3)/2=50$ 平方厘米。",
+      "level1_hint": "$F$ 是 $EG$ 的中点，$D$ 是 $FG$ 的中点。",
+      "level2_hint": "水平分量与竖直分量都按同一比例分割。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 20 页",
+      "image_path": "./assets/images/vol5/lec01/w19.webp"
+    },
+    {
+      "id": "w20",
+      "title": "练习 3 · 已知两块面积反求梯形",
+      "stem": "如图，在梯形 $ABCD$ 中，$AB\\parallel CD$，$AC$ 与 $BD$ 交于 $O$，$S_{\\triangle AOB}=S_{\\triangle BCD}=1$。求：\n（1）$OD:OB$ 的值。\n（2）梯形 $ABCD$ 的面积。",
+      "answer": "（1）$\\dfrac{\\sqrt5-1}{2}:1$。\n（2）$\\dfrac{3+\\sqrt5}{2}$。",
+      "level3_solution": "（1）记 $r=OD/OB>0$。平行得到 $\\triangle COD\\sim\\triangle AOB$，顶部面积是 $r^2$。$\\triangle BOC$ 与 $\\triangle AOB$ 比较也有面积比 $OC/AO=r$，因为共用从 $B$ 到 $AC$ 的高。因此 $S_{BCD}=r^2+r=1$，正根为 $(\\sqrt5-1)/2$。\n（2）梯形两侧 $AOD,BOC$ 面积相等，因为底边 $AB$ 上方、顶点在另一底边的 $ABD,ABC$ 面积相等，且二者均含 $AOB$。所以总面积为 $r^2+2r+1$，利用 $r^2+r=1$，可写成 $2+r=(3+\\sqrt5)/2$。",
+      "level1_hint": "记顶部对底部的相似比为 $r$。",
+      "level2_hint": "$\\triangle BCD$ 由一块侧三角形与顶部三角形相加。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 21 页",
+      "image_path": "./assets/images/vol5/lec01/w20.webp"
+    },
+    {
+      "id": "w21",
+      "title": "练习 4 · 梯形与平行四边形的面积缩放",
+      "stem": "（1）如图，梯形 $ABCD$ 中，$AD\\parallel BC$（$AD<BC$），$AC,BD$ 交于点 $O$，若 $S_{\\triangle AOB}=\\dfrac6{25}S_{\\text{梯形 }ABCD}$，则 $\\triangle AOD$ 与 $\\triangle BOC$ 的周长之比是______。\n（2）如图，在平行四边形 $ABCD$ 中，$E,G$ 是 $AC$ 的三等分点，$F,H$ 是 $BD$ 的三等分点，$S_{\\square EFGH}:S_{\\square ABCD}=$（　　）。A. $1:2$。B. $1:4$。C. $1:8$。D. $1:9$。",
+      "answer": "（1）$2:3$。\n（2）D，$1:9$。",
+      "level3_solution": "（1）令 $r=AD/BC<1$，$S_{BOC}=S>0$。由相似，$S_{AOD}=r^2S$。共高得到 $S_{AOB}=rS$，另一侧面积同为 $rS$。于是 $r/(1+r)^2=6/25$，整理为 $6r^2-13r+6=0$。取小于 1 的根 $r=2/3$，这也就是相似的 $AOD$ 与 $BOC$ 周长比。\n（2）平行四边形对角线在 $O$ 互相平分。三等分点分别是 $A,B,C,D$ 关于中心 $O$ 缩小到 $1/3$ 的像，故 $EFGH$ 和 $ABCD$ 的面积比为 $(1/3)^2=1/9$，选 D。",
+      "level1_hint": "第一问用两底比把四块三角形的面积都统一到同一单位。",
+      "level2_hint": "第二问的两个四边形关于对角线交点是中心位似。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 21 页",
+      "image_path": "./assets/images/vol5/lec01/w21.webp"
+    },
+    {
+      "id": "w22",
+      "title": "练习 5 · 面积等分与周长等分的区别",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=5,BC=3,AC=4,PQ\\parallel AB$，点 $P$ 在 $AC$ 上（与点 $A,C$ 不重合），$Q$ 点在 $BC$ 上。\n（1）当 $\\triangle PQC$ 的面积与四边形 $PABQ$ 的面积相等时，求 $CP$。\n（2）当 $\\triangle PQC$ 的周长与四边形 $PABQ$ 的周长相等时，求 $CP$。",
+      "answer": "（1）$2\\sqrt2$。\n（2）$\\dfrac{24}7$。",
+      "level3_solution": "（1）$PQ\\parallel AB$，故 $\\triangle CPQ\\sim\\triangle CAB$，相似比 $t=CP/CA$ 在 $(0,1)$ 内。面积相等说明 $t^2=1/2$，取正根，$CP=4t=2\\sqrt2$。\n（2）两周长同含一段 $PQ$，消去后为 $CP+CQ=AP+BQ+AB$。由 $CP=4t,CQ=3t$，右边为 $4(1-t)+3(1-t)+5$，所以 $7t=7(1-t)+5$。解得 $t=6/7$，故 $CP=24/7$。",
+      "level1_hint": "令 $t=CP/CA$，面积按平方缩放。",
+      "level2_hint": "周长相等时，共用的 $PQ$ 可在等式两边消去。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 22 页",
+      "image_path": "./assets/images/vol5/lec01/w22.webp"
+    },
+    {
+      "id": "w23",
+      "title": "练习 6 · 梯形内的共用对角线比例",
+      "stem": "如图，已知梯形 $ABCD$ 中，$AD\\parallel BC,\\angle ACD=\\angle B$，求证：$\\dfrac{AB^2}{CD^2}=\\dfrac{BC}{AD}$。",
+      "answer": "$\\dfrac{AB^2}{CD^2}=\\dfrac{BC}{AD}$。",
+      "level3_solution": "由 $AD\\parallel BC$，$\\angle CAD=\\angle ACB$。结合 $\\angle ACD=\\angle ABC$，有 $\\triangle ACD\\sim\\triangle CBA$。因此 $AB/CD=BC/AC=AC/AD$。让等式 $AB/CD=BC/AC$ 与 $AB/CD=AC/AD$ 两边分别相乘，消去公共对角线 $AC$，即得 $AB^2/CD^2=BC/AD$。",
+      "level1_hint": "利用 $AD\\parallel BC$ 找到另一对角。",
+      "level2_hint": "相似得到关于 $AC$ 的两个比例，将它消去。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 22 页",
+      "image_path": "./assets/images/vol5/lec01/w23.webp"
+    },
+    {
+      "id": "v01",
+      "title": "已知总长的两道平行截线",
+      "stem": "三条平行直线依次截一条直线于 $A,B,C$，截另一条于 $D,E,F$。已知 $AB=4,BC=7,DF=33$，求 $DE,EF$。",
+      "answer": "$DE=12,EF=21$。",
+      "level3_solution": "平行线分线段成比例，故 $DE/EF=AB/BC=4/7$。三条平行线依次相交，所以 $E$ 在 $D,F$ 之间且 $DE+EF=33$。以 $DE,EF$ 为 $4k,7k$，代入得 $k=3$，于是 $DE=12,EF=21$。",
+      "level1_hint": "对应分段成比例。",
+      "level2_hint": "在另一条截线的总长度上按 $4:7$ 分配。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "三个代数比例的两类答案",
+      "stem": "非零实数 $a,b,c$ 满足 $\\dfrac{2b+2c}{a}=\\dfrac{2a+2c}{b}=\\dfrac{2a+2b}{c}=k$，求 $k$ 的所有可能取值。",
+      "answer": "$k=-2$ 或 4。",
+      "level3_solution": "设 $S=a+b+c$。每个等式可化为 $2S=(k+2)a=(k+2)b=(k+2)c$。若 $k=-2$，取 $a=b=1,c=-2$ 可行。若 $k\\ne-2$，三个数必须相等且都非零。代入任何一个分式得 $k=4$，取三数均为 1 可行。",
+      "level1_hint": "令 $S=a+b+c$。",
+      "level2_hint": "推导 $2S=(k+2)a=(k+2)b=(k+2)c$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "网格三角形的三边核对",
+      "stem": "在直角坐标系中，$A=(0,0),B=(2,0),C=(1,3)$，$D=(1,0),E=(1,4),F=(-5,2)$。判断 $\\triangle ABC$ 和 $\\triangle DEF$ 是否相似，写出对应顺序。",
+      "answer": "$\\triangle ABC\\sim\\triangle DEF$，相似比 $1:2$。",
+      "level3_solution": "计算得 $AB^2=4,AC^2=BC^2=10$。另一三角形有 $DE^2=16,DF^2=EF^2=40$。依次比较，三边长度之比均为 $1:2$，因此按三边对应成比例可判定 $\\triangle ABC\\sim\\triangle DEF$。由于两腰相等，交换两个底角顶点也给出相同的比例。",
+      "level1_hint": "先计算三组边长的平方。",
+      "level2_hint": "不能只看相等的两腰，还要核对底边的比例。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "一组过零的等比分式",
+      "stem": "已知 $x/3=y/5=z/7$，且 $x+y+z=45$。求 $\\dfrac{2x+y-2z}{z-x}$。",
+      "answer": "$-\\dfrac34$。",
+      "level3_solution": "设公共比为 $t$，则 $(x,y,z)=(3t,5t,7t)$。由总和得 $15t=45$，所以 $t=3\\ne0$。原式分子为 $6t+5t-14t=-3t$，分母为 $7t-3t=4t$，分母不为零，商为 $-3/4$。",
+      "level1_hint": "设三个分式等于一个实参数。",
+      "level2_hint": "先由总和求参数，再检查分母。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "平方关系中的长度正根",
+      "stem": "两条线段长分别为 6 和 24，求它们的比例中项。若改成求满足同一个比例式的所有实数，答案怎样变化？",
+      "answer": "线段中项为 12；实数解为 $12$ 或 $-12$。",
+      "level3_solution": "令中项为 $x$，比例式是 $6/x=x/24$，所以 $x^2=144$。作为线段长度时 $x>0$，得到 12。若 $x$ 只要求为实数，$12$ 和 $-12$ 都不使分母为零，且都满足化出的平方等式，因此两根都保留。",
+      "level1_hint": "比例式两端乘以分母。",
+      "level2_hint": "线段长度与作为代数变量的中项有不同取值范围。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "两个黄金分割点相隔的距离",
+      "stem": "线段 $AB$ 长 50。其两个黄金分割点为 $C,D$，其中 $C$ 靠近 $B$、$D$ 靠近 $A$。求 $CD$。",
+      "answer": "$50(\\sqrt5-2)$。",
+      "level3_solution": "记 $AC=x$，则 $BC=50-x$，黄金分割给出 $x^2=50(50-x)$。解得唯一正根 $x=25(\\sqrt5-1)$，它大于 25 且小于 50。对称给出 $AD=50-x$，而 $D$ 在 $A,C$ 之间，故 $CD=x-(50-x)=50(\\sqrt5-2)$。",
+      "level1_hint": "先由 $AC^2=AB\\cdot BC$ 得到 $AC$。",
+      "level2_hint": "两黄金分割点关于 $AB$ 的中点对称。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "比例式与分段参数"
+      ],
+      "related_ids": [
+        "h02",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "平行截线逆推上边的长度",
+      "stem": "在 $\\triangle ABC$ 内，过 $AB$ 上的点 $E$ 作 $EF\\parallel BC$ 交 $AC$ 于 $F$。已知 $AE:EB=2:3,EF=8$，求 $BC$。",
+      "answer": "$20$。",
+      "level3_solution": "由 $AE:EB=2:3$，知 $AE/AB=2/5$。$EF\\parallel BC$ 使 $\\triangle AEF\\sim\\triangle ABC$，所以 $EF/BC=AE/AB=2/5$。代入 $EF=8$ 得 $BC=8\\div(2/5)=20$。",
+      "level1_hint": "先将分段比转成 $AE/AB$。",
+      "level2_hint": "$EF$ 与 $BC$ 是两相似三角形相应的边。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "截线与两条梯形对角线",
+      "stem": "梯形 $ABCD$ 中，$AD\\parallel BC$、$AD=6,BC=15$，两对角线交于 $O$。若 $AC=28$，求 $AO,OC$。",
+      "answer": "$AO=8,OC=20$。",
+      "level3_solution": "因为 $AD\\parallel BC$、对角线在 $O$ 处有对顶角，所以 $\\triangle AOD\\sim\\triangle COB$。相应边有 $AO:OC=AD:BC=6:15=2:5$。两段之和为 $AC=28$，故 $AO=28\\cdot2/7=8$，$OC=28\\cdot5/7=20$。",
+      "level1_hint": "在两条平行底边旁找关于 $O$ 交错的两个三角形。",
+      "level2_hint": "两段加起来为 28，按对应底边比切分。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "三次平行获得等比数列",
+      "stem": "在 $\\triangle ABC$ 中，$E$ 在线段 $AB$ 内。过 $E$ 作 $EG\\parallel BC$ 交 $AC$ 于 $G$，过 $G$ 作 $GD\\parallel EC$ 交 $AB$ 于 $D$，再过 $D$ 作 $DH\\parallel EG$ 交 $AC$ 于 $H$。已知 $AE/AB=2/3$，求 $AH/AC$。",
+      "answer": "$\\dfrac49$。",
+      "level3_solution": "先由 $EG\\parallel BC$ 得 $AG/AC=AE/AB=2/3$。再由 $GD\\parallel EC$ 得 $AD/AE=AG/AC=2/3$。两式相乘得到 $AD/AB=(2/3)^2=4/9$。最后 $DH\\parallel EG\\parallel BC$，给出 $AH/AC=AD/AB=4/9$。",
+      "level1_hint": "$AG/AC$ 和 $AD/AE$ 依次来自两个相似式。",
+      "level2_hint": "$DH\\parallel BC$，所以 $AH/AC=AD/AB$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "平行截线与面积证明"
+      ],
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "面积比不等于边长比",
+      "stem": "在 $\\triangle ABC$ 中，$EF\\parallel BC$，其中 $E,F$ 分别在 $AB,AC$ 内。若 $\\triangle AEF$ 的面积占原三角形的 $9/25$，且 $BC=20$，求 $EF$ 及 $EFBC$ 面积占比。",
+      "answer": "$EF=12$，四边形的面积占 $\\dfrac{16}{25}$。",
+      "level3_solution": "两条边平行，$\\triangle AEF\\sim\\triangle ABC$。面积比为 $9/25$，对应边长比应取正平方根 $3/5$，所以 $EF=20\\cdot3/5=12$。去除小三角形后，四边形的面积占比为 $1-9/25=16/25$。",
+      "level1_hint": "相似图形的面积按比例平方变化。",
+      "level2_hint": "四边形面积是原三角形与小三角形的差。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "中点缩放四次后的面积",
+      "stem": "以面积 192 的任意三角形为第 1 层，逐层连接三边中点，并把所得的中位三角形作为下一层。求第 5 层的面积。",
+      "answer": "$\\dfrac34$。",
+      "level3_solution": "相邻两层之间，对应边长比为 $1/2$，所以后一层的面积是前一层的 $1/4$。从第 1 层到第 5 层共有四次变化，因此面积为 $192\\cdot(1/4)^4=192/256=3/4$。",
+      "level1_hint": "先计算一次缩放的边长比。",
+      "level2_hint": "第 5 层与第 1 层相隔 4 次操作。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "由两端面积反求侧块面积",
+      "stem": "梯形 $ABCD$ 中，$AD\\parallel BC$，对角线交于 $O$。已知 $S_{AOD}=9,S_{BOC}=49$。求 $S_{AOB},S_{COD}$ 与梯形面积。",
+      "answer": "$S_{AOB}=S_{COD}=21$，梯形面积为 100。",
+      "level3_solution": "由 $\\triangle AOD\\sim\\triangle COB$，得 $AO/OC=3/7$。以 $AO,OC$ 为底的 $\\triangle AOB,\\triangle COB$ 共享高，故前者面积为 $49\\cdot3/7=21$。$\\triangle ABC$ 与 $\\triangle DBC$ 共底等高，或分别比较 $OD,OB$，均可得到另一侧面积 $S_{COD}=21$。四块相加为 $9+21+49+21=100$。",
+      "level1_hint": "两个相似的三角形已经给出面积比，先求边长比。",
+      "level2_hint": "组合四块三角形，并检查两个侧块等面积。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "三个平行四边形反求大三角形",
+      "stem": "在 $\\triangle ABC$ 内选一点 $P$，过 $P$ 作三条分别平行于三边的直线。大三角形因此分成三个小三角形和三个平行四边形。若三个平行四边形的面积分别为 8、12、24，求原三角形面积。",
+      "answer": "$72$。",
+      "level3_solution": "设大三角形面积为 $S$，用两条边向量作单位。过内点的三条平行线把三边的尺度分成正的 $x,y,z$，其中 $x+y+z=1$。具体令 $P=(x,y)$，$z=1-x-y$，三条直线为 $X=x,Y=y,X+Y=x+y$。以两个基本边向量构成的平行四边形面积为 $2S$；三个小平行四边形的边分量沿各个边向量分别取 $x,y$，$x,z$，$y,z$，相邻方向行列式绝对值都等于基底行列式，故面积可记为 $2Sxy,2Sxz,2Syz$。按对应将这三积取为 $8,12,24$，则 $Sx^2=8\\cdot12/(2\\cdot24)=2$，同理 $Sy^2=8,Sz^2=18$。由 $x+y+z=1$ 得 $\\sqrt S=\\sqrt2+\\sqrt8+\\sqrt{18}=6\\sqrt2$，故 $S=72$。所得尺度为 $x=1/6,y=1/3,z=1/2$，确实可取。",
+      "level1_hint": "用两条边向量作坐标轴，可以把三个小三角形的边长比例写成 $x,y,z$，且 $x+y+z=1$。",
+      "level2_hint": "相邻的两个比例相乘后，所得平行四边形面积是 $2S$ 乘这个积。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "相似比、周长比与面积比"
+      ],
+      "related_ids": [
+        "h04",
+        "h10"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "直角梯形中相似分点的完整分类",
+      "stem": "设 $A=(0,0),B=(L,0),D=(0,h),C=(L,k)$，其中 $h,k,L>0$。点 $P$ 在线段 $AB$ 内，使以 $P,A,D$ 为顶点的三角形与以 $P,B,C$ 为顶点的三角形相似。求所有 $AP$，并说明何时有 1、2、3 个不同的值。",
+      "answer": "必有 $AP=\\dfrac{hL}{h+k}$。若 $L\\ge2\\sqrt{hk}$，再取 $AP=\\dfrac{L\\pm\\sqrt{L^2-4hk}}2$ 并去重。详细计数见解析。",
+      "level3_solution": "记 $AP=x\\in(0,L)$。两种直角边的对应分别给 $x/(L-x)=h/k$ 和 $x(L-x)=hk$。第一类给 $x_0=hL/(h+k)$，始终在范围内。第二类只有当 $L\\ge2\\sqrt{hk}$ 时有根，且因 $hk>0$，两根均在范围内。将 $x_0$ 代入第二类，其左端为 $hkL^2/(h+k)^2$，所以两类重合当且仅当 $L=h+k$。因此 $L<2\\sqrt{hk}$ 时有 1 个；$L=2\\sqrt{hk}$ 时有 2 个（$h=k$ 时重合为 1 个）；$L>2\\sqrt{hk}$ 时有 3 个（若 $L=h+k$，其中一个重合，只有 2 个）。两类都是两组直角边成比例，故所得分点均有效。",
+      "level1_hint": "直角分别在 $A,B$，剩下两个锐角的对应顺序有两种。",
+      "level2_hint": "对第二个方程检查二次判别式，再代入第一个解判断重合。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "相似判定与对应顶点"
+      ],
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "source_inventory": {
+    "books": {
+      "handout": {
+        "first_page": 4,
+        "last_page": 17,
+        "pages": [
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "篇章分隔"
+            ],
+            "description": "第十三章章扉对页，无正文与题目。"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "chapter05"
+            ],
+            "kinds": [
+              "章扉"
+            ],
+            "description": "第十三章 相似篇章。"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "map06"
+            ],
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "比例线段与相似三角形。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [
+              "guide07"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块一 比例线段。同页收录经典例题及对应图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": [
+              "guide09"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二 相似的基本概念与性质。同页收录经典例题及对应图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [
+              "guide11"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块三 相似的判定。同页收录经典例题及对应图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 16,
+            "question_ids": [],
+            "content_ids": [
+              "reading16"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "混沌 Chaos。"
+          },
+          {
+            "page": 17,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记留白，无原题。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 3,
+        "last_page": 22,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [
+              "cover03"
+            ],
+            "kinds": [
+              "讲次封面"
+            ],
+            "description": "练习册 · 比例线段与相似三角形。"
+          },
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [
+              "preview04"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "预习模块 · 比例的基本性质与比例线段"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "preview05"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "预习模块 · 黄金图形与三角形一边的平行线"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "preview06"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "预习模块 · 平行线分线段与相似图形的性质"
+          },
+          {
+            "page": 7,
+            "question_ids": [],
+            "content_ids": [
+              "preview07"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "预习模块 · 相似三角形的判定"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "w05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "w06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "w07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "w08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "w08",
+              "w09"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "w10",
+              "w11"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 16,
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 17,
+            "question_ids": [
+              "w15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 18,
+            "question_ids": [
+              "w15",
+              "w16"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 19,
+            "question_ids": [
+              "w16",
+              "w17"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "w18",
+              "w19"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 21,
+            "question_ids": [
+              "w20",
+              "w21"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 22,
+            "question_ids": [
+              "w22",
+              "w23"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          }
+        ]
+      }
+    },
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 7–13",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 14–15",
+        "count": 4,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "预习测试",
+        "pages": "PDF 8–14",
+        "tier": "L1",
+        "count": 5,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w09"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "预习测试",
+        "pages": "PDF 10–14",
+        "tier": "L2",
+        "count": 4,
+        "question_ids": [
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 15–19",
+        "tier": "L1",
+        "count": 4,
+        "question_ids": [
+          "w10",
+          "w11",
+          "w12",
+          "w17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 16–19",
+        "tier": "L2",
+        "count": 4,
+        "question_ids": [
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 20–22",
+        "tier": "L2",
+        "count": 6,
+        "question_ids": [
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ]
+      }
+    ]
+  }
+}
