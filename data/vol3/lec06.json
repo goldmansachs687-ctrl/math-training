@@ -1,0 +1,1512 @@
+{
+  "id": "lec06",
+  "title": "全等三角形综合",
+  "handout_summary": [
+    {
+      "title": "从等距到垂直平分线",
+      "content": "把等距写成等腰三角形，跟踪相等底角；反用判定建立共点、垂直或线段长度。"
+    },
+    {
+      "title": "一对直角边的互补投影",
+      "content": "选一条辅助线作坐标轴。互相垂直且等长的向量，平行分量与垂直分量恰互换；用全等或点积保留正确符号。"
+    },
+    {
+      "title": "旋转连接两组对应线段",
+      "content": "找到保持长度且将一条边送到对应边的定角旋转，明确顺逆方向；必要时写出坐标或向量，连线的角度也随旋转同步改变。"
+    },
+    {
+      "title": "从等角、圆周角和三角比确定角度",
+      "content": "先检查顶点次序，写出三角形内外角关系。若等距可构圆，辨别从哪个圆弧看弦；用正弦比反求角时还要排除补角。"
+    },
+    {
+      "title": "用分割、拼合与坐标计算",
+      "content": "把目标拆成与已知图形共底、同高或同向的量，用全等、勾股和坐标先确定各项，再相加或相减。"
+    },
+    {
+      "title": "中点坐标与垂直平分线",
+      "content": "写出中点作为两端位置的平均。在平移和旋转中中点关系保持不变，位移关系化成等长、垂直或平行。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 55,
+              "image_path": "./assets/images/vol3/lec06/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 55,
+              "text": "第 6 讲 · 全等三角形综合"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 72,
+          "image_path": "./assets/images/vol3/lec06/map01.webp",
+          "caption": "讲义第 06 讲讲次题扉与知识互联网"
+        },
+        {
+          "page": 72,
+          "text": "第 6 讲 · 全等三角形综合\n全等三角形综合分为垂直平分线的性质及判定、三垂直全等模型、“手拉手”全等模型、全等三角形综合。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　垂直平分线的性质与判定",
+      "blocks": [
+        {
+          "page": 73,
+          "text": "思维探究训练\n知识导航\n垂直平分线的性质：垂直平分线上一点到线段两端点的距离相等。\n垂直平分线的判定：到线段两端点的距离相等的点在这条线段的垂直平分线上。"
+        },
+        {
+          "page": 73,
+          "image_path": "./assets/images/vol3/lec06/guide01.webp",
+          "caption": "原书垂直平分线知识导航"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　三垂直全等模型",
+      "blocks": [
+        {
+          "page": 76,
+          "text": "知识导航\n三垂直全等模型：\n$AB=AC,\\angle BAC=90^\\circ$ 时，过 $A$ 点有一条直线 $l$，此时可以直接作 $BD,CE$ 垂直于 $l$，构造三垂直全等模型：$\\triangle BDA\\cong\\triangle AEC$"
+        },
+        {
+          "page": 76,
+          "image_path": "./assets/images/vol3/lec06/guide02.webp",
+          "caption": "原书三垂直全等模型的两种位置，含垂足 D、E"
+        },
+        {
+          "page": 76,
+          "text": "第一图 $D,A,E$ 依次在直线 $l$ 上，$BD\\perp l$、$CE\\perp l$；第二图 $A,E,D$ 依次在 $l$ 上，两垂足位于 $A$ 的同一侧。两图均标记 $AB=AC$、$AB\\perp AC$。"
+        }
+      ]
+    },
+    {
+      "id": "guide03",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三　“手拉手”全等模型",
+      "blocks": [
+        {
+          "page": 77,
+          "text": "知识导航\n“手拉手”全等模型：\n由图形可知：$AB=AC,AD=AE,\\angle BAC=\\angle EAD$，则 $\\triangle BAE\\cong\\triangle CAD,BE=CD$"
+        },
+        {
+          "page": 77,
+          "image_path": "./assets/images/vol3/lec06/guide03.webp",
+          "caption": "原书三幅“手拉手”全等模型图"
+        },
+        {
+          "page": 77,
+          "text": "前两图以 $A$ 为公共顶点，等腰三角形分别为 $ABC$ 与 $ADE$，虚线为 $BE,CD$；第三图取两个正方形 $ABFC$ 与 $ADGE$ 的顶点作同样的对应连线。"
+        },
+        {
+          "page": 77,
+          "note": "编校说明：等角关系需结合原书三图所示的旋转方向。判断一般构型，应用有向旋转保证对应两条边的夹角也相等。"
+        }
+      ]
+    },
+    {
+      "id": "guide04",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块四　全等三角形综合",
+      "blocks": [
+        {
+          "page": 78,
+          "text": "知识导航\n全等三角形是初中阶段平面几何证明的一个强大工具。\n运用三角形全等可以证明线段相等、角相等、两直线垂直等问题，在证明的过程中，注意有时会添加辅助线。常见辅助线包括截长补短、角平分线、中线、垂线等。\n在这个板块里，我们初步来接触一些稍有难度的全等三角形的综合问题。后续，我们在四边形篇章和几何变换篇章里，我们还会继续学习怎样用全等来处理较复杂的直线形平面几何问题。"
+        },
+        {
+          "page": 78,
+          "image_path": "./assets/images/vol3/lec06/guide04.webp",
+          "caption": "原书全等三角形综合知识导航"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "海伦－秦九韶公式",
+      "blocks": [
+        {
+          "page": 82,
+          "text": "海伦公式，亦称“海伦－秦九韶公式”。此公式相传是亚历山大港的希罗发现的，并可在其于公元 60 年的《Metrica》中找到其证明，利用三角形的三条边长来求取三角形面积。亦有认为早于阿基米德已经懂得这条公式，而由于《Metrica》是一部古代数学知识的结集，该公式的发现时期很有可能先于希罗的著作。\n假设有一个三角形，边长分别为 $a,b,c$，三角形的面积 $S$，可由以下公式求得：$S=\\sqrt{p(p-a)(p-b)(p-c)}$，其中 $p=\\dfrac{a+b+c}{2}$。\n中国南宋末年数学家秦九韶发现或知道等价的公式，其著作《数书九章》卷五第二题即三斜求积。“问沙田一段，有三斜，其小斜一十三里，中斜一十四里，大斜一十五里，里法三百步，欲知为田几何？”答曰：“三百十五顷。”其术文是：“以小斜幂并大斜幂，减中斜幂，余半之，自乘于上；以小斜幂乘大斜幂，减上，余四约之为实，……开平方得积。”若以大斜记为 $a$，中斜记为 $b$，小斜记为 $c$，秦九韶的方法相当于下面的一般公式：\n$S=\\sqrt{a^2c^2-\\left(\\dfrac{a^2+c^2-b^2}{2}\\right)^2}$，其中 $a\\ge b\\ge c$。\n像中国古代的数学家一样，他的方法没有证明。根据现代数学家吴文俊的研究，秦九韶公式可由出入相补原理得出。一些中国学者将这个公式称为秦九韶公式。\n由于任何 $n$ 边的多边形都可以分区成 $n-2$ 个三角形，所以海伦公式可以用作求多边形面积的公式。比如说测量土地的面积的时候，不用测三角形的高，只需测两点间的距离，就可以方便地导出答案。"
+        },
+        {
+          "page": 82,
+          "image_path": "./assets/images/vol3/lec06/reading01.webp",
+          "caption": "原书讲读《海伦－秦九韶公式》"
+        },
+        {
+          "page": 82,
+          "note": "编校说明：原书所列秦九韶公式漏了根号外的 $1/2$。由余弦定理，夹在 $a,c$ 间的角 $B$ 满足 $2ac\\cos B=a^2+c^2-b^2$；又 $S=ac\\sin B/2$，故右边应为 $\\dfrac12\\sqrt{a^2c^2-((a^2+c^2-b^2)/2)^2}$。边长 $13,14,15$ 代入得面积 $84$ 平方里；古书以三百步为一里折得 $315$ 顷。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "73–78",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "79–81",
+        "count": 6,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "56–59",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "60–65",
+        "count": 9,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 72,
+        "last_page": 83,
+        "pages": [
+          {
+            "page": 72,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 73,
+            "kinds": [
+              "板块一　垂直平分线的性质与判定",
+              "例题"
+            ],
+            "description": "板块一　垂直平分线的性质与判定；例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 74,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "板块二　三垂直全等模型",
+              "例题"
+            ],
+            "description": "板块二　三垂直全等模型；例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "板块三　“手拉手”全等模型",
+              "例题"
+            ],
+            "description": "板块三　“手拉手”全等模型；例题",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": [
+              "guide03"
+            ]
+          },
+          {
+            "page": 78,
+            "kinds": [
+              "板块四　全等三角形综合",
+              "例题"
+            ],
+            "description": "板块四　全等三角形综合；例题",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": [
+              "guide04"
+            ]
+          },
+          {
+            "page": 79,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 80,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 81,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 82,
+            "kinds": [
+              "海伦－秦九韶公式"
+            ],
+            "description": "海伦－秦九韶公式",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 83,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "本讲学习笔记留白页，无正文和题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 55,
+        "last_page": 65,
+        "pages": [
+          {
+            "page": 55,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "垂足坐标和投影差的旋转",
+      "motivation": "讲义中的三垂直模型在垂足落到同一侧、不同侧时都能用一个带符号的投影公式。",
+      "derivation": "在线 $l$ 上选单位方向向量 $\\vec u=(u_1,u_2)$，选垂直方向 $\\vec v=(-u_2,u_1)$。以该直线上一点作原点，点 $P$ 到 $l$ 的垂足在 $l$ 上的有向坐标为 $\\vec P\\cdot\\vec u$，垂距为 $|\\vec P\\cdot\\vec v|$。若 $\\vec Q$ 是 $\\vec P$ 逆时针转 $90^\\circ$，则 $\\vec Q\\cdot\\vec u=-\\vec P\\cdot\\vec v$，$\\vec Q\\cdot\\vec v=\\vec P\\cdot\\vec u$。计算垂足之间的距离时先作有向差，再取绝对值。",
+      "example": "以原点和 $(1,1)$ 确定 $l$，令 $P=(6,2),Q=(-2,6)$。二者满足互相垂直且等长。两垂足在 $l$ 上的坐标是 $8/\\sqrt2,4/\\sqrt2$，相距 $2\\sqrt2$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 以等距和底角逐空求解",
+      "tier": "L1",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图所示，在 $\\triangle ABC$ 中，$BC$ 边的垂直平分线 $DE$ 交 $BC$ 于 $D$，交 $AC$ 于 $E$，$BE=5\\mathrm{cm}$，$\\triangle BCE$ 的周长为 $18\\mathrm{cm}$，则 $BC=$____。\n（2）如图所示，已知 $C$ 为线段 $AB$ 垂直平分线上的一点，$\\triangle ABC$ 和 $\\triangle ACD$ 的周长分别为 $30$ 和 $20$，则 $CD=$____。\n（3）如图，$\\triangle ABC$ 中，已知 $AB=AC,\\angle A=44^\\circ,DE$ 垂直平分 $AB$，则 $\\angle DBC=$____。\n（4）线段 $AB$ 的垂直平分线上有两点 $C,D$，且 $\\angle CAD=10^\\circ,\\angle ACB=50^\\circ$，则 $\\angle ADB=$____。\n（5）如图所示，在 $\\triangle ABC$ 中，$AB=AC,\\angle A=120^\\circ$，$AB,AC$ 的垂直平分线分别交 $BC$ 于点 $D,E$，若 $BC=21\\mathrm{cm}$，则 $DE=$____ $\\mathrm{cm}$。",
+      "level1_hint": "找出每小题所对应的相等线段，优先利用底角和半周长。",
+      "level2_hint": "第（4）问查看 $AD$ 可在 $AC$ 的哪一侧，第（5）问比较 $AD,AE$ 与两端短段。",
+      "level3_solution": "（1）$E$ 在 $BC$ 的垂直平分线上，故 $EC=EB=5\\mathrm{cm}$。填 $BC=18-5-5=8\\mathrm{cm}$。\n（2）依图 $D$ 为 $AB$ 的中点，且 $AC=BC$，所以 $AC+AD=(2AC+AB)/2=15$。由 $AC+AD+CD=20$，填 $CD=5$。\n（3）$AB=AC$ 给 $\\angle ABC=68^\\circ$。因 $DA=DB$ 且依图 $D\\in AC$，$\\angle ABD=\\angle DAB=44^\\circ$，故填 $\\angle DBC=68^\\circ-44^\\circ=24^\\circ$。\n（4）$CA=CB$，故 $\\angle CAB=(180^\\circ-50^\\circ)/2=65^\\circ$。以 $AB$ 为准，$AC$ 和 $AD$ 相差 $10^\\circ$，所以 $\\angle DAB=55^\\circ$ 或 $75^\\circ$。两条可能的 $AD$ 都能和 $AB$ 的垂直平分线相交。由 $DA=DB$，相应 $\\angle ADB=70^\\circ$ 或 $30^\\circ$。\n（5）底角 $\\angle B=\\angle C=30^\\circ$，因 $DB=DA,EC=EA$，有 $\\angle BAD=\\angle EAC=30^\\circ$。所以 $\\angle DAE=60^\\circ$。又 $D,E$ 关于等腰三角形的对称轴对称，故 $AD=AE$，$\\triangle ADE$ 是等边三角形。于是底边被分为 $BD=DE=EC$，填 $DE=21/3=7\\mathrm{cm}$。\n编校说明：第（4）问原书未指定 $C,D$ 的先后，两个角度都符合。",
+      "answer": "（1）$8\\mathrm{cm}$；（2）$5$；（3）$24^\\circ$；（4）$30^\\circ$ 或 $70^\\circ$；（5）$7$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 70、71 页（PDF 第 73、74 页）",
+      "image_path": "./assets/images/vol3/lec06/h01.webp",
+      "related_ids": [
+        "w07",
+        "w01",
+        "w06"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 外心与垂心的共点证明",
+      "tier": "L1",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "证明：（1）三角形三边的垂直平分线交于一点。（2）三角形三边的高线交于一点。",
+      "level1_hint": "第（1）问用等距判定第三条线；第（2）问可通过平行线把高变成别的三角形的垂直平分线。",
+      "level2_hint": "过 $A,B,C$ 各作一条平行于对边的直线，用三条交线构造一座更大的三角形。",
+      "level3_solution": "（1）设 $AB,AC$ 的垂直平分线交于 $O$。二线方向不平行，因为 $AB,AC$ 不平行。$OA=OB$ 且 $OA=OC$，故 $OB=OC$，于是 $O$ 还在 $BC$ 的垂直平分线上。\n（2）过 $A,B,C$ 分别作 $BC,AC,AB$ 的平行线。记过 $B,C$ 两线交点为 $X$，过 $C,A$ 两线交点为 $Y$，过 $A,B$ 两线交点为 $Z$。由平行四边形（例如 $ABXC$ 与 $ABCY$）可得 $A$ 是 $YZ$ 的中点，$B$ 是 $ZX$ 的中点，$C$ 是 $XY$ 的中点。$YZ\\parallel BC,ZX\\parallel CA,XY\\parallel AB$，所以原三角形三条高线所在的直线，正是 $\\triangle XYZ$ 的三条垂直平分线。用第（1）问，三条高线共点；钝角情形需把高线延长。",
+      "answer": "（1）三条垂直平分线交于外心；（2）三条高所在直线交于垂心。",
+      "source_ref": "讲义 · 例 2 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol3/lec06/h02.webp",
+      "related_ids": [
+        "w01",
+        "w06",
+        "w07"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 两组等距构造直角三角形全等",
+      "tier": "L1",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "$\\triangle ABC$ 中，$D$ 为 $BC$ 中点，$DE\\perp BC$ 交 $\\angle BAC$ 的平分线于点 $E$，$EF\\perp AB$ 于 $F$，$EG\\perp AC$ 于 $G$。求证：$BF=CG$。",
+      "level1_hint": "分别看 $E$ 所在的垂直平分线与角平分线。",
+      "level2_hint": "$EB,EC$ 相等，$EF,EG$ 也相等；把它们作为直角三角形中的对应边。",
+      "level3_solution": "$DE$ 是 $BC$ 的垂直平分线，所以 $EB=EC$；$E$ 在角平分线所在直线上，所以它到 $AB,AC$ 的距离相等，$EF=EG$。在直角三角形 $EFB,EGC$ 中，两斜边和一条直角边相等，故两三角形全等，得 $BF=CG$。若某垂足正好是对应端点，等距与勾股差也给出两剩余边同时为零。",
+      "answer": "$BF=CG$。",
+      "source_ref": "讲义 · 例 3 · 印刷第 72 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol3/lec06/h03.webp",
+      "related_ids": [
+        "w01",
+        "w06",
+        "w07"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 交换正交分量求斜边",
+      "tier": "L2",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，已知 $\\triangle ABC$ 中，$\\angle ABC=90^\\circ,AB=BC$，三角形的顶点在相互平行的三条直线 $l_1,l_2,l_3$ 上，且 $l_1,l_2$ 之间的距离为 $2$，$l_2,l_3$ 之间的距离为 $3$，则 $AC$ 的长是____。",
+      "level1_hint": "依图分别从 $A$、$C$ 向过 $B$ 的平行线作垂线。",
+      "level2_hint": "竖直分量分别是 $3$、$5$。两个等长垂直向量的竖直、水平分量如何互换？",
+      "level3_solution": "把 $l_3$ 取作横轴，$B$ 为原点。依图 $A\\in l_2,C\\in l_1$，所以 $BA,BC$ 的竖直分量分别为 $3,5$。因为 $AB=BC$ 且 $AB\\perp BC$，向量 $\\overrightarrow{BC}$ 是 $\\overrightarrow{BA}$ 的 $90^\\circ$ 旋转，从而 $\\overrightarrow{BA}$ 的水平分量绝对值为 $5$。因此 $AB^2=3^2+5^2=34$，在等腰直角三角形 $ABC$ 中 $AC^2=2AB^2=68$，填 $AC=2\\sqrt{17}$。",
+      "answer": "$2\\sqrt{17}$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 73 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol3/lec06/h04.webp",
+      "related_ids": [
+        "w04",
+        "w08",
+        "w10"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 不同轴上的投影差保持直角",
+      "tier": "L2",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，在正方形 $ABCD$ 中，$AK,AN$ 是 $\\angle A$ 内的二射线，$BK\\perp AK,BL\\perp AN,DM\\perp AK,DN\\perp AN$。求证：$KL=MN,KL\\perp MN$。",
+      "level1_hint": "把四个垂足改成四个反射线段的中点。",
+      "level2_hint": "关于任一取定直线反射时，$90^\\circ$ 的顺时针关系变为 $90^\\circ$ 的逆时针关系。",
+      "level3_solution": "设 $B$ 关于 $AK,AN$ 的反射像分别为 $B_1,B_2$，$D$ 关于这两直线的像分别为 $D_1,D_2$。取 $A$ 为向量原点，$\\overrightarrow{AD}$ 相对 $\\overrightarrow{AB}$ 旋转 $90^\\circ$，反射后转向反过来。因此对 $i=1,2$，$\\overrightarrow{AD_i}$ 都是 $\\overrightarrow{AB_i}$ 经同一方向转 $90^\\circ$ 得到；两式相减说明 $D_1D_2$ 与 $B_1B_2$ 等长垂直。$K,L$ 分别是 $BB_1,BB_2$ 的中点，故 $KL$ 平行于 $B_1B_2$ 且为其一半；同理 $MN$ 平行于 $D_1D_2$ 且为其一半。结论成立，两条射线若重合则 $K=L,M=N$，垂直关系无定义，原题图取两条不同射线。",
+      "answer": "$KL=MN$，且两射线不重合时 $KL\\perp MN$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 73 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol3/lec06/h05.webp",
+      "related_ids": [
+        "w04",
+        "w08",
+        "w10"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 两个外作正方形的旋转和中点",
+      "tier": "L2",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "中点坐标与垂直平分线",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在 $\\triangle ABC$ 外面作正方形 $ABEF$ 与 $ACGH$，$AD$ 为 $\\triangle ABC$ 的高，其反向延长线交 $FH$ 于 $M$。求证：（1）$CF=BH$；（2）$MF=MH$。",
+      "level1_hint": "顶点 $A$ 不动时，外作两个正方形需要向相反方向旋转。",
+      "level2_hint": "先写 $\\overrightarrow{AF},\\overrightarrow{AH}$ 与 $\\overrightarrow{AB},\\overrightarrow{AC}$ 的旋转关系，再分别取差与取和。",
+      "level3_solution": "（1）按图用逆时针 $90^\\circ$ 的旋转算子 $R$ 记号。取 $A$ 为原点，记 $\\vec b=\\overrightarrow{AB},\\vec c=\\overrightarrow{AC}$，则 $\\overrightarrow{AF}=-R\\vec b,\\overrightarrow{AH}=R\\vec c$。故 $\\overrightarrow{CF}=-R\\vec b-\\vec c=-R(\\vec b-R\\vec c)=-R\\overrightarrow{HB}$，用到 $R^2=-1$，即转两次得到反向量。因此 $CF=BH$。\n（2）$FH$ 中点 $X$ 的位置向量为 $\\overrightarrow{AX}=(\\overrightarrow{AF}+\\overrightarrow{AH})/2=R(\\vec c-\\vec b)/2$，它垂直于 $BC$，且方向为图中高 $AD$ 的反向延长方向。因此 $X=M$，即 $MF=MH$。",
+      "answer": "（1）$CF=BH$；（2）$MF=MH$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 74 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol3/lec06/h06.webp",
+      "related_ids": [
+        "w10",
+        "w04",
+        "w08"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 六十度旋转后用勾股",
+      "tier": "L2",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，四边形 $ABCD$ 中，$AC,BD$ 是对角线，$\\triangle ABC$ 是等边三角形。$\\angle ADC=30^\\circ,AD=3,BD=5$，则 $CD$ 的长为（　　）。A. $3\\sqrt2$　B. $4$　C. $2\\sqrt5$　D. $4.5$。",
+      "level1_hint": "绕 $A$ 把 $B$ 旋转到 $C$，看看 $BD$ 的像。",
+      "level2_hint": "$D$ 的像 $X$ 满足 $DX=AD$；依图 $DX$ 与 $DC$ 在 $DA$ 两侧，角度可相加。",
+      "level3_solution": "绕 $A$ 作把 $B$ 送到 $C$ 的 $60^\\circ$ 旋转，把 $D$ 送到 $X$。于是 $CX=BD=5$，$\\triangle ADX$ 为等边三角形，$DX=AD=3$。按图，$D$ 在对角线 $AC$ 的另一侧，射线 $DX,DC$ 分处 $DA$ 两侧，故 $\\angle XDC=60^\\circ+30^\\circ=90^\\circ$。在直角三角形 $CDX$ 中，$CD^2=5^2-3^2=16$，所以 $CD=4$，选 B。",
+      "answer": "B，$4$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 74 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol3/lec06/h07.webp",
+      "related_ids": [
+        "w05",
+        "w06",
+        "w13"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 构造等半径圆并排除自交",
+      "tier": "L2",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "在四边形 $ABCD$ 中，已知 $AB=AC,\\angle ABD=60^\\circ,\\angle ADB=76^\\circ,\\angle BDC=28^\\circ$，求 $\\angle DBC$ 的度数。",
+      "level1_hint": "以 $A$ 为圆心建立一个经过 $B,C$ 的圆，再把 $B$ 关于 $AD$ 翻折。",
+      "level2_hint": "$\\angle BAD=44^\\circ$，$DA$ 与 $DB$ 的夹角是 $76^\\circ$。将 $DB$ 翻折后的射线与 $DC$ 比较。",
+      "level3_solution": "由 $\\triangle ABD$ 得 $\\angle BAD=44^\\circ$ 且 $AD<AB$，所以 $D$ 在以 $A$ 为圆心、$AB$ 为半径的圆内。若 $DC$ 落在 $\\angle BDA$ 内，则先交边 $AB$ 于圆内的点，再到达圆上的 $C$，四边形的边会自交，故应取从 $DB$ 向 $DA$ 反方向转 $28^\\circ$ 的射线。设 $X$ 为 $B$ 关于 $AD$ 的像，则 $DX=DB$，而 $\\angle BDX=2\\angle BDA=152^\\circ$，所以 $DX$ 与 $DC$ 反向。$X$ 也在该圆上，$\\angle BAX=88^\\circ$。又 $\\triangle BDX$ 为等腰，$\\angle DBX=14^\\circ$。射线 $BD$ 与 $BA$ 分处 $BX$ 两侧，因为在 $\\angle ABD=60^\\circ$ 内，$BX$ 向 $BA$ 一侧偏 $14^\\circ$。因此 $D$、进而 $C$ 在弦 $BX$ 的背向圆心一侧，所对圆心角是优弧 $360^\\circ-88^\\circ$，$\\angle BCX=136^\\circ$。$C,D,X$ 共线，故在 $\\triangle BCD$ 中 $\\angle DBC=180^\\circ-28^\\circ-136^\\circ=16^\\circ$。",
+      "answer": "$16^\\circ$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 75 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol3/lec06/h08.webp",
+      "related_ids": [
+        "w06",
+        "w01",
+        "w07"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 用二倍角化简特种角",
+      "tier": "L2",
+      "model_tags": [
+        "从等角、圆周角和三角比确定角度",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：在等腰 $\\triangle ABC$ 中，$AB=AC$，顶角 $\\angle A=20^\\circ$，在边 $AB$ 上取点 $D$，使 $AD=BC$，求 $\\angle BDC$。",
+      "level1_hint": "将 $AB=AC$ 归一化，把 $A,B,D$ 放在横轴上。",
+      "level2_hint": "$BC=2\\sin10^\\circ$。计算从 $D$ 指向 $C$ 的水平和垂直分量。",
+      "level3_solution": "令 $AB=AC=1$（缩放不改变角）。取 $A=(0,0),B=(1,0),C=(\\cos20^\\circ,\\sin20^\\circ)$。等腰三角形的顶角平分线也平分底边，故 $BC=2\\sin10^\\circ$，所以 $D=(2\\sin10^\\circ,0)$。由 $\\cos20^\\circ-\\sqrt3\\sin20^\\circ=2\\cos80^\\circ=2\\sin10^\\circ$，从 $D$ 到 $C$ 的水平分量是 $\\sqrt3\\sin20^\\circ$，垂直分量是 $\\sin20^\\circ$，均为正。于是 $\\tan\\angle BDC=1/\\sqrt3$，锐角 $\\angle BDC=30^\\circ$。",
+      "answer": "$30^\\circ$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 75 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol3/lec06/h09.webp",
+      "related_ids": [
+        "w01",
+        "w09",
+        "w15"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 把外角改写成等腰底角",
+      "tier": "L3",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：如图，$AD$ 平分 $\\angle BAC$，$\\angle B=\\angle CAE$。求证：点 $E$ 在线段 $AD$ 的垂直平分线上。",
+      "level1_hint": "要证明点在垂直平分线上，只需求证到两端的距离相等。",
+      "level2_hint": "设 $\\angle BAD=\\angle DAC=\\alpha$。分别用 $\\triangle ABD$ 的外角和 $\\angle CAE$ 计算 $\\triangle ADE$ 的两个角。",
+      "level3_solution": "依图 $B,D,C,E$ 依次在一条直线上。设 $\\angle BAD=\\angle DAC=\\alpha$，$\\angle ABC=\\beta$。在 $\\triangle ABD$ 的 $D$ 点取外角，有 $\\angle ADE=\\alpha+\\beta$。题给 $\\angle CAE=\\beta$，故 $\\angle DAE=\\alpha+\\beta$，于是 $\\angle ADE=\\angle DAE$ 得 $EA=ED$。由垂直平分线的判定，点 $E$ 在线段 $AD$ 的垂直平分线上。",
+      "answer": "$E$ 在线段 $AD$ 的垂直平分线上。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 76 页（PDF 第 79 页）",
+      "image_path": "./assets/images/vol3/lec06/h10.webp",
+      "related_ids": [
+        "w01",
+        "w06",
+        "w07"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 二十二点五度形成四十五度投影",
+      "tier": "L3",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "一对直角边的互补投影",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "$\\triangle ABC$ 中，$\\angle B=22.5^\\circ$，边 $AB$ 的垂直平分线交 $BC$ 于 $D$，$DF\\perp AC$ 于 $F$，交 $BC$ 边上的高 $AE$ 于 $G$。求证：$EG=EC$。",
+      "level1_hint": "先用 $DA=DB$ 求出直线 $DA$ 与 $BC$ 的夹角。",
+      "level2_hint": "设 $AE=h$、$EC=t$。取 $BC$ 为横轴、$E$ 为原点，用 $DF$ 的斜率计算 $G$ 的高度。",
+      "level3_solution": "因为 $DA=DB$，$\\triangle ABD$ 的 $A,B$ 两底角均为 $22.5^\\circ$，故 $\\angle ADC=45^\\circ$，且 $DE=AE$。取 $E$ 为原点，以从 $B$ 到 $C$ 的方向为正横轴，设 $AE=h$、点 $C$ 的有向横坐标为 $t$。于是 $D=(-h,0),A=(0,h),C=(t,0)$。$AC$ 的方向向量可取 $(t,-h)$，垂线 $DF$ 则沿 $(h,t)$。从 $D$ 到 $G$，横坐标增加 $h$，因此纵坐标增加 $t$。故 $G=(0,t)$，$EG=|t|=EC$。",
+      "answer": "$EG=EC$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 76 页（PDF 第 79 页）",
+      "image_path": "./assets/images/vol3/lec06/h11.webp",
+      "related_ids": [
+        "w01",
+        "w06",
+        "w07"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 两道正交约束求三段长度",
+      "tier": "L3",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，等腰 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle BAC=90^\\circ,AD=AE,AP\\perp BE$ 于 $P$，交 $BC$ 于点 $F$；过点 $F$ 作 $FQ\\perp CD$ 于 $Q$，交 $BE$ 的延长线于 $G$。求证：$BG=AF+FG$。",
+      "level1_hint": "以两条等长直角边为坐标轴，把两条垂线的方向向量写出来。",
+      "level2_hint": "归一化后设 $D=(t,0),E=(0,t)$。先表示 $F$，再联立 $G=B+\\lambda(E-B)$ 与 $G=F+\\mu(1,t)$。",
+      "level3_solution": "将 $AB=AC$ 归一化为 $1$，坐标为 $A=(0,0),B=(1,0),C=(0,1)$。依图设 $D=(t,0),E=(0,t)$，其中 $0<t<1$。$BE$ 的方向是 $(-1,t)$，故 $AP$ 沿 $(t,1)$，与 $x+y=1$ 相交得 $F=(t/(1+t),1/(1+t))$。$CD$ 沿 $(t,-1)$，垂直的 $FG$ 沿 $(1,t)$。令 $G=(1-\\lambda,t\\lambda)=F+\\mu(1,t)$。从两个坐标等式消去 $\\mu$ 得 $\\lambda=1/(2t)$，再代回得 $\\mu=(t-1)/(2t(1+t))<0$。令 $s=\\sqrt{1+t^2}$，则 $BG=s/(2t),AF=s/(1+t),FG=s(1-t)/(2t(1+t))$。后两项相加为 $s/(2t)$，即 $BG=AF+FG$。若按题意 $G$ 位于 $BE$ 的延长线上，则 $\\lambda>1$，即 $t<1/2$，上述式子仍成立。",
+      "answer": "$BG=AF+FG$。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol3/lec06/h12.webp",
+      "related_ids": [
+        "w02",
+        "w04",
+        "w11"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 等边旋转后得到斜边的二分之一",
+      "tier": "L3",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "一对直角边的互补投影",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$D,E$ 是等边 $\\triangle ABC$ 两边上两点，$AE=CD$，联结 $AD,BE$ 相交于点 $P$，$BQ\\perp AD$ 于 $Q$。求证：$BP=2PQ$。",
+      "level1_hint": "找一个旋转同时把 $A$ 送到 $B$、把 $D$ 送到 $E$。",
+      "level2_hint": "以等边三角形的中心旋转 $120^\\circ$，得到两相交直线的锐角。",
+      "level3_solution": "依图 $D$ 在 $CB$ 上、$E$ 在 $AC$ 上。绕等边三角形的中心旋转 $120^\\circ$，取 $A\\mapsto B,C\\mapsto A$ 的方向，则射线 $CB$ 转到 $AC$，且 $CD=AE$，所以 $D\\mapsto E$。于是直线 $AD$ 转到 $BE$，两直线的夹锐角为 $180^\\circ-120^\\circ=60^\\circ$。在 $\\angle BQP=90^\\circ$ 的三角形 $BPQ$ 中，$\\angle BPQ$ 是这一锐角，故 $PQ=BP\\cos60^\\circ=BP/2$。",
+      "answer": "$BP=2PQ$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol3/lec06/h13.webp",
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 外作正方形的水平分量一减一加",
+      "tier": "L3",
+      "model_tags": [
+        "中点坐标与垂直平分线",
+        "旋转连接两组对应线段",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，梯形 $ABCD$ 中，$AD\\parallel BC$，以两腰 $AB,CD$ 为一边分别向两边作正方形 $ABGE$ 和 $DCHF$，联结 $AD$ 的垂直平分线 $l$ 交线段 $EF$ 于点 $M$。求证：点 $M$ 为 $EF$ 的中点。",
+      "level1_hint": "把两条底边放水平，只比较 $E,F$ 的横坐标。",
+      "level2_hint": "上底高度若为 $h$，外作正方形给两端的水平位移 $-h,+h$。",
+      "level3_solution": "依图设 $A=(a,h),D=(d,h),B=(b,0),C=(c,0)$。$\\overrightarrow{AE}$ 是 $\\overrightarrow{AB}=(b-a,-h)$ 的顺时针 $90^\\circ$ 旋转，故 $E$ 的横坐标为 $a-h$；$\\overrightarrow{DF}$ 是 $\\overrightarrow{DC}=(c-d,-h)$ 的逆时针 $90^\\circ$ 旋转，故 $F$ 的横坐标为 $d+h$。因此 $EF$ 中点的横坐标为 $(a+d)/2$，恰在 $AD$ 的垂直平分线上。已知 $M$ 是交点，所以 $M$ 就是该中点。\n编校说明：原图连接的是 $EF$；原题“联结”后未印明线段名。",
+      "answer": "$M$ 为 $EF$ 的中点。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol3/lec06/h14.webp",
+      "related_ids": [
+        "w10",
+        "e13",
+        "w04"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 6 · 构造目标角并比对同射线上的距离",
+      "tier": "L3",
+      "model_tags": [
+        "从等角、圆周角和三角比确定角度",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$AC=BC,\\angle C=20^\\circ$，又 $M$ 在 $AC$ 上、$N$ 在 $BC$ 上，且满足 $\\angle BAN=50^\\circ,\\angle ABM=60^\\circ$，求 $\\angle NMB$。",
+      "level1_hint": "先求出底角，再比较 $AB,BN,BM$。",
+      "level2_hint": "在射线 $BM$ 上试作一点 $X$，使 $\\angle XNB=130^\\circ$，比较 $BX$ 与 $BM$。",
+      "level3_solution": "底角 $\\angle A=\\angle B=80^\\circ$。在 $\\triangle ABN$ 中，$\\angle BAN=\\angle ANB=50^\\circ$，故 $BN=AB$。在 $\\triangle ABM$ 中，$\\angle AMB=40^\\circ$，由正弦定理 $BM=AB\\,\\sin80^\\circ/\\sin40^\\circ=2AB\\cos40^\\circ$。射线 $BM$ 与 $BN$ 夹 $20^\\circ$；从 $N$ 作一条与 $NB$ 夹 $130^\\circ$ 且朝向射线 $BM$ 的射线，交 $BM$ 于 $X$。此时 $\\angle NXB=30^\\circ$，再由正弦定理 $BX=BN\\sin130^\\circ/\\sin30^\\circ=2AB\\cos40^\\circ=BM$。$X,M$ 都在从 $B$ 出发的同一射线上，故 $X=M$，所求角为 $30^\\circ$。",
+      "answer": "$30^\\circ$。",
+      "source_ref": "讲义 · 拓展 6 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol3/lec06/h15.webp",
+      "related_ids": [
+        "w03",
+        "w07",
+        "w01"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第 1 题 · 垂直平分线的角度与逐空计算",
+      "tier": "L1",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）如图所示，$\\triangle ABC$ 两边 $AB$ 和 $AC$ 的垂直平分线分别交 $BC$ 于 $D,E$。若 $\\angle BAC=110^\\circ,BC=8$，则 $\\angle DAE=$____，$\\triangle ADE$ 的周长为____。\n（2）如图所示，在 $\\triangle ABC$ 中，$\\angle B=22.5^\\circ,\\angle C=60^\\circ$，$DE$ 垂直平分 $AB$，$AF\\perp BC$ 于 $F$，$BD=6\\sqrt2$，则 $FC=$____。\n（3）如图，$\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，$AD$ 的垂直平分线交 $AB$ 于 $E$、交 $BC$ 的延长线于 $F$。则下列说法中：① $\\angle B=\\angle CAF$；② $DE\\parallel AC$；③ $\\angle B=\\angle EFB$；④ $\\frac12(\\angle BAC+\\angle AFC)=90^\\circ-\\angle B$。正确的有____个。",
+      "level1_hint": "先写出垂直平分线上任一点到线段两端的相等距离，再追等腰三角形的底角。",
+      "level2_hint": "第（3）问设 $\\angle B=\\beta$、$\\angle BAD=\\alpha$，把四条叙述都写成这两个角的关系。",
+      "level3_solution": "（1）$DA=DB,EA=EC$。所以 $\\angle BAD=\\angle B$、$\\angle CAE=\\angle C$，于是 $\\angle DAE=110^\\circ-\\angle B-\\angle C=40^\\circ$，第一空填 $40^\\circ$。周长 $AD+DE+EA=BD+DE+EC=8$，第二空填 $8$。\n（2）$AD=BD=6\\sqrt2$，所以 $\\angle DAB=\\angle ABD=22.5^\\circ$，$\\angle ADF=45^\\circ$。在 $\\mathrm{Rt}\\triangle ADF$ 中，$AF=AD/\\sqrt2=6$。在 $\\mathrm{Rt}\\triangle AFC$ 中，$FC=AF/\\tan60^\\circ=2\\sqrt3$。\n（3）令 $\\angle BAD=\\angle DAC=\\alpha$，$\\angle B=\\beta$。因 $FA=FD$，$\\angle FAD=\\angle ADF=\\alpha+\\beta$，故 $\\angle CAF=\\beta$，①正确。因 $EA=ED$，$\\angle EDA=\\angle EAD=\\alpha=\\angle DAC$，内错角相等得 $DE\\parallel AC$，②正确。$EF\\perp AD$ 给 $\\angle EFB=90^\\circ-(\\alpha+\\beta)$，不一定等于 $\\beta$（如 $\\alpha=30^\\circ,\\beta=25^\\circ$），③错误。最后 $\\angle AFC=180^\\circ-2(\\alpha+\\beta)$，代入④得到 $90^\\circ-\\beta$，④正确。填 $3$。",
+      "answer": "（1）第一空 $40^\\circ$，第二空 $8$；（2）$2\\sqrt3$；（3）$3$。",
+      "source_ref": "练习册 · 复习巩固第 1 题 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol3/lec06/w01.webp",
+      "related_ids": [
+        "h11",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第 2 题 · 方格方向与两侧高度配对",
+      "tier": "L1",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）如图每个小正方形的边长为 $1$，$A,B,C$ 是小正方形的顶点，则 $\\angle ABC$ 的度数为____。\n（2）如图，在直线 $L$ 上依次摆放着七个正方形，已知斜放置的三个正方形的面积分别是 $1,2,3$，正放置的四个正方形面积依次是 $S_1,S_2,S_3,S_4$，则 $S_1+S_2+S_3+S_4=$____。",
+      "level1_hint": "第（1）问数出横向、竖向格数；第（2）问观察斜正方形的相邻两边。",
+      "level2_hint": "第（2）问每个斜方块的相邻边垂直且等长，因此它们的竖直分量恰好是一对正放正方形的边长。",
+      "level3_solution": "（1）按图取向右、向上为坐标正向，$\\overrightarrow{BA}=(-3,1)$、$\\overrightarrow{BC}=(-2,-1)$。二向量点积为 $5$，行列式为 $5$，夹角锐且正切为 $1$，故填 $45^\\circ$。\n（2）由图，一个斜方块从最低点出发的两条相邻边互相垂直且等长，所以一边的水平分量绝对值等于另一边的竖直分量绝对值。两个竖直分量的绝对值分别等于相邻正放方块的边长。因此斜方块的面积等于相邻两个正放方块面积之和。面积为 $1$ 和 $3$ 的两个斜方块分别给 $S_1+S_2=1$、$S_3+S_4=3$；中间还满足 $S_2+S_3=2$。所求是 $1+3=4$。",
+      "answer": "（1）$45^\\circ$；（2）$4$。",
+      "source_ref": "练习册 · 复习巩固第 2 题 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol3/lec06/w02.webp",
+      "related_ids": [
+        "h12",
+        "e11",
+        "h02"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第 3 题 · 三段格点角逐步合并",
+      "tier": "L1",
+      "model_tags": [
+        "从等角、圆周角和三角比确定角度",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "三个正方形如图中排列，$AC,AD,AE$ 为三条对角线，求 $\\angle1+\\angle2+\\angle3$ 的度数。",
+      "level1_hint": "三个正方形等高，底部到三点的水平距离分别是几格？",
+      "level2_hint": "取每格边长为 $1$，三个角的正切分别为 $1,1/2,1/3$。",
+      "level3_solution": "依图，直线 $CA,DA,EA$ 对向左水平射线的三个锐角，正切分别为 $1,1/2,1/3$，故 $\\angle1=45^\\circ$。$\\angle2,\\angle3$ 都小于 $45^\\circ$，且 $\\tan(\\angle2+\\angle3)=(1/2+1/3)/(1-1/6)=1$，其和在 $(0,90^\\circ)$，故为 $45^\\circ$。总和为 $90^\\circ$。",
+      "answer": "$90^\\circ$。",
+      "source_ref": "练习册 · 复习巩固第 3 题 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol3/lec06/w03.webp",
+      "related_ids": [
+        "h01",
+        "h15",
+        "h07"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第 4 题 · 两次直角旋转合并四边形面积",
+      "tier": "L1",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，$AD\\parallel BC$，$\\triangle ABE$ 和 $\\triangle CDF$ 是等腰直角三角形，$\\angle EAB=\\angle FDC=90^\\circ$，$AD=2,BC=5$。求四边形 $AEDF$ 的面积。",
+      "level1_hint": "用 $AD$ 将四边形分成两块，比较 $E,F$ 到 $AD$ 的高度。",
+      "level2_hint": "以 $BC$ 为横轴。按图把 $\\overrightarrow{AB}$、$\\overrightarrow{DC}$ 顺时针旋转 $90^\\circ$。",
+      "level3_solution": "取 $B=(0,0),C=(5,0),A=(t,h),D=(t+2,h)$。按图两等腰直角三角形的方向，$\\overrightarrow{AE}$ 是 $\\overrightarrow{AB}=(-t,-h)$ 顺时针转 $90^\\circ$ 的结果 $(-h,t)$，$\\overrightarrow{DF}$ 是 $\\overrightarrow{DC}=(3-t,-h)$ 同向转后的 $(-h,t-3)$。图中 $E,F$ 位于 $AD$ 两侧，二者到 $AD$ 的距离分别为 $t,3-t$，和为 $3$。用 $AD=2$ 作两三角形公共底，所求面积是 $2\\cdot3/2=3$。",
+      "answer": "$3$。",
+      "source_ref": "练习册 · 复习巩固第 4 题 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol3/lec06/w04.webp",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第 5 题 · 正五边形的转角与等长线段",
+      "tier": "L1",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，正五边形 $ABDEF$ 与正五边形 $ACMHG$ 共点于 $A$，连接 $BG,CF$，则（1）线段 $BG,CF$ 具有什么样的数量关系？（2）求出 $\\angle GNC$ 的度数。",
+      "level1_hint": "正五边形在 $A$ 处的内角是多少？",
+      "level2_hint": "取两个正五边形的对向旋转，找出 $\\overrightarrow{BG}$ 的旋转像。",
+      "level3_solution": "（1）正五边形内角是 $108^\\circ$。设 $R$ 是以 $A$ 为原点逆时针转 $108^\\circ$ 的线性旋转。依图 $\\vec F=R^{-1}\\vec B,\\vec G=R\\vec C$，故 $\\overrightarrow{FC}=\\vec C-R^{-1}\\vec B=R^{-1}(\\vec G-\\vec B)=R^{-1}\\overrightarrow{BG}$，所以 $BG=CF$。\n（2）原图中 $N=BG\\cap CF$，且 $N$ 在两线段内部。$NG$ 与 $BG$ 同向，$NC$ 与 $FC$ 同向，依上述旋转二者夹角为 $108^\\circ$。\n编校说明：原书未单列点 $N$ 的定义，按图取 $N=BG\\cap CF$。",
+      "answer": "（1）$BG=CF$；（2）$\\angle GNC=108^\\circ$。",
+      "source_ref": "练习册 · 复习巩固第 5 题 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol3/lec06/w05.webp",
+      "related_ids": [
+        "h07",
+        "h08",
+        "h13"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第 6 题 · 外作等边三角形后比较到两线距离",
+      "tier": "L1",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "从等角、圆周角和三角比确定角度",
+        "从等距到垂直平分线"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "以 $\\triangle ABC$ 的 $AB,AC$ 为边向三角形外作等边 $\\triangle ABD,\\triangle ACE$，连结 $CD,BE$ 相交于点 $O$。求证：$OA$ 平分 $\\angle DOE$。",
+      "level1_hint": "把 $A$ 向 $BE,CD$ 作垂线，再碰一碰两个以 $A$ 为公共点的三角形。",
+      "level2_hint": "外作等边使 $\\triangle ACD$ 与 $\\triangle AEB$ 两边和夹角对应相等。再区分 $A$ 位于哪一组对顶角。",
+      "level3_solution": "先取图示 $\\angle BAC<120^\\circ$ 的构型。$AC=AE,AD=AB$，并且 $\\angle CAD=\\angle EAB=\\angle BAC+60^\\circ$，故 $\\triangle ACD\\cong\\triangle AEB$（SAS）。两面积相同，且 $CD=BE$，所以 $A$ 到 $CD$、$BE$ 的距离相等。\n判断内外位置可取 $A$ 为原点，使 $B$ 指向右。记 $B=(b,0)$，$AC=c$、$\\angle BAC=\\theta$。由于两个外作旋转方向相反，$\\overrightarrow{BE}$ 是 $\\overrightarrow{DC}$ 逆时针转 $60^\\circ$ 得到。为辨认射线方向，记 $\\vec v=\\overrightarrow{DC}$、$\\vec w=\\overrightarrow{BE}$，$T=\\det(\\vec v,\\vec w)=|\\vec v|^2\\sin60^\\circ>0$。交点的参数满足 $\\overrightarrow{DO}=\\lambda\\vec v,\\overrightarrow{OE}=\\mu\\vec w$，其中 $T\\lambda=b(c\\sin\\theta+b\\sin60^\\circ)>0$，$T\\mu=c(b\\sin\\theta+c\\sin60^\\circ)>0$。这两等式可由 $D+\\lambda\\vec v=E-\\mu\\vec w$ 两边分别与 $\\vec w,\\vec v$ 作行列式得到。$A$ 对这两条有向直线的叉积分别为 $\\operatorname{det}(\\overrightarrow{DC},\\overrightarrow{DA})$、$\\operatorname{det}(\\overrightarrow{BE},\\overrightarrow{BA})$，都等于 $bc\\sin(\\theta+60^\\circ)$。它们在 $\\theta<120^\\circ$ 时同时为正，这正是射线 $OD,OE$ 间张角 $120^\\circ$ 的内部。故由到两边等距，$OA$ 平分该角。\n编校说明：图示为 $\\angle BAC<120^\\circ$。若 $\\angle BAC=120^\\circ$，则 $O=A$；若大于 $120^\\circ$，$A$ 落在对顶角内，需改为直线 $OA$ 为两直线的角平分线，或取 $OA$ 的反向射线平分 $\\angle DOE$。",
+      "answer": "当 $\\angle BAC<120^\\circ$ 时，$OA$ 平分 $\\angle DOE$。",
+      "source_ref": "练习册 · 复习巩固第 6 题 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol3/lec06/w06.webp",
+      "related_ids": [
+        "h08",
+        "h07",
+        "h13"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "补充练习第 1 题 · 五个垂直平分线的逐问应用",
+      "tier": "L3",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）如图，$BD$ 垂直平分线段 $AC$，$AE\\perp BC$，垂足为 $E$，交 $BD$ 于 $P$ 点，$PE=3\\mathrm{cm}$，则 $P$ 点到直线 $AB$ 的距离为____。\n（2）如图所示，在 $\\triangle ABC$ 中，$AB=AC$，$DE$ 是 $AB$ 的垂直平分线，$\\triangle BCE$ 的周长为 $24$，$BC=10$，则 $\\triangle ABC$ 的周长为____。\n（3）如图，在 $\\triangle ABC$ 中，$\\angle A=52^\\circ$，$O$ 是 $AB,AC$ 的垂直平分线的交点，则 $\\angle COB=$____。\n（4）如图，在 $\\triangle ABC$ 中，$\\angle B=115^\\circ$，$AC$ 的垂直平分线交 $AB$ 于 $D$，且 $\\angle ACD:\\angle BCD=5:3$，则 $\\angle BDC=$____。\n（5）已知：如图，在 $\\triangle ABC$ 中，$AB=AC$，$\\angle B=30^\\circ$，$AB$ 的垂直平分线 $EF$ 交 $AB$ 于点 $E$、交 $BC$ 于点 $F$。求证：$CF=2BF$。",
+      "level1_hint": "每个垂直平分线先转成反射或一对相等边。",
+      "level2_hint": "第（4）问用 $DA=DC$ 得到 $\\angle A=\\angle ACD$；第（5）问观察 $\\triangle AFC$ 是否为直角三角形。",
+      "level3_solution": "（1）关于 $BD$ 反射，$B,P$ 固定，$A,C$ 互换，所以 $P$ 到直线 $AB$ 的距离等于到 $BC$ 的距离 $PE=3\\mathrm{cm}$。\n（2）$BE=AE$，且图中 $E\\in AC$，故 $BE+EC=AC=24-10=14$。又 $AB=AC$，所求周长为 $14+14+10=38$。\n（3）$O$ 到三顶点等距，是外心；圆周角 $\\angle BAC=52^\\circ$ 对应不含 $A$ 的 $BC$ 弧，其圆心角为 $104^\\circ<180^\\circ$，所以 $\\angle COB=104^\\circ$。\n（4）设 $\\angle ACD=5t,\\angle BCD=3t$。$DA=DC$，故 $\\angle A=5t$，而 $\\angle C=8t$。由内角和 $13t+115^\\circ=180^\\circ$ 得 $t=5^\\circ$，所以 $\\angle BDC=180^\\circ-115^\\circ-15^\\circ=50^\\circ$。\n（5）$FA=FB$，故 $\\angle BAF=\\angle ABF=30^\\circ$。又 $AB=AC$，$\\angle ACB=30^\\circ$ 且 $\\angle BAC=120^\\circ$，于是 $\\angle FAC=90^\\circ$。在 $\\mathrm{Rt}\\triangle AFC$ 中，$AF$ 对着 $30^\\circ$，$CF=2AF=2BF$。",
+      "answer": "（1）$3\\mathrm{cm}$；（2）$38$；（3）$104^\\circ$；（4）$50^\\circ$；（5）$CF=2BF$。",
+      "source_ref": "练习册 · 补充练习第 1 题 · 印刷第 58、59 页（PDF 第 60、61 页）",
+      "image_path": "./assets/images/vol3/lec06/w07.webp",
+      "related_ids": [
+        "h01",
+        "h08",
+        "h10"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "补充练习第 2 题 · 三垂直的对应投影",
+      "tier": "L3",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）已知：如图，在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ,AC=BC$，线段 $CD$ 经过点 $C$，$AE\\perp CD$ 于 $E$，$BD\\perp CD$ 于 $D$。求证：$AE=BD+DE$。\n（2）已知：如图，正方形 $ABCD$ 中，$EF\\perp GH$。求证：$EF=GH$。",
+      "level1_hint": "一组等长垂直的线段经投影后，长短分量会交换。",
+      "level2_hint": "第（1）问比较 $\\triangle CEA$ 与 $\\triangle BDC$；第（2）问注意 $EF,GH$ 跨过正方形的两对对边。",
+      "level3_solution": "（1）$\\angle AEC=\\angle CDB=90^\\circ$，且 $\\angle ACE=90^\\circ-\\angle BCD=\\angle CBD$。结合 $AC=BC$，得 $\\triangle CEA\\cong\\triangle BDC$（AAS），故 $AE=CD,CE=BD$。图中 $C,E,D$ 依次共线，所以 $AE=CD=CE+ED=BD+DE$。\n（2）设正方形边长为 $s$，取 $BC$ 向右、$BA$ 向上。由图 $E\\in AD,F\\in BC,G\\in AB,H\\in CD$，因此 $\\overrightarrow{EF}=(u,-s)$、$\\overrightarrow{GH}=(s,v)$，其中 $u,v$ 是两向量的非固定分量。它们垂直，点积 $s(u-v)=0$，所以 $u=v$，进而 $EF^2=u^2+s^2=v^2+s^2=GH^2$。",
+      "answer": "（1）$AE=BD+DE$；（2）$EF=GH$。",
+      "source_ref": "练习册 · 补充练习第 2 题 · 印刷第 59、60 页（PDF 第 61、62 页）",
+      "image_path": "./assets/images/vol3/lec06/w08.webp",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习第 3 题 · 用点积和面积式比较两夹角",
+      "tier": "L3",
+      "model_tags": [
+        "从等角、圆周角和三角比确定角度",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，$B,C,D$ 三点共线，过 $C$ 作 $AC\\perp BD$ 于 $C$，且 $AC=BD$；过 $B$ 作 $BE\\perp BD$ 于 $E$，且 $BE=CD$；过 $D$ 作 $DF\\perp BD$ 于 $D$，且 $DF=BC$，联结 $AB,AD,AE,AF$。求证：$\\angle BAE=\\angle DAF$。",
+      "level1_hint": "依图将 $BD$ 放水平、$A$ 置于 $C$ 上方。",
+      "level2_hint": "写出从 $A$ 到四点的向量；两角的正切等于行列式绝对值除以点积。",
+      "level3_solution": "编校说明：原书“过 $B$ 作 $BE\\perp BD$ 于 $E$”按图垂足应为 $B$，$E$ 是垂线上向下所取的端点。\n令 $BC=p,CD=q$，依图 $s=BD=p+q$。以 $C$ 为原点、$CD$ 为正横轴，设 $A=(0,s)$，则 $B=(-p,0),D=(q,0),E=(-p,-q),F=(q,-p)$。从 $A$ 出发，$AB,AE$ 对应向量 $(-p,-s),(-p,-s-q)$；$AD,AF$ 对应 $(q,-s),(q,-s-p)$。两组行列式绝对值均为 $pq$，点积分别为 $p^2+s(s+q)$ 与 $q^2+s(s+p)$。其差为 $(q-p)(s-p-q)=0$，且点积为正，故两角都是锐角且正切相等，于是角相等。",
+      "answer": "$\\angle BAE=\\angle DAF$。",
+      "source_ref": "练习册 · 补充练习第 3 题 · 印刷第 60 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol3/lec06/w09.webp",
+      "related_ids": [
+        "h09",
+        "h11",
+        "h13"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第 4 题 · 三组中点与等腰直角结构",
+      "tier": "L3",
+      "model_tags": [
+        "中点坐标与垂直平分线",
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）两个全等的含 $30^\\circ,60^\\circ$ 角的三角板 $ADE$ 和三角板 $ABC$，如图所示放置，$E,A,C$ 三点在一条直线上，联结 $BD$，取 $BD$ 的中点 $M$，联结 $ME,MC$。试判断 $\\triangle EMC$ 的形状，并说明理由。\n（2）在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC,\\angle A=90^\\circ$，$D$ 为 $BC$ 上任意一点，且 $DF\\perp AB$ 于 $F,DE\\perp AC$ 于 $E$，$M$ 为 $BC$ 的中点，试判断 $\\triangle MEF$ 是什么形状的三角形，并证明你的结论。\n（3）在 $\\triangle ABC$ 中，$AD\\perp BC,BE\\perp AC,\\angle ABC=45^\\circ$，$M$ 是 $BF$ 的中点，$N$ 是 $AC$ 的中点，那么线段 $DM,DN$ 有何关系？并说明理由。",
+      "level1_hint": "用直角边或底边做坐标轴。各问的中点都可写成两端坐标的平均。",
+      "level2_hint": "第（1）问比较 $M$ 的高度与 $EC/2$；后两问写出从 $M$ 或 $D$ 出发的两支向量。",
+      "level3_solution": "（1）以 $EC$ 为横轴、$A$ 为原点。设短直角边长为 $t$，按图有 $E=(-\\sqrt3t,0),D=(-\\sqrt3t,t),C=(t,0),B=(t,\\sqrt3t)$。$M$ 的横坐标是 $EC$ 中点的横坐标，高度为 $(t+\\sqrt3t)/2=EC/2$。于是从 $M$ 向底边 $EC$ 作高，垂足把 $EC$ 等分，两边的直角小三角形都有两直角边相等。故 $ME=MC$，$\\angle EMC=45^\\circ+45^\\circ=90^\\circ$。\n（2）设 $A=(0,0),B=(s,0),C=(0,s)$，$s>0$。那么 $D=(t,s-t)$（$0\\le t\\le s$），$F=(t,0),E=(0,s-t),M=(s/2,s/2)$。$\\overrightarrow{MF}=(t-s/2,-s/2)$，$\\overrightarrow{ME}=(-s/2,s/2-t)$；两向量点积为零，长度平方均为 $(t-s/2)^2+s^2/4$。故 $\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。\n（3）依图 $F=AD\\cap BE$。可取 $B=(0,0),D=(d,0),A=(d,d),C=(d+t,0)$，其中 $d>0$。因 $\\overrightarrow{AC}=(t,-d)$，过 $B$ 的垂线 $BE$ 沿 $(d,t)$，故 $F=(d,t)$。于是 $M=(d/2,t/2)$，$N=(d+t/2,d/2)$，$\\overrightarrow{DM}=(-d/2,t/2)$、$\\overrightarrow{DN}=(t/2,d/2)$。二者等长且点积为零，所以 $DM=DN,DM\\perp DN$。\n编校说明：第（3）问的 $F$ 未单列文字定义，原图显示它是 $AD$ 与 $BE$ 的交点。",
+      "answer": "（1）$\\triangle EMC$ 是以 $M$ 为直角顶点的等腰直角三角形；（2）$\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形；（3）$DM=DN$ 且 $DM\\perp DN$。",
+      "source_ref": "练习册 · 补充练习第 4 题 · 印刷第 61 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol3/lec06/w10.webp",
+      "related_ids": [
+        "h06",
+        "h14",
+        "e13"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第 5 题 · 投影之差得到垂足距离",
+      "tier": "L3",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如下图，在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ,AC=BC=10$，$CD$ 是射线，$\\angle BCF=60^\\circ$，点 $D$ 在 $AB$ 上，$AF,BE$ 分别垂直 $CD$（或延长线）于 $F,E$，求 $EF$ 的长。",
+      "level1_hint": "让 $CF,CE$ 分别成为两条长度 $10$ 的边在同一方向上的投影。",
+      "level2_hint": "依图 $\\angle ACF=30^\\circ$、$\\angle BCE=60^\\circ$，两个投影都沿射线 $CD$。",
+      "level3_solution": "按图 $F,E$ 都在射线 $CD$ 上。$AC\\perp BC$ 给 $\\angle ACF=30^\\circ$。在两直角三角形中，$CF=AC\\cos30^\\circ=5\\sqrt3$，$CE=BC\\cos60^\\circ=5$。因为 $CF>CE$，所以 $EF=CF-CE=5(\\sqrt3-1)$。",
+      "answer": "$5(\\sqrt3-1)$。",
+      "source_ref": "练习册 · 补充练习第 5 题 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol3/lec06/w11.webp",
+      "related_ids": [
+        "h12",
+        "e11",
+        "h02"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "补充练习第 6 题 · 内接正方形的边长平方差",
+      "tier": "L3",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，$ABCD$ 是边长为 $1$ 的正方形，$EFGH$ 是内接于 $ABCD$ 的正方形，$AE=a,AF=b$，若 $S_{EFGH}=\\dfrac23$，则 $|b-a|$ 等于（　　）。",
+      "level1_hint": "描述从 $E$ 到 $F$ 的水平与竖直分量。",
+      "level2_hint": "旋转 $\\overrightarrow{EF}$ 得 $\\overrightarrow{FG}$。利用 $G$ 在右边界求 $a+b$。",
+      "level3_solution": "以 $A=(0,0)$，$AB$ 向右、$AD$ 向上，故 $E=(0,a),F=(b,0)$。正方形的下一边 $FG$ 是 $EF$ 逆时针转 $90^\\circ$，所以 $\\overrightarrow{FG}=(a,b)$，$G=(a+b,b)$。因 $G$ 在正方形右边界，$a+b=1$。又 $EF^2=a^2+b^2=2/3$，所以 $(b-a)^2=2(a^2+b^2)-(a+b)^2=1/3$，故 $|b-a|=\\sqrt3/3$。\n编校说明：原题括号后未印选项，按计算填答。",
+      "answer": "$\\sqrt3/3$。",
+      "source_ref": "练习册 · 补充练习第 6 题 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol3/lec06/w12.webp",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "补充练习第 7 题 · 两座外作等边的连线角度",
+      "tier": "L3",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在线段 $AB$ 上，在 $AB$ 的同侧作等边三角形 $\\triangle ACM$ 和 $\\triangle BCN$，连接 $AN,BM$。若 $\\angle MBN=38^\\circ$，则 $\\angle ANB=$____。",
+      "level1_hint": "先把 $38^\\circ$ 与等边三角形在 $B$ 处的 $60^\\circ$ 结合。",
+      "level2_hint": "用 $60^\\circ$ 旋转比较 $\\overrightarrow{MB}$ 与 $\\overrightarrow{AN}$ 的方向。",
+      "level3_solution": "依图设 $A,C,B$ 依次共线，$AC=p,CB=q>0$。让 $u=(\\cos60^\\circ,\\sin60^\\circ)$，并用复平面写作 $u=e^{i60^\\circ}$。取 $A=0,C=p,B=p+q$，则 $M=pu$、$N=p+qu$。因 $1-u=\\bar u$，故 $\\overrightarrow{MB}=q+p\\bar u$，而 $\\overrightarrow{AN}=p+qu=u\\overrightarrow{MB}$。以 $AB$ 的正向为零度，$MB$ 的方向角 $\\phi$ 在 $(-60^\\circ,0)$。由等边三角形 $BCN$，$NB$ 的方向角为 $-60^\\circ$，与 $BM,BN$ 同时反向比较，得 $\\angle MBN=\\phi+60^\\circ=38^\\circ$，故 $\\phi=-22^\\circ$。$NA$ 的方向角为 $\\phi-120^\\circ$，所以 $\\angle ANB=60^\\circ-\\phi=82^\\circ$。",
+      "answer": "$82^\\circ$。",
+      "source_ref": "练习册 · 补充练习第 7 题 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol3/lec06/w13.webp",
+      "related_ids": [
+        "h07",
+        "h08",
+        "h13"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "补充练习第 8 题 · 旋转把两个交点相互对应",
+      "tier": "L3",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，$B,C,D$ 在一条直线上，且 $AB=BC=CA,CD=DE=EC$，若 $CM=r$，则 $CN=$____。",
+      "level1_hint": "依图分别说出 $M,N$ 是哪两条直线的交点。",
+      "level2_hint": "绕 $C$ 顺时针转 $60^\\circ$，观察 $B,E$ 的像。",
+      "level3_solution": "依图 $M=AC\\cap BE$，$N=CE\\cap AD$。等边三角形 $ABC,CDE$ 在直线 $BD$ 的同侧。绕 $C$ 顺时针旋转 $60^\\circ$，$B$ 转到 $A$，$E$ 转到 $D$，射线 $CA$ 转到 $CE$。因此 $BE$ 转到 $AD$，交点 $M$ 转到 $N$。旋转保持到中心的距离，故 $CN=CM=r$。\n编校说明：原书未另写 $M,N$ 的定义，这里依图补写两个交点。",
+      "answer": "$r$。",
+      "source_ref": "练习册 · 补充练习第 8 题 · 印刷第 63 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol3/lec06/w14.webp",
+      "related_ids": [
+        "h07",
+        "h08",
+        "h13"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "补充练习第 9 题 · 二倍角把一条高的投影翻倍",
+      "tier": "L3",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，锐角三角形 $ABC$ 中，$\\angle ABC=2\\angle C$，$BE$ 平分 $\\angle ABC$，交 $AC$ 于 $E$，$AD\\perp BE$ 于 $D$，求证：$AC=2BD$。",
+      "level1_hint": "设 $\\angle C=\\gamma$，辨认直角三角形中的斜边。",
+      "level2_hint": "先求 $BD=AB\\cos\\gamma$；再在 $\\triangle ABC$ 中比较 $AC/AB$。",
+      "level3_solution": "设 $\\angle ACB=\\gamma$，则 $\\angle ABD=\\gamma$。在直角三角形 $ABD$ 中，$BD=AB\\cos\\gamma$。另一方面，在 $\\triangle ABC$ 中由正弦定理 $AC/AB=\\sin(2\\gamma)/\\sin\\gamma=2\\cos\\gamma$。这里 $0<\\gamma<45^\\circ$，分母非零且投影为正，因此 $AC=2AB\\cos\\gamma=2BD$。",
+      "answer": "$AC=2BD$。",
+      "source_ref": "练习册 · 补充练习第 9 题 · 印刷第 63 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol3/lec06/w15.webp",
+      "related_ids": [
+        "h09",
+        "h11",
+        "h13"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "两条平行夹层中的斜边",
+      "tier": "L2",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "等腰直角三角形 $ABC$ 的直角在 $B$，三个顶点所在的三条平行直线依次为 $C,A,B$ 的所在直线。相邻两直线的距离依次为 $1,4$，求 $AC$。",
+      "level1_hint": "以过 $B$ 的直线为横轴，先读两个纵分量。",
+      "level2_hint": "$BA,BC$ 的纵分量为 $4,5$，其中一个的纵分量会成为另一个的水平分量。",
+      "level3_solution": "以过 $B$ 的直线为横轴，点 $A,C$ 的有向高度分别是 $4,5$。因 $BA,BC$ 垂直且等长，$BA$ 的水平分量绝对值为 $5$，故 $AB^2=4^2+5^2=41$。斜边平方为两条直角边平方之和 $82$，所以 $AC=\\sqrt{82}$。",
+      "answer": "$\\sqrt{82}$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "两条垂直平分线的交点",
+      "tier": "L2",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "从等角、圆周角和三角比确定角度"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "在直角三角形 $ABC$ 中，$\\angle A=90^\\circ$，斜边 $BC=14$。求 $AB,AC$ 的垂直平分线交点到 $A$ 的距离。",
+      "level1_hint": "找一个候选外心，使到 $B,C$ 等距。",
+      "level2_hint": "斜边的中点到直角顶点的距离等于斜边的一半。",
+      "level3_solution": "设 $M$ 为 $BC$ 的中点。直角三角形斜边中线等于斜边的一半，所以 $MA=MB=MC=7$。因此 $M$ 同时位于 $AB,AC$ 的垂直平分线上，而这两线不平行，相交点就是 $M$。所求为 $7$。",
+      "answer": "$7$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h01",
+        "h08",
+        "h10"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "斜线上的两个垂足",
+      "tier": "L2",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "用分割、拼合与坐标计算"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "设 $P=(8,2),Q=(-2,8)$，分别向直线 $y=x$ 作垂线。求两垂足的距离。",
+      "level1_hint": "用格点中点或单位投影计算垂足。",
+      "level2_hint": "点 $(x_0,y_0)$ 关于 $y=x$ 反射得到 $(y_0,x_0)$，垂足是这两点的中点。",
+      "level3_solution": "将 $P,Q$ 各自关于 $y=x$ 反射，垂足分别是 $(5,5)$ 和 $(3,3)$，因为各垂足是原来的点与其反射像连线的中点。两坐标各相差 $2$，由勾股定理距离为 $\\sqrt{2^2+2^2}=2\\sqrt2$。",
+      "answer": "$2\\sqrt2$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h12",
+        "w02",
+        "w04"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "双轴投影反求原向量",
+      "tier": "L2",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "旋转连接两组对应线段"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "设 $B=(0,0)$，$BA,BC$ 互相垂直且等长，且 $A,C$ 的纵坐标分别是 $3,7$。求 $AB$。",
+      "level1_hint": "正交旋转会交换两个坐标分量的绝对值。",
+      "level2_hint": "若 $A=(a,3)$，则 $C$ 的纵坐标绝对值等于 $|a|$。",
+      "level3_solution": "写 $A=(a,3)$。由于 $BC$ 是 $BA$ 向量顺时针或逆时针转 $90^\\circ$ 的结果，$C$ 的纵坐标为 $a$ 或 $-a$。它等于 $7$，故 $a^2=49$。所以 $AB^2=a^2+3^2=58$，所求为 $\\sqrt{58}$。",
+      "answer": "$\\sqrt{58}$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "垂足间距勾股恒等式",
+      "tier": "L3",
+      "model_tags": [
+        "一对直角边的互补投影",
+        "中点坐标与垂直平分线"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "给定不同两点 $P,Q$ 和两条互相垂直的直线 $l,m$。$P,Q$ 在 $l$ 上的垂足间距为 $a$，在 $m$ 上的垂足间距为 $b$。证明 $PQ^2=a^2+b^2$，并说明何时 $PQ=a$。",
+      "level1_hint": "以两线交点为原点，让两线本身成为坐标轴。",
+      "level2_hint": "投影间距等于相应坐标差的绝对值，等号条件看另一个坐标差。",
+      "level3_solution": "以 $l,m$ 的交点为原点，分别为横轴和纵轴，设 $P=(x_1,y_1),Q=(x_2,y_2)$。于是 $a=|x_1-x_2|,b=|y_1-y_2|$，距离平方就是 $a^2+b^2$。$PQ=a$ 当且仅当 $b=0$，即两个纵坐标相同，也就是直线 $PQ$ 平行于 $l$，或与 $l$ 重合。",
+      "answer": "$PQ^2=a^2+b^2$；当且仅当 $PQ$ 平行于 $l$ 或与 $l$ 重合时，$PQ=a$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h06",
+        "h14",
+        "w10"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "两条旋转线段的中点轨迹",
+      "tier": "L4",
+      "model_tags": [
+        "旋转连接两组对应线段",
+        "中点坐标与垂直平分线",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "把固定线段 $BC$ 放在水平线上，点 $A$ 始终在直线 $BC$ 上方。从 $A$ 分别作向量 $\\overrightarrow{AF}$ 为 $\\overrightarrow{AB}$ 顺时针旋转 $90^\\circ$ 的结果，$\\overrightarrow{AH}$ 为 $\\overrightarrow{AC}$ 逆时针旋转 $90^\\circ$ 的结果。记 $X$ 为 $FH$ 的中点。（1）证明 $\\overrightarrow{AX}$ 为定向量。（2）若 $A$ 到直线 $BC$ 的距离为固定值 $d>0$，描述 $X$ 的轨迹。",
+      "level1_hint": "先将两个旋转都用同一个算子表示。",
+      "level2_hint": "把中点位置写成两向量的平均，出现 $\\overrightarrow{AC}-\\overrightarrow{AB}$ 后可直接化成底边。",
+      "level3_solution": "（1）设 $R$ 表示逆时针 $90^\\circ$ 的旋转。则 $\\overrightarrow{AX}=(-R\\overrightarrow{AB}+R\\overrightarrow{AC})/2=R\\overrightarrow{BC}/2$，长为 $BC/2$，方向垂直 $BC$，完全由固定线段 $BC$ 决定。\n（2）因 $A$ 始终在 $BC$ 上方且与之相距 $d$，它遍历上方的平行直线。把这条直线按定向量 $R\\overrightarrow{BC}/2$ 平移，得到一条平行于 $BC$ 的完整直线。反过来，对平移后的任一点作逆平移就得到一个合法的 $A$，所以没有遗漏。若 $BC$ 向右，轨迹在 $BC$ 上方，与原直线相距 $d+BC/2$；若 $BC$ 向左，则轨迹的有向高度为 $d-BC/2$。",
+      "answer": "（1）$\\overrightarrow{AX}=R\\overrightarrow{BC}/2$；（2）$X$ 遍历 $A$ 所在平行直线沿 $R\\overrightarrow{BC}/2$ 平移后的直线。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h06",
+        "h14",
+        "w10"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "外心、垂心与重心的向量关系",
+      "tier": "L4",
+      "model_tags": [
+        "从等距到垂直平分线",
+        "中点坐标与垂直平分线",
+        "一对直角边的互补投影"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "在非退化三角形 $ABC$ 中，记 $O,H,G$ 分别为外心、垂心、重心。（1）证明 $\\overrightarrow{OH}=3\\overrightarrow{OG}$。（2）证明 $O=H$ 当且仅当 $ABC$ 为等边三角形。",
+      "level1_hint": "以外心为向量原点，三顶点向量的长度有何关系？",
+      "level2_hint": "试把三个顶点向量的和当作一个点，检查它减去任一顶点后，是否与对边向量垂直。",
+      "level3_solution": "（1）以 $O$ 为向量原点，令 $\\vec a,\\vec b,\\vec c$ 分别为三顶点位置向量，所以 $|\\vec a|=|\\vec b|=|\\vec c|$。设 $X$ 的位置向量为 $\\vec a+\\vec b+\\vec c$。从 $A$ 到 $X$ 的向量为 $\\vec b+\\vec c$，它与对边方向 $\\vec c-\\vec b$ 的点积是 $|\\vec c|^2-|\\vec b|^2=0$，所以 $X$ 在 $A$ 的高线上（若 $X=A$ 也成立）。同理 $X$ 在另外两条高线上，故 $X=H$。重心在从顶点到对边中点的中线上，且距顶点为中线的 $2/3$，故其位置向量为 $(\\vec a+\\vec b+\\vec c)/3$。于是 $\\overrightarrow{OH}=3\\overrightarrow{OG}$。\n（2）若 $H=O$，则 $\\vec a+\\vec b+\\vec c=0$。记外接圆半径为 $r>0$，由 $|\\vec a+\\vec b|^2=|\\vec c|^2=r^2$ 得 $\\vec a\\cdot\\vec b=-r^2/2$；循环同得另外两个点积都是 $-r^2/2$。因此三边平方都等于 $3r^2$，三角形等边。反之，等边三角形的每条高线都是对边的垂直平分线，故垂心就是外心。",
+      "answer": "（1）$\\overrightarrow{OH}=3\\overrightarrow{OG}$；（2）$O=H$ 当且仅当 $ABC$ 为等边三角形。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h02",
+        "h03",
+        "h11"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "从等距到垂直平分线",
+      "when": "已知点到一线段两端等距，或垂直平分线经过某点时。",
+      "content": "把等距写成等腰三角形，跟踪相等底角；反用判定建立共点、垂直或线段长度。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h08",
+        "h10",
+        "h11",
+        "w01",
+        "w06",
+        "w07",
+        "v02",
+        "c02"
+      ]
+    },
+    {
+      "title": "一对直角边的互补投影",
+      "when": "等腰直角三角形经过平行线、垂足或中点时。",
+      "content": "选一条辅助线作坐标轴。互相垂直且等长的向量，平行分量与垂直分量恰互换；用全等或点积保留正确符号。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h09",
+        "h11",
+        "h12",
+        "h13",
+        "h14",
+        "w01",
+        "w02",
+        "w04",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w15",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "旋转连接两组对应线段",
+      "when": "同顶点的等边三角形、正方形或正多边形时。",
+      "content": "找到保持长度且将一条边送到对应边的定角旋转，明确顺逆方向；必要时写出坐标或向量，连线的角度也随旋转同步改变。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h13",
+        "h14",
+        "w04",
+        "w05",
+        "w06",
+        "w08",
+        "w10",
+        "w12",
+        "w13",
+        "w14",
+        "v01",
+        "e12",
+        "c01"
+      ]
+    },
+    {
+      "title": "从等角、圆周角和三角比确定角度",
+      "when": "图中同时有若干特殊角或一个夹角待求时。",
+      "content": "先检查顶点次序，写出三角形内外角关系。若等距可构圆，辨别从哪个圆弧看弦；用正弦比反求角时还要排除补角。",
+      "question_ids": [
+        "h01",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "h15",
+        "w01",
+        "w03",
+        "w05",
+        "w06",
+        "w07",
+        "w09",
+        "w13",
+        "w14",
+        "w15",
+        "v02"
+      ]
+    },
+    {
+      "title": "用分割、拼合与坐标计算",
+      "when": "待求量是长度和差、面积或角度和时。",
+      "content": "把目标拆成与已知图形共底、同高或同向的量，用全等、勾股和坐标先确定各项，再相加或相减。",
+      "question_ids": [
+        "h01",
+        "h12",
+        "h15",
+        "w02",
+        "w03",
+        "w04",
+        "w07",
+        "w11",
+        "w12",
+        "e11"
+      ]
+    },
+    {
+      "title": "中点坐标与垂直平分线",
+      "when": "比较两个中点、证明相互垂直或平分时。",
+      "content": "写出中点作为两端位置的平均。在平移和旋转中中点关系保持不变，位移关系化成等长、垂直或平行。",
+      "question_ids": [
+        "h06",
+        "h14",
+        "w10",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

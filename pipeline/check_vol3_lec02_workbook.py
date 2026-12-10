@@ -194,7 +194,8 @@ def verify_workbook():
 （2）$180^\circ$。
 （3）$1080^\circ$。"""
     # 内点构型的一个精确代表：C 原点，B 距 C 为 5，P 在同一个圆上。
-    A,B,C,P = (sp.Matrix(p) for p in ((0,10),(5,0),(0,0),(3,4)))
+    A,B,C,P = (sp.Matrix(p) for p in ((0,12),(5,0),(0,0),(3,4)))
+    assert P[0]>0 and P[1]>0 and P[0]/B[0]+P[1]/A[1]<1
     assert P.dot(P)==B.dot(B)
     assert (P-A).dot(P-A)<(B-A).dot(B-A)
     answers["w26"] = "$AB>AP$。"
