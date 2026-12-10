@@ -1,0 +1,1379 @@
+{
+  "id": "lec05",
+  "title": "几何变换之平移",
+  "handout_summary": [
+    {
+      "title": "平移与首尾拼接",
+      "content": "画出同向等长的向量，把线段移动到共享端点，再用三角不等式、共线关系或圆周角。"
+    },
+    {
+      "title": "中点与对称位置",
+      "content": "用对应距离、投影或向量平均连接局部条件。严格不等式另查共线、端点与退化的等号情形。"
+    },
+    {
+      "title": "平行线与面积",
+      "content": "先确定共同底、高或有向面积，再逐块相加并核对几何图形的实际正负方向。"
+    },
+    {
+      "title": "直角、转角与垂足",
+      "content": "选取两条方便的坐标轴，按射线方向比较点积、投影或旋转后的向量。"
+    },
+    {
+      "title": "凸多边形的边向量闭合",
+      "content": "沿边界统一方向，把反向平行边合并；用首尾闭合和固定转角解出长度或角度。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 34,
+              "image_path": "./assets/images/vol4b/lec05/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 34,
+              "text": "第 12 讲 · 几何变换之平移"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 53,
+          "image_path": "./assets/images/vol4b/lec05/map01.webp",
+          "caption": "讲义第 12 讲题扉与知识互联网"
+        },
+        {
+          "page": 53,
+          "text": "第 12 讲 · 几何变换之平移\n几何变换之平移分为平行于平移变换、不共线等线段与平移变换、平行四边形与平移变换、共线等线段与平移变换。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 平行四边形与平移变换",
+      "blocks": [
+        {
+          "page": 54,
+          "image_path": "./assets/images/vol4b/lec05/guide01.webp",
+          "caption": "板块一 平行四边形与平移变换 · 知识导航"
+        },
+        {
+          "page": 54,
+          "text": "由于在平移变换下，与平移方向不平行的线段变为与原线段平行且相等的线段。因此，对于已知条件中有平行四边形的平面几何问题，我们就可以考虑用平移变换处理。平移沿平行四边形的某条边进行。"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 共线等线段与平移变换",
+      "blocks": [
+        {
+          "page": 56,
+          "image_path": "./assets/images/vol4b/lec05/guide02.webp",
+          "caption": "板块二 共线等线段与平移变换 · 知识导航"
+        },
+        {
+          "page": 56,
+          "text": "因为在平移条件下，与平移方向平行的线段变为与之共线且相等的线段，所以，对于已知条件中有共线且相等的线段的平面几何问题，我们也可以考虑用平移变换处理。在一般情况下，平移沿相等的线段对应顶点连线进行。"
+        }
+      ]
+    },
+    {
+      "id": "guide03",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三 不共线等线段与平移变换",
+      "blocks": [
+        {
+          "page": 57,
+          "image_path": "./assets/images/vol4b/lec05/guide03.webp",
+          "caption": "板块三 不共线等线段与平移变换 · 知识导航"
+        },
+        {
+          "page": 57,
+          "text": "如果两条相等线段既不平行也不共线，则其中一条线段不可能是另一条线段在某个平移变换下的像。但我们可以通过平移变换移动其中的一条线段，使两条线段有一个公共端点，然后通过等腰三角形的性质再加上其他相关条件使问题得到解决。"
+        }
+      ]
+    },
+    {
+      "id": "guide04",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块四 平行与平移变换",
+      "blocks": [
+        {
+          "page": 59,
+          "image_path": "./assets/images/vol4b/lec05/guide04.webp",
+          "caption": "板块四 平行与平移变换 · 知识导航"
+        },
+        {
+          "page": 59,
+          "text": "因为在平移变换下，平面上任意一点与其像点的连线总是平行于平移方向的，所以对于条件中有平行线（或平行线段）的平面几何问题当然也可以考虑用平移变换处理，平移方向平行于平行线（或平行线段），平移距离则要视具体情况（特别是所要证明的结论）而定。这种平移方式经常用来对分散图形进行集中。"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "数学黑洞",
+      "blocks": [
+        {
+          "page": 64,
+          "image_path": "./assets/images/vol4b/lec05/reading01.webp",
+          "caption": "原书拓展阅读"
+        },
+        {
+          "page": 64,
+          "text": "在数学中也有着神密的黑洞现象，对于数学黑洞，无论怎样设值，在规定的处理法则下，最终都将得到固定的一个值，再也跳不出去了，就像宇宙中的黑洞可以将任何物质（包括运行速度最快的光）牢牢吸住，不使它们逃脱一样。\n一、123 黑洞（西西弗斯串）\n数学中的123就跟英语中的ABC一样平凡和简单。然而，按以下运算顺序，就可以观察到这个最简单的黑洞值：\n设定一个任意数字串，数出这个数中的偶数个数、奇数个数及这个数中所包含的所有位数的总数。\n例如：1234567890。\n偶：数出该数数字中的偶数个数，在本例中为2，4，6，8，0，总共有5个。\n奇：数出该数数字中的奇数个数，在本例中为1，3，5，7，9，总共有5个。\n总：数出该数数字的总个数，本例中为10个。\n新数：将答案按“偶—奇—总”的位序，排出得到新数为：5510。\n重复：将新数5510按以上算法重复运算，可得到新数：134。\n重复：将新数134按以上算法重复运算，可得到新数：123。\n结论：对数1234567890，按上述算法，最后必得出123的结果，我们可以用计算机写出程序，测试出对任意一个数经有限次重复后都会是123。换言之，任何数的最终结果都无法逃逸123黑洞。\n二、6174 黑洞（卡普雷卡尔（Kaprekar）常数）\n比123黑洞更为引人关注的是6174黑洞值，它的算法如下：\n取任意一个4位数（4个数字均为同一个数的除外），将该数的4个数字重新组合，形成可能的最大数和可能的最小数，再将两者之间的差求出来；对此差值重复同样过程，最后你总是至达卡普雷卡尔黑洞6174，至达这个黑洞最多需要7个步骤。\n例如：\n大数：取这4个数字能构成的最大数，本例为：4321；\n小数：取这4个数字能构成的最小数，本例为：1234；\n差：求出大数与小数之差，本例为：4321−1234＝3087；\n重复：对新数3087按以上算法求得新数为：8730−0378＝8352；\n重复：对新数8352按以上算法求得新数为：8532−2358＝6174；\n结论：对任何只要不是4位数字全相同的4位数，按上述算法，不超过7次计算，最终结果都无法逃出6174黑洞。"
+        },
+        {
+          "page": 64,
+          "note": "编校说明：123规则按数字串处理并保留开头的0。6174规则每轮把差值补足四位，例如先将999写成0999再排序。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "52–58",
+        "count": 11,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "59–61",
+        "count": 5,
+        "question_ids": [
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "33–35",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "36–38",
+        "count": 5,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 53,
+        "last_page": 66,
+        "pages": [
+          {
+            "page": 53,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "板块一 平行四边形与平移变换",
+              "例题"
+            ],
+            "description": "板块一 平行四边形与平移变换；例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 55,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "板块二 共线等线段与平移变换",
+              "例题"
+            ],
+            "description": "板块二 共线等线段与平移变换；例题",
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "板块三 不共线等线段与平移变换",
+              "例题"
+            ],
+            "description": "板块三 不共线等线段与平移变换；例题",
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": [
+              "guide03"
+            ]
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "板块四 平行与平移变换",
+              "例题"
+            ],
+            "description": "板块四 平行与平移变换；例题",
+            "question_ids": [
+              "h09"
+            ],
+            "content_ids": [
+              "guide04"
+            ]
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h16"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "数学黑洞"
+            ],
+            "description": "数学黑洞",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "学习笔记空白页"
+            ],
+            "description": "学习笔记空白页",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "学习笔记续页（空白）"
+            ],
+            "description": "学习笔记续页（空白）",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 34,
+        "last_page": 40,
+        "pages": [
+          {
+            "page": 34,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 35,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 36,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "中心对称六边形的面积",
+      "motivation": "原书的六边形面积题把一对垂直对角线的长度转成整图面积。",
+      "derivation": "若凸六边形$ABCDEF$中心对称，以中心为原点，则$D=-A,E=-B,F=-C$。设$[U,V]$为两位置向量的行列式。相邻点行列式之和为$2([A,B]+[B,C]+[C,-A])$；另一方面，以$B,D,F$为顶点的三角形，两倍有向面积为$[B,-A]+[-A,-C]+[-C,B]=[A,B]+[B,C]+[C,-A]$。所以整图面积是$S_{\\triangle BDF}$的二倍。",
+      "example": "若$BD=12,DF=5$且两线垂直，则$\\triangle BDF$面积为$30$，六边形面积为$60$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例1 · 平移后围出四边形",
+      "tier": "L2",
+      "model_tags": [
+        "平移与首尾拼接",
+        "中点与对称位置"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，$P$为平行四边形$ABCD$内一点，求证：以$AP,BP,CP,DP$为边可以构成一个四边形，并且所构成的四边形的对角线的长度恰好分别等于$AB$和$BC$。",
+      "level1_hint": "把点$P$沿$\\overrightarrow{BA}$平移。",
+      "level2_hint": "平移把$BP$变成$AP'$，也把$CP$变成$DP'$。要检查构造的四边形不退化。",
+      "level3_solution": "令$P'$为$P$沿$\\overrightarrow{BA}$平移所得的点，同时$B,C$分别移到$A,D$，所以$AP'=BP,DP'=CP$。四边形$PAP'D$的四边即为$PA,AP',P'D,DP$。因$P$在平行四边形内部，过$P$的$AB$平行线与$AD$相交于$AD$内部，交点也在$PP'$内部，故两条对角线确实交于各自内部。它们的长度是$PP'=AB$及$AD=BC$。",
+      "answer": "构造$PAP'D$，其中$\\overrightarrow{PP'}=\\overrightarrow{BA}$。两条对角线分别长$AB,BC$。",
+      "source_ref": "讲义 · 例1 · 印刷第 52 页（PDF 第 54 页）",
+      "image_path": "./assets/images/vol4b/lec05/h01.webp",
+      "related_ids": [
+        "w03",
+        "w02",
+        "w07"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例2 · 平移构造共圆",
+      "tier": "L3",
+      "model_tags": [
+        "平移与首尾拼接",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图1，四边形$EFGH$中，若$\\angle1=\\angle2$，则$\\angle3$必然等于$\\angle4$。请运用结论证明下述问题：如图2，在平行四边形$ABCD$中取一点$P$，使得$\\angle5=\\angle6$，求证：$\\angle7=\\angle8$。",
+      "level1_hint": "让$B$平移到$A$，$C$就移到$D$。",
+      "level2_hint": "平移后的四边形$PAP'D$里，等角$\\angle APP'$与$\\angle ADP'$同对弦$AP'$。",
+      "level3_solution": "将$P$沿$\\overrightarrow{BA}$平移到$P'$。由$PP'\\parallel AB$且$\\overrightarrow{DP'}=\\overrightarrow{CP}$，有$\\angle APP'=\\angle BAP=\\angle5$，$\\angle ADP'=\\angle BCP=\\angle6$。$PAP'D$的两条对角线交于内部，因此$P,D$在$AP'$同侧，这对等角使$A,P',D,P$共圆。于是同对弦$AP$的$\\angle PP'A=\\angle ADP$。平移给出$\\angle PP'A=\\angle ABP=\\angle7$，图中$\\angle ADP=\\angle8$，故两角相等。",
+      "answer": "$\\angle7=\\angle8$。",
+      "source_ref": "讲义 · 例2 · 印刷第 53 页（PDF 第 55 页）",
+      "image_path": "./assets/images/vol4b/lec05/h02.webp",
+      "related_ids": [
+        "w07",
+        "w10",
+        "v02"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例3 · 帕普斯面积定理",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（Pappus 定理）以$\\triangle ABC$的边$BC$为一边作平行四边形$BKLC$，使它与$\\triangle ABC$位于直线$BC$的同侧；再分别以$AB$和$BC$为一边向$\\triangle ABC$外作平行四边形$ABEF$与$ACMN$，使$E,F,K$三点共线，$M,N,L$三点共线。求证：$S_{BKLC}=S_{ABEF}+S_{ACMN}$，其中$S$表示相应图形的面积。",
+      "level1_hint": "把$\\overrightarrow{BK}$与$\\overrightarrow{CL}$看成同一向量。",
+      "level2_hint": "$EF$与$AB$平行，$MN$与$AC$平行。可从$B,C$出发用共同向量求这两块面积。",
+      "level3_solution": "按图取从$B$、$C$到$K$、$L$的公共向量$\\mathbf{v}$，记$\\det(\\mathbf{u},\\mathbf{v})$为两向量的有向平行四边形面积。直线$EF$经过$B+\\mathbf{v}$且平行$AB$，所以$ABEF$与边向量$\\overrightarrow{BA},\\mathbf{v}$张成的平行四边形同底等高。直线$MN$经过$C+\\mathbf{v}$且平行$AC$，同理得到边向量$\\overrightarrow{AC},\\mathbf{v}$。选择从$B,C,A$看去为逆时针的方向后，图中两块外侧区域对应的有向面积均为正，因而它们相加得到$\\det(\\overrightarrow{BA}+\\overrightarrow{AC},\\mathbf{v})=\\det(\\overrightarrow{BC},\\mathbf{v})=S_{BKLC}$。\n编校说明：原文第二处“$BC$”按图及平行四边形名称$ACMN$应读作“$AC$”。",
+      "answer": "$S_{BKLC}=S_{ABEF}+S_{ACMN}$。",
+      "source_ref": "讲义 · 例3 · 印刷第 53 页（PDF 第 55 页）",
+      "image_path": "./assets/images/vol4b/lec05/h03.webp",
+      "related_ids": [
+        "w02",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例4 · 对称分点的距离和",
+      "tier": "L2",
+      "model_tags": [
+        "中点与对称位置",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，在$\\triangle ABC$的边$BC$上取两点$D,E$，且$BD=CE$，求证：$AB+AC>AD+AE$。",
+      "level1_hint": "设$D$的分点比为$t$，则$E$的分点比为$1-t$。",
+      "level2_hint": "把$\\overrightarrow{AD},\\overrightarrow{AE}$分别写作$\\overrightarrow{AB},\\overrightarrow{AC}$的加权和。",
+      "level3_solution": "设$t=BD/BC=CE/BC$。图中两点在边的内部，所以$0<t<1$。有$\\overrightarrow{AD}=(1-t)\\overrightarrow{AB}+t\\overrightarrow{AC}$，$\\overrightarrow{AE}=t\\overrightarrow{AB}+(1-t)\\overrightarrow{AC}$。由于$\\overrightarrow{AB},\\overrightarrow{AC}$不共线，两个三角不等式均严格：$AD<(1-t)AB+tAC$，$AE<tAB+(1-t)AC$。相加即得所证。\n编校说明：若允许$D,E$就是$B,C$两个端点，结论取等号。",
+      "answer": "图示内点条件下，$AB+AC>AD+AE$。",
+      "source_ref": "讲义 · 例4 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol4b/lec05/h04.webp",
+      "related_ids": [
+        "w03",
+        "w01",
+        "w05"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例5 · 两条单位线段的交叉",
+      "tier": "L2",
+      "model_tags": [
+        "平移与首尾拼接",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，两条长度为$1$的线段$AB$和$CD$相交于$O$点，且$\\angle AOC=60^\\circ$，求证：$AC+BD\\ge1$。",
+      "level1_hint": "把$\\overrightarrow{DB}$移到$C$为起点。",
+      "level2_hint": "首尾相接的合向量是$\\overrightarrow{AB}-\\overrightarrow{CD}$。",
+      "level3_solution": "因为两条单位线段都穿过交点$O$，$\\overrightarrow{AB}$与$\\overrightarrow{CD}$的夹角等于$\\angle AOC=60^\\circ$。故它们的差的长度平方为$1^2+1^2-2\\cos60^\\circ=1$。再由$\\overrightarrow{AC}+\\overrightarrow{DB}=\\overrightarrow{AB}-\\overrightarrow{CD}$及三角不等式，得到$AC+BD\\ge1$。",
+      "answer": "$AC+BD\\ge1$。",
+      "source_ref": "讲义 · 例5 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol4b/lec05/h05.webp",
+      "related_ids": [
+        "w07",
+        "w10",
+        "v02"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例6 · 直角中两条交线成45度",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在$\\triangle ABC$中，$\\angle C=90^\\circ$，点$M$在$BC$上，且$BM=AC$，$N$在$AC$上，且$AN=MC$，$AM$与$BN$相交于$P$。求证：$\\angle BPM=45^\\circ$。",
+      "level1_hint": "把$C$放在原点，把$CM$与$CA$作为两条坐标长度。",
+      "level2_hint": "若$\\mathbf{u}=\\overrightarrow{AM}$，$\\overrightarrow{NB}$正是$\\mathbf{u}$与其逆时针转$90^\\circ$所得向量的和。",
+      "level3_solution": "令$CA=a,CM=t$。取$C=(0,0)$，则$A=(0,a),M=(t,0),B=(a+t,0),N=(0,a-t)$。设$\\mathbf{u}=(t,-a)=\\overrightarrow{AM}$，其逆时针旋转$90^\\circ$所得的向量为$\\mathbf{u}'=(a,t)$，有$\\overrightarrow{NB}=(a+t,t-a)=\\mathbf{u}+\\mathbf{u}'$。图中交点$P$在$AM,NB$的内部，因此$\\overrightarrow{PM}$、$\\overrightarrow{PB}$分别与$\\mathbf{u}$、$\\mathbf{u}+\\mathbf{u}'$同向。后者平分前两个等长正交向量的夹角，故$\\angle BPM=45^\\circ$。\n编校说明：$N=C$时交点落在$M$，题图所求角须以两条射线存在为前提。$M=C$时则可从等腰直角三角形$ABC$直接得到同一结论。",
+      "answer": "$45^\\circ$。",
+      "source_ref": "讲义 · 例6 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol4b/lec05/h06.webp",
+      "related_ids": [
+        "w07",
+        "w10",
+        "v02"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例7 · 腰上互补分点",
+      "tier": "L2",
+      "model_tags": [
+        "中点与对称位置",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$\\triangle ABC$中，$AB=AC$，$D,E$是$AB,AC$上的点且$AD=CE$。求证：$2DE\\ge BC$。",
+      "level1_hint": "以$BC$的中点为原点。",
+      "level2_hint": "$D,E$在底边方向上的投影距离不随分点改变。",
+      "level3_solution": "令$B=(-b,0),C=(b,0),A=(0,a)$，其中$a,b>0$。设$t=AD/AB=CE/AC$，则$D=(-tb,(1-t)a)$，$E=((1-t)b,ta)$。$D,E$的水平距离恒为$b$，所以$DE\\ge b=BC/2$。只有两点高度相同，即$t=1/2$时等号成立。",
+      "answer": "$2DE\\ge BC$，当$D,E$分别为两腰的中点时取等号。",
+      "source_ref": "讲义 · 例7 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol4b/lec05/h07.webp",
+      "related_ids": [
+        "w01",
+        "w05",
+        "w08"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例8 · 等长线段与角平分线",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "设$E,F$分别为平行四边形的边$AB,AD$上的点，$BF$与$DE$交于点$K$。求证：$BF=DE$的充分必要条件是$CK$平分$\\angle BKD$。",
+      "level1_hint": "比较$\\triangle BCF$、$\\triangle DCE$的面积。",
+      "level2_hint": "两三角形各占整个平行四边形面积的一半，再分别对$BF,DE$取高。",
+      "level3_solution": "补记平行四边形为$ABCD$。因$F$在$AD$上，$\\triangle BCF$以$BC$为底的高是平行四边形对应的高。同理$\\triangle DCE$以$DC$为底也有这一性质，故二者面积相等。设$h_B,h_D$分别为$C$到$BF,DE$的距离，则$BF\\cdot h_B=DE\\cdot h_D$，两距离都为正，所以$BF=DE$当且仅当$h_B=h_D$。图示非退化构形里，直线$BF$的同一侧有$C,D$，直线$DE$的同一侧有$B,C$，所以$C$位于射线$KB,KD$所夹的角内部。角的内部一点到两边等距当且仅当在角平分线上。\n编校说明：题目默认$K$与$B,D$各不重合且两线不重合，保证$\\angle BKD$有定义。",
+      "answer": "$BF=DE\\iff CK$平分$\\angle BKD$。",
+      "source_ref": "讲义 · 例8 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol4b/lec05/h08.webp",
+      "related_ids": [
+        "w09",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例9 · 对边差构成单位向量方程",
+      "tier": "L3",
+      "model_tags": [
+        "凸多边形的边向量闭合",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "在六边形$ABCDEF$中，$AB\\parallel DE,BC\\parallel EF,CD\\parallel AF$，对边之差$BC-EF=ED-AB=AF-CD>0$。求证：六边形$ABCDEF$的各内角均相等。",
+      "level1_hint": "沿边界依次走一圈，把三组反向平行的边合并。",
+      "level2_hint": "设前三边方向的单位向量为$\\mathbf{u},\\mathbf{v},\\mathbf{w}$，闭合条件是$\\mathbf{v}=\\mathbf{u}+\\mathbf{w}$。",
+      "level3_solution": "令题设共同的正差为$d$，$\\mathbf{u},\\mathbf{v},\\mathbf{w}$分别沿$AB,BC,CD$。图示凸六边形的后三边方向与前三边分别相反，故闭合给出$-d\\mathbf{u}+d\\mathbf{v}-d\\mathbf{w}=0$。由$\\lVert\\mathbf{u}+\\mathbf{w}\\rVert=1$，两单位向量的夹角为$120^\\circ$。$\\mathbf{v}$沿夹角的平分方向，所以先后两次转角各为$60^\\circ$。从$\\mathbf{w}$转到$-\\mathbf{u}$也是$60^\\circ$，后三边同理。每个内角都等于$180^\\circ-60^\\circ=120^\\circ$。",
+      "answer": "各内角都为$120^\\circ$。",
+      "source_ref": "讲义 · 例9 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol4b/lec05/h09.webp",
+      "related_ids": [
+        "w04",
+        "w06",
+        "e11"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "例10 · 从两个垂线方程消元",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "设$P$是矩形$ABCD$所在平面上的一点，过点$B$引$PD$的垂线，过点$C$引$PA$的垂线，它们交于点$Q$。证明：若$P\\ne Q$，则$PQ\\perp AD$。",
+      "level1_hint": "让$BC$水平，$BA$竖直。",
+      "level2_hint": "写出两条垂线的点积方程，用相减消去纵坐标项。",
+      "level3_solution": "设$B=(0,0),C=(w,0),A=(0,h),D=(w,h)$，其中$w,h>0$。再设$P=(x,y),Q=(u,v)$。由垂直条件得到$u(x-w)+v(y-h)=0$和$(u-w)x+v(y-h)=0$。相减得$w(x-u)=0$，故$x=u$。于是$P\\ne Q$时$PQ$竖直，与水平的$AD$垂直。\n编校说明：题中“两线交于点$Q$”要求垂线均有定义且有唯一交点。",
+      "answer": "$PQ\\perp AD$。",
+      "source_ref": "讲义 · 例10 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol4b/lec05/h10.webp",
+      "related_ids": [
+        "w07",
+        "w10",
+        "v02"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "例11 · 凸六边形的交替三角形",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "设凸六边形$ABCDEF$的三组对边分别平行。求证：$\\triangle ACE$的面积与$\\triangle BDF$的面积相等。",
+      "level1_hint": "把后三条边分别写成前三条边向量的负倍数。",
+      "level2_hint": "有向面积作差会消出一项，剩下对边闭合关系的行列式。",
+      "level3_solution": "以$A$为原点，令$\\mathbf{a},\\mathbf{b},\\mathbf{c}$为$AB,BC,CD$的有向边，后三边为$-p\\mathbf{a},-q\\mathbf{b},-r\\mathbf{c}$，其中$p,q,r>0$。于是$(1-p)\\mathbf{a}+(1-q)\\mathbf{b}+(1-r)\\mathbf{c}=0$，且$F=r\\mathbf{c},E=r\\mathbf{c}+q\\mathbf{b}$。记$[u,v]$为两向量的行列式。$\\triangle ACE$的两倍有向面积是$r[\\mathbf{a}+\\mathbf{b},\\mathbf{c}]+q[\\mathbf{a},\\mathbf{b}]$，$\\triangle BDF$的两倍有向面积是$[\\mathbf{b}+\\mathbf{c},r\\mathbf{c}-\\mathbf{a}]=r[\\mathbf{b},\\mathbf{c}]+[\\mathbf{a},\\mathbf{b}+\\mathbf{c}]$。二者之差为$(r-1)[\\mathbf{a},\\mathbf{c}]+(q-1)[\\mathbf{a},\\mathbf{b}]$，由闭合式与$\\mathbf{a}$取行列式知它等于零。两个三角形按凸六边形的同一方向取点，因此实际面积相等。",
+      "answer": "$S_{\\triangle ACE}=S_{\\triangle BDF}$。",
+      "source_ref": "讲义 · 例11 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol4b/lec05/h11.webp",
+      "related_ids": [
+        "w04",
+        "w06",
+        "e11"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展1 · 延长双腰确定顶角",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在等腰$\\triangle ABC$中，延长边$AB$到点$D$，延长边$CA$到点$E$，联结$DE$，恰有$AD=BC=CE=DE$。求证：$\\angle BAC=100^\\circ$。",
+      "level1_hint": "先用线段长度排除$BC$作腰，再连接两只等腰三角形的底角。",
+      "level2_hint": "把$AE$分别写为$BC-AC$和$-2BC\\cos\\angle BAC$。",
+      "level3_solution": "因$AD>AB$且$CE>AC$，所以$BC$比其余两边都长，必有$AB=AC=s$。设$BC=L,\\angle BAC=x$，则$L=2s\\sin(x/2)$，且$AE=L-s$。在等腰$\\triangle ADE$中，$AD=DE=L$，$\\angle DAE=180^\\circ-x$是底角，因此$x>90^\\circ$。余弦定理得$AE=2L\\cos(180^\\circ-x)=-2L\\cos x$。代入$AE=L-s$可得$1=2\\sin(x/2)(1+2\\cos x)=2\\sin(3x/2)$。由于$135^\\circ<3x/2<270^\\circ$，正弦为$1/2$的唯一解是$3x/2=150^\\circ$，所以$x=100^\\circ$。",
+      "answer": "$\\angle BAC=100^\\circ$。",
+      "source_ref": "讲义 · 拓展1 · 印刷第 59 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4b/lec05/h12.webp",
+      "related_ids": [
+        "w01",
+        "w05",
+        "w08"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展2 · 内外三角形的边向量闭合",
+      "tier": "L3",
+      "model_tags": [
+        "凸多边形的边向量闭合",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，$\\triangle ABC$是等边三角形，$\\triangle A_1B_1C_1$的边$A_1B_1,B_1C_1,C_1A_1$交$\\triangle ABC$各边分别于$C_2,C_3,A_2,A_3,B_2,B_3$。已知$A_2C_3=C_2B_3=B_2A_3$，且$C_2C_3^2+B_2B_3^2=A_2A_3^2$，求证：$A_1B_1\\perp A_1C_1$。",
+      "level1_hint": "先走一圈交叠部分的六边形，把等长的三条外围边合并。",
+      "level2_hint": "外围三条等长边的方向相隔$120^\\circ$，余下三个向量的和也为零。",
+      "level3_solution": "沿$A_2,A_3,B_2,B_3,C_2,C_3$走一圈。向量$\\overrightarrow{A_3B_2},\\overrightarrow{B_3C_2},\\overrightarrow{C_3A_2}$分别与$\\overrightarrow{AB},\\overrightarrow{BC},\\overrightarrow{CA}$同向，而且三者等长，所以它们的和为零。令$\\mathbf{u}=\\overrightarrow{C_2C_3},\\mathbf{v}=\\overrightarrow{B_2B_3},\\mathbf{w}=\\overrightarrow{A_2A_3}$，则闭合给出$\\mathbf{u}+\\mathbf{v}=-\\mathbf{w}$。取长度平方，结合题设得$2\\mathbf{u}\\cdot\\mathbf{v}=0$。这两非零向量分别沿$A_1B_1,A_1C_1$，故两边垂直。",
+      "answer": "$A_1B_1\\perp A_1C_1$。",
+      "source_ref": "讲义 · 拓展2 · 印刷第 59 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4b/lec05/h13.webp",
+      "related_ids": [
+        "e13",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展3 · 等角六边形的周长",
+      "tier": "L2",
+      "model_tags": [
+        "凸多边形的边向量闭合",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，一个六边形的六个内角都是$120^\\circ$，连续四边的长依次是$1,3,3,2$，则该六边形的周长是多少？",
+      "level1_hint": "相邻的边向量依次转过$60^\\circ$。",
+      "level2_hint": "取前三个单位方向为$\\mathbf{u},\\mathbf{v},\\mathbf{w}$，其中$\\mathbf{v}=\\mathbf{u}+\\mathbf{w}$。",
+      "level3_solution": "沿边界按题给顺序记六边为$1,3,3,2,x,y$，相邻边向量固定转过$60^\\circ$，所以后三个方向分别为前三个方向的反向。若前三个单位方向为$\\mathbf{u},\\mathbf{v},\\mathbf{w}$，则$\\mathbf{v}=\\mathbf{u}+\\mathbf{w}$。闭合得$-\\mathbf{u}+(3-x)\\mathbf{v}+(3-y)\\mathbf{w}=0$。代入后，因$\\mathbf{u},\\mathbf{w}$不平行，两系数分别为零，解得$x=2,y=4$。总和为$15$。",
+      "answer": "$15$。",
+      "source_ref": "讲义 · 拓展3 · 印刷第 60 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol4b/lec05/h14.webp",
+      "related_ids": [
+        "w04",
+        "w06",
+        "e11"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展4 · 等边六边形的对角",
+      "tier": "L3",
+      "model_tags": [
+        "凸多边形的边向量闭合",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在六边形$ABCDEF$中，$AB=BC=CD=DE=EF=FA$，且$\\angle A+\\angle C+\\angle E=\\angle B+\\angle D+\\angle F$。求证：$\\angle A=\\angle D,\\angle B=\\angle E,\\angle C=\\angle F$。",
+      "level1_hint": "把各边看成单位圆上的有向复数，比较奇偶两组的和与积。",
+      "level2_hint": "内角和为$720^\\circ$，一组的三个外角和为$180^\\circ$。单位复数三元组的两两乘积和可由总积与总和恢复。",
+      "level3_solution": "将边长归一，令$a,b,c,d,e,f$为依次沿六边的单位复数。由边界闭合有$a+c+e=(-b)+(-d)+(-f)$。图中的凸六边形按逆时针走，$\\angle A,\\angle C,\\angle E$各自的外转角和为$180^\\circ$，故$(a/f)(c/b)(e/d)=-1$，即$ace=(-b)(-d)(-f)$。任意三个单位复数的两两乘积和等于它们的总积乘总和的共轭，所以两组三元组还有相同的两两乘积和。两组作为首一三次多项式的根，其系数都相同，故${a,c,e}={-b,-d,-f}$。六个边方向按凸边界依次排在圆周上，取相反方向把该序列循环移动三个位置，因此相对的边方向相反，夹在各组对应边之间的内角分别相等。",
+      "answer": "$\\angle A=\\angle D, \\angle B=\\angle E, \\angle C=\\angle F$。",
+      "source_ref": "讲义 · 拓展4 · 印刷第 60 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol4b/lec05/h15.webp",
+      "related_ids": [
+        "e13",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展5 · 中点与三倍角的充要条件",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "设$M$为平行四边形$ABCD$的边$AD$的中点，过点$C$作$AB$的垂线交$AB$于$E$。求证：$\\angle EMD=3\\angle MEA$的充分必要条件是$BC=2AB$。本题即上一节的例3.1.3，那里曾作为一个平行四边形问题用平移变换给出了它的一个证明，这里再作为中点问题用平移变换给出另一个证明。",
+      "level1_hint": "把$AM$作为长度单位。",
+      "level2_hint": "在$\\triangle AME$中，外角$\\angle EMD$等于$\\angle MAE+\\angle MEA$。",
+      "level3_solution": "取$AM=1$，则$AD=BC=2$。记$AB=b,\\angle MAE=\\alpha,\\angle MEA=\\theta$。沿图中的射线$AB$投影，$AE=b+2\\cos\\alpha$。由外角定理，三倍角条件等价于$\\alpha=2\\theta$。由正弦定理，又有$AE=\\sin(\\alpha+\\theta)/\\sin\\theta=\\sin\\alpha\\cot\\theta+\\cos\\alpha$。当$\\theta=\\alpha/2$时，半角公式给出$\\sin\\alpha\\cot(\\alpha/2)+\\cos\\alpha=1+2\\cos\\alpha$。反过来，$\\sin\\alpha>0$且$\\cot\\theta$在$(0^\\circ,180^\\circ)$严格单调，所以$AE=1+2\\cos\\alpha$也推出$\\theta=\\alpha/2$。比较两式即知三倍角条件等价于$b=1$，也就是$BC=2AB$。\n编校说明：原文“垂线交$AB$”及题图要求$E$在$AB$上，且三角形$AME$与所求角有定义。",
+      "answer": "$\\angle EMD=3\\angle MEA\\iff BC=2AB$。",
+      "source_ref": "讲义 · 拓展5 · 印刷第 61 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol4b/lec05/h16.webp",
+      "related_ids": [
+        "w01",
+        "w05",
+        "w08"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第1题 · 矩形四个顶点的平方距离",
+      "tier": "L1",
+      "model_tags": [
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：矩形$ABCD$内有定点$M$，试证：$AM^2+CM^2=BM^2+DM^2$。",
+      "level1_hint": "给四个顶点设直角坐标，用距离平方。",
+      "level2_hint": "两边各含点$M$到四条矩形边的距离平方各一次。",
+      "level3_solution": "置$A=(0,h),B=(0,0),C=(w,0),D=(w,h)$，设$M=(x,y)$。$AM^2+CM^2$展开为$x^2+(y-h)^2+(x-w)^2+y^2$，而$BM^2+DM^2=x^2+y^2+(x-w)^2+(y-h)^2$，两式的四个加数完全相同。",
+      "answer": "$AM^2+CM^2=BM^2+DM^2$。",
+      "source_ref": "练习册 · 复习巩固第1题 · 印刷第 33 页（PDF 第 35 页）",
+      "image_path": "./assets/images/vol4b/lec05/w01.webp",
+      "related_ids": [
+        "h07",
+        "h12",
+        "h16"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第2题 · 利用图形变换拼接三边",
+      "tier": "L1",
+      "model_tags": [
+        "平移与首尾拼接",
+        "平行线与面积"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "阅读下面材料：小明遇到这样一个问题：如图1，$\\triangle ABO$和$\\triangle CDO$均为等腰直角三角形，$\\angle AOB=\\angle COD=90^\\circ$。若$\\triangle BOC$的面积为$1$，试求以$AD,BC,OC+OD$的长度为三边长的三角形的面积。小明是这样思考的：要解决这个问题，首先应想办法移动这些分散的线段，构造一个三角形，再计算其面积即可。他利用图形变换解决了这个问题，其解题思路是延长$CO$到$E$，使得$OE=CO$，连接$BE$，可证$\\triangle OBE\\cong\\triangle OAD$，从而得到的$\\triangle BCE$即是以$AD,BC,OC+OD$的长度为三边长的三角形（如图2）。请你回答：图2中$\\triangle BCE$的面积等于____。请你尝试用平移、旋转、翻折的方法，解决下列问题：如右图，已知$\\triangle ABC$，分别以$AB,AC,BC$为边向外作正方形$ABDE,AGFC,BCHI$，连接$EG,FH,ID$。\n（1）在图3中利用图形变换画出并指明以$EG,FH,ID$的长度为三边长的一个三角形（保留画图痕迹）。\n（2）若$\\triangle ABC$的面积为$1$，则以$EG,FH,ID$的长度为三边长的三角形的面积等于____。",
+      "level1_hint": "阅读题用同高。作图题把三条线段按顺序首尾相接。",
+      "level2_hint": "若$R$表示逆时针转$90^\\circ$，三条连接线可写成$R$作用于三条加倍的中线向量。",
+      "level3_solution": "阅读填空：$O$为$CE$中点，$\\triangle BCE$和$\\triangle BOC$对底$CE,OC$共高，故前者面积为$2$。\n（1）记$A,B,C$的位置向量为$\\mathbf{a},\\mathbf{b},\\mathbf{c}$，按逆时针顺序取$A,B,C$（镜像时反转旋转方向），$R$表示逆时针转$90^\\circ$。按各正方形的作法，$\\overrightarrow{AE}=R(\\mathbf{a}-\\mathbf{b})$，$\\overrightarrow{AG}=R(\\mathbf{c}-\\mathbf{a})$，相减得$\\overrightarrow{EG}=R(\\mathbf{b}+\\mathbf{c}-2\\mathbf{a})$。同理$\\overrightarrow{FH}=R(\\mathbf{a}+\\mathbf{b}-2\\mathbf{c})$，$\\overrightarrow{ID}=R(\\mathbf{a}+\\mathbf{c}-2\\mathbf{b})$，三向量相加为零。作图时保留$EG$，过$G$作与$FH$同向等长的线段$GT$（作出平移用的平行线），再连接$TE$。闭合式给出$\\overrightarrow{TE}=\\overrightarrow{ID}$。\n（2）以$A$为原点，无论旋转前后行列式保持相同。用$EG,GT$作为相邻有向边，三角形两倍有向面积为$\\det(\\mathbf{b}+\\mathbf{c},\\mathbf{b}-2\\mathbf{c})=-3\\det(\\mathbf{b},\\mathbf{c})$。取绝对值后是$\\triangle ABC$面积的三倍，故为$3$。",
+      "answer": "阅读填空：$2$。\n（1）作$\\overrightarrow{GT}=\\overrightarrow{FH}$，则$\\triangle EGT$为所求。\n（2）$3$。",
+      "source_ref": "练习册 · 复习巩固第2题 · 印刷第 33 页（PDF 第 35 页）",
+      "image_path": "./assets/images/vol4b/lec05/w02.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4b/lec05/w02-construction.svg",
+          "caption": "将有向线段 FH 平移到 GT，保留 EG，再连接 TE。",
+          "alt": "三个外作正方形和两条灰色虚线表示原有构形，蓝色三角形 EGT 是拼出的三角形。"
+        }
+      ],
+      "related_ids": [
+        "h03",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第3题 · 等对角线四边形的锐角",
+      "tier": "L1",
+      "model_tags": [
+        "平移与首尾拼接",
+        "中点与对称位置"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "一个四边形的两条对角线相等，则称这个四边形为等对角线四边形。请解答下列问题：\n（1）写出你所学过的特殊四边形中是等对角线四边形的两种图形的名称。\n（2）探究：当等对角线四边形中两条对角线所夹锐角为$60^\\circ$时，这对$60^\\circ$角所对的两边之和与其中一条对角线的大小关系，并证明你的结论。",
+      "level1_hint": "两条等长对角线可以作为两条等长向量。",
+      "level2_hint": "位于一对锐角开口的边，按适当方向相加为等长、夹角$60^\\circ$的向量之差。",
+      "level3_solution": "（1）矩形的两条对角线同为边长为长、宽的直角三角形的斜边，因此相等。等腰梯形的两条对角线关于对称轴互相对称，因此相等。\n（2）设对角线$AC,BD$相交于$O$，且$\\angle AOB=\\angle COD=60^\\circ$。置$AC=BD=d$，设$\\mathbf{u},\\mathbf{v}$分别为$\\overrightarrow{OA},\\overrightarrow{OB}$的单位方向。则$\\overrightarrow{AB}+\\overrightarrow{DC}=d(\\mathbf{v}-\\mathbf{u})$。由单位向量夹角$60^\\circ$，右边长度为$d$。三角不等式推出$AB+CD\\ge d$。等号当两相加向量同向，也就是$AO=BO$、$CO=DO$时成立。",
+      "answer": "（1）矩形、等腰梯形。\n（2）锐角所对的两边之和不小于一条对角线的长。",
+      "source_ref": "练习册 · 复习巩固第3题 · 印刷第 34 页（PDF 第 36 页）",
+      "image_path": "./assets/images/vol4b/lec05/w03.webp",
+      "related_ids": [
+        "h01",
+        "h04",
+        "h02"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第4题 · 三块60度角的面积和",
+      "tier": "L1",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知线段$OA,OB,OC,OD,OE,OF$，$\\angle AOB=\\angle BOC=\\angle COD=\\angle DOE=\\angle EOF=60^\\circ$，且$AD=BE=CF=2$。求证：$S_{\\triangle OAB}+S_{\\triangle OCD}+S_{\\triangle OEF}<\\sqrt3$。",
+      "level1_hint": "图中每两条相对的射线在同一直线上。",
+      "level2_hint": "设$OA=a,OB=b,OC=c$。用$OD=2-a,OE=2-b,OF=2-c$把三个面积合起来。",
+      "level3_solution": "图中六条射线按顺序相隔$60^\\circ$，因此$OD=2-OA,OE=2-OB,OF=2-OC$。令$OA=a,OB=b,OC=c$，皆在$(0,2)$内。面积和等于$\\frac{\\sqrt3}{4}(ab+c(2-a)+(2-b)(2-c))$。括号内等于$4-(2-a)b+c(b-a)$。若$b\\le a$，末项不正且$(2-a)b>0$，所得小于$4$。若$b>a$，利用$c<2$得到它小于$4-(2-a)b+2(b-a)=4-a(2-b)<4$。两种情形结论均成立。",
+      "answer": "$S_{\\triangle OAB}+S_{\\triangle OCD}+S_{\\triangle OEF}<\\sqrt3$。",
+      "source_ref": "练习册 · 复习巩固第4题 · 印刷第 34 页（PDF 第 36 页）",
+      "image_path": "./assets/images/vol4b/lec05/w04.webp",
+      "related_ids": [
+        "h11",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第5题 · 等腰三角形腰线外延",
+      "tier": "L1",
+      "model_tags": [
+        "中点与对称位置",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在等腰三角形$ABC$的腰$AB$上取一点$D$，在另一腰$AC$的延长线上取$CE=BD$，连接$DE$，证明：$DE>BC$。",
+      "level1_hint": "让$BC$水平且关于$A$的垂线对称。",
+      "level2_hint": "$D,E$的水平距离恰等于$BC$，再比较二者的高度。",
+      "level3_solution": "置$A=(0,h),B=(-b,0),C=(b,0)$，$b,h>0$。若$AD=tAB$，则$BD=(1-t)AB$，由$CE=BD$和$AB=AC$得$AE=(2-t)AC$。据此$D=(-tb,(1-t)h)$，$E=((2-t)b,(t-1)h)$，水平间距为$2b=BC$，竖直间距为$2(1-t)h>0$，所以$DE>BC$。\n编校说明：$E$在延长线上且$CE>0$，即$D$不取$B$。若把$E=C,D=B$也计入，则取等号。",
+      "answer": "$DE>BC$。",
+      "source_ref": "练习册 · 复习巩固第5题 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol4b/lec05/w05.webp",
+      "related_ids": [
+        "h07",
+        "h12",
+        "h16"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第6题 · 从两条对角线反求面积",
+      "tier": "L1",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图所示，在六边形$ABCDEF$中，$AB\\parallel ED,AF\\parallel CD,BC\\parallel FE,AB=ED,AF=CD,BC=FE$。又知对角线$FD\\perp BD$，$FD=24$厘米，$BD=18$厘米。请你回答：六边形$ABCDEF$的面积是多少平方厘米？",
+      "level1_hint": "等长又平行的三组对边给出中心对称。",
+      "level2_hint": "以对称中心为原点，写出六个顶点，再从多边形面积的行列式和中找出$\\triangle BDF$。",
+      "level3_solution": "三对相对边的有向向量分别互为相反向量，因此$A+D=B+E=C+F$（例如$\\overrightarrow{AB}=-\\overrightarrow{DE}$给出第一式）。以此共同中点为原点，六点位置可按顺序写成$-\\mathbf{d},\\mathbf{b},-\\mathbf{f},\\mathbf{d},-\\mathbf{b},\\mathbf{f}$。按相邻顶点行列式求面积，每项恰对应$\\triangle BDF$的边贡献两次，因此六边形面积为其面积的两倍。又$S_{\\triangle BDF}=18\\cdot24/2=216$，故所求为$432$平方厘米。",
+      "answer": "$432$平方厘米。",
+      "source_ref": "练习册 · 复习巩固第6题 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol4b/lec05/w06.webp",
+      "related_ids": [
+        "h11",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "补充练习第1题 · 矩形中两垂线交点的轨迹",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，设$P$是矩形$ABCD$所在平面上一点，过点$B$引$PD$的垂线，过点$C$引$PA$的垂线，它们相交于点$Q$。若$P$与$Q$不重合，证明：$PQ\\perp AD$。",
+      "level1_hint": "将$BC$设为横轴。",
+      "level2_hint": "把$BQ\\perp PD$与$CQ\\perp PA$转换为两个点积恒等式。",
+      "level3_solution": "令$B=(0,0),C=(w,0),A=(0,h),D=(w,h)$，其中$w,h>0$。设$P=(x,y),Q=(u,v)$，从$BQ\\perp PD$得到$u(x-w)+v(y-h)=0$，从$CQ\\perp PA$得到$(u-w)x+v(y-h)=0$。相减得$w(x-u)=0$，所以$x=u$。两点不重合就确定一条竖直直线，而$AD$水平，结论成立。",
+      "answer": "$PQ\\perp AD$。",
+      "source_ref": "练习册 · 补充练习第1题 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4b/lec05/w07.webp",
+      "related_ids": [
+        "h02",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "补充练习第2题 · 中线倍长与两腰延长",
+      "tier": "L3",
+      "model_tags": [
+        "中点与对称位置",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "在$\\triangle ABC$中，点$P$为$BC$的中点。\n（1）如图1，求证：$AP<\\frac12(AB+AC)$。\n（2）延长$AB$到$D$，使得$BD=AC$，延长$AC$到$E$，使得$CE=AB$，连接$DE$。①如图2，连接$BE$，若$\\angle BAC=60^\\circ$，请你探究线段$BE$与线段$AP$之间的数量关系，写出你的结论，并加以证明。②请在图3中证明：$BC\\ge\\frac12DE$。",
+      "level1_hint": "把$A$作为向量起点，并设$\\theta=\\angle BAC$。",
+      "level2_hint": "$2\\overrightarrow{AP}=\\overrightarrow{AB}+\\overrightarrow{AC}$。用余弦定理计算$BE^2$和$BC^2-DE^2/4$。",
+      "level3_solution": "（1）设$\\overrightarrow{AB}=b\\mathbf{u},\\overrightarrow{AC}=c\\mathbf{v}$，其中$b=AB,c=AC$，$\\mathbf{u},\\mathbf{v}$为单位方向。则$2\\overrightarrow{AP}=b\\mathbf{u}+c\\mathbf{v}$。两向量不共线，故$2AP<b+c$。\n（2）设$\\theta=\\angle BAC$，有$\\overrightarrow{AD}=(b+c)\\mathbf{u},\\overrightarrow{AE}=(b+c)\\mathbf{v}$。①当$\\theta=60^\\circ$时，$BE^2=(b+c)^2+b^2-b(b+c)=b^2+bc+c^2=4AP^2$，因此$BE=2AP$。②由余弦定理，$BC^2=b^2+c^2-2bc\\cos\\theta$且$DE^2=(b+c)^2(2-2\\cos\\theta)$，故$BC^2-DE^2/4=(b-c)^2(1+\\cos\\theta)/2\\ge0$，开方即得结论。",
+      "answer": "（1）$AP<\\frac12(AB+AC)$。\n（2）① $BE=2AP$。② $BC\\ge\\frac12DE$，当$AB=AC$时取等号。",
+      "source_ref": "练习册 · 补充练习第2题 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4b/lec05/w08.webp",
+      "related_ids": [
+        "h07",
+        "h12",
+        "h16"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习第3题 · 两半圆的面积和",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在四边形$ABCD$中，设$\\angle BAD+\\angle ADC=270^\\circ$，且$E,F$分别为$AD,BC$的中点，$EF=4$，阴影部分分别是以$AB,CD$为直径的半圆，则这两个半圆面积的和是____（圆周率为$\\pi$）。",
+      "level1_hint": "图中$AB$与$CD$垂直，把各自的向量方向取对。",
+      "level2_hint": "中点条件给$2\\overrightarrow{EF}=\\overrightarrow{AB}+\\overrightarrow{DC}$。",
+      "level3_solution": "在图示凸四边形中，$A,D$两顶点的外转角之和为$360^\\circ-270^\\circ=90^\\circ$，故$AB\\perp CD$。由中点坐标取平均可得$2\\overrightarrow{EF}=\\overrightarrow{AB}+\\overrightarrow{DC}$。取长度平方得$AB^2+CD^2=4EF^2=64$。两半圆面积之和为$\\pi(AB^2+CD^2)/8$，因此填$8\\pi$。",
+      "answer": "$8\\pi$。",
+      "source_ref": "练习册 · 补充练习第3题 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol4b/lec05/w09.webp",
+      "related_ids": [
+        "h08",
+        "e13",
+        "h07"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第4题 · 画出两道外延再求夹角",
+      "tier": "L3",
+      "model_tags": [
+        "直角、转角与垂足",
+        "平移与首尾拼接"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "在$\\mathrm{Rt}\\triangle ABC$中，$\\angle C=90^\\circ$，$D,E$分别为$CB,CA$延长线上的点，$BE$与$AD$的交点为$P$。若$BD=AC,AE=CD$，在图中画出符合题意的图形，并计算$\\angle APE$的度数。",
+      "level1_hint": "先延长$CB$取$D$，得到$CD$后再在另一边取$E$。",
+      "level2_hint": "令$CA=a,CB=b$，用横纵坐标写出$\\overrightarrow{DA},\\overrightarrow{BE}$的点积及行列式。",
+      "level3_solution": "作图时先在射线$CB$上越过$B$截取$BD=AC$，再在射线$CA$上越过$A$截取$AE=CD$，连接$BE$与$AD$。在直角坐标系中取$C=(0,0),A=(0,a),B=(b,0)$，则$D=(a+b,0),E=(0,2a+b)$。由于$A$比$E$低而$D$比$B$靠右，两线段交于各自内部。在$P$处，$PA$与$\\overrightarrow{DA}=(-a-b,a)$同向，$PE$与$\\overrightarrow{BE}=(-b,2a+b)$同向。两向量的点积是$2a^2+2ab+b^2$，行列式的绝对值也为$2a^2+2ab+b^2$。点积为正，所求为锐角且正切为$1$，故$\\angle APE=45^\\circ$。",
+      "answer": "按题设依次截取$BD=AC$及$AE=CD$并连接$AD,BE$，得$\\angle APE=45^\\circ$。",
+      "source_ref": "练习册 · 补充练习第4题 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol4b/lec05/w10.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4b/lec05/w10-construction.svg",
+          "caption": "沿两直角边延长后，连 AD 与 BE，交于 P。",
+          "alt": "从 C 经过 B 延长至 D，从 C 经过 A 延长至 E。蓝线 AD、BE 相交，角 APE 标为 45 度。"
+        }
+      ],
+      "related_ids": [
+        "h02",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第5题 · 恰有两对等面积三角形",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "中点与对称位置"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知$\\triangle ABC$。\n（1）请你在$BC$边上分别取两点$D,E$（$BC$的中点除外），连结$AD,AE$，写出使此图中只存在两对面积相等的三角形的相应条件，并表示出面积相等的三角形。\n（2）请你根据使第1小问成立的相应条件，证明$AB+AC>AD+AE$。",
+      "level1_hint": "所有待比较三角形关于$BC$共高。",
+      "level2_hint": "令$BC=1$且$0<BD=d<BE=e<1$。列出六种底长。对称分点需要排除三等分。",
+      "level3_solution": "（1）若有分点取端点，至多只有一条内部线段。另一分点又不得为中点，故无法产生两对等面积三角形。于是两个分点都在内部，交换点名后可设$B,D,E,C$依次排列，令$BC=1,BD=d,BE=e$。以$A$为顶点的六个三角形同高，底长依次来自$d,e,1,e-d,1-d,1-e$。由于排除了中点，其余可相等的关系只有$d=1-e$与$e=1-d$（同时等价于$d+e=1$）、$d=e-d$、$e-d=1-e$。后两式同时成立会得到$d=1/3,e=2/3$，也满足$d+e=1$，但此时出现第三个同面积三角形，不能做到恰有两对。因此所求条件是$BD=CE$且$BD\\ne BC/3$，等面积的两对分别为$\\triangle ABD$与$\\triangle AEC$、$\\triangle ABE$与$\\triangle ADC$。\n（2）令$t=BD/BC=CE/BC$。向量$\\overrightarrow{AD}=(1-t)\\overrightarrow{AB}+t\\overrightarrow{AC}$，$\\overrightarrow{AE}=t\\overrightarrow{AB}+(1-t)\\overrightarrow{AC}$。因为$0<t<1$且两腰不共线，分别用严格三角不等式后相加，即得$AD+AE<AB+AC$。",
+      "answer": "（1）取内部点$B,D,E,C$依次排列，$BD=CE$且$BD\\ne BC/3$。$\\triangle ABD$与$\\triangle AEC$等面积，$\\triangle ABE$与$\\triangle ADC$等面积。\n（2）$AB+AC>AD+AE$。",
+      "source_ref": "练习册 · 补充练习第5题 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol4b/lec05/w11.webp",
+      "related_ids": [
+        "h03",
+        "h08",
+        "h11"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "从矩形距离式反求一条长",
+      "tier": "L2",
+      "model_tags": [
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "矩形$ABCD$内有点$M$，测得$AM=3,BM=4,CM=6$，求$DM$。",
+      "level1_hint": "用矩形对角线对应的四个距离平方关系。",
+      "level2_hint": "四条边的水平、竖直距离平方在等式两边分别出现一次。",
+      "level3_solution": "以$B$为原点、$BC$为横轴，设另外两个边长为$w,h$，且$M=(x,y)$。$AM^2+CM^2$和$BM^2+DM^2$都等于$x^2+(x-w)^2+y^2+(y-h)^2$，因此$DM^2=3^2+6^2-4^2=29$。由距离为非负数，得$DM=\\sqrt{29}$。",
+      "answer": "$\\sqrt{29}$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h07",
+        "h12",
+        "h16"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "用60度等长向量拼接",
+      "tier": "L2",
+      "model_tags": [
+        "平移与首尾拼接",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "线段$AB,CD$均长$5$，它们在内部交于点$O$，且$\\angle AOC=60^\\circ$。证明$AC+BD\\ge 5$。",
+      "level1_hint": "对$AC,DB$作向量加法。",
+      "level2_hint": "两长度为$5$、夹角$60^\\circ$的向量之差仍长$5$。",
+      "level3_solution": "有$\\overrightarrow{AC}+\\overrightarrow{DB}=\\overrightarrow{AB}-\\overrightarrow{CD}$。交点在两线段内部，故右边两个向量的夹角为$60^\\circ$，差的长度为$\\sqrt{25+25-2\\cdot5\\cdot5\\cdot\\frac12}=5$。由三角不等式得$AC+BD\\ge5$。",
+      "answer": "$AC+BD\\ge5$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h02",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "两条垂线决定六边形面积",
+      "tier": "L2",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "凸六边形$ABCDEF$中心对称，$BD=10,DF=8$且$BD\\perp DF$，求六边形面积。",
+      "level1_hint": "用交替顶点组成的$\\triangle BDF$。",
+      "level2_hint": "中心对称使整图面积等于交替三角形面积的两倍。",
+      "level3_solution": "以该中心为原点，将对顶的位置向量互相取反，代入多边形面积公式可得整图面积是$\\triangle BDF$面积的两倍。因为$BD\\perp DF$，$S_{\\triangle BDF}=10\\cdot8/2=40$，所以六边形面积为$80$。",
+      "answer": "$80$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h11",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "已知均分面积求高",
+      "tier": "L2",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "凸六边形$ABCDEF$中心对称，面积为$84$，$BD=12$。求$F$到直线$BD$的距离。",
+      "level1_hint": "先找$\\triangle BDF$的面积。",
+      "level2_hint": "面积为整图的一半，用底乘高的一半求距离。",
+      "level3_solution": "由对顶位置向量互为相反数，整图面积公式的相邻行列式和是交替三角形的两倍，因此$S_{\\triangle BDF}=84/2=42$。设$F$到直线$BD$的距离是$h$，则$12h/2=42$，解得$h=7$。",
+      "answer": "$7$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h11",
+        "w04",
+        "w06"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "把夹角纳入面积公式",
+      "tier": "L3",
+      "model_tags": [
+        "平行线与面积",
+        "凸多边形的边向量闭合",
+        "直角、转角与垂足"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "凸六边形$ABCDEF$中心对称，$BD=9,DF=14,\\angle BDF=150^\\circ$，求六边形面积。",
+      "level1_hint": "过$F$向$BD$所在直线作高。",
+      "level2_hint": "这是钝角三角形，高仍为$DF\\sin150^\\circ$。",
+      "level3_solution": "把$\\triangle BDF$中$BD$当底，虽垂足在底边延长线上，高仍为$14\\sin150^\\circ=7$，面积为$9\\cdot7/2=63/2$。中心对称时相邻顶点面积行列式给出$S_{ABCDEF}=2S_{\\triangle BDF}$，故所求面积为$63$。",
+      "answer": "$63$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h08",
+        "h11",
+        "w04"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "距离平方差确定点的轨迹",
+      "tier": "L4",
+      "model_tags": [
+        "直角、转角与垂足",
+        "中点与对称位置"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "矩形$ABCD$取$A=(0,3),B=(0,0),C=(4,0),D=(4,3)$。平面动点$M$满足$AM^2-BM^2=3$且$CM^2-BM^2=-8$，求$M$，再求$AM^2+DM^2$。",
+      "level1_hint": "同减$BM^2$后消掉$x^2+y^2$。",
+      "level2_hint": "两条约束分别确定纵坐标和横坐标，代回再求最后的平方和。",
+      "level3_solution": "令$M=(x,y)$。$AM^2-BM^2=(y-3)^2-y^2=9-6y$，$CM^2-BM^2=(x-4)^2-x^2=16-8x$。由题得$y=1,x=3$。代回，$AM^2=3^2+(1-3)^2=13$，$DM^2=(3-4)^2+(1-3)^2=5$，平方和为$18$。",
+      "answer": "$M=(3,1)$，$AM^2+DM^2=18$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h07",
+        "h12",
+        "h16"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "等角六边形两组对边差",
+      "tier": "L4",
+      "model_tags": [
+        "凸多边形的边向量闭合",
+        "平移与首尾拼接",
+        "平行线与面积"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "凸六边形$ABCDEF$各内角均为$120^\\circ$，已知$AB=3,BC=5,CD=4,DE=4$。求$EF,FA$，并求$\\triangle ACE$的面积。",
+      "level1_hint": "先确定剩余边长，再在任意两条方便的轴上放置六边形。",
+      "level2_hint": "取前三向量的单位方向为$(1,0)$、$(1/2,\\sqrt3/2)$、$(-1/2,\\sqrt3/2)$。",
+      "level3_solution": "令前三边的单位方向为$\\mathbf{u}=(1,0),\\mathbf{v}=(1/2,\\sqrt3/2),\\mathbf{w}=(-1/2,\\sqrt3/2)$，后三边方向为其反向，且$\\mathbf{v}=\\mathbf{u}+\\mathbf{w}$。设$EF=x,FA=y$，闭合给出$-\\mathbf{u}+(5-x)\\mathbf{v}+(4-y)\\mathbf{w}=0$，所以$x=4,y=5$。设$A=(0,0)$，则$C=3\\mathbf{u}+5\\mathbf{v}=(11/2,5\\sqrt3/2)$，$E=C+4\\mathbf{w}-4\\mathbf{u}=(-1/2,9\\sqrt3/2)$。两位置向量的行列式为$26\\sqrt3$，三角形面积为一半，即$13\\sqrt3$。",
+      "answer": "$EF=4, FA=5, S_{\\triangle ACE}=13\\sqrt3$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h09",
+        "h11",
+        "h14"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "平移与首尾拼接",
+      "when": "等长平行边、分散的待比较线段",
+      "content": "画出同向等长的向量，把线段移动到共享端点，再用三角不等式、共线关系或圆周角。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h09",
+        "h10",
+        "h14",
+        "w02",
+        "w03",
+        "w07",
+        "w10",
+        "v02",
+        "c02"
+      ]
+    },
+    {
+      "title": "中点与对称位置",
+      "when": "中点、共线等量、两侧互补",
+      "content": "用对应距离、投影或向量平均连接局部条件。严格不等式另查共线、端点与退化的等号情形。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h07",
+        "h12",
+        "h16",
+        "w01",
+        "w03",
+        "w05",
+        "w08",
+        "w09",
+        "w11",
+        "v01",
+        "c01"
+      ]
+    },
+    {
+      "title": "平行线与面积",
+      "when": "共高、同底、平移面积和",
+      "content": "先确定共同底、高或有向面积，再逐块相加并核对几何图形的实际正负方向。",
+      "question_ids": [
+        "h03",
+        "h08",
+        "h11",
+        "w02",
+        "w04",
+        "w06",
+        "w09",
+        "w11",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "直角、转角与垂足",
+      "when": "题设垂直、目标角或等角",
+      "content": "选取两条方便的坐标轴，按射线方向比较点积、投影或旋转后的向量。",
+      "question_ids": [
+        "h02",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h12",
+        "h13",
+        "h15",
+        "h16",
+        "w01",
+        "w05",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "v01",
+        "v02",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "凸多边形的边向量闭合",
+      "when": "六边形的平行边或等转角",
+      "content": "沿边界统一方向，把反向平行边合并；用首尾闭合和固定转角解出长度或角度。",
+      "question_ids": [
+        "h09",
+        "h11",
+        "h13",
+        "h14",
+        "h15",
+        "w04",
+        "w06",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    }
+  ]
+}

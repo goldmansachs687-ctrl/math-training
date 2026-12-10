@@ -421,28 +421,32 @@
           "number": 5,
           "chapter": "几何变换篇章",
           "title": "几何变换之平移",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4b/lec05.json"
         },
         {
           "id": "lec06",
           "number": 6,
           "chapter": "组合篇章",
           "title": "组合计数与组合最值",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4b/lec06.json"
         },
         {
           "id": "lec07",
           "number": 7,
           "chapter": "组合篇章",
           "title": "抽屉原理与染色问题",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4b/lec07.json"
         },
         {
           "id": "lec08",
           "number": 8,
           "chapter": "组合篇章",
           "title": "操作问题与最佳策略",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4b/lec08.json"
         }
       ]
     }

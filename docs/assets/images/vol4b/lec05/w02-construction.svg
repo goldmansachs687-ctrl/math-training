@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 4 272 300" role="img" aria-labelledby="title desc">
+  <title id="title">把三段线首尾相接</title>
+  <desc id="desc">在三角形 ABC 的每边外作正方形。保留 EG，过 G 平移 FH 得 GT，再连 TE，构成三角形 EGT。</desc>
+  <rect x="-18" y="4" width="272" height="300" fill="#fff"/>
+  <g fill="none" stroke="#65758a" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M88 113 60 169 4 141 32 85Z M88 113 144 29 228 85 172 169Z M60 169H172V281H60Z M88 113 172 169"/>
+    <path d="M228 85 172 281 M60 281 4 141" stroke-dasharray="5 4"/>
+  </g>
+  <path d="M32 85 144 29 88 225Z" fill="#dceeff" fill-opacity=".65" stroke="#1474b8" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#182638" font-family="sans-serif" font-size="14" font-weight="600">
+    <text x="90" y="109">A</text><text x="46" y="171">B</text><text x="176" y="170">C</text>
+    <text x="-9" y="143">D</text><text x="19" y="84">E</text><text x="230" y="88">F</text>
+    <text x="144" y="22">G</text><text x="174" y="295">H</text><text x="55" y="295">I</text>
+    <text x="93" y="231" fill="#1474b8">T</text>
+  </g>
+</svg>

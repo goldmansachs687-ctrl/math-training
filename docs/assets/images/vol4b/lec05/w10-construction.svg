@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 8 221 254" role="img" aria-labelledby="title desc">
+  <title id="title">延长直角三角形两边</title>
+  <desc id="desc">沿 CB 延长到 D 使 BD 等于 AC，沿 CA 延长到 E 使 AE 等于 CD。AD 和 BE 相交于 P，标出角 APE。</desc>
+  <rect x="47" y="8" width="221" height="254" fill="#fff"/>
+  <g fill="none" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M80 177V237H170Z M80 226H91V237" stroke="#49596c"/>
+    <path d="M80 177V27 M170 237H230" stroke="#49596c" stroke-dasharray="5 4"/>
+    <path d="M80 177 230 237 M170 237 80 27" stroke="#1474b8"/>
+    <path d="M136.7 199.7 A22.5 22.5 0 0 1 148.7 187.4" stroke="#be542c"/>
+  </g>
+  <circle cx="157.59" cy="208.03" r="2.8" fill="#1474b8"/>
+  <g fill="#182638" font-family="sans-serif" font-size="14" font-weight="600">
+    <text x="63" y="182">A</text><text x="167" y="251">B</text><text x="64" y="241">C</text>
+    <text x="233" y="242">D</text><text x="64" y="30">E</text><text x="157" y="199">P</text>
+    <text x="111" y="190" fill="#a03c18">45°</text>
+  </g>
+</svg>
