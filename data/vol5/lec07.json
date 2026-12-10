@@ -1,0 +1,1649 @@
+{
+  "id": "lec07",
+  "title": "直线与圆的位置关系",
+  "handout_summary": [
+    {
+      "title": "距离与圆的位置",
+      "content": "分别比较圆心距与半径，算最短距离时核对绝对值、位置与开闭端点。"
+    },
+    {
+      "title": "切线的判定与性质",
+      "content": "圆心到直线的距离等于半径，或直线经过圆上一点并垂直于该点的半径。"
+    },
+    {
+      "title": "切线长",
+      "content": "从同一外点引出的两条切线长相等。把多边形边按切点拆开，再合并同长线段。"
+    },
+    {
+      "title": "弦切角与圆周角",
+      "content": "先辨认弦截哪一段弧，再用弦切角定理、圆心角倍角或取补角。"
+    },
+    {
+      "title": "坐标与垂足",
+      "content": "将直径、对称轴或垂直的直线设为坐标轴，用正交投影与数量积写条件。"
+    },
+    {
+      "title": "对称与角平分线",
+      "content": "用对称注明固定点与对应切点，利用等角、等距或对应直线完成论证。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview84",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 84,
+          "image_path": "./assets/images/vol5/lec07/overview84.webp",
+          "caption": "知识互联网"
+        },
+        {
+          "page": 84,
+          "text": "直线与圆的位置关系 → 点与圆的位置关系；直线与圆的位置关系；弦切角定理。"
+        }
+      ]
+    },
+    {
+      "id": "guide85",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 点与圆的位置关系",
+      "blocks": [
+        {
+          "page": 85,
+          "image_path": "./assets/images/vol5/lec07/guide85.webp",
+          "caption": "板块一 · 点与圆的位置关系"
+        },
+        {
+          "page": 85,
+          "text": "一、点和圆的位置关系\n设 $\\odot O$ 的半径为 $r$，点 $P$ 到圆心 $O$ 的距离为 $d$，则点在圆外 $\\Leftrightarrow d>r$，点在圆上 $\\Leftrightarrow d=r$，点在圆内 $\\Leftrightarrow d<r$。\n\n二、确定圆的条件\n1．确定圆有两个基本条件：圆心（定点）确定圆的位置，半径（定长）确定圆的大小。两个条件都确定才能确定圆。\n2．过已知点作圆。\n（1）过一个已知点 $A$：取 $A$ 之外任一点 $O$ 为圆心，以 $OA$ 为半径，这样的圆有无数个。\n（2）过两点 $A,B$：在线段 $AB$ 的中垂线上任取一点 $O$ 为圆心，以 $OA$ 为半径，这样的圆有无数个。\n（3）过三点 $A,B,C$：共线时无圆；不共线时半径为 $OA$，圆心 $O$ 是线段 $AB,BC$ 的中垂线的唯一交点。\n（4）过 $n$（$n\\ge4$）个点的圆只有 $0$ 个或 $1$ 个。若能画出一个，则它的圆心由其中不共线的三点确定。\n3．定理：不在同一直线上的三点确定一个圆。\n\n三、三角形的外接圆\n（1）经过三角形三个顶点的圆叫作外接圆，外接圆的圆心是三边中垂线的交点，叫作外心；三角形是圆的内接三角形。\n（2）外心到三角形各顶点的距离相等。一个三角形的外接圆有且只有一个；一个圆的内接三角形有无数个，它们的外心重合。\n（3）锐角三角形的外心在内部，直角三角形的外心是斜边的中点（外接圆半径为斜边的一半），钝角三角形的外心在外部。"
+        }
+      ]
+    },
+    {
+      "id": "guide87",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 直线与圆的位置关系",
+      "blocks": [
+        {
+          "page": 87,
+          "image_path": "./assets/images/vol5/lec07/guide87.webp",
+          "caption": "板块二 · 直线与圆的位置关系"
+        },
+        {
+          "page": 87,
+          "text": "一、直线和圆的位置关系\n以 $d$ 表示圆心 $O$ 到直线 $l$ 的距离、$r$ 为半径。$d>r$ 时相离，$d=r$ 时相切，$d<r$ 时相交。\n\n二、切线的性质\n圆的切线垂直于过切点的半径。经过圆心且垂直于切线的直线必经切点；经过切点且垂直于切线的直线必经圆心。\n\n三、切线的判定\n与圆只有一个公共点的直线为切线。与圆心距离等于半径的直线为切线。经过半径外端且垂直于该半径的直线为切线。\n\n四、切线长和切线长定理\n经过圆外一点的切线上，该外点与切点之间的线段长叫作切线长。从同一个圆外点引出的两条切线长相等，圆心与外点的连线平分两条切线的夹角。"
+        }
+      ]
+    },
+    {
+      "id": "guide91",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三 · 弦切角定理",
+      "blocks": [
+        {
+          "page": 91,
+          "image_path": "./assets/images/vol5/lec07/guide91.webp",
+          "caption": "板块三 · 弦切角定理"
+        },
+        {
+          "page": 91,
+          "text": "顶点在圆上，一边与圆相交，另一边与圆相切的角叫作弦切角。弦切角等于它所夹的弧对的圆周角。"
+        }
+      ]
+    },
+    {
+      "id": "reading95",
+      "book": "handout",
+      "kind": "reading",
+      "title": "古典密码术",
+      "blocks": [
+        {
+          "page": 95,
+          "text": "大家经常见到的藏头诗实际上是一种加密术，它通过坐标变换的方式隐藏了秘密，加密其实就是变换坐标系。\n加密术最早应用于古代战争，当时是靠士兵随身携带的信件来传递情报，但总是免不了被敌方俘虏，从而使情报落入敌手，这对作战部队而言可是生死悠关的大事。传说当时的凯撒大帝有一个能加密的办法，就在写命令前做一个对应表：\n明码：ABCDEF……WXYZ\n密码：DEFGHI……ZABC\n如果他想写 BABY，就用 EDEB 来表示。当大将收到了 EDEB 这个密码后，向前推 3 个字母，就得到了明文。这个对应表的移位数是 3，当然别的数也可以，作战前由凯撒定好后通知大将们。\n这种加密方式其实就是把坐标系横移了 3 格，这种方法非常简单，但同时也很容易被敌方猜到，敌人从 1 到 25 推 25 次，得到 25 组新编码，必有一种编码是真实的情报内容，把这组编码区别出来非常容易，因为其它 24 组都是毫无意义的字母组合，只有这一组是有意义的句子，找个识字的人就可以看得出来。\n凯撒该怎么办呢？有个聪明人帮他出了个主意，对应表不按字母顺序写，而是搞个乱乎的。例如 A 对 Q，B 对 F，随便配对，只要保证 26 个明密码对里，每个都出现一次就行了。\n每次出征前，凯撒都会临时搞个非常乱乎的明密码对应表，然后发给大将。这招很不错，敌人即使截获了密文，由于不知道明密码对应表，也很难破译出来，这其实也是坐标系的一种变换，这种方法被后人称为“单表系统”。\n很多年过去了，有人发现了这种加密方法的漏洞，因为英文字母的出现次数是不同的，例如 E 出现的次数最多，甚至可以搞出个频次表来，如果一件密文中 R 出现的次数最多，那这个 R 会不会就是 E 呢？这个猜想很合理，即使代表的不是 E，那它代表的也应是明文中出现次数较多的字母。按照这种思路试试吧，My God，密码解开了。\n现在又轮到加密方纠结了，他们想，破解方是在拿明密文中字母出现的频次做文章，如果我们能把频次的区别消除掉，他们不就没办法了吗？道理虽然很好，但怎样才能消除这种频次的差别呢，毕竟明文中字母的频次就是不一样，这本身没法改变啊。\n功夫不负有心人，有一天加密方终于找到了解决问题的关键，这个关键就是“二维”，这个方法被后人称为“多表系统”，就是把明文字母两个一组的重新排列，按组去设置乱码表。明码表有：AA AB……AZ BA BB……BZ CA CB……ZZ，每组再指定一个两个字母的密码对。例如明文 BABY，密文就是分别对应 BA 和 BY 的两组密码对。这个方法其实就是把一维坐标系扩展成了二维。\n这个多表系统非常有效，一直到二战期间还在使用。当时德军有一种根据多表系统原理设计的加密转轮机，有三个轮子负责把输入的明码置乱成密码，英国一直破译不出来。后来德国为了进一步增加保密性，多加了个轮子，可保密性不仅没有增加反而下降了，终于被英国解了密。这就好比是洗扑克牌，并不是洗的次数越多就越乱乎，你已经洗得足够乱乎了，又洗了一次，这次反而不够乱乎了。\n加密的方法越来越巧妙，但随着计算机的诞生，这些被称为古典密码术的方法全部失效，因为它们根本抵挡不住计算机的穷举分析。现代密码学的思路跟古典密码术非常不同，它是先找出一个数学难题，然后把加密方法归结到这个难题上，若解不出这个数学难题就破解不了这个密码，所以现代密码学更加入引人入胜。"
+        },
+        {
+          "page": 95,
+          "image_path": "./assets/images/vol5/lec07/reading95.webp",
+          "caption": "古典密码术"
+        },
+        {
+          "page": 95,
+          "note": "编校说明：按字母编号 $0,\\ldots,25$，移三位的规则是 $x\\mapsto x+3\\pmod{26}$，逆变换使用 $x-3$。短密文可能让多个移位对应可读内容，单字母频次也会受篇幅和题材影响。对两个字母组成的块固定使用一张置换表，数学上是对二元组的固定替换；现代用语中的多表替换通常指不同位置使用不同的替换表。"
+        }
+      ]
+    },
+    {
+      "id": "workbook65",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 65,
+          "image_path": "./assets/images/vol5/lec07/workbook65.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 65,
+          "text": "7　直线与圆的位置关系。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "86–91",
+        "count": 11,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "92–94",
+        "count": 4,
+        "question_ids": [
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "66–68",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "69–71",
+        "count": 7,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 84,
+        "last_page": 96,
+        "pages": [
+          {
+            "page": 84,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲导图",
+            "question_ids": [],
+            "content_ids": [
+              "overview84"
+            ]
+          },
+          {
+            "page": 85,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "点与圆、作圆条件与外接圆",
+            "question_ids": [],
+            "content_ids": [
+              "guide85"
+            ]
+          },
+          {
+            "page": 86,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 1、2 及其作图题",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 87,
+            "kinds": [
+              "例题",
+              "知识导航"
+            ],
+            "description": "例 3 与直线和圆的知识导航",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": [
+              "guide87"
+            ]
+          },
+          {
+            "page": 88,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 4 及例 5 第 1 题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 5 第 2 题及例 6",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 90,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 7 切线长的四问",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 91,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "弦切角定理与例 8–10",
+            "question_ids": [
+              "h09",
+              "h10",
+              "h11"
+            ],
+            "content_ids": [
+              "guide91"
+            ]
+          },
+          {
+            "page": 92,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1 及三小问配图",
+            "question_ids": [
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 93,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 2 的三问和两图",
+            "question_ids": [
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 94,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3、4",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 95,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "古典密码术",
+            "question_ids": [],
+            "content_ids": [
+              "reading95"
+            ]
+          },
+          {
+            "page": 96,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书笔记区，无题或正文。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 65,
+        "last_page": 71,
+        "pages": [
+          {
+            "page": 65,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题",
+            "question_ids": [],
+            "content_ids": [
+              "workbook65"
+            ]
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 68,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 69,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 70,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 71,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "圆心距决定相切",
+      "motivation": "涉及坐标轴、平行线、切线或圆的位置。",
+      "derivation": "对直线 $l$ 先求圆心到 $l$ 的垂距 $d$；它和半径相等时相切，大于时相离，小于时相交。",
+      "example": "圆心 $(3,4)$、半径 $3$ 的圆与 $y$ 轴相切。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "内切圆的半周长与切线长",
+      "motivation": "已知三边，要求某顶点到切点的距离。",
+      "derivation": "设三边 $a,b,c$ 对应三个顶点 $A,B,C$，半周长为 $s$。设三个顶点的切线长为 $x,y,z$，则 $x+y=c,y+z=a,z+x=b$，所以 $x=s-a$。",
+      "example": "三边 $a=13,b=14,c=15$ 时，从 $A$ 引出的两段都长 $8$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "把弦切角转成圆心角",
+      "motivation": "已知切线和弦的夹角，要进一步求切线与切线的夹角。",
+      "derivation": "设切线射线与弦的锐夹角为 $\\alpha$，则弦对的较小圆心角是 $2\\alpha$；从两个切点引切线相交时，外点夹角为 $180^\\circ-2\\alpha$。",
+      "example": "$\\alpha=27^\\circ$ 时外切线夹角 $126^\\circ$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 用三段距离比较圆内、圆上与圆外",
+      "stem": "已知 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=2,BC=3$，$AB$ 的中点为 $M$。\n（1）以 $C$ 为圆心，$2$ 为半径作 $\\odot C$，则点 $A,B,M$ 与 $\\odot C$ 的位置关系如何？\n（2）若以 $C$ 为圆心作 $\\odot C$，使 $A,B,M$ 三点至少有一点在 $\\odot C$ 内，且至少有一点在 $\\odot C$ 外，求 $\\odot C$ 半径 $r$ 的取值范围。",
+      "answer": "（1）$A$ 在圆上，$B$ 在圆外，$M$ 在圆内。（2）$\\frac{\\sqrt{13}}2<r<3$。",
+      "level1_hint": "直角三角形的斜边中点有什么性质？",
+      "level2_hint": "最小距离控制圆内，最大距离控制圆外。",
+      "level3_solution": "（1）由勾股定理 $AB=\\sqrt{13}$，由直角三角形斜边中线性质 $CM=AB/2=\\sqrt{13}/2<2$。再比较 $CA=2,CB=3$，得到三点位置。\n（2）因为 $CM<CA<CB$，有一点在圆内等价于最短距离 $CM<r$，有一点在圆外等价于最长距离 $CB>r$。两个端点都会使相应严格条件失败，故取开区间。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "距离与圆的位置"
+      ],
+      "related_ids": [
+        "w06",
+        "v01",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 19 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol5/lec07/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 最远最近距离、外接圆与作圆心",
+      "stem": "（1）一个已知点到圆周上的点的最大距离为 $5\\text{ cm}$，最小距离为 $1\\text{ cm}$，则此圆的半径为 ______。\n（2）在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=10\\text{ cm},BC=24\\text{ cm}$，则它的外接圆的直径为 ______。\n（3）确定已知弧 $AB$ 所在圆的圆心。",
+      "answer": "（1）$2\\text{ cm}$ 或 $3\\text{ cm}$。（2）$26\\text{ cm}$。（3）在弧上另取一点 $X$，弦 $AX,BX$ 的垂直平分线的交点是圆心。",
+      "level1_hint": "最靠近和最远离给定点的圆周点在哪条直线上？",
+      "level2_hint": "最近距离是距离之差的绝对值；构造圆心可使用两条弦的中垂线。",
+      "level3_solution": "（1）设点到圆心距离为 $d$，半径为 $r$。最远和最近点在过圆心的直线上，故 $d+r=5,\\lvert d-r\\rvert=1$。若点在圆外，$d-r=1$，解得 $r=2$；若在圆内，$r-d=1$，解得 $r=3$。距离数据排除点在圆上。\n（2）外接圆以斜边 $AB$ 为直径，$AB=\\sqrt{10^2+24^2}=26\\text{ cm}$。\n（3）在给定弧上选取异于 $A,B$ 的第三点 $X$，作非平行的弦 $AX,BX$ 的垂直平分线，交于 $O$。有 $OA=OX=OB$，而这三点不共线，所以 $O$ 为唯一圆心。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w06",
+        "e11",
+        "e12",
+        "w08"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 19 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol5/lec07/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 等弦的外角平分与三角形外接圆",
+      "stem": "已知 $\\triangle ABC$ 中，$AB=AC$，$D$ 是 $\\triangle ABC$ 外接圆劣弧 $AC$ 上的点（不与点 $A,C$ 重合），延长 $BD$ 至 $E$。\n（1）求证：$AD$ 的延长线平分 $\\angle CDE$。\n（2）若 $\\angle BAC=30^\\circ$，$\\triangle ABC$ 中 $BC$ 边上的高为 $2+\\sqrt3$，求 $\\triangle ABC$ 外接圆的面积。",
+      "answer": "（1）$AD$ 的延长线平分 $\\angle CDE$。（2）$4\\pi$。",
+      "level1_hint": "注意两个圆周角分别截的是优弧还是劣弧。",
+      "level2_hint": "底边的半弦和圆心距组成直角三角形。",
+      "level3_solution": "（1）过 $D$ 延长 $AD$ 到点 $F$。因 $AB=AC$，两条劣弧 $AB,AC$ 相等。点 $D$ 在劣弧 $AC$ 上，所以 $\\angle CDA$ 对着优弧 $CA$，$\\angle ADB$ 对着劣弧 $AB$，两角之和为 $180^\\circ$。于是 $\\angle CDF=180^\\circ-\\angle CDA=\\angle ADB=\\angle FDE$，最后一步用对顶角。\n（2）设外心为 $O$，外接半径为 $R$。三角形三个角为 $30^\\circ,75^\\circ,75^\\circ$，外心在内部且位于 $BC$ 的中垂线上。$\\angle BOC=60^\\circ$，因此 $O$ 到 $BC$ 的距离为 $R\\cos30^\\circ$。$A,O$ 与 $BC$ 的中点依次在同一高度线上，故高度是 $R(1+\\sqrt3/2)=2+\\sqrt3$，解得 $R=2$，面积 $4\\pi$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "弦切角与圆周角",
+        "距离与圆的位置",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "w05",
+        "w10",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 20 页（PDF 第 87 页）",
+      "image_path": "./assets/images/vol5/lec07/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 坐标轴、切线长和圆心角",
+      "stem": "（1）在平面直角坐标系中，以点 $(-1,2)$ 为圆心，$1$ 为半径的圆必与（　）。A．$x$ 轴相交；B．$y$ 轴相交；C．$x$ 轴相切；D．$y$ 轴相切。\n（2）如图，$PA$ 切 $\\odot O$ 于 $A$，$PO$ 交 $\\odot O$ 于 $B$，若 $PA=6,PB=4$，则 $\\odot O$ 的半径是（　）。A．$\\frac52$；B．$\\frac56$；C．$2$；D．$5$。\n（3）如图，半径为 $3\\text{ cm}$ 的 $\\odot O$ 切直线 $AC$ 于 $B$，$AB=3\\text{ cm},BC=\\sqrt3\\text{ cm}$，则 $\\angle AOC$ 的度数是 ______。",
+      "answer": "（1）D。（2）A，$\\frac52$。（3）$75^\\circ$。",
+      "level1_hint": "先从圆心向相关直线作垂线。",
+      "level2_hint": "在每个切点处构造直角三角形，并核对图中的点序。",
+      "level3_solution": "（1）圆心距 $y$ 轴为 $1$，等于半径；距 $x$ 轴为 $2$，大于半径。故圆与 $y$ 轴相切。\n（2）设半径 $r>0$，按图 $P,B,O$ 依次共线，故 $OP=r+4$。切点处 $OA\\perp PA$，由勾股定理 $(r+4)^2=r^2+36$，得到 $r=5/2$。\n（3）切点处 $OB\\perp AC$。$\\tan\\angle AOB=AB/OB=1$，$\\tan\\angle BOC=BC/OB=\\sqrt3/3$，所以分别为 $45^\\circ,30^\\circ$；按图 $B$ 在 $A,C$ 之间，因此两角相加为 $75^\\circ$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "切线的判定与性质",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w06",
+        "w09",
+        "w04",
+        "e11"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 21 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol5/lec07/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 第 1 题 · 平行线判定切线与弦长求半径",
+      "stem": "已知：如图，$AB$ 是 $\\odot O$ 的弦，$\\angle OAB=45^\\circ$，$C$ 是优弧 $AB$ 上一点，$BD\\parallel OA$ 交 $CA$ 延长线于点 $D$，连接 $BC$。\n（1）求证：$BD$ 是 $\\odot O$ 的切线。\n（2）若 $AC=4\\sqrt3,\\angle CAB=75^\\circ$，求 $\\odot O$ 的半径。",
+      "answer": "（1）$BD$ 是 $\\odot O$ 在 $B$ 处的切线。（2）半径 $4$。",
+      "level1_hint": "圆的两条半径和弦组成什么三角形？",
+      "level2_hint": "利用图中的射线次序求弦与半径的夹角。",
+      "level3_solution": "（1）由于 $OA=OB$，$\\angle OBA=\\angle OAB=45^\\circ$，故 $\\angle AOB=90^\\circ$。再由 $BD\\parallel OA$ 得 $BD\\perp OB$，且 $B$ 在圆上，从而 $BD$ 为切线。\n（2）按图 $AO$ 夹在 $AC,AB$ 之间，所以 $\\angle CAO=75^\\circ-45^\\circ=30^\\circ$。设弦 $AC$ 的中点为 $X$，则 $OX\\perp AC$，于是 $AX=OA\\cos30^\\circ$。代入 $AX=2\\sqrt3$，解得 $OA=4$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "w05",
+        "v02",
+        "e31",
+        "e32"
+      ],
+      "source_ref": "讲义 · 例 5 · 第 1 题 · 印刷第 21 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol5/lec07/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 5 · 第 2 题 · 正方形对角线的等距与内切半径",
+      "stem": "如图，已知 $O$ 是正方形 $ABCD$ 对角线上一点，以 $O$ 为圆心、$OA$ 长为半径的 $\\odot O$ 与 $BC$ 相切于 $M$，与 $AB,AD$ 分别相交于 $E,F$。\n（1）求证：$CD$ 与 $\\odot O$ 相切。\n（2）若正方形 $ABCD$ 的边长为 $1$，求 $\\odot O$ 的半径。",
+      "answer": "（1）$CD$ 与 $\\odot O$ 相切。（2）半径 $2-\\sqrt2$。",
+      "level1_hint": "从圆心向正方形两边作垂线。",
+      "level2_hint": "按图将对角线写成一条直线，再比较两种半径表达式。",
+      "level3_solution": "（1）按原图，圆心 $O$ 在对角线 $AC$ 上，所以到直角两边 $BC,CD$ 的距离相同。到 $BC$ 的距离为半径 $OM$，故 $CD$ 到圆心的距离也为半径，$CD$ 与圆相切。\n（2）设 $A=(0,1),B=(0,0),C=(1,0),D=(1,1)$，则 $O=(t,1-t)$，$0<t<1$。半径 $OA=\\sqrt2 t$，到 $BC$ 的距离为 $1-t$，所以 $\\sqrt2 t=1-t$。解得 $t=\\sqrt2-1$，半径 $2-\\sqrt2$。\n编校说明：文字仅写「对角线」，原图明确指 $AC$。若从另一条对角线 $BD$ 出发，同样的距离方程会迫使 $O=D$，并使题图中的交点 $E,F$ 失去应有的区别。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "坐标与垂足",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 5 · 第 2 题 · 印刷第 22 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol5/lec07/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 6 · 斜边直径、三角形中位线与切线",
+      "stem": "如图，$AB=BC$，以 $AB$ 为直径的 $\\odot O$ 交 $AC$ 于点 $D$，过 $D$ 作 $DE\\perp BC$，垂足为 $E$。\n（1）求证：$DE$ 是 $\\odot O$ 的切线。\n（2）作 $DG\\perp AB$ 交 $\\odot O$ 于 $G$，垂足为 $F$，若 $\\angle A=30^\\circ,AB=8$，求弦 $DG$ 的长。",
+      "answer": "（1）$DE$ 为 $\\odot O$ 在 $D$ 处的切线。（2）$4\\sqrt3$。",
+      "level1_hint": "先用直径得到顶点 $B$ 到底边 $AC$ 的高。",
+      "level2_hint": "将垂直于 $BC$ 转换成垂直于过切点的半径。",
+      "level3_solution": "（1）直径所对圆周角为直角，故 $BD\\perp AC$。由 $AB=BC$ 知等腰三角形的顶点 $B$ 的高也是中线，故 $D$ 是 $AC$ 中点。$O$ 是 $AB$ 中点，所以 $OD\\parallel BC$。因 $DE\\perp BC$，有 $DE\\perp OD$，故它是切线。\n（2）在直角 $\\triangle ABD$ 中，$AD=AB\\cos30^\\circ=4\\sqrt3$。在直角 $\\triangle ADF$ 中，$DF=AD\\sin30^\\circ=2\\sqrt3$。经过圆心的直径 $AB$ 垂直于弦 $DG$，故 $DG=2DF=4\\sqrt3$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "弦切角与圆周角",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 22 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol5/lec07/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 7 · 切线长在三角形和梯形中的四种应用",
+      "stem": "（1）如图，$PA,PB,DE$ 分别切 $\\odot O$ 于 $A,B,C$，若 $PO=10$，$\\triangle PDE$ 周长为 $16$，求 $\\odot O$ 的半径。\n（2）梯形 $ABCD$ 中，$AB\\parallel CD$，$O$ 是 $AB$ 上一点，以 $O$ 为圆心的半圆与 $AD,CD,BC$ 都相切。已知 $AD=6,BC=4$，求 $AB$ 的长。\n（3）如右图所示，$\\triangle ABC$ 的内切圆与三边 $AB,BC,CA$ 分别切于 $D,E,F$。$AB=13\\text{ cm},BC=14\\text{ cm},CA=11\\text{ cm}$，求 $AD,BE,CF$ 的长。\n（4）在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ,AC=3,BC=4$，求 $\\triangle ABC$ 内切圆的半径。",
+      "answer": "（1）$6$。（2）$10$。（3）$AD=5\\text{ cm},BE=8\\text{ cm},CF=6\\text{ cm}$。（4）$1$。",
+      "level1_hint": "从同一个外点引出的两条切线有什么关系？",
+      "level2_hint": "梯形一问可把高与圆心到斜腰的距离写成同一个正弦倍数。",
+      "level3_solution": "（1）按图，$PA=PD+DA,PB=PE+EB,DE=DC+EC$。等切线长 $DA=DC,EB=EC$ 使周长等于 $PA+PB=2PA$，故 $PA=8$。在直角 $\\triangle PAO$ 中得到 $OA=\\sqrt{10^2-8^2}=6$。\n（2）设半径 $r$。直线 $CD$ 平行于 $AB$ 且相切，故梯形的高为 $r$。设 $AD$ 与 $AB$ 的内角为 $\\alpha$，高为 $AD\\sin\\alpha$，而 $O$ 到 $AD$ 的距离为 $AO\\sin\\alpha$。两者均为 $r$，故 $AO=AD=6$。同理 $BO=BC=4$，所以 $AB=10$。\n（3）设顶点 $A,B,C$ 到各自邻边切点的距离为 $x,y,z$。同点两切线等长，故 $x+y=13,y+z=14,z+x=11$。加减这三式得到 $x=5,y=8,z=6$，依次即所求。\n（4）斜边 $AB=5$，面积为 $6$。以内心和三边组成三个三角形，高均为 $r$，面积和为 $r(3+4+5)/2=6$，故 $r=1$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线长",
+        "切线的判定与性质",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w04",
+        "w06",
+        "w07",
+        "v03"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 23 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol5/lec07/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 8 · 直径与切线侧的补角",
+      "stem": "如图，$\\triangle ABC$ 内接于 $\\odot O$，$BC$ 是直径，$\\angle B=35^\\circ$，$MN$ 是过 $A$ 点的切线，则 $\\angle C=$ ______，$\\angle CAM=$ ______。",
+      "answer": "第一空 $55^\\circ$；第二空 $145^\\circ$。",
+      "level1_hint": "分清两条方向相反的切线射线。",
+      "level2_hint": "先由直径求直角，再把小弦切角换成所求的补角。",
+      "level3_solution": "第一空：直径 $BC$ 所对的圆周角 $\\angle BAC=90^\\circ$，所以 $\\angle C=90^\\circ-35^\\circ=55^\\circ$。第二空：按图，切线射线 $AN$ 和弦 $AC$ 所夹的弦切角等于 $\\angle ABC=35^\\circ$。由于切线射线 $AM,AN$ 方向相反，$\\angle CAM=180^\\circ-35^\\circ=145^\\circ$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "w05",
+        "v02",
+        "e31",
+        "e32"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 24 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol5/lec07/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 9 · 由两个等角得到线段积",
+      "stem": "如图，已知 $AB$ 是 $\\odot O$ 的直径，直线 $MN$ 切 $\\odot O$ 于点 $C$，$AD\\perp MN$ 于 $D$，$AD$ 交 $\\odot O$ 于 $E$，$AB$ 的延长线交 $MN$ 于点 $P$，求证：$AC^2=AE\\cdot AP$。",
+      "answer": "$AC^2=AE\\cdot AP$。",
+      "level1_hint": "寻找 $AE$ 与半径之间的平行关系。",
+      "level2_hint": "写出两个三角形的对应顶点，检查相似比中的 $AC$。",
+      "level3_solution": "因 $OC\\perp MN$ 且 $AD\\perp MN$，所以 $AE\\parallel OC$。又 $OA=OC$，故 $\\angle EAC=\\angle OCA=\\angle CAO=\\angle CAP$。由弦切角定理，$\\angle ACP=\\angle AEC$，其中取图中切线射线 $CP$ 所对的圆周角。因此 $\\triangle AEC\\sim\\triangle ACP$，得 $AE/AC=AC/AP$，即所证。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "w05",
+        "v02",
+        "e31",
+        "e32"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 24 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol5/lec07/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "例 10 · 弦切角、比例与镜像中点",
+      "stem": "已知：$\\triangle ABC$ 内接于 $\\odot O$，$AE$ 切 $\\odot O$ 于 $A$，$BD$ 平分 $\\angle ABC$ 交 $\\odot O$ 于 $D$、交 $AE$ 于 $E$，$DF\\perp AE$ 于 $F$。求证：\n（1）$\\frac{AB}{AD}=\\frac{AE}{DE}$。\n（2）$AC=2AF$。",
+      "answer": "（1）$AB/AD=AE/DE$。（2）$AC=2AF$。",
+      "level1_hint": "用角平分线找到相等的弦。",
+      "level2_hint": "把从 $D$ 到切线的垂足沿 $AD$ 反射到弦 $AC$ 上。",
+      "level3_solution": "（1）根据弦切角定理 $\\angle EAD=\\angle ABD=\\angle ABE$，$\\angle AED=\\angle BEA$。所以 $\\triangle EAD\\sim\\triangle EBA$，有 $AB/AD=AE/DE$。\n（2）$\\angle ABD=\\angle DBC$，故所对弦 $AD=DC$，并且 $\\angle DAC=\\angle DBC=\\angle DAF$，最后一个等号来自弦切角定理。设 $H$ 是 $F$ 关于 $AD$ 的对称点，则 $H$ 在射线 $AC$ 上、$DH\\perp AC$，且 $AH=AF$。因 $DA=DC$，$H$ 是弦 $AC$ 的中点，因此 $AC=2AH=2AF$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "弦切角与圆周角",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "w05",
+        "w12",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 10 · 印刷第 24 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol5/lec07/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 1 · 半圆的切线与角平分中的高",
+      "stem": "已知：$AB$ 是半圆 $O$ 的直径，点 $C$ 在 $BA$ 的延长线上运动（点 $C$ 与点 $A$ 不重合），以 $OC$ 为直径的半圆 $M$ 与半圆 $O$ 交于点 $D$，$\\angle DCB$ 的平分线与半圆 $M$ 交于点 $E$。\n（1）求证：$CD$ 是半圆 $O$ 的切线。\n（2）作 $EF\\perp AB$ 于点 $F$，猜想 $EF$ 与已有的哪条线段的一半相等，并加以证明。\n（3）在上述条件下，过点 $E$ 作 $CB$ 的平行线交 $CD$ 于点 $N$，当 $NA$ 与半圆 $O$ 相切时，求 $\\angle EOC$ 的正切值。",
+      "answer": "（1）$CD$ 是切线。（2）$EF=OD/2$。（3）$\\tan\\angle EOC=3$。",
+      "level1_hint": "先使用以 $OC$ 为直径的半圆。",
+      "level2_hint": "把 $EF$ 写为半角正弦和余弦的积，比较第三问中的两个正切。",
+      "level3_solution": "（1）因 $D$ 在直径为 $CO$ 的半圆上，$CD\\perp OD$；又 $D$ 在半圆 $O$ 上，所以 $CD$ 在 $D$ 处与半圆相切。\n（2）令 $L=CO,r=OD,\\alpha=\\angle DCO$。直角 $\\triangle CDO$ 给 $\\sin\\alpha=r/L$。在直角 $\\triangle CEO$ 中，$\\angle ECO=\\alpha/2$，故 $CE=L\\cos(\\alpha/2)$。因而 $EF=CE\\sin(\\alpha/2)=L\\sin\\alpha/2=r/2$。\n（3）因 $NA$ 在 $A$ 处相切，$NA\\perp CO$，且 $N$ 离 $CO$ 的高度等于 $EF=r/2$。于是 $\\tan\\alpha=(r/2)/(L-r)$。写 $t=L/r>1$，由 $\\triangle CDO$ 还得 $\\tan\\alpha=1/\\sqrt{t^2-1}$。比较两式，得 $\\sqrt{t^2-1}=2(t-1)$，两边非负，平方后排去 $t=1$，得 $t=5/3$。故 $\\sin\\alpha=3/5,\\cos\\alpha=4/5$，$\\tan(\\alpha/2)=1/3$。因为 $\\angle EOC=90^\\circ-\\alpha/2$，所求为 $3$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "坐标与垂足",
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "w09",
+        "w12",
+        "w13",
+        "w14"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 25 页（PDF 第 92 页）",
+      "image_path": "./assets/images/vol5/lec07/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 2 · 动点四十五度、等腰边界与切线",
+      "stem": "如图 1 所示，在 $\\triangle ABC$ 中，$AB=AC=2,\\angle A=90^\\circ$，$O$ 为 $BC$ 的中点，动点 $E$ 在 $BA$ 边上自由移动，动点 $F$ 在 $AC$ 边上自由移动。\n（1）点 $E,F$ 的移动过程中，$\\triangle OEF$ 是否能成为 $\\angle EOF=45^\\circ$ 的等腰三角形？若能，请指出 $\\triangle OEF$ 为等腰三角形时动点 $E,F$ 的位置，若不能，请说明理由。\n（2）设 $BE=x,CF=y$，若 $\\angle EOF=45^\\circ$，试求 $y$ 关于 $x$ 的函数解析式，并写出 $x$ 的取值范围。\n（3）在满足（2）中的条件时，若以 $O$ 为圆心的圆与 $AB$ 相切（如图 2），试探究直线 $EF$ 与 $\\odot O$ 位置关系，并证明你的结论。",
+      "answer": "（1）能。$(BE,CF)=(1,2),(\\sqrt2,\\sqrt2),(2,1)$。（2）$y=2/x,\\ 1\\le x\\le2$。（3）直线 $EF$ 与 $\\odot O$ 相切。",
+      "level1_hint": "以两条直角边为坐标轴。",
+      "level2_hint": "用数量积与叉积表达四十五度，最后检查端点。",
+      "level3_solution": "取 $A=(0,0),B=(2,0),C=(0,2),O=(1,1)$，写 $x=BE,y=CF$，则 $E=(2-x,0),F=(0,2-y)$。令 $u=1-x,v=1-y$，向量 $\\overrightarrow{OE}=(u,-1),\\overrightarrow{OF}=(-1,v)$ 的数量积为 $-u-v$，叉积绝对值为 $1-uv$。夹角为 $45^\\circ$ 时两者相等，化简得 $xy=2$。反之当 $xy=2$ 且 $0\\le x,y\\le2$ 时，必有 $1\\le x,y\\le2$，数量积为正，故夹角确为 $45^\\circ$。\n（1）若 $OE=OF$，则 $u^2=v^2$。由于 $u,v\\le0$，所以 $x=y=\\sqrt2$。若 $OE=EF$ 或 $OF=EF$，三角形其余两角中有一个也是 $45^\\circ$，第三个角必为直角，位置分别在 $E$ 或 $F$。检验 $\\overrightarrow{EO}\\cdot\\overrightarrow{EF}=(x-1)(x^2-2x+2)/x$，它仅在 $x=1$ 时为零，给出 $(1,2)$；交换两坐标轴得另一组 $(2,1)$。\n（2）上面的等价条件给出 $y=2/x$，范围 $1\\le x\\le2$，两端分别来自 $F=A$ 和 $E=A$。\n（3）半径等于 $O$ 到 $AB$ 的距离 $1$。设 $a=2-x,b=2-y$。若 $a,b>0$，直线 $EF$ 的方程为 $bX+aY=ab$。由 $xy=2$ 得 $a+b=1+ab/2$，所以 $a+b-ab=1-ab/2$ 且 $a^2+b^2=(1-ab/2)^2$。圆心到直线的距离为 $\\lvert a+b-ab\\rvert/\\sqrt{a^2+b^2}=1$，即相切。当一个截距为零时，直线为 $AB$ 或 $AC$，到 $O$ 的距离也为 $1$。\n编校说明：按「在边上自由移动」计入端点；若另行限定边的内部，（1）仅保留 $(\\sqrt2,\\sqrt2)$，（2）的范围改为 $1<x<2$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与垂足",
+        "距离与圆的位置",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "w11",
+        "c01",
+        "w08",
+        "w09"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 26 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol5/lec07/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 3 · 双切线构造比例和半圆弦",
+      "stem": "已知点 $C$ 在以 $AB$ 为直径的 $\\odot O$ 上，过点 $B,C$ 作 $\\odot O$ 的切线，交于点 $P$，连 $AC$。若 $OP=\\frac92 AC$，求 $\\frac{PB}{AC}$ 的值。",
+      "answer": "$3\\sqrt2$。",
+      "level1_hint": "连接两个切点与圆心，再利用两个直角三角形。",
+      "level2_hint": "用同一个半角表示弦 $AC$ 与两种切线相关长度。",
+      "level3_solution": "设半径为 $r$，令 $\\theta=\\angle BOP$。两切线等长且两半径等长，$\\triangle BOP\\cong\\triangle COP$，故 $OP$ 平分 $\\angle BOC$。于是 $\\angle AOC=180^\\circ-2\\theta$，弦长 $AC=2r\\cos\\theta$。在直角 $\\triangle PBO$ 中，$OP=r/\\cos\\theta$ 且 $PB=r\\tan\\theta$。题给比例得 $1/(2\\cos^2\\theta)=9/2$，因角 $\\theta$ 为锐角，$\\cos\\theta=1/3$。代入得 $PB/AC=\\sin\\theta/(2\\cos^2\\theta)=3\\sqrt2$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "切线长",
+        "弦切角与圆周角",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "w12",
+        "w05",
+        "v03",
+        "c02"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 27 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol5/lec07/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 4 · 连续镜像定位第二条切线",
+      "stem": "已知等腰三角形 $\\triangle ABC$ 中，$AB=AC$，$\\angle C$ 的平分线与 $AB$ 边交于点 $P$，$M$ 为 $\\triangle ABC$ 的内切圆 $\\odot I$ 与 $BC$ 边的切点，作 $MD\\parallel AC$，交 $\\odot I$ 于点 $D$。证明：$PD$ 是 $\\odot I$ 的切线。",
+      "answer": "$PD$ 是 $\\odot I$ 在 $D$ 处的切线。",
+      "level1_hint": "这道题里有两条特殊的角平分线。",
+      "level2_hint": "顶角轴证明两切点连线的方向，再用 $CP$ 把已知切线变到新位置。",
+      "level3_solution": "设内切圆在 $AC,AB$ 上的切点分别为 $U,T$。由等腰三角形在顶角平分线两侧对称，切点 $U,T$ 关于该轴对称，故 $UT\\parallel BC$。再关于角平分线 $CP$ 作反射：圆心 $I$ 和点 $P$ 不动，边 $BC$ 与 $CA$ 的射线互换，因此切点 $M$ 映到 $U$，直线 $MD$ 映到过 $U$ 且平行于 $BC$ 的直线 $UT$。两条直线分别与同一个圆交于两个点，故 $D$ 映到 $T$。已知 $PT$ 在边 $AB$ 上并与圆相切，反射后 $PD$ 也与圆相切。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "对称与角平分线",
+        "切线的判定与性质",
+        "切线长"
+      ],
+      "related_ids": [
+        "c02",
+        "w12",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 27 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol5/lec07/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 半径平行找到同一底角",
+      "stem": "如图，$AB$ 为 $\\odot O$ 的直径，$C$ 为 $\\odot O$ 上一点，$AD$ 和过 $C$ 点的切线互相垂直，垂足为 $D$，求证：$AC$ 平分 $\\angle DAB$。",
+      "answer": "$AC$ 平分 $\\angle DAB$。",
+      "level1_hint": "哪条半径也垂直于切线？",
+      "level2_hint": "在圆心和两端点组成的等腰三角形里找相等底角。",
+      "level3_solution": "因为过 $C$ 的切线垂直于 $OC$，又 $AD$ 垂直于该切线，所以 $AD\\parallel OC$，从而 $\\angle DAC=\\angle OCA$。又 $OA=OC$，故等腰 $\\triangle AOC$ 有 $\\angle OCA=\\angle CAO$，且 $O$ 在 $AB$ 上。于是 $\\angle DAC=\\angle CAB$，得到所求的角平分线。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h06",
+        "h15",
+        "c02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 64 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol5/lec07/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 由斜边中垂点证明切线",
+      "stem": "如图，已知 $OA$ 是 $\\odot O$ 的半径，$B$ 是 $OA$ 中点，$BC\\perp OA$，$P$ 是 $OA$ 延长线上一点，且 $PA=AC$。求证：$PC$ 是 $\\odot O$ 的切线。",
+      "answer": "$PC$ 是 $\\odot O$ 在 $C$ 处的切线。",
+      "level1_hint": "连接 $OC$，利用线段中垂线。",
+      "level2_hint": "先求 $\\angle ACO$，再求 $\\angle PCA$。",
+      "level3_solution": "按图 $C$ 在圆上，且 $BC$ 是 $OA$ 的中垂线，故 $CA=CO=OA$，$\\triangle AOC$ 为等边三角形。因 $P$ 在 $OA$ 的延长线上，$\\angle PAC=120^\\circ$。由 $PA=AC$，$\\angle PCA=(180^\\circ-120^\\circ)/2=30^\\circ$。所以 $\\angle PCO=30^\\circ+60^\\circ=90^\\circ$，得到切线。\n编校说明：$C$ 在圆上的条件由原图给出。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h06",
+        "h15",
+        "c02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 64 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol5/lec07/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 两个互补角判定切线",
+      "stem": "如图，$AB$ 是 $\\odot O$ 的直径，$C$ 点在圆上，$CD\\perp AB$ 于 $D$，$P$ 在 $BA$ 延长线上，且 $\\angle PCA=\\angle ACD$。求证：$PC$ 是 $\\odot O$ 的切线。",
+      "answer": "$PC$ 是 $\\odot O$ 在 $C$ 处的切线。",
+      "level1_hint": "把 $\\angle PCA$ 换成直角三角形里的角。",
+      "level2_hint": "连接 $OC$，再比较 $\\angle ACO$ 与 $\\angle CAD$。",
+      "level3_solution": "直角 $\\triangle ACD$ 中 $\\angle ACD=90^\\circ-\\angle CAD$。由 $OA=OC$，$\\angle ACO=\\angle CAO=\\angle CAD$。因 $P,A,O$ 依次共线，从 $C$ 看射线 $CA$ 夹在 $CP,CO$ 之间；于是 $\\angle PCO=\\angle PCA+\\angle ACO=90^\\circ$。半径 $OC$ 垂直于 $PC$，故 $PC$ 相切。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h06",
+        "h15",
+        "c02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 64 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol5/lec07/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 中点投影与切线的坐标验证",
+      "stem": "如图，$AB$ 为 $\\odot O$ 的直径，$BC\\perp AB$，点 $D$ 为圆上一点，$DF\\perp AB$ 于 $F$，点 $E$ 为 $DF$ 的中点，$AE$ 的延长线交 $BC$ 于点 $G$。求证：$DG$ 为 $\\odot O$ 的切线。",
+      "answer": "$DG$ 为 $\\odot O$ 在 $D$ 处的切线。",
+      "level1_hint": "把直径当作横轴，表示 $D,E$ 的坐标。",
+      "level2_hint": "利用 $u^2+v^2=r^2$ 消掉数量积中的 $v^2$。",
+      "level3_solution": "设 $O=(0,0),A=(-r,0),B=(r,0),D=(u,v)$，则 $u^2+v^2=r^2$。由 $E$ 是垂线段的中点，$E=(u,v/2)$；$AE$ 的斜率是 $v/[2(u+r)]$，所以与 $x=r$ 的交点为 $G=(r,rv/(u+r))$。于是 $\\overrightarrow{OD}\\cdot\\overrightarrow{DG}=u(r-u)+v^2[r/(u+r)-1]=u(r-u)-u(r-u)=0$。因此 $DG\\perp OD$，故相切。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "切线的判定与性质",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "h06",
+        "h07",
+        "h08",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 65 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol5/lec07/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 对称的双切线和垂直弦长",
+      "stem": "如图，$AB$ 是 $\\odot O$ 的直径，$BC\\perp AB$ 于点 $B$，连接 $OC$ 交 $\\odot O$ 于点 $E$，弦 $AD\\parallel OC$，弦 $DF\\perp AB$ 于点 $G$。\n（1）求证：点 $E$ 是 $\\widehat{BD}$ 的中点。\n（2）求证：$CD$ 是 $\\odot O$ 的切线。\n（3）若 $\\sin\\angle BAD=\\frac45$，$\\odot O$ 的半径为 $5$，求 $DF$ 的长。",
+      "answer": "（1）点 $E$ 是劣弧 $BD$ 的中点。（2）$CD$ 是切线。（3）$DF=\\frac{48}{5}$。",
+      "level1_hint": "平行使圆周角可以在圆心处找到同样一个角。",
+      "level2_hint": "先找弧的对称轴；第三问使用点 $D$ 到直径的距离。",
+      "level3_solution": "（1）设 $\\theta=\\angle BAD$。$AD\\parallel OC$ 给 $\\angle BOE=\\theta$，而劣弧 $BD$ 所对圆心角为 $\\angle BOD=2\\theta$，故 $\\angle EOD=\\theta$，所以 $E$ 平分劣弧 $BD$。\n（2）由（1），关于 $OC$ 反射使 $B$ 映到 $D$，点 $C$ 和圆心 $O$ 固定。$CB\\perp OB$，反射得到 $CD\\perp OD$，故 $CD$ 是圆的切线。\n（3）直径 $AB$ 垂直于弦 $DF$，故 $DF=2DG=2\\cdot5\\sin(2\\theta)$。$\\theta$ 为锐角，$\\cos\\theta=3/5$，因而 $DF=10\\cdot 2\\cdot(4/5)(3/5)=48/5$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对称与角平分线",
+        "切线的判定与性质",
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "h03",
+        "h05",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 65 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol5/lec07/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 先求弦的半长再判定相离",
+      "stem": "如图，$BC$ 是半圆 $O$ 的直径，点 $D$ 是半圆上的一点，过点 $D$ 作 $\\odot O$ 的切线 $AD$，$BA\\perp DA,BC=10,AD=4$，那么直线 $CE$ 与以点 $O$ 为圆心，$\\frac52$ 为半径的圆的位置关系是 ______。",
+      "answer": "相离。",
+      "level1_hint": "先证明切点半径平行于弦 $BE$。",
+      "level2_hint": "原圆的半弦可以给出圆心到 $CE$ 的垂距。",
+      "level3_solution": "按图 $E$ 是 $BA$ 与原半圆除 $B$ 外的交点。切线 $AD\\perp OD$，又 $BA\\perp DA$，所以 $OD\\parallel BA$。设 $H$ 为 $O$ 到 $BE$ 的垂足，则 $OH=AD=4$。原圆半径 $5$，所以半弦 $HE=\\sqrt{5^2-4^2}=3$。直径 $BC$ 使 $CE\\perp BE$，因此 $O$ 到 $CE$ 的距离即 $HE=3>5/2$，故相离。\n编校说明：原题在文字中未定义点 $E$，其位置由原图给出。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "切线的判定与性质",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "h04",
+        "h06",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 66 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol5/lec07/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 切线长与周长的三个填空",
+      "stem": "（1）如图，$\\odot O$ 是 $\\triangle ABC$ 的内切圆，$D,E,F$ 是切点，$AB=18\\text{ cm},BC=20\\text{ cm},AC=12\\text{ cm}$，又直线 $MN$ 切 $\\odot O$ 于 $G$，交 $AB,BC$ 于 $M,N$，则 $\\triangle BMN$ 的周长为 ______。\n（2）$\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ,AC=6,BC=8$，则 $\\triangle ABC$ 的内切圆半径 $r=$ ______。\n（3）等腰梯形 $ABCD$ 外切于圆，且中位线 $MN$ 的长为 $10$，那么这个等腰梯形的周长是 ______。",
+      "answer": "（1）$26\\text{ cm}$。（2）$2$。（3）$40$。",
+      "level1_hint": "把每个顶点到两个切点的距离标成同一个数。",
+      "level2_hint": "围成的小三角形周长可以重新拼成从 $B$ 引出的两条切线长。",
+      "level3_solution": "（1）$BF=BD=(AB+BC-AC)/2=13\\text{ cm}$，这是由各顶点相邻两切线长相等得到的。按图 $MF=MG,ND=NG$，且 $G$ 在 $MN$ 之间，故周长 $BM+BN+MN=BF+BD=26\\text{ cm}$。\n（2）斜边 $\\sqrt{6^2+8^2}=10$，面积 $6\\cdot8/2=24$，半周长 $12$。内心到三边距离为 $r$，所以面积为 $12r$，即 $r=2$。\n（3）中位线为两底之和的一半，因此两底之和为 $20$。把两底各自分成从顶点到切点的线段，同一个顶点的两段相等，所以两底之和等于两腰之和，周长为 $40$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "切线长",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h08",
+        "h15",
+        "c02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 66 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol5/lec07/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "补充练习 · 练习 1 · 等腰梯形底边跨越圆周",
+      "stem": "已知：四边形 $ABCD$ 中，$AB\\parallel CD,AD=BC,\\angle BAD=135^\\circ,AB=20,CD=40$，以 $A$ 为圆心，$AB$ 长为半径作圆。求证：在 $\\odot A$ 上、$\\odot A$ 内、$\\odot A$ 外都有线段 $DC$ 上的点。",
+      "answer": "三种位置在线段 $DC$ 上都能取得。",
+      "level1_hint": "从短底的端点向长底作垂线。",
+      "level2_hint": "把长底上的任意点写成 $(x,10)$ 后逐种构造。",
+      "level3_solution": "以 $A=(0,0),B=(20,0)$ 建系，取长底在上方。等腰梯形的长底向两侧各伸出 $(40-20)/2=10$，又 $\\angle BAD=135^\\circ$，所以高为 $10$，可取 $D=(-10,10),C=(30,10)$。$(0,10)$ 到 $A$ 距离为 $10$，在圆内；$(10\\sqrt3,10)$ 到 $A$ 距离为 $20$，在圆上；$C$ 到 $A$ 距离为 $10\\sqrt{10}>20$，在圆外，且三点都在线段上。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "h13",
+        "e13",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 67 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol5/lec07/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 2 · 矩形切圆与点到圆周最短距离",
+      "stem": "定义：定点 $A$ 与 $\\odot O$ 上的任意一点之间的距离的最小值称为点 $A$ 与 $\\odot O$ 之间的距离。如图，现有一矩形 $ABCD,AB=14\\text{ cm},BC=12\\text{ cm}$，$\\odot K$ 与矩形的边 $AB,BC,CD$ 分别相切于点 $E,F,G$，则点 $A$ 与 $\\odot K$ 的距离为 ______。",
+      "answer": "$4\\text{ cm}$。",
+      "level1_hint": "平行两边之间的距离是圆的什么量？",
+      "level2_hint": "求出圆心到 $A$ 的距离之后，再求最短距离。",
+      "level3_solution": "因为圆与相距 $12\\text{ cm}$ 的两条平行边 $AB,CD$ 均相切，半径是 $6\\text{ cm}$。取 $B=(0,0),A=(14,0),C=(0,12)$，由三边相切与图中圆的位置得 $K=(6,6)$，所以 $AK=\\sqrt{8^2+6^2}=10$。$A$ 在圆外，沿 $AK$ 方向的近侧圆周点取得最小距离 $10-6=4\\text{ cm}$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h04",
+        "h12",
+        "h13",
+        "e13"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 67 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol5/lec07/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 3 · 斜边就是外接圆直径",
+      "stem": "设 $\\mathrm{Rt}\\triangle ABC$ 的两条直角边长分别为 $3,4$，则此直角三角形的外接圆半径为 ______。",
+      "answer": "$\\frac52$。",
+      "level1_hint": "斜边中点到三个顶点的距离相等。",
+      "level2_hint": "先求斜边，再取它的一半。",
+      "level3_solution": "先用勾股定理求出斜边长为 $\\sqrt{3^2+4^2}=5$。直角三角形的斜边中点到三个顶点的距离相等，且该中点到斜边两端的距离均为斜边的一半，因此它是外心，半径为 $5/2$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "h03",
+        "h12",
+        "h13",
+        "h14"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 67 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol5/lec07/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 4 · 等腰三角形的外接半径",
+      "stem": "$\\triangle ABC$ 中，$AB=AC=10,BC=12$，则其外接圆的半径为 ______。",
+      "answer": "$\\frac{25}{4}$。",
+      "level1_hint": "外心一定在等腰三角形的对称轴上。",
+      "level2_hint": "用外心到一个底角顶点与到顶角的距离相等列方程。",
+      "level3_solution": "设 $M$ 为 $BC$ 中点，则 $AM\\perp BC$，且 $AM=\\sqrt{10^2-6^2}=8$。取 $M=(0,0),A=(0,8),B=(-6,0)$。外心在 $AM$ 所在直线上，设为 $O=(0,t)$。由 $OA^2=OB^2$ 得 $(8-t)^2=36+t^2$，解得 $t=7/4$。故外接半径 $OA=8-7/4=25/4$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h13",
+        "c01",
+        "e13",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 68 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol5/lec07/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 5 · 双切线与等腰三角形底角",
+      "stem": "如图，等腰三角形 $ABC$ 内接于 $\\odot O,AB=AC$，过 $B,C$ 分别作 $\\odot O$ 的切线，这两条切线相交于点 $D$，若 $\\angle BDC=100^\\circ$，则 $\\angle ABC$ 的度数是 ______。",
+      "answer": "按原图为 $70^\\circ$。",
+      "level1_hint": "切点半径与切线组成两个直角。",
+      "level2_hint": "求顶角之前先判断 $A$ 在哪一段弧上。",
+      "level3_solution": "连接 $OB,OC$，两切点处均成直角，所以四边形 $OBDC$ 的角和给 $\\angle BOC=180^\\circ-100^\\circ=80^\\circ$。按图 $A$ 在优弧 $BC$ 上，故 $\\angle BAC=40^\\circ$。因 $AB=AC$，底角各为 $(180^\\circ-40^\\circ)/2=70^\\circ$。\n编校说明：若去掉原图的优弧限制，$A$ 也可取劣弧中点，顶角为 $140^\\circ$，此时底角为 $20^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h12",
+        "h14",
+        "h15",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 68 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol5/lec07/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 6 · 由弦切角回推两切线夹角",
+      "stem": "若 $AB$ 为 $\\odot O$ 的直径，$PM,PA$ 与 $\\odot O$ 相切于 $C,A$，$\\angle BCM=32^\\circ$，则 $\\angle P$ 等于 ______。",
+      "answer": "$64^\\circ$。",
+      "level1_hint": "弦切角 $\\angle BCM$ 对应哪一个圆周角？",
+      "level2_hint": "连接两个切点与圆心，利用两组角互补。",
+      "level3_solution": "由弦切角定理，图中的 $\\angle BCM$ 等于圆周角 $\\angle BAC=32^\\circ$，所以 $\\angle BOC=64^\\circ$。直径给 $\\angle AOC=180^\\circ-64^\\circ=116^\\circ$。因为 $OA\\perp PA,OC\\perp PC$，四边形 $AOPC$ 的角和给 $\\angle P=180^\\circ-116^\\circ=64^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h12",
+        "e33",
+        "h05",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 68 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol5/lec07/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 7 · 切弦的交点中点与斜率",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle B=90^\\circ$，$O$ 是 $AB$ 上一点，以 $O$ 为圆心，$OB$ 为半径的圆与 $AB$ 交于点 $E$，与 $AC$ 切于点 $D$，直线 $ED$ 交 $BC$ 的延长线于 $F$，求证：\n（1）$BC=FC$。\n（2）若 $AD:AE=2:1$，求 $\\tan\\angle F$ 的值。",
+      "answer": "（1）$BC=FC$。（2）$\\tan\\angle F=\\frac12$。",
+      "level1_hint": "把圆的直径和三角形的两条直角边放到坐标轴上。",
+      "level2_hint": "切点处的垂直关系给出坐标，也给出第二问所需的长度乘积。",
+      "level3_solution": "（1）取 $B=(0,0),O=(-r,0),E=(-2r,0)$，令 $\\theta$ 为 $AC$ 与横轴正向的锐夹角。半径 $OD$ 垂直于 $AC$，所以 $D=(-r-r\\sin\\theta,r\\cos\\theta)$。因此 $ED$ 的斜率 $\\cos\\theta/(1-\\sin\\theta)=(1+\\sin\\theta)/\\cos\\theta$，令该值为 $k$，则 $F=(0,2rk)$。直线 $AC$ 斜率为 $\\tan\\theta$，故 $C$ 的纵坐标为 $r\\cos\\theta+r(1+\\sin\\theta)\\tan\\theta=rk$。点 $C$ 平分 $BF$，即 $BC=FC$。\n（2）切点直角给 $AD^2=AO^2-r^2=(AO-r)(AO+r)=AE\\cdot AB$。由 $AD=2AE$ 得 $AB=4AE=4(AB-2r)$，所以 $AB=8r/3$，$AO=5r/3$。直角 $\\triangle ADO$ 中 $\\sin\\theta=r/AO=3/5$，$\\cos\\theta=4/5$，因此 $k=2$。$F$ 处的角与 $ED$ 的倾斜角互余，故正切为 $1/k=1/2$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与垂足",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h12",
+        "h06",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 7 · 印刷第 69 页（PDF 第 71 页）",
+      "image_path": "./assets/images/vol5/lec07/w14.webp"
+    },
+    {
+      "id": "v01",
+      "title": "最大最小距离中的两种点位置",
+      "stem": "点 $P$ 到圆周点的最大距离为 $13$，最小距离为 $5$，求圆半径和 $P$ 到圆心距离的所有可能。",
+      "answer": "圆半径 $4$、圆心距 $9$，或圆半径 $9$、圆心距 $4$。",
+      "level1_hint": "用圆心到点的距离表达两个极值。",
+      "level2_hint": "判断差的符号前需要检验点的两个位置。",
+      "level3_solution": "设半径与圆心距分别为 $r,d$。通过圆心的直线在圆周上给出两个极值，所以 $r+d=13,\\lvert r-d\\rvert=5$。在 $P$ 位于圆内时 $r-d=5$，得 $(r,d)=(9,4)$；位于圆外时 $d-r=5$，得 $(4,9)$。二者均满足原始距离。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "距离与圆的位置"
+      ],
+      "related_ids": [
+        "h03",
+        "w06",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "两处切点和一条直径",
+      "stem": "以 $AB$ 为直径的圆上有点 $C$。在 $A,C$ 处作的切线交于 $P$。若 $\\angle ABC=48^\\circ$，求 $\\angle APC$。",
+      "answer": "$84^\\circ$。",
+      "level1_hint": "半径与切线交点产生两个直角。",
+      "level2_hint": "用圆周角先找到两个半径之间的夹角。",
+      "level3_solution": "由于 $\\angle ABC=48^\\circ<90^\\circ$，它所截的劣弧 $AC$ 对应圆心角 $\\angle AOC=96^\\circ$。在四边形 $AOCP$ 中， $\\angle OAP=\\angle OCP=90^\\circ$，故另外两角互补，$\\angle APC=180^\\circ-96^\\circ=84^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "切线的判定与性质",
+        "弦切角与圆周角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10",
+        "w05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "切线长与弦长的差",
+      "stem": "圆外点 $P$ 引切线 $PA,PB$，圆心为 $O$，已知 $OP=13,OA=5$。求 $PA$ 和切点连线 $AB$ 的长。",
+      "answer": "$PA=12,AB=120/13$。",
+      "level1_hint": "切点到两条对称轴的距离可以用同一个直角三角形算出。",
+      "level2_hint": "先求直角三角形面积，再以 $OP$ 为底。",
+      "level3_solution": "直角 $\\triangle OAP$ 给 $PA=\\sqrt{13^2-5^2}=12$。由两切点相对于 $OP$ 对称，$OP$ 垂直平分 $AB$，设交点为 $H$。对直角 $\\triangle OAP$ 用面积求斜边高，得 $AH=OA\\cdot PA/OP=60/13$，所以 $AB=120/13$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "切线长",
+        "对称与角平分线",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "h06",
+        "h08",
+        "h13",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "找圆心到竖直线的垂距",
+      "stem": "圆心为 $(3,4)$，半径为 $3$。判断圆与 $y$ 轴的位置关系。",
+      "answer": "与纵轴相切。",
+      "level1_hint": "纵轴上的点具有怎样的横坐标？",
+      "level2_hint": "取与圆心同一高度的轴上点作垂足。",
+      "level3_solution": "到纵轴的垂足为 $(0,4)$，所以圆心到纵轴的垂直距离是 $\\lvert 3\\rvert=3$。将它与半径 $3$ 比较，可得直线与圆相切。整个判断只取垂直方向的距离，纵坐标由垂足继承。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w06",
+        "h02",
+        "h04",
+        "h13"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "找圆心到竖直线的垂距",
+      "stem": "圆心为 $(5,12)$，半径为 $6$。判断圆与 $y$ 轴的位置关系。",
+      "answer": "与纵轴相交。",
+      "level1_hint": "纵轴上的点具有怎样的横坐标？",
+      "level2_hint": "取与圆心同一高度的轴上点作垂足。",
+      "level3_solution": "到纵轴的垂足为 $(0,12)$，所以圆心到纵轴的垂直距离是 $\\lvert 5\\rvert=5$。将它与半径 $6$ 比较，可得直线与圆相交。整个判断只取垂直方向的距离，纵坐标由垂足继承。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "w06",
+        "h02",
+        "h04",
+        "h13"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "找圆心到竖直线的垂距",
+      "stem": "圆心为 $(7,24)$，半径为 $6$。判断圆与 $y$ 轴的位置关系。",
+      "answer": "与纵轴相离。",
+      "level1_hint": "纵轴上的点具有怎样的横坐标？",
+      "level2_hint": "取与圆心同一高度的轴上点作垂足。",
+      "level3_solution": "到纵轴的垂足为 $(0,24)$，所以圆心到纵轴的垂直距离是 $\\lvert 7\\rvert=7$。将它与半径 $6$ 比较，可得直线与圆相离。整个判断只取垂直方向的距离，纵坐标由垂足继承。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足"
+      ],
+      "related_ids": [
+        "h13",
+        "w08",
+        "w09",
+        "w11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "用边长求切线的一段",
+      "stem": "$\\triangle ABC$ 的内切圆与 $AB,AC$ 分别相切于 $E,F$，已知 $BC=5,CA=5,AB=8$，求 $AE,AF$。",
+      "answer": "$AE=AF=4$。",
+      "level1_hint": "同一顶点的两段切线长相等。",
+      "level2_hint": "把与顶点 $A$ 相邻的两边相加，再减去它的对边。",
+      "level3_solution": "设顶点 $A,B,C$ 的两段相等切线长分别为 $u,v,w$。将三条边按切点分段，得 $u+v=8,v+w=5,w+u=5$。第一、第三式相加再减第二式得 $2u=8+5-5$，因此 $AE=AF=u=4$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "切线长"
+      ],
+      "related_ids": [
+        "h08",
+        "w07",
+        "v03",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "用边长求切线的一段",
+      "stem": "$\\triangle ABC$ 的内切圆与 $AB,AC$ 分别相切于 $E,F$，已知 $BC=9,CA=10,AB=11$，求 $AE,AF$。",
+      "answer": "$AE=AF=6$。",
+      "level1_hint": "同一顶点的两段切线长相等。",
+      "level2_hint": "把与顶点 $A$ 相邻的两边相加，再减去它的对边。",
+      "level3_solution": "设顶点 $A,B,C$ 的两段相等切线长分别为 $u,v,w$。将三条边按切点分段，得 $u+v=11,v+w=9,w+u=10$。第一、第三式相加再减第二式得 $2u=11+10-9$，因此 $AE=AF=u=6$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "切线长"
+      ],
+      "related_ids": [
+        "h08",
+        "w07",
+        "v03",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "用边长求切线的一段",
+      "stem": "$\\triangle ABC$ 的内切圆与 $AB,AC$ 分别相切于 $E,F$，已知 $BC=13,CA=14,AB=15$，求 $AE,AF$。",
+      "answer": "$AE=AF=8$。",
+      "level1_hint": "同一顶点的两段切线长相等。",
+      "level2_hint": "把与顶点 $A$ 相邻的两边相加，再减去它的对边。",
+      "level3_solution": "设顶点 $A,B,C$ 的两段相等切线长分别为 $u,v,w$。将三条边按切点分段，得 $u+v=15,v+w=13,w+u=14$。第一、第三式相加再减第二式得 $2u=15+14-13$，因此 $AE=AF=u=8$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "切线长"
+      ],
+      "related_ids": [
+        "h14",
+        "h15",
+        "h08",
+        "w07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "两条切线夹角由弦切角决定",
+      "stem": "$AB$ 是圆的一条弦，$A$ 处切线与 $AB$ 的锐夹角为 $25^\\circ$。两端点处切线交于 $P$，求 $\\angle APB$。",
+      "answer": "$130^\\circ$。",
+      "level1_hint": "先确认锐夹角对应的是劣弧还是优弧。",
+      "level2_hint": "把两切线的夹角放到有两个直角的四边形里。",
+      "level3_solution": "弦切角定理给出劣弧 $AB$ 对应的圆周角为 $25^\\circ$，于是圆心角 $\\angle AOB=2\\cdot25^\\circ$。两个切点处的角都是直角，故四边形 $AOBP$ 的另两角互补，得 $\\angle APB=180^\\circ-2\\cdot25^\\circ=130^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10",
+        "w05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "两条切线夹角由弦切角决定",
+      "stem": "$AB$ 是圆的一条弦，$A$ 处切线与 $AB$ 的锐夹角为 $37^\\circ$。两端点处切线交于 $P$，求 $\\angle APB$。",
+      "answer": "$106^\\circ$。",
+      "level1_hint": "先确认锐夹角对应的是劣弧还是优弧。",
+      "level2_hint": "把两切线的夹角放到有两个直角的四边形里。",
+      "level3_solution": "弦切角定理给出劣弧 $AB$ 对应的圆周角为 $37^\\circ$，于是圆心角 $\\angle AOB=2\\cdot37^\\circ$。两个切点处的角都是直角，故四边形 $AOBP$ 的另两角互补，得 $\\angle APB=180^\\circ-2\\cdot37^\\circ=106^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10",
+        "w05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "两条切线夹角由弦切角决定",
+      "stem": "$AB$ 是圆的一条弦，$A$ 处切线与 $AB$ 的锐夹角为 $68^\\circ$。两端点处切线交于 $P$，求 $\\angle APB$。",
+      "answer": "$44^\\circ$。",
+      "level1_hint": "先确认锐夹角对应的是劣弧还是优弧。",
+      "level2_hint": "把两切线的夹角放到有两个直角的四边形里。",
+      "level3_solution": "弦切角定理给出劣弧 $AB$ 对应的圆周角为 $68^\\circ$，于是圆心角 $\\angle AOB=2\\cdot68^\\circ$。两个切点处的角都是直角，故四边形 $AOBP$ 的另两角互补，得 $\\angle APB=180^\\circ-2\\cdot68^\\circ=44^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "弦切角与圆周角",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h12",
+        "w12",
+        "w13",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "坐标双切线求两种圆与截弦端点",
+      "stem": "一个圆的圆心在第一象限，同时与两坐标轴相切并经过点 $P=(4,2)$。求所有合适的半径，以及水平线 $y=2$ 与每个圆除 $P$ 外的交点。",
+      "answer": "半径 $2$ 时另一点为 $(0,2)$；半径 $10$ 时另一点为 $(16,2)$。",
+      "level1_hint": "两坐标轴相切固定圆心的一种坐标形式。",
+      "level2_hint": "替另一个交点找水平弦的中垂线。",
+      "level3_solution": "设半径 $r>0$，双相切及第一象限给圆心 $O=(r,r)$。条件 $OP=r$ 变为 $(4-r)^2+(2-r)^2=r^2$，即 $r^2-12r+20=(r-2)(r-10)=0$。两个正根均满足距离条件。圆被水平直线截出的弦关于直线 $x=r$ 对称，所以另一点为 $(2r-4,2)$，依次代入得到 $(0,2),(16,2)$。两个另一点均异于 $P$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "距离与圆的位置",
+        "坐标与垂足",
+        "对称与角平分线"
+      ],
+      "related_ids": [
+        "h13",
+        "w11",
+        "w08",
+        "w09"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "可动第三切线截角三角形的面积上限",
+      "stem": "从圆外点 $P$ 引切线 $PA,PB$，两切点为 $A,B$，$PA=PB=12,\\angle APB=60^\\circ$。一条经过圆的切线与线段 $PA,PB$ 的内部相交于 $U,V$，圆在 $P$ 关于直线 $UV$ 的另一侧。求 $\\triangle PUV$ 面积的最大值及取等时的 $PU,PV$。",
+      "answer": "面积最大为 $16\\sqrt3$，且 $PU=PV=8$。",
+      "level1_hint": "用三个顶点的切线段关系，将第三边用两条邻边表示。",
+      "level2_hint": "余弦定理化出两个正因子的定积，比较它们的和。",
+      "level3_solution": "设 $s=PU,t=PV$。由切线长相等，$UV=(12-s)+(12-t)=24-s-t$。另一方面余弦定理给 $UV^2=s^2+t^2-st$，所以 $st=16(s+t)-192$，亦即 $(16-s)(16-t)=64$。因两因子为正，均值不等式得 $32-s-t\\ge16$，故 $s+t\\le16$，从而 $st\\le64$。面积 $st\\sin60^\\circ/2\\le16\\sqrt3$。取等需 $s=t=8$。这时 $UV$ 垂直于角平分线，距 $P$ 为 $8\\cos30^\\circ=4\\sqrt3$；原圆心距 $P$ 为 $12/\\cos30^\\circ=8\\sqrt3$，半径为 $4\\sqrt3$，所以这条线确在圆的近侧相切，取等可行。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "切线长",
+        "对称与角平分线",
+        "切线的判定与性质"
+      ],
+      "related_ids": [
+        "h15",
+        "h14",
+        "w12",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "距离与圆的位置",
+      "when": "圆心到点、到直线的距离已知，或需逆向确定圆。",
+      "content": "分别比较圆心距与半径，算最短距离时核对绝对值、位置与开闭端点。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h13",
+        "w06",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "切线的判定与性质",
+      "when": "需要判定已知直线是切线，或利用切线制造垂直。",
+      "content": "圆心到直线的距离等于半径，或直线经过圆上一点并垂直于该点的半径。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h12",
+        "h15",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w09",
+        "w12",
+        "w13",
+        "w14",
+        "v02",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "切线长",
+      "when": "一个顶点同时向圆引两条切线，或存在内切多边形。",
+      "content": "从同一外点引出的两条切线长相等。把多边形边按切点拆开，再合并同长线段。",
+      "question_ids": [
+        "h08",
+        "h14",
+        "h15",
+        "w07",
+        "v03",
+        "e21",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    },
+    {
+      "title": "弦切角与圆周角",
+      "when": "图中同时出现弦、切线、圆周角或圆心角。",
+      "content": "先辨认弦截哪一段弧，再用弦切角定理、圆心角倍角或取补角。",
+      "question_ids": [
+        "h03",
+        "h05",
+        "h07",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h14",
+        "w05",
+        "w10",
+        "w12",
+        "w13",
+        "v02",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "坐标与垂足",
+      "when": "需要距离、斜率、投影，或必须分类讨论动点位置。",
+      "content": "将直径、对称轴或垂直的直线设为坐标轴，用正交投影与数量积写条件。",
+      "question_ids": [
+        "h02",
+        "h04",
+        "h06",
+        "h07",
+        "h08",
+        "h12",
+        "h13",
+        "w04",
+        "w06",
+        "w08",
+        "w09",
+        "w11",
+        "w14",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "对称与角平分线",
+      "when": "圆图中出现等腰三角形、角平分线或者两条等长切线。",
+      "content": "用对称注明固定点与对应切点，利用等角、等距或对应直线完成论证。",
+      "question_ids": [
+        "h03",
+        "h06",
+        "h11",
+        "h13",
+        "h14",
+        "h15",
+        "w01",
+        "w02",
+        "w03",
+        "w05",
+        "w11",
+        "w12",
+        "v03",
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

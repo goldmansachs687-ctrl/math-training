@@ -1,0 +1,1583 @@
+{
+  "id": "lec08",
+  "title": "圆幂定理",
+  "handout_summary": [
+    {
+      "title": "相交弦乘积",
+      "content": "对同一条弦取从交点到两端的距离。垂径能将其中的两段化成一段的平方。"
+    },
+    {
+      "title": "割线与切线乘积",
+      "content": "两割线的近远段乘积相等，切线段平方等于同一圆外点的完整近远段乘积。"
+    },
+    {
+      "title": "有向圆幂与等幂",
+      "content": "有向圆幂等于圆心距平方减半径平方。用其绝对值表示普通线段长度的积。"
+    },
+    {
+      "title": "圆周角与相似",
+      "content": "依次找对顶角、弦切角与同弦圆周角，明确相似三角形的顺序。"
+    },
+    {
+      "title": "坐标与点序",
+      "content": "沿关键直线设坐标或正参数，计算后用点序排除不合条件的根。"
+    },
+    {
+      "title": "直径与正射影",
+      "content": "用直径所对圆周角为直角，结合垂径平分弦、勾股或斜边射影关系。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview97",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 97,
+          "image_path": "./assets/images/vol5/lec08/overview97.webp",
+          "caption": "知识互联网"
+        },
+        {
+          "page": 97,
+          "text": "圆幂定理 → 相交弦定理、切割线定理和割线定理；圆幂定理的初步应用。"
+        }
+      ]
+    },
+    {
+      "id": "guide98",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 相交弦定理、切割线定理和割线定理",
+      "blocks": [
+        {
+          "page": 98,
+          "image_path": "./assets/images/vol5/lec08/guide98.webp",
+          "caption": "板块一 · 相交弦定理、切割线定理和割线定理"
+        },
+        {
+          "page": 98,
+          "text": "1．相交弦定理：圆内的两条相交弦被交点分成的两条线段长的乘积相等。相交弦定理的推论：如果弦与直径垂直相交，那么弦的一半是它分直径所成的两条线段的比例中项。\n2．切割线定理：从圆外一点引圆的切线和割线，切线长是这点到割线与圆交点的两条线段长的比例中项。\n3．割线定理：从圆外一点引圆的两条割线，这一点到每条割线与圆的交点的两条线段长的积相等。\n圆幂定理反映了圆内的线段的比例关系。我们应当熟悉配图中的基本图形。"
+        }
+      ]
+    },
+    {
+      "id": "guide101",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 圆幂定理的初步应用",
+      "blocks": [
+        {
+          "page": 101,
+          "image_path": "./assets/images/vol5/lec08/guide101.webp",
+          "caption": "板块二 · 圆幂定理的初步应用"
+        },
+        {
+          "page": 101,
+          "text": "可把切割线定理看作割线定理的极限情形。过 $P$ 的两条直线分别与圆 $O$ 相交于 $A,B$ 和 $C,D$，则有 $PA\\cdot PB=PC\\cdot PD$。考虑经过 $P$ 点与圆心 $O$ 的直线，设 $PO$ 交 $\\odot O$ 于 $M,N$，$R$ 为圆的半径，则\n$PA\\cdot PB=PC\\cdot PD=PM\\cdot PN=(OP+R)\\lvert OP-R\\rvert=\\lvert OP^2-R^2\\rvert$。\n$OP^2-R^2$ 即为 $P$ 对圆 $O$ 的幂。点在圆外时为正，在圆内时为负，在圆上时为零。"
+        },
+        {
+          "page": 101,
+          "note": "编校说明：正负是有向圆幂的性质；从同一个点量出的两条普通长度相乘始终非负，等于圆幂的绝对值。若 $P=O$，可将原文所述的直线 $PO$ 取为任一直径所在的直线。"
+        }
+      ]
+    },
+    {
+      "id": "reading106",
+      "book": "handout",
+      "kind": "reading",
+      "title": "网球马拉松的概率",
+      "blocks": [
+        {
+          "page": 106,
+          "text": "2010 年温网首轮，美国大炮伊斯内尔和法国选手马胡，两人联手演绎了一场史上耗时最长的比赛，共计打了 665 分钟，光是决胜盘就打了 491 分钟。那网球比赛里这种“没完没了”的拉锯战出现的机会到底有多大？其实我们可以用一个简单的数学模型算一下。\n首先需要解释的是：到底是什么导致一场网球比赛开始“没完没了”？\n按温网男子网球单打规则，运动员每胜 1 球得 1 分，先胜 4 分者胜 1 局。但遇双方各得 3 分时，则为“平分”。“平分”后，一方先得 1 分时，为“接球占先”或“发球占先”。占先后再得 1 分，才算胜一局。\n一方先胜 6 局为胜一盘，但遇双方各得 5 局时，一方必须净胜两局才算胜一盘。当一盘的局数为 6 平时，进入决胜局，先得 7 分为胜该局及该盘。比赛采取的是五盘三胜制，先胜三盘者获得最终胜利。\n如果在前四盘中双方打平，且在第 5 盘决胜盘的比分达到 $5:5$ 时，则不再“抢七”，开始采取长盘制：一位选手领先另外一位选手两局才可以分出胜负。通常都是因为双方在长盘中每两局互胜一局，导致拉锯由此开始。\n在长盘每两局中，两个球员各拥有一个发球局。而网球选手基本都能很好地把握自己的发球局。\n如果运动员在一局里始终拥有发球权，则称本局为其发球局，网球比赛中双方会交替有发球局。一般而言，运动员在自己的发球局里得分成功率都很高，资料显示，伊斯内尔和马胡特两位选手在遇到体重相当的选手时，发球局的得分率都在 $p=75\\%$ 左右。\n把 $p=0.75$ 代入相应的概率公式就会发现，两位运动员在各自的发球局中，整局获胜的概率明显高过单个球的得分成功率，达到 95%，优势明显。换言之，也就是说在对方发球局中，如果想破发，平均每 20 次才会有一次机会。这表明，通常球员都可以成功拿下自己的发球局。\n之所以形成拉锯战，无非是因为双方都能稳稳赢下自己的发球局，每两局都互有胜负。所以，一场马拉松式的比赛结束条件就是——不仅要保住自己的发球局，还必须拿下之后的破发局。倘若双方都迟迟不能破发，那比赛就只能一直纠缠下去。\n由此可见，马拉松式比赛出现的概率和当长盘出现后它能延续多久这个问题是等价的。让我们根据这个思路往下思考：\n当在决胜盘中比分达到了 $5:5$ 后，比赛进入长盘，双方轮流拥有发球局。假设从第 11 局开始，以后经过 $n$ 局才能分出胜负，那么 $n$ 的概率应当为几何分布 $P^{n-1}(1-P)$，所以比赛可以在第 $n$ 局之前结束的概率就是 $1-P^n$。\n在 2010 年的那一场长盘中，双方一共进行了 138 局，即 $n=128$，可以看到，当双方发球局的优势真的达到了 95% 时，长盘局数大于等于 128 的可能性是 0.14%，约 700 分之一；而在现实情况中，由于种种原因（比如体力），选手发球局的胜率会有所降低，当发球局平均胜率降到 90% 时（注意这个胜率依然很高），那么出现 138 局长盘的概率就只有 72 万分之一了。\n这表明，即使两位选手势均力敌，将比赛又拖到长盘，并且都能在自己的发球局中稳定发挥，按照上述的分析与计算，拉锯战出现的概率也是非常之低的。看来，一场马拉松式的网球比赛也不是随随便便就能碰到的。"
+        },
+        {
+          "page": 106,
+          "image_path": "./assets/images/vol5/lec08/reading106.webp",
+          "caption": "网球马拉松的概率"
+        },
+        {
+          "page": 106,
+          "note": "编校说明：按本文从 $5:5$ 起的模型，设每一分独立、发球方赢一分的概率为 $p$，令 $q=1-p$，则发球方赢一局的概率为 $p^4(1+4q+10q^2)+20p^3q^3\\frac{p^2}{p^2+q^2}$。$p=3/4$ 代入为 $243/256$。若每局独立且两人的保发概率都是 $s$，两局一组，一人连胜两局才结束。双方各赢一局的概率为 $Q=s^2+(1-s)^2$，其中也包括双方各被破发一次。第 $k$ 组才结束的概率为 $Q^{k-1}(1-Q)$；至少打满 128 局的概率为 $Q^{63}$。取 $s=0.95$ 为约 0.1857%，取 $s=0.90$ 为约 0.0003718%。若问恰好打 128 局，分别是约 0.01764% 和 0.00006692%。原文的两个数量级比较使用了不同的终止条件，按这里说明的同一模型应统一。"
+        }
+      ]
+    },
+    {
+      "id": "workbook72",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 72,
+          "image_path": "./assets/images/vol5/lec08/workbook72.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 72,
+          "text": "8　圆幂定理。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "98–102",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "103–105",
+        "count": 6,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "73–75",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "76–77",
+        "count": 4,
+        "question_ids": [
+          "w10",
+          "w11",
+          "w12",
+          "w13"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 97,
+        "last_page": 107,
+        "pages": [
+          {
+            "page": 97,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲导图",
+            "question_ids": [],
+            "content_ids": [
+              "overview97"
+            ]
+          },
+          {
+            "page": 98,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "三条定理、基本图形及例 1 的（1）（2）",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide98"
+            ]
+          },
+          {
+            "page": 99,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 1 的（3）及例 2、3",
+            "question_ids": [
+              "h01",
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 100,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 4–6",
+            "question_ids": [
+              "h04",
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 101,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "圆幂的定义、符号及例 7",
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": [
+              "guide101"
+            ]
+          },
+          {
+            "page": 102,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 8、9",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 103,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1、2",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 104,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3、4",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 105,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 5、6",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 106,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "网球马拉松的概率",
+            "question_ids": [],
+            "content_ids": [
+              "reading106"
+            ]
+          },
+          {
+            "page": 107,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书笔记区，无题或正文。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 72,
+        "last_page": 77,
+        "pages": [
+          {
+            "page": 72,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题",
+            "question_ids": [],
+            "content_ids": [
+              "workbook72"
+            ]
+          },
+          {
+            "page": 73,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 74,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w10",
+              "w11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "一条直径计算任意弦积",
+      "motivation": "待求弦通过圆内已知点，圆心距容易算。",
+      "derivation": "对半径 $R$ 的圆，内点 $P$ 的普通弦积是 $R^2-OP^2$。用经过 $O,P$ 的直径替任意弦计算，可避免反求方位。",
+      "example": "$R=5,OP=3$ 时，任何过 $P$ 的弦的两段积均为 $16$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "整理切割线的近远距离",
+      "motivation": "给出外点到近交点或弦长后，另一段不能漏加。",
+      "derivation": "点序 $P,A,B$ 给 $PB=PA+AB$。设 $PA=x,AB=d$，则 $PT^2=x(x+d)$，解根时检查 $x>0,d>0$。",
+      "example": "$PA=2,AB=6$，所以 $PT=4$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "有向圆幂保持符号",
+      "motivation": "当点在圆内、外移动时，需要用同一个量记录。",
+      "derivation": "圆幂定义为 $OP^2-R^2$，小于、等于、大于零依次表示圆内、圆上、圆外。普通弦或割线长的乘积为其绝对值。",
+      "example": "$R=5,OP=2$ 时圆幂为 $-21$，普通弦段的长度积为 $21$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 相交弦的三次基本运用",
+      "stem": "（1）如图，$\\odot O$ 的弦 $AB$ 与 $CD$ 相交于点 $P$，已知 $PA=3\\text{ cm},PB=4\\text{ cm},PC=2\\text{ cm}$，那么 $PD=$ ______ cm。\n（2）如图，在 $\\odot O$ 中，弦 $AB$ 与半径 $OC$ 相交于点 $M$，且 $OM=MC$，若 $AM=1.5,BM=4$，则 $OC$ 的长为（　）。A．$2\\sqrt6$；B．$\\sqrt6$；C．$2\\sqrt3$；D．$2\\sqrt2$。\n（3）如图，在 $\\odot O$ 中，$P$ 为弦 $AB$ 上一点，$PO\\perp PC,PC$ 交 $\\odot O$ 于 $C$，那么（　）。A．$OP^2=PA\\cdot PB$；B．$PC^2=PA\\cdot PB$；C．$PA^2=PB\\cdot PC$；D．$PB^2=PA\\cdot PC$。",
+      "answer": "（1）$6\\text{ cm}$。（2）D，$2\\sqrt2$。（3）B，$PC^2=PA\\cdot PB$。",
+      "level1_hint": "乘积中的两因子一定沿同一条弦。",
+      "level2_hint": "缺少交点时把半径或半弦延长为完整的弦。",
+      "level3_solution": "（1）两弦相交于圆内的 $P$，有 $PA\\cdot PB=PC\\cdot PD$，代入得 $PD=3\\cdot4/2=6\\text{ cm}$。\n（2）记半径为 $r$。延长 $CO$ 与圆交于 $D$，有 $MC=r/2,MD=3r/2$。相交弦给 $(r/2)(3r/2)=AM\\cdot BM=6$，故 $r^2=8,r=2\\sqrt2$。\n（3）延长 $CP$ 与圆交于 $T$，因 $OP\\perp CT$，圆心垂线平分弦 $CT$，所以 $PC=PT$。相交弦定理给 $PA\\cdot PB=PC\\cdot PT=PC^2$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相交弦乘积",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w12",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 31–32 页（PDF 第 98–99 页）",
+      "image_path": "./assets/images/vol5/lec08/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 两圆公共弦与公切线",
+      "stem": "如图，两圆相交于 $C,D$，$AB$ 为公切线，若 $AB=12,CD=9$，则 $MD=$ ______。",
+      "answer": "$3$。",
+      "level1_hint": "同一个点在两个圆上分别使用切割线定理。",
+      "level2_hint": "两个切线长相等，先据此确定公切线上的交点。",
+      "level3_solution": "按图延长 $CD$ 与公切线 $AB$ 交于 $M$。对两圆使用切割线定理，得 $MA^2=MD\\cdot MC=MB^2$。故 $M$ 为 $AB$ 中点，$MA=6$。设 $MD=x>0$，则 $MC=x+9$，所以 $x(x+9)=36$；解 $(x-3)(x+12)=0$ 得 $x=3$。\n编校说明：原题文字没有定义 $M$，原图指定它为公切线与公共弦所在直线的交点。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "v03",
+        "c01",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 32 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol5/lec08/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 先用割线定标，再求垂直弦",
+      "stem": "如图，$AB$ 是 $\\odot O$ 的直径，弦 $CD\\perp AB$，垂足为 $E$，$P$ 是 $BA$ 延长线上的点，连结 $PC$ 交 $\\odot O$ 于 $F$，如果 $PF=7,FC=13$，且 $PA:AE:EB=2:4:1$，那么 $CD$ 的长是 ______。",
+      "answer": "$4\\sqrt{10}$。",
+      "level1_hint": "从外点 $P$ 和内点 $E$ 分别列乘积。",
+      "level2_hint": "用同一个正比例参数表示直径上的三段。",
+      "level3_solution": "设 $PA=2t,AE=4t,EB=t$，其中 $t>0$。则 $PB=7t,PC=20$，割线定理给 $14t^2=7\\cdot20$，于是 $t^2=10$。在 $E$ 处用相交弦定理得 $EC\\cdot ED=EA\\cdot EB=4t^2$。直径 $AB$ 垂直 $CD$，故 $EC=ED=2t$，所以 $CD=4t=4\\sqrt{10}$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "相交弦乘积",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "w08",
+        "w09"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 32 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol5/lec08/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 共圆角与弦长关系化乘积",
+      "stem": "如图，$MN$ 切 $\\odot O$ 于 $A$，弦 $BC$ 交 $OA$ 于 $Q$，$BP\\perp BC$ 交 $MN$ 于 $P$，求证：$PQ\\cdot AC=AQ^2+BQ\\cdot CQ$。",
+      "answer": "$PQ\\cdot AC=AQ^2+BQ\\cdot CQ$。",
+      "level1_hint": "找以 $PQ$ 为直径的辅助圆。",
+      "level2_hint": "将 $AC$、$AQ$ 同时写成一个正弦乘斜边。",
+      "level3_solution": "因为 $PA\\perp AQ,PB\\perp BQ$，点 $P,A,B,Q$ 同在以 $PQ$ 为直径的圆上，所以 $\\angle APQ=\\angle ABQ=\\angle ABC$。设原圆直径为 $AH=2r$。弦 $AC$ 对应的圆周角给 $AC=2r\\sin\\angle ABC$，直角 $\\triangle PAQ$ 又给 $\\sin\\angle APQ=AQ/PQ$。因此 $PQ\\cdot AC=2r\\cdot AQ$。在原圆的 $Q$ 处，相交弦给 $BQ\\cdot CQ=AQ\\cdot QH$，故 $AQ^2+BQ\\cdot CQ=AQ(AQ+QH)=2r\\cdot AQ$，所证两式相等。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相交弦乘积",
+        "圆周角与相似",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "w12",
+        "w01"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 33 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol5/lec08/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 中点给圆幂，相似给目标角",
+      "stem": "如图，$PA$ 是 $\\odot O$ 的切线。从 $PA$ 的中点 $B$ 作割线 $BCD$，分别交 $\\odot O$ 于 $C,D$，连结 $PC,PD$，分别交 $\\odot O$ 于 $E,F$。求证：$\\angle APD=\\angle EFD$。",
+      "answer": "$\\angle APD=\\angle EFD$。",
+      "level1_hint": "从切线中点 $B$ 出发列圆幂。",
+      "level2_hint": "把乘积写成有同一个夹角的两边比例。",
+      "level3_solution": "由切割线定理 $BC\\cdot BD=BA^2=BP^2$，故 $BP/BC=BD/BP$。再由图中 $\\angle PBD=\\angle CBP$，得 $\\triangle PBD\\sim\\triangle CBP$，所以 $\\angle APD=\\angle BPD=\\angle BCP$。因 $CB,CD$ 反向且 $CP,CE$ 反向，$\\angle BCP=\\angle DCE$。最后 $C,F$ 在弦 $DE$ 的同侧，所对的同弦圆周角 $\\angle DCE=\\angle EFD$，从而证得结论。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "w03",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 33 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol5/lec08/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 弦长相等与两个割线距离",
+      "stem": "如图，四边形 $ABCD$ 内接于以 $BC$ 为直径的半圆 $O$，且 $AB=AD$，$DA,CB$ 的延长线相交于 $P$ 点。$CE\\perp PE,PB=BO$，已知 $DC=18$，求 $DE$ 的长。",
+      "answer": "$\\frac{9\\sqrt2}{2}$。",
+      "level1_hint": "沿 $PD$ 设横轴，利用 $P,B,O,C$ 的间距。",
+      "level2_hint": "割线的乘积、弦中点的位置及 $AB=AD$ 给出三个可化简的条件。",
+      "level3_solution": "以 $P$ 为原点、$PD$ 方向为横轴，设 $PA=u,PD=v$（$0<u<v$），$C=(x,y)$，半径为 $r$。由 $PB=r,PC=3r$ 得 $B=(x/3,y/3),O=(2x/3,2y/3)$，且割线定理给 $uv=3r^2$。圆心的横坐标是弦 $AD$ 中点的横坐标，所以 $2x/3=(u+v)/2$；又 $x^2+y^2=9r^2=3uv$。代入 $AB^2=(u-x/3)^2+y^2/9$ 得 $AB^2=u^2/2-uv/6$。由 $AB=AD=v-u$ 便得到 $(3u-2v)(u-3v)=0$。因为 $u<v$，所以 $u=2v/3$，于是 $x=5v/4$。$DC^2=(x-v)^2+y^2=3uv-2vx+v^2=v^2/2$，故 $DC=18$ 给 $v=18\\sqrt2$。垂足 $E=(x,0)$，从而 $DE=v/4=9\\sqrt2/2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w13",
+        "w06",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 33 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol5/lec08/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 从大圆上向同心小圆取等幂",
+      "stem": "如图，在以 $O$ 为圆心的两个同心圆中，$A,B$ 是大圆上任意两点，过 $A,B$ 作小圆的割线 $AXY$ 和 $BPQ$。求证：$AX\\cdot AY=BP\\cdot BQ$。",
+      "answer": "$AX\\cdot AY=BP\\cdot BQ$。",
+      "level1_hint": "两个外点离小圆圆心的距离是否相同？",
+      "level2_hint": "用圆心距和小圆半径来表示同一个乘积。",
+      "level3_solution": "设两个圆的半径为 $R>r>0$。点 $A,B$ 到共同圆心的距离都为 $R$，因而它们对小圆的幂相等，均为 $R^2-r^2$。小圆的割线定理给 $AX\\cdot AY=R^2-r^2=BP\\cdot BQ$。两乘积都使用外点到近、远两个交点的距离。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "有向圆幂与等幂",
+        "割线与切线乘积"
+      ],
+      "related_ids": [
+        "v03",
+        "c01",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 34 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol5/lec08/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两圆共用割线，直径转直角",
+      "stem": "如图，已知 $\\odot O_1$ 与 $\\odot O_2$ 相交于 $A,B$ 两点，$AB$ 是 $\\odot O_2$ 的直径，过 $A$ 点作 $\\odot O_1$ 的切线交 $\\odot O_2$ 于点 $E$，并与 $BO_1$ 的延长线交于点 $P$，$PB$ 分别与 $\\odot O_1,\\odot O_2$ 交于 $C,D$ 两点，求证：\n（1）$PA\\cdot PD=PE\\cdot PC$。\n（2）$AD=AE$。",
+      "answer": "（1）$PA\\cdot PD=PE\\cdot PC$。（2）$AD=AE$。",
+      "level1_hint": "两圆都含 $B$，因此两个圆幂式有相同因子。",
+      "level2_hint": "第二问使用两条不同的直径得到三组直角。",
+      "level3_solution": "（1）对 $\\odot O_1$ 有 $PA^2=PC\\cdot PB$，对 $\\odot O_2$ 有 $PA\\cdot PE=PD\\cdot PB$。两式相除得 $PA/PE=PC/PD$，即所求乘积式。\n（2）$CB$ 是 $\\odot O_1$ 的直径，故 $\\angle CAB=90^\\circ$；$AB$ 是 $\\odot O_2$ 的直径，故 $\\angle AEB=\\angle ADB=90^\\circ$。按图，$\\angle EAB=\\angle ACB$ 是 $AB$ 所对的弦切角与圆周角。于是 $AE=AB\\cos\\angle ACB$，而 $AD=AB\\sin\\angle ABD=AB\\sin\\angle ABC=AB\\cos\\angle ACB$，所以 $AE=AD$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "圆周角与相似",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w06",
+        "w03",
+        "w05",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 35 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol5/lec08/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 等边三角形的中位线与黄金比",
+      "stem": "正 $\\triangle ABC$ 中与 $BC$ 平行的中位线和 $\\triangle ABC$ 的外接圆弧 $\\widehat{AB}$ 交于 $K$，$CK$ 和 $AB$ 交于 $P$，求 $\\frac{AP}{BP}$。",
+      "answer": "$\\frac{1+\\sqrt5}{2}$。",
+      "level1_hint": "把正三角形的底边放在横轴上。",
+      "level2_hint": "由高度先找直线 $CK$ 上的参数，再比较横坐标。",
+      "level3_solution": "按图取劣弧上的 $K$。令 $B=(-1,0),C=(1,0),A=(0,\\sqrt3)$，外心为 $O=(0,\\sqrt3/3)$，外接半径为 $2\\sqrt3/3$。中位线的高为 $y=\\sqrt3/2$，代入圆方程得 $K=(-\\sqrt5/2,\\sqrt3/2)$。写 $P=B+s(A-B)$，则 $P=(-1+s,\\sqrt3 s)$。由纵坐标可将 $P$ 同时写作 $C+2s(K-C)$；比较横坐标得 $-1+s=1-s(2+\\sqrt5)$。解得 $s=2/(3+\\sqrt5)$，所以 $AP/BP=(1-s)/s=(1+\\sqrt5)/2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与点序",
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "w10",
+        "c02",
+        "w01",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 35 页（PDF 第 102 页）",
+      "image_path": "./assets/images/vol5/lec08/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 公共弦上一点的比例",
+      "stem": "已知 $P$ 点为 $\\odot O_1$ 和 $\\odot O_2$ 公共弦 $AB$ 上的一个点，过 $P$ 的一条直线交 $\\odot O_1$ 和 $\\odot O_2$ 分别于 $C,D,E,F$。证明：$\\frac{CE}{PE}=\\frac{DF}{PD}$。",
+      "answer": "$CE/PE=DF/PD$。",
+      "level1_hint": "先从公共弦写出两圆的共同乘积。",
+      "level2_hint": "同侧两点之间的距离是到 $P$ 的距离差的绝对值。",
+      "level3_solution": "以 $P$ 为交点分别对两圆用相交弦定理，得 $PC\\cdot PD=PA\\cdot PB=PE\\cdot PF$。在 $PE,PD$ 非零时，$PC/PE=PF/PD$。原图中 $C,E$ 同在 $P$ 的一侧，$D,F$ 同在另一侧，故 $CE/PE=\\lvert PC/PE-1\\rvert=\\lvert PF/PD-1\\rvert=DF/PD$。\n编校说明：配对按原图选取同侧的 $C,E$ 和 $D,F$；公共弦端点若使分母为零，所写比例无定义。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "w10",
+        "c02",
+        "e13",
+        "w08"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 36 页（PDF 第 103 页）",
+      "image_path": "./assets/images/vol5/lec08/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 圆心角的逆用与内点圆幂",
+      "stem": "如图，若 $PA=PB,\\angle APB=2\\angle ACB$，$AC$ 与 $BP$ 交于 $D$，且 $PB=4,PD=3$，求 $AD\\cdot DC$。",
+      "answer": "$7$。",
+      "level1_hint": "哪一点有可能作为经过 $A,B,C$ 的圆的圆心？",
+      "level2_hint": "用圆周角轨迹的逆向结论，注意 $C$ 在弦的哪一侧。",
+      "level3_solution": "以 $P$ 为圆心、$PB=PA=4$ 为半径作圆。由于 $\\angle APB=2\\angle ACB$，且按图 $P,C$ 在直线 $AB$ 同一侧，点 $C$ 位于该圆的优弧 $AB$ 上：在与 $P$ 同侧，弦 $AB$ 张成 $\\angle APB/2$ 的轨迹正是这段圆弧。于是 $A,C$ 是经过 $D$ 的这条弦的两个端点，且 $PD<4$，所以 $AD\\cdot DC=4^2-PD^2=16-9=7$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "w10",
+        "e13",
+        "w05",
+        "e11"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 36 页（PDF 第 103 页）",
+      "image_path": "./assets/images/vol5/lec08/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 相等的切线和外点距离",
+      "stem": "如图，$AC$ 是 $\\odot O$ 的直径，$OB\\perp AC$，$M$ 是 $AO$ 上一点，$BM$ 的延长线交 $\\odot O$ 于 $N$，过 $N$ 点的切线交 $CA$ 的延长线于 $P$。\n（1）求证：$PM^2=PA\\cdot PC$。\n（2）若 $\\odot O$ 的半径为 $2\\sqrt3,OA=\\sqrt3 OM$，求 $\\triangle PMN$ 的周长。",
+      "answer": "（1）$PM^2=PA\\cdot PC$。（2）周长为 $6$。",
+      "level1_hint": "利用两根半径等长和两个直角比较 $\\triangle PMN$ 中的两角。",
+      "level2_hint": "再从 $M$ 处列相交弦式，从 $P$ 处列切割线式。",
+      "level3_solution": "（1）$OB=ON$ 给 $\\angle ONM=\\angle OBM$。切点处 $PN\\perp ON$，故 $\\angle PNM=90^\\circ-\\angle ONM$。又 $OB\\perp AC$，且图中 $B,M,N$ 共线、$O,M,P$ 共线，得到 $\\angle PMN=90^\\circ-\\angle OBM$。于是 $\\angle PNM=\\angle PMN$，从而 $PM=PN$，再由切割线定理 $PN^2=PA\\cdot PC$ 得证。\n（2）有 $OM=2,BM=\\sqrt{OM^2+OB^2}=4$。用相交弦得 $MB\\cdot MN=R^2-OM^2=12-4=8$，其中 $R=OA$，故 $MN=2$。设 $OP=p>R$，则（1）给 $(p-2)^2=p^2-12$，解得 $p=4$，所以 $PM=PN=2$。三边长相加为 $6$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "相交弦乘积",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "w05",
+        "w03",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 37 页（PDF 第 104 页）",
+      "image_path": "./assets/images/vol5/lec08/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 切割线把相似比换成平方",
+      "stem": "如图，已知：锐角 $\\triangle ABC$，以 $BC$ 为直径的 $\\odot O$ 与 $AB$ 交于 $G$，$AD$ 与 $\\odot O$ 相切于 $D$，在 $AB$ 上取 $AE=AD$，作 $EF\\perp AB$，且 $EF$ 与 $AC$ 的延长线交于 $F$。求证：$\\frac{AE}{AB}=\\frac{AC}{AF}$。",
+      "answer": "$AE/AB=AC/AF$。",
+      "level1_hint": "找另一个直角三角形与 $\\triangle AEF$ 相似。",
+      "level2_hint": "用 $AD^2=AE^2$ 把相似式中的 $AG$ 换掉。",
+      "level3_solution": "直径 $BC$ 对应直角 $\\angle BGC=90^\\circ$，故 $CG\\perp AB$。直角 $\\triangle AEF,\\triangle AGC$ 共用 $A$ 的角，故相似，给 $AE/AG=AF/AC$，即 $AC/AF=AG/AE$。点 $A$ 的切割线定理给 $AD^2=AG\\cdot AB$，而 $AE=AD$，所以 $AG/AE=AE/AB$。连接两项比例得到所需等式。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "圆周角与相似",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w06",
+        "w13",
+        "w03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 37 页（PDF 第 104 页）",
+      "image_path": "./assets/images/vol5/lec08/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 在公切线方向投影并发现中点",
+      "stem": "如图，$P$ 为 $\\odot O$ 外一点，过点 $P$ 作 $\\odot O$ 的两条切线，切点分别为 $A,B$，过点 $A$ 作 $PB$ 的平行线交 $\\odot O$ 于点 $C$，联结 $PC$ 交 $\\odot O$ 于点 $E$，连接 $AE$，并延长 $AE$ 交 $PB$ 于 $K$。求证：$PE\\cdot AC=CE\\cdot KB$。",
+      "answer": "$PE\\cdot AC=CE\\cdot KB$。",
+      "level1_hint": "取切线 $PB$ 作横轴，关注弦两端的横坐标。",
+      "level2_hint": "试将 $PE/CE$ 表示成两个距离平方的商，再由相似确定 $K$。",
+      "level3_solution": "取 $B=(0,0),P=(p,0)$（$p>0$），圆心在纵轴上。由 $AC\\parallel PB$，弦 $AC$ 被纵轴平分，可记 $A=(a,h),C=(-a,h)$，按图 $a>0$，且 $AC=2a$。计算 $PC^2-PA^2=(p+a)^2-(p-a)^2=4pa=2PB\\cdot AC$。又 $PA=PB$，且割线定理给 $PE\\cdot PC=PB^2$，所以 $PE/CE=PB^2/(PC^2-PB^2)=PB/(2AC)$。因为 $PK\\parallel AC$，而 $P,E,C$ 和 $K,E,A$ 各自共线，$\\triangle PEK\\sim\\triangle CEA$，给出 $PK/AC=PE/CE$，于是 $PK=PB/2=KB$。代回相似比例即得结论。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "w07",
+        "w11",
+        "w13",
+        "e23"
+      ],
+      "source_ref": "讲义 · 拓展 5 · 印刷第 38 页（PDF 第 105 页）",
+      "image_path": "./assets/images/vol5/lec08/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 6 · 正方形对角线上的内点圆幂",
+      "stem": "如图，正方形 $ABCD$ 内接于 $\\odot O$，点 $P$ 在劣弧 $\\widehat{AB}$ 上，连结 $DP$ 交 $AC$ 于点 $Q$。若 $QP=QO$，则 $\\frac{QC}{QA}$ 的值为 ______。",
+      "answer": "$2+\\sqrt3$。",
+      "level1_hint": "两条对角线是圆的直径且互相垂直。",
+      "level2_hint": "把四段弦长写成外接半径与 $QO$ 的表达式。",
+      "level3_solution": "记 $OA=R,QO=t$。按图，$P$ 位于劣弧 $AB$ 内部，因此从 $D$ 连到 $P$ 的射线在 $DA,DB$ 之间，$Q$ 在 $A,O$ 之间，故 $QA=R-t,QC=R+t$，其中 $0<t<R$。正方形两对角线垂直，所以 $QD=\\sqrt{R^2+t^2}$。用相交弦定理与 $QP=t$ 得 $t\\sqrt{R^2+t^2}=R^2-t^2$。两侧均正，平方并化简为 $3R^2 t^2=R^4$，故 $t=R/\\sqrt3$。因此 $QC/QA=(R+t)/(R-t)=2+\\sqrt3$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "w10",
+        "w12",
+        "e13",
+        "e11"
+      ],
+      "source_ref": "讲义 · 拓展 6 · 印刷第 38 页（PDF 第 105 页）",
+      "image_path": "./assets/images/vol5/lec08/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 两次平行相似求延长线截段",
+      "stem": "如图，已知点 $D$ 为 $\\triangle ABC$ 中 $AC$ 边的中点，$AE\\parallel BC$，$DE$ 交 $AB$ 于点 $G$，交 $BC$ 的延长线于点 $F$，若 $\\frac{BG}{GA}=\\frac31,BC=8$，求 $AE$ 的长。",
+      "answer": "$4$。",
+      "level1_hint": "以 $D$ 和 $G$ 分别作为相似中心找平行线段。",
+      "level2_hint": "把 $F$ 在两侧延长线的可能性分别检查。",
+      "level3_solution": "由于 $AE\\parallel CF$，两条截线 $AC,EF$ 相交于 $D$，可得 $\\triangle DAE\\sim\\triangle DCF$。$DA=DC$，所以 $AE=CF$。又 $AE\\parallel BF$，从 $G$ 比例得到 $BF/AE=BG/GA=3$。若 $F$ 在 $B$ 一侧的延长线上，则 $CF=BF+BC>BF$，与 $BF=3CF$ 矛盾。因此 $F$ 在 $C$ 一侧，$BF=BC+CF=8+AE$。代入解得 $AE=4$。\n编校说明：原题写「如图」，该题所在题区未印配图；上面用两条平行线的截线关系并核对了 $F$ 的端点方向。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "圆周角与相似",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h14",
+        "h04",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 71 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol5/lec08/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 利用乘积和比求全弦长度",
+      "stem": "已知 $\\odot O$ 的弦 $AB,CD$ 相交于点 $P$，$PA=6,PB=9,PC:PD=1:6$，则 $CD=$ ______。",
+      "answer": "$21$。",
+      "level1_hint": "先用比例将两段表示为同一个未知数。",
+      "level2_hint": "相交弦的总长度是圆内交点所分两段的和。",
+      "level3_solution": "设 $PC=x>0$，则 $PD=6x$。根据相交弦定理，$PC\\cdot PD=PA\\cdot PB=6\\cdot9=54$，所以 $6x^2=54$，正根为 $x=3$。点 $P$ 在弦 $CD$ 内部，长度为两段之和，$CD=x+6x=21$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相交弦乘积"
+      ],
+      "related_ids": [
+        "h03",
+        "h04",
+        "v01",
+        "e11"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 71 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol5/lec08/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 切线求直径和相似截段",
+      "stem": "如图，$PC$ 是半圆的切线，且 $PB=OB$，过 $B$ 的切线交 $PC$ 于 $D$，若 $PC=6$，则 $\\odot O$ 半径为 ______，$CD:DP=$ ______。",
+      "answer": "第一空 $2\\sqrt3$；第二空 $1:2$。",
+      "level1_hint": "第一空用完整直径所在的割线。",
+      "level2_hint": "第二空对齐两个切点处的直角和 $P$ 处的共同角。",
+      "level3_solution": "第一空：设半径为 $r$，按图 $PA=3r,PB=r$，所以切割线定理给 $PC^2=3r^2=36$，得 $r=2\\sqrt3$。第二空：$\\triangle PBD$ 与 $\\triangle PCO$ 在 $P$ 的夹角相等，且分别在 $B,C$ 处为直角，故相似。于是 $PD/PO=PB/PC=r/6$；由 $PO=2r$ 得 $PD=r^2/3=4$。$P,D,C$ 次序给 $CD=6-4=2$，故 $CD:DP=1:2$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "h12",
+        "h13"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 71 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol5/lec08/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 从近点与弦长还原远点距离",
+      "stem": "如图，过点 $P$ 作 $\\odot O$ 的两条割线分别交 $\\odot O$ 于点 $A,B$ 和点 $C,D$，已知 $PA=3,AB=PC=2$，则 $PD$ 的长是（　）。A．$3$；B．$7.5$；C．$5$；D．$5.5$。",
+      "answer": "B，$7.5$。",
+      "level1_hint": "分别写出两条割线的近、远完整距离。",
+      "level2_hint": "较长的因子从 $P$ 一直量到远交点。",
+      "level3_solution": "按图，从 $P$ 向圆依次遇到 $A,B$，因此 $PB=PA+AB=5$。另一直线上 $PC=2$。圆外割线定理使用从外点出发到两个交点的完整距离，故 $3\\cdot5=2\\cdot PD$，解得 $PD=15/2=7.5$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积"
+      ],
+      "related_ids": [
+        "h03",
+        "h05",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 72 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol5/lec08/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 共角构圆幂并用平行线判切线",
+      "stem": "如图，$\\triangle ABC$ 内接于 $\\odot O$，$P$ 为 $\\odot O$ 外一点，作 $\\angle CPD=\\angle A$，使 $PD$ 交 $\\odot O$ 于 $D,E$ 两点，并与 $AB,AC$ 分别交于点 $M,N$。\n（1）求证：$DN\\cdot NE=MN\\cdot NP$。\n（2）若 $PD\\parallel CB$，求证：$PC$ 是 $\\odot O$ 的切线。",
+      "answer": "（1）$DN\\cdot NE=MN\\cdot NP$。（2）$PC$ 是 $\\odot O$ 在 $C$ 处的切线。",
+      "level1_hint": "等式左边可先改成弦 $AC$ 上的两段。",
+      "level2_hint": "平行条件把已知外点角移动到待证切点。",
+      "level3_solution": "（1）在 $N$ 处用圆内两弦得 $DN\\cdot NE=AN\\cdot NC$。按图，$\\angle MAN=\\angle CPN$，且 $\\angle ANM=\\angle CNP$ 是对顶角，所以 $\\triangle ANM\\sim\\triangle PNC$，从而 $AN/NP=MN/NC$，即 $AN\\cdot NC=MN\\cdot NP$。\n（2）在 $BC$ 延长线上取 $X$，点序为 $B,C,X$。若 $PD\\parallel CB$，则 $\\angle PCX=\\angle CPD=\\angle BAC$。根据弦切角定理的逆用，$CP$ 与弦 $CB$ 的延长线形成的角恰好确定切线方向，故 $PC$ 为 $\\odot O$ 在 $C$ 处的切线。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相交弦乘积",
+        "圆周角与相似",
+        "割线与切线乘积"
+      ],
+      "related_ids": [
+        "h12",
+        "h03",
+        "h04",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 72 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol5/lec08/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 平行与圆的对称得到第二段割线",
+      "stem": "如图，在平行四边形 $ABCD$ 中，过 $A,B,C$ 三点的圆交 $AD$ 于点 $E$，且与 $CD$ 相切，若 $AB=4,BE=5$，则 $DE$ 的长为（　）。A．$3$；B．$4$；C．$\\frac{15}{4}$；D．$\\frac{16}{5}$。",
+      "answer": "D，$\\frac{16}{5}$。",
+      "level1_hint": "弦 $AB$ 平行于切线，圆在什么轴下对称？",
+      "level2_hint": "再考虑内接梯形的两条对角线。",
+      "level3_solution": "$CD$ 在 $C$ 处相切，且 $AB\\parallel CD$，因此过 $C$ 和圆心的直线是弦 $AB$ 的中垂线，得 $AC=BC=AD$。此外 $AE\\parallel BC$，圆内接梯形 $ABCE$ 为等腰梯形，故它的对角线 $AC=BE=5$。所以 $DA=5$。从外点 $D$ 用切割线定理得 $DE\\cdot DA=DC^2=AB^2=16$，于是 $DE=16/5$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "直径与正射影",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "h08",
+        "h13",
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 72 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol5/lec08/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 等圆幂推出角的差式",
+      "stem": "如图，在 $\\triangle ABC$ 中，$BC>AC$，$\\odot O$ 分别切 $BC,AC$ 于 $E,F$ 点，$D$ 是线段 $BE$ 上一点，$AD$ 交 $\\odot O$ 于 $P,Q$ 两点，且 $AP=DQ$，求证：$\\angle B=\\angle DAC-\\angle DAB$。",
+      "answer": "$\\angle B=\\angle DAC-\\angle DAB$。",
+      "level1_hint": "用 $AP=DQ$ 配齐两个圆幂式中的另一条因子。",
+      "level2_hint": "有一对相等的边会把所求的角差化成外角和。",
+      "level3_solution": "按图点序为 $A,P,Q,D$。由 $AP=DQ$ 知 $AQ=AP+PQ=DQ+PQ=DP$。切割线定理分别给 $AF^2=AP\\cdot AQ$ 和 $DE^2=DQ\\cdot DP$，故 $AF=DE$。从 $C$ 引出的两切线等长，$CF=CE$，于是 $AC=AF+FC=DE+EC=DC$。等腰 $\\triangle ACD$ 有 $\\angle DAC=\\angle ADC$；后者为 $\\triangle ADB$ 在 $D$ 的外角，等于 $\\angle DAB+\\angle B$，移项即得。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "圆周角与相似",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h14",
+        "h05",
+        "h06",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 73 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol5/lec08/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固 · 习题 8 · 先求内点弦段，再解外点割线",
+      "stem": "如图，已知 $\\odot O$ 的弦 $AB,CD$ 相交于点 $P$，$PA=4,PB=3,PC=6$，$EA$ 切 $\\odot O$ 于点 $A$，$AE$ 与 $CD$ 的延长线交于点 $E$，$EA=2\\sqrt5$，求 $PE$ 的长。",
+      "answer": "$4$。",
+      "level1_hint": "同一条直线上分别有一个圆内参考点和一个圆外参考点。",
+      "level2_hint": "设 $PE$ 未知之后以点序还原 $ED,EC$。",
+      "level3_solution": "在 $P$ 处用相交弦，得 $PD=PA\\cdot PB/PC=4\\cdot3/6=2$。设 $PE=x$，按图 $E,D,P,C$ 依次共线，故 $x>2$，$ED=x-2,EC=x+6$。从 $E$ 用切割线定理得 $(x-2)(x+6)=EA^2=20$，即 $(x-4)(x+8)=0$。只有 $x=4$ 合乎点序与正长度。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相交弦乘积",
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h03",
+        "h06",
+        "v01",
+        "v02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 8 · 印刷第 73 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol5/lec08/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "复习巩固 · 习题 9 · 斜边投影和切割线的组合",
+      "stem": "如图，$BC$ 是半圆 $\\odot O$ 的直径，$EF\\perp BC$ 于点 $F$，$\\frac{BF}{FC}=5$。已知点 $A$ 在 $CE$ 的延长线上，$AB$ 与半圆交于 $D$，且 $AB=8,AE=2$，则 $AD$ 的长为 ______。",
+      "answer": "$\\frac{1+\\sqrt3}{2}$。",
+      "level1_hint": "点 $E$ 同时是半圆上的点，也是一个直角三角形的直角顶点。",
+      "level2_hint": "通过对应投影之比求 $CE$，然后在 $A$ 处列两个乘积。",
+      "level3_solution": "因 $E$ 在直径 $BC$ 所对半圆上，$BE\\perp CE$，所以 $BE^2=AB^2-AE^2=60$。在直角 $\\triangle BEC$ 中，从直角顶点作斜边高 $EF$，给出 $BE^2=BF\\cdot BC,CE^2=FC\\cdot BC$。因此 $BE^2/CE^2=5$，得 $CE=2\\sqrt3$。点 $A$ 对圆的两条割线给 $AD\\cdot AB=AE\\cdot AC=2(2+2\\sqrt3)$，解得所求。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "h03",
+        "h06",
+        "h08",
+        "h13"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 9 · 印刷第 73 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol5/lec08/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 1 · 同一个乘积对应弦上的两点",
+      "stem": "如图，已知 $\\odot O$ 中，弦 $AB=25$，$M$ 是 $AB$ 上一点，$OA=13,OM=5$，则 $AM=$ ______。",
+      "answer": "按原图 $AM=16$。",
+      "level1_hint": "用点到圆心的距离表示两段的乘积。",
+      "level2_hint": "先把和与积还原成两根，最后再用图中位置选根。",
+      "level3_solution": "$M$ 在圆内，故 $AM\\cdot MB=OA^2-OM^2=169-25=144$。又 $AM+MB=25$，所以 $AM,MB$ 是方程 $t^2-25t+144=(t-9)(t-16)=0$ 的两个根。原图 $M$ 距 $B$ 更近，所以 $MB=9,AM=16$。\n编校说明：仅据题干文字，$AM=9$ 或 $16$ 均可，图示确定较长的一段是 $AM$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h10",
+        "c02",
+        "h11",
+        "h15"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 74 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol5/lec08/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 2 · 等腰直角切线的近远距离比",
+      "stem": "如图，过 $\\odot O$ 的直径 $BA$ 的延长线上一点 $P$，作 $\\odot O$ 的切线 $PM$，$M$ 为切点，如果 $PM=OM$，则 $PA:PB$ 的值是 ______。",
+      "answer": "$3-2\\sqrt2$。",
+      "level1_hint": "相等的切线长和半径是同一个直角三角形的两条边。",
+      "level2_hint": "远交点和近交点的距离分别是圆心距加、减半径。",
+      "level3_solution": "设半径 $OM=PM=r$。因 $PM\\perp OM$，直角 $\\triangle OMP$ 给 $OP=r\\sqrt2$。直径上的点序为 $P,A,O,B$，于是 $PA=r(\\sqrt2-1),PB=r(\\sqrt2+1)$。约去正数 $r$ 并有理化，得 $PA/PB=(\\sqrt2-1)/(\\sqrt2+1)=3-2\\sqrt2$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h14",
+        "e23",
+        "h06",
+        "v02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 74 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol5/lec08/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 3 · 内切两圆中的垂直弦与内点乘积",
+      "stem": "如图，以 $FA$ 为直径的 $\\odot O$ 与以 $OA$ 为直径的 $\\odot O_1$ 内切于点 $A$，$B$ 是 $OA$ 上一点，$DB\\perp OA$ 于 $B$，交 $\\odot O_1$ 于 $C$，连接 $AC$ 并延长交 $\\odot O$ 于 $E$。求证：\n（1）$AC=CE$。\n（2）$AC^2=DB^2-BC^2$。",
+      "answer": "（1）$AC=CE$。（2）$AC^2=DB^2-BC^2$。",
+      "level1_hint": "先在小圆中找垂直，再在大圆中找等分。",
+      "level2_hint": "将 $DB$ 所在直线补成大圆中的另一条弦。",
+      "level3_solution": "（1）小圆以 $OA$ 为直径，故 $OC\\perp AC$。$O$ 是大圆圆心，垂直于弦 $AE$ 的 $OC$ 平分此弦，所以 $AC=CE$。\n（2）设 $DB$ 的延长线与大圆的另一个交点为 $T$。大圆半径所在直线 $OA$ 平分垂弦 $DT$，故 $BT=BD$。按图，$CD=BD-BC,CT=BD+BC$。大圆的两弦在 $C$ 相交，故 $AC\\cdot CE=CD\\cdot CT=(BD-BC)(BD+BC)$，再用（1）即得。\n编校说明：题干未明写 $D$ 的位置；原图中 $D$ 在大圆上，且 $B,C,D$ 依次共线。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "相交弦乘积",
+        "直径与正射影"
+      ],
+      "related_ids": [
+        "h15",
+        "h03",
+        "h04",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 75 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol5/lec08/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 4 · 正投影的中点和第二条割线",
+      "stem": "如图，已知 $AB$ 是 $\\odot O$ 的直径，$C$ 是圆上一点，延长 $BC$ 至 $D$，使 $CD=BC$，连接 $AD$，过 $C$ 作 $CE\\perp AD$ 于 $E$，$BE$ 交 $\\odot O$ 于 $F$。求证：$EF\\cdot EB=AE\\cdot DE$。",
+      "answer": "$EF\\cdot EB=AE\\cdot DE$。",
+      "level1_hint": "在 $AD$ 上找第二个圆交点。",
+      "level2_hint": "把中点关系投影到 $AD$ 上。",
+      "level3_solution": "设直线 $AD$ 与圆除 $A$ 外的交点为 $K$。因 $AB$ 为直径，$BK\\perp AD$，所以 $K$ 是 $B$ 到 $AD$ 的正投影。$C$ 是 $BD$ 的中点，故它在 $AD$ 上的正投影 $E$ 是 $KD$ 的中点，$EK=ED$。又 $AC\\perp BD$ 使 $AB=AD$，从而 $AK<AB=AD$。以 $A$ 为原点、$AD$ 为正向，则 $K$ 的坐标在 $(-AD,AD)$ 内，故 $E$ 的坐标是它与 $AD$ 的平均，严格大于 $0$ 且大于 $K$ 的坐标。所以 $E$ 在圆外。于是从 $E$ 的两条割线给 $EF\\cdot EB=EA\\cdot EK=EA\\cdot ED$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "割线与切线乘积",
+        "直径与正射影",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h06",
+        "h13",
+        "h14",
+        "e23"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 75 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol5/lec08/w13.webp"
+    },
+    {
+      "id": "v01",
+      "title": "圆内交点和弦的完整长度",
+      "stem": "圆内两弦 $AB,CD$ 交于 $P$，$PA=4,PB=6,PC=3$，求 $CD$。",
+      "answer": "$11$。",
+      "level1_hint": "先把已知三段按两条弦分类。",
+      "level2_hint": "求到 $P$ 的远段后再把同一弦的两段相加。",
+      "level3_solution": "用相交弦定理 $PC\\cdot PD=PA\\cdot PB=4\\cdot6=24$。因为 $PC=3>0$，所以 $PD=24/3=8$。题给 $P$ 在圆内，即 $C,P,D$ 依次共线，故完整弦长为 $CD=PC+PD=3+8=11$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "相交弦乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "w08",
+        "h10",
+        "w10",
+        "c02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "用一条割线求垂直切线",
+      "stem": "圆外一点 $P$ 引切线 $PT$，一条射线从 $P$ 起依次交圆于 $A,B$。若 $PA=4,AB=5$，求 $PT$。",
+      "answer": "$6$。",
+      "level1_hint": "割线的远端必须从外点开始量。",
+      "level2_hint": "切线长是近、远两个完整距离的几何平均值。",
+      "level3_solution": "射线按 $P,A,B$ 的次序经过两个交点，故 $PB=PA+AB=9$。切割线定理给 $PT^2=PA\\cdot PB=4\\cdot9=36$。切线段的长度为正，因而取得正平方根 $PT=6$。两个乘积因子都是从外点出发的距离。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h06",
+        "w07",
+        "w08",
+        "e21"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "同心内外两圆计算割线积",
+      "stem": "两个同心圆的半径分别为 $13,5$。从大圆上一点 $P$ 向小圆作割线，两个交点是 $A,B$，求 $PA\\cdot PB$。",
+      "answer": "$144$。",
+      "level1_hint": "到共同圆心的距离由大圆的半径直接给出。",
+      "level2_hint": "一个点的圆幂无需知道割线方向。",
+      "level3_solution": "以共同圆心为 $O$，则 $OP=13$，小圆半径为 $5$。因此 $P$ 位于小圆外部，它对小圆的幂为 $13^2-5^2=169-25=144$。无论割线的方向如何，两交点到 $P$ 的距离乘积都等于该正圆幂。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "有向圆幂与等幂",
+        "割线与切线乘积"
+      ],
+      "related_ids": [
+        "h07",
+        "h02",
+        "c01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "圆心距与已知弦段求另一段",
+      "stem": "圆的半径为 $5$，弦 $AB$ 上有一点 $P$，$OP=3,PA=2$，求 $PB$。",
+      "answer": "$PB=8$。",
+      "level1_hint": "先用过 $O,P$ 的直径得到容易计算的乘积。",
+      "level2_hint": "从半径加、减圆心距找到直径上的两段。",
+      "level3_solution": "由于 $OP=3<5$，点 $P$ 在圆内。过 $O,P$ 的直径两段长为 $5-3$ 与 $5+3$，故 $PA\\cdot PB=(5-3)(5+3)$。将 $PA=2$ 代入并除得 $PB=8$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h10",
+        "h11",
+        "h15",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "圆心距与已知弦段求另一段",
+      "stem": "圆的半径为 $13$，弦 $AB$ 上有一点 $P$，$OP=5,PA=9$，求 $PB$。",
+      "answer": "$PB=16$。",
+      "level1_hint": "先用过 $O,P$ 的直径得到容易计算的乘积。",
+      "level2_hint": "从半径加、减圆心距找到直径上的两段。",
+      "level3_solution": "由于 $OP=5<13$，点 $P$ 在圆内。过 $O,P$ 的直径两段长为 $13-5$ 与 $13+5$，故 $PA\\cdot PB=(13-5)(13+5)$。将 $PA=9$ 代入并除得 $PB=16$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h10",
+        "h11",
+        "h15",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "圆心距与已知弦段求另一段",
+      "stem": "圆的半径为 $10$，弦 $AB$ 上有一点 $P$，$OP=6,PA=4$，求 $PB$。",
+      "answer": "$PB=16$。",
+      "level1_hint": "先用过 $O,P$ 的直径得到容易计算的乘积。",
+      "level2_hint": "从半径加、减圆心距找到直径上的两段。",
+      "level3_solution": "由于 $OP=6<10$，点 $P$ 在圆内。过 $O,P$ 的直径两段长为 $10-6$ 与 $10+6$，故 $PA\\cdot PB=(10-6)(10+6)$。将 $PA=4$ 代入并除得 $PB=16$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "相交弦乘积",
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h10",
+        "h11",
+        "h15",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "从切线和弦长反解外点近段",
+      "stem": "从圆外点 $P$ 作切线 $PT$ 和割线 $PAB$，点序为 $P,A,B$。已知 $PT=4,AB=6$，求 $PA$。",
+      "answer": "$PA=2$。",
+      "level1_hint": "第二因子包含 $PA$ 和两交点之间的弦长。",
+      "level2_hint": "近点在外点之后，距离必须为正。",
+      "level3_solution": "设 $PA=z>0$，则 $PB=z+6$。切割线定理给 $z(z+6)=4^2$。方程可分解为 $(z-2)(z+8)=0$，只有正根 $z=2$ 可作为近段长度，代回时远段确实更长。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h06",
+        "w07",
+        "w08",
+        "v02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "从切线和弦长反解外点近段",
+      "stem": "从圆外点 $P$ 作切线 $PT$ 和割线 $PAB$，点序为 $P,A,B$。已知 $PT=6,AB=5$，求 $PA$。",
+      "answer": "$PA=4$。",
+      "level1_hint": "第二因子包含 $PA$ 和两交点之间的弦长。",
+      "level2_hint": "近点在外点之后，距离必须为正。",
+      "level3_solution": "设 $PA=z>0$，则 $PB=z+5$。切割线定理给 $z(z+5)=6^2$。方程可分解为 $(z-4)(z+9)=0$，只有正根 $z=4$ 可作为近段长度，代回时远段确实更长。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h06",
+        "w07",
+        "w08",
+        "v02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "从切线和弦长反解外点近段",
+      "stem": "从圆外点 $P$ 作切线 $PT$ 和割线 $PAB$，点序为 $P,A,B$。已知 $PT=12,AB=7$，求 $PA$。",
+      "answer": "$PA=9$。",
+      "level1_hint": "第二因子包含 $PA$ 和两交点之间的弦长。",
+      "level2_hint": "近点在外点之后，距离必须为正。",
+      "level3_solution": "设 $PA=z>0$，则 $PB=z+7$。切割线定理给 $z(z+7)=12^2$。方程可分解为 $(z-9)(z+16)=0$，只有正根 $z=9$ 可作为近段长度，代回时远段确实更长。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "割线与切线乘积",
+        "坐标与点序"
+      ],
+      "related_ids": [
+        "h14",
+        "w11",
+        "w13",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "计算有向圆幂并核对位置",
+      "stem": "圆的半径为 $5$，点 $P$ 到圆心的距离为 $2$。求 $P$ 的有向圆幂，并判断点的位置。",
+      "answer": "圆幂为 $-21$，点在圆内。",
+      "level1_hint": "有向圆幂定义为圆心距平方减半径平方。",
+      "level2_hint": "用符号判断位置时，区分圆幂与普通长度相乘。",
+      "level3_solution": "将半径和圆心距代入定义，得 $OP^2-R^2=2^2-5^2=-21$。圆幂为负、为零、为正分别对应圆内、圆上、圆外，因此本题点在圆内。如果通过两交点计算的是普通长度的积，则应取圆幂的绝对值。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h07",
+        "h09",
+        "v03",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "计算有向圆幂并核对位置",
+      "stem": "圆的半径为 $7$，点 $P$ 到圆心的距离为 $7$。求 $P$ 的有向圆幂，并判断点的位置。",
+      "answer": "圆幂为 $0$，点在圆上。",
+      "level1_hint": "有向圆幂定义为圆心距平方减半径平方。",
+      "level2_hint": "用符号判断位置时，区分圆幂与普通长度相乘。",
+      "level3_solution": "将半径和圆心距代入定义，得 $OP^2-R^2=7^2-7^2=0$。圆幂为负、为零、为正分别对应圆内、圆上、圆外，因此本题点在圆上。如果通过两交点计算的是普通长度的积，则应取圆幂的绝对值。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h07",
+        "h09",
+        "v03",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "计算有向圆幂并核对位置",
+      "stem": "圆的半径为 $8$，点 $P$ 到圆心的距离为 $17$。求 $P$ 的有向圆幂，并判断点的位置。",
+      "answer": "圆幂为 $225$，点在圆外。",
+      "level1_hint": "有向圆幂定义为圆心距平方减半径平方。",
+      "level2_hint": "用符号判断位置时，区分圆幂与普通长度相乘。",
+      "level3_solution": "将半径和圆心距代入定义，得 $OP^2-R^2=17^2-8^2=225$。圆幂为负、为零、为正分别对应圆内、圆上、圆外，因此本题点在圆外。如果通过两交点计算的是普通长度的积，则应取圆幂的绝对值。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "有向圆幂与等幂"
+      ],
+      "related_ids": [
+        "h10",
+        "h11",
+        "h15",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "同一外点的两圆与切线夹角",
+      "stem": "两圆相交于 $A,B$，直线 $AB$ 上一点 $P$ 满足点序 $P,A,B$、$PA=3,AB=9$。从 $P$ 向两圆各引一条切线，切点分别为 $T,U$。若 $\\angle TPU=60^\\circ$，求 $TU$。若第一圆的圆心为 $O$，且 $PO=10$，求第一圆半径及 $\\cos\\angle OPT$。",
+      "answer": "$TU=6$。第一圆半径为 $8$，$\\cos\\angle OPT=3/5$。",
+      "level1_hint": "公共弦上的外点对两个圆有相同的幂。",
+      "level2_hint": "角度条件在等腰三角形中处理，圆心数据用切点直角处理。",
+      "level3_solution": "切点处分别应用切割线定理，两切线段的平方均为 $PA\\cdot PB=3(3+9)=36$，所以 $PT=PU=6$。若夹角 $60^\\circ$，等腰 $\\triangle PTU$ 的底角也各为 $60^\\circ$，因此 $TU=6$。另取指定的第一圆时，圆心到外点的距离为 $10$。切点半径垂直于切线，故第一圆半径为 $OT=\\sqrt{10^2-6^2}=8$，夹角余弦为 $PT/PO=6/10=3/5$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "割线与切线乘积",
+        "有向圆幂与等幂",
+        "圆周角与相似"
+      ],
+      "related_ids": [
+        "h11",
+        "h12",
+        "h13",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "两交圆等幂与坐标轴上的长度和",
+      "stem": "以 $O_1=(-3,0),O_2=(3,0)$ 为圆心，分别以 $5,7$ 为半径作两圆。横轴上一点 $P$ 对两圆的有向圆幂相等。求 $P$ 的坐标、共同圆幂，以及沿第一圆的直径所在的横轴，从 $P$ 到第一圆两个交点的距离之和。",
+      "answer": "$P=(-2,0)$，共同圆幂为 $-24$，距离之和为 $10$。",
+      "level1_hint": "用坐标分别写两个圆幂，观察二次项。",
+      "level2_hint": "先根据符号确定点在圆的内部还是外部，再使用点序计算。",
+      "level3_solution": "写 $P=(t,0)$，由等幂得 $(t+3)^2-25=(t-3)^2-49$。两边平方项抵消，剩 $12t=-24$，即 $t=-2$。第一圆半径 $5$，而 $PO_1=1$，共同圆幂为 $1-25=-24$，所以 $P$ 在两圆内部。横轴与第一圆的交点为 $(-8,0),(2,0)$，到 $P$ 的距离是 $6,4$，和为 $10$，两段的乘积 $24$ 与共同圆幂的绝对值一致。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "有向圆幂与等幂",
+        "坐标与点序",
+        "相交弦乘积"
+      ],
+      "related_ids": [
+        "h10",
+        "w10",
+        "h11",
+        "h15"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "相交弦乘积",
+      "when": "交点在圆内，或者待求平方来自半弦。",
+      "content": "对同一条弦取从交点到两端的距离。垂径能将其中的两段化成一段的平方。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h04",
+        "h10",
+        "h11",
+        "h12",
+        "h15",
+        "w02",
+        "w05",
+        "w08",
+        "w10",
+        "w12",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "割线与切线乘积",
+      "when": "从外点引出两条割线或一条切线。",
+      "content": "两割线的近远段乘积相等，切线段平方等于同一圆外点的完整近远段乘积。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h12",
+        "h13",
+        "h14",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w09",
+        "w11",
+        "w13",
+        "v02",
+        "v03",
+        "e21",
+        "e22",
+        "e23",
+        "c01"
+      ]
+    },
+    {
+      "title": "有向圆幂与等幂",
+      "when": "两个不同点或两个圆共享同一个乘积，或圆心距可直接计算。",
+      "content": "有向圆幂等于圆心距平方减半径平方。用其绝对值表示普通线段长度的积。",
+      "question_ids": [
+        "h02",
+        "h07",
+        "h09",
+        "h10",
+        "h11",
+        "h15",
+        "w10",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "e31",
+        "e32",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "圆周角与相似",
+      "when": "图中出现切点、圆周角以及需要证明的角相等。",
+      "content": "依次找对顶角、弦切角与同弦圆周角，明确相似三角形的顺序。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h08",
+        "h11",
+        "h12",
+        "h13",
+        "h14",
+        "w01",
+        "w03",
+        "w05",
+        "w06",
+        "w07",
+        "c01"
+      ]
+    },
+    {
+      "title": "坐标与点序",
+      "when": "问题含延长线、根的正负或图示上的不同点序。",
+      "content": "沿关键直线设坐标或正参数，计算后用点序排除不合条件的根。",
+      "question_ids": [
+        "h06",
+        "h09",
+        "h10",
+        "h14",
+        "w01",
+        "w07",
+        "w08",
+        "w10",
+        "w11",
+        "w13",
+        "v01",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    },
+    {
+      "title": "直径与正射影",
+      "when": "已知直径、半弦、垂足或等距中点。",
+      "content": "用直径所对圆周角为直角，结合垂径平分弦、勾股或斜边射影关系。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h04",
+        "h06",
+        "h08",
+        "h13",
+        "h15",
+        "w06",
+        "w09",
+        "w12",
+        "w13"
+      ]
+    }
+  ]
+}

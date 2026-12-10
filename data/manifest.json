@@ -500,35 +500,40 @@
           "number": 6,
           "chapter": "圆篇章",
           "title": "圆的基本性质",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol5/lec06.json"
         },
         {
           "id": "lec07",
           "number": 7,
           "chapter": "圆篇章",
           "title": "直线与圆的位置关系",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol5/lec07.json"
         },
         {
           "id": "lec08",
           "number": 8,
           "chapter": "圆篇章",
           "title": "圆幂定理",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol5/lec08.json"
         },
         {
           "id": "lec09",
           "number": 9,
           "chapter": "圆篇章",
           "title": "圆与圆的位置关系",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol5/lec09.json"
         },
         {
           "id": "lec10",
           "number": 10,
           "chapter": "圆篇章",
           "title": "圆中的全等与相似",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol5/lec10.json"
         },
         {
           "id": "lec11",

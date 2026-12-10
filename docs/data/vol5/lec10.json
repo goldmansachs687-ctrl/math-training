@@ -1,0 +1,1322 @@
+{
+  "id": "lec10",
+  "title": "圆中的全等与相似",
+  "handout_summary": [
+    {
+      "title": "弧、弦与全等",
+      "content": "等弧对应等弦。弧中点位于该弦的中垂线上。有相同半径的两圆相交时，两个交点和两个圆心构成菱形。"
+    },
+    {
+      "title": "圆周角、切弦角与相似",
+      "content": "同一弧所对的圆周角相等。切弦角等于对应弧上的圆周角。借助两角判定相似后，按对应点顺序写出比例。"
+    },
+    {
+      "title": "圆幂、托勒密与反演",
+      "content": "圆幂统一弦、割线和切线的乘积。托勒密定理写作两条对角线的积等于两对对边乘积之和。以切线长为半径从外点反演，交换每一条割线上的两个交点。"
+    },
+    {
+      "title": "坐标、三角函数与取值",
+      "content": "直径或切点半径可用作坐标轴。弦长为圆半径的两倍乘以半圆心角正弦。解得候选值后，应核验图形范围、交点存在与边界退化。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "map121",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网 · 圆中的全等与相似",
+      "blocks": [
+        {
+          "page": 121,
+          "text": "圆中的全等与相似分为圆中的全等、圆中的相似两个板块。"
+        },
+        {
+          "page": 121,
+          "image_path": "./assets/images/vol5/lec10/map121.webp",
+          "caption": "知识互联网 · 圆中的全等与相似"
+        }
+      ]
+    },
+    {
+      "id": "cover84",
+      "book": "workbook",
+      "kind": "map",
+      "title": "练习册第 10 讲 · 圆中的全等与相似",
+      "blocks": [
+        {
+          "page": 84,
+          "text": "练习册题扉原题名“圆中的全等与相似”。"
+        },
+        {
+          "page": 84,
+          "image_path": "./assets/images/vol5/lec10/cover84.webp",
+          "caption": "练习册第 10 讲 · 圆中的全等与相似"
+        }
+      ]
+    },
+    {
+      "id": "reading130",
+      "book": "handout",
+      "kind": "reading",
+      "title": "珠穆朗玛峰到底多高",
+      "blocks": [
+        {
+          "page": 130,
+          "text": "作为地球上的明星山峰——珠穆朗玛峰，无论是它的名称，高度，测量方法，都有不小的争议。就连它世界最高峰的位置，都有不少候选者觊觎：如果从海洋中的基底算起，那么夏威夷 10200 米高的莫纳克亚山（Mauna Kea）理应拔得头筹；如果从地心算起，由于地球是一个赤道处半径最大的椭球体，那么厄瓜多尔的钦博拉索山（Chimborazo）当仁不让；如果“比高”的范围扩大到太阳系，那么火星上 20 多千米高的奥林帕斯山（Olympus Mons）夺冠就毫无压力了。\n早在康熙年间，清政府便派出专员进入西藏测绘。在 1717 年完成的《皇舆全览图》上，中国测绘者已标出珠峰的位置，按藏语定名为“朱母朗玛阿林”。中国也曾使用过“额非尔士峰”这一音译名。后来，地理学者王鞠侯先生撰文为珠峰正名，建议采用珠穆朗玛峰这一藏语名称，意见很快就被大家采纳。而尼泊尔在 1951 年独立后，则恢复了他们本地对珠峰的传统称谓——萨加马塔峰，意思是“世界之巅”。\n许多国家给出的高程有所差异，很大程度上是因为测量方法的不同。20 世纪初，国外科学家就用气压的方法测出过 8882 米的珠峰高度，偏差可见一斑。现代的 GPS 技术，则通过全球卫星定位系统，直接或间接得到某点的高度。由于集测量精度高，容易操作，易于携带等诸多好处于一身，该技术越来越受到重视。此外，各国采用的高程起算面不同，也会影响最终结果。中国采用的是黄海标准，而印度采用印度洋标准。不同海域的海平面高度是不一样的，如巴拿马运河的太平洋侧海平面，就比大西洋侧海平面高 20 厘米。而且，起算面会随着时间和测量技术而改变。中国 2005 年的起算面，就比 1975 年提升了约 0.7～0.8 米，让珠峰平白无故就低了 0.7～0.8 米。\n目前，印度的 8848 米，美国的 8850 米，中国的 8844 米，是最常被提及的三个数值。大家耳熟能详的 8848 米，其实有印度和中国两个版本。1952～1954 年，印度测量局征得尼泊尔同意，把三角测量推进到尼泊尔境内，最后计算出珠峰高程为 8847.6 米。1975 年，中国国家测绘局在 1966～1968 年测量的基础上，对珠峰进行再次测量，得出新的珠峰高度——8848.13 米。\n尽管两国的数据四舍五入后都是 8848 米，但却有着本质上的不同。首先，印度版的 8848 米是“雪面高度”，而我国采用“岩面高度”。此外，1975 年，中国第一次将测量觇标带到了珠峰峰顶。觇标是一种测量标志，架设在观测点上，作为观测、瞄准的目标。珠峰峰顶是一个 3 米×9 米的平台，要从不同的角度瞄准一个 27 平方米的范围，目标点难以一致，而觇标的使用，解决了这一问题。可惜，由于两个高度表面上的近似，中国后测得的 8848 米的重要性，在国际社会常被低估。\n1999 年 5 月，美国计划对珠峰进行测量，张江齐等中国学者作为合作方在北坡脚下给予协助，并提供部分参考数据。同年 11 月，计划的负责人布兰德福特·沃斯本（Bradford Washburn）宣布珠峰高度为 8850 米，但中国方面计算出的雪面高程为 8848.45 米。所以，尽管 8850 米这一结果在美国盛行，但它并未获得中国官方的认可。\n2005 年，中国测绘局再次测量珠峰高度。通过采用三角测量、水准测量等经典方法和 GPS 卫星大地测量，经过加权后，认定珠峰高度为 8844.43 米。这也是我国目前承认的珠峰高度，而此前确立的 8848.13 米高度则停止使用。时隔三十载，珠峰高度出现近 4 米落差，很大程度上是因为测出的冰雪层厚度之差。2005 年，中国测量人员运用冰雪雷达探测仪，对珠峰峰顶进行了近 39 分钟的探测。计算发现，峰顶岩石上方的冰雪层由密度不同的三层物质组成，总厚度 3.5 米。最上面为积雪层，厚度约 1 米；然后是冰层，厚度约 1.5 米，再下面一层密度介于岩石与比冰层间，可能是冰和碎石的混合层，厚度约 1 米。\n珠穆朗玛峰诞生于新生代开始的一次著名地质运动——喜马拉雅运动。经过长途跋涉，印度板块终于投向欧亚板块的怀抱。这次惊天动地的“火花”，让喜马拉雅山脉和青藏高原迅速抬升。尽管已经持续几千万年之久，这场运动仍方兴未艾。如果说珠峰的岩面高度，那么理应是增高的。但从珠峰的雪面高度来看，它又在不断的变矮，从 1966 年到 1999 年，珠峰顶部从 8849.75 米（雪面高度）降低到 8848.45 米，共降低 1.3 米。在海拔 8848 米处，冰雪不会消融，雪面的下降需要从成冰作用（从雪变为冰）的角度考虑。经过反复的升华、凝华以及颗粒间的碰撞、打磨，原本棱角分明的雪花，变为近球体的“粒雪”。在更大的埋深和压力下，最终形成真正的冰。\n可想而知，珠峰的高度，不会因为一次测量就盖棺定论。你测，或者不测，她就在那里，有增，有减。"
+        },
+        {
+          "page": 130,
+          "image_path": "./assets/images/vol5/lec10/reading130.webp",
+          "caption": "珠穆朗玛峰到底多高"
+        },
+        {
+          "page": 130,
+          "note": "编校说明：原文中的“目前”沿用成书时点。比较不同时期的高程时应分别注明基准面、测到的是岩面或雪面以及测量年份。原文“岩石与比冰层间”按文义应为“岩石与冰层之间”。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "122–127",
+        "count": 11,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "128–129",
+        "count": 4,
+        "question_ids": [
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "85–86",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "87–89",
+        "count": 6,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12"
+        ],
+        "tier": "L2"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 121,
+        "last_page": 131,
+        "pages": [
+          {
+            "page": 121,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "知识互联网 · 圆中的全等与相似。",
+            "question_ids": [],
+            "content_ids": [
+              "map121"
+            ]
+          },
+          {
+            "page": 122,
+            "kinds": [
+              "课堂思维训练",
+              "经典例题"
+            ],
+            "description": "板块一 · 圆中的全等。",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 123,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 3、例 4。",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 124,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 5、例 6。",
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 125,
+            "kinds": [
+              "课堂思维训练",
+              "经典例题"
+            ],
+            "description": "板块二 · 圆中的相似。",
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 126,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 9、例 10。",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 127,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 11。",
+            "question_ids": [
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 128,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为拓展 1、拓展 2。",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 129,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为拓展 3、拓展 4。",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 130,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "珠穆朗玛峰到底多高。",
+            "question_ids": [],
+            "content_ids": [
+              "reading130"
+            ]
+          },
+          {
+            "page": 131,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "供学生记笔记的空白页，无题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 84,
+        "last_page": 89,
+        "pages": [
+          {
+            "page": 84,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "练习册第 10 讲 · 圆中的全等与相似。",
+            "question_ids": [],
+            "content_ids": [
+              "cover84"
+            ]
+          },
+          {
+            "page": 85,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为习题 1、习题 2、习题 3。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 86,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为习题 4、习题 5、习题 6。",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 87,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为练习 1、练习 2。",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 88,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为练习 3、练习 4。",
+            "question_ids": [
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为练习 5、练习 6。",
+            "question_ids": [
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "从点幂到反演",
+      "motivation": "一条割线的两个交点往往能互换，切点在这个变换下固定。",
+      "derivation": "从 $P$ 作切线长为 $t$，定义反演 $PX\\cdot PX'=t^2$。切割线定理说明两交点互为反演像。一对点反演后的距离是 $t^2XY/(PX\\cdot PY)$，可用一对共顶角的相似三角形证明。",
+      "example": "若 $PB=4,PC=9$，点幂为 $36$，切线长为 $6$，并且 $B,C$ 关于以 $P$ 为中心、以 $6$ 为半径的反演互为像。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "圆内接四边形中的弦长乘积",
+      "motivation": "由等弦、正方形或等边三角形给出的重复边长，可约去同一个尺度。",
+      "derivation": "按四边形的实际点序应用托勒密定理。若只涉及同圆上的已知弦，可把弦长写成 $2R\\sin\\theta$，用三角恒等式建立边的和或差。",
+      "example": "若 $P$ 在正方形劣弧 $DA$ 内，托勒密给 $PB\\cdot AC=PA\\cdot BC+PC\\cdot AB$，于是 $PA+PC=\\sqrt2PB$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 弧中点在弦上的垂足",
+      "stem": "在 $\\triangle ABC$ 中，$AC>BC$，$M$ 是它的外接圆上包含点 $C$ 的 $\\widehat{AB}$ 的中点，$AC$ 上的点 $X$ 使得 $MX\\perp AC$。求证 $AX=XC+CB$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等"
+      ],
+      "level1_hint": "构造 $C$ 外侧线上一点 $Y$，使 $CY=CB$。",
+      "level2_hint": "$\\angle ACB$ 的外角平分线所在直线经过 $M$。",
+      "level3_solution": "在 $AC$ 过 $C$ 的延长线上取 $Y$，使 $CY=CB$。由于 $M$ 平分包含 $C$ 的弧 $AB$，有 $MA=MB$，且直线 $CM$ 平分 $\\angle BCY$（$M$ 在外角平分线的一侧射线上或其反向延长线上）。因此把 $B$ 关于 $CM$ 反射得 $Y$，所以 $MB=MY=MA$。$M$ 在 $AY$ 的中垂线上，过 $M$ 的垂线垂足 $X$ 是 $AY$ 中点。由 $AC>CB$ 知 $X$ 在 $AC$ 内，$AX=XY=XC+CB$。",
+      "answer": "$AX=XC+CB$。",
+      "related_ids": [
+        "e21",
+        "v01",
+        "v03"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 1 · 印刷第 55 页（PDF 第 122 页）",
+      "image_path": "./assets/images/vol5/lec10/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 平行弦与圆心对称",
+      "stem": "如图，过 $\\odot O$ 的直径 $AB$ 上两点 $M,N$，分别作弦 $CD,EF$，若 $CD\\parallel EF,AC=BF$。求证：（1）$\\widehat{BEC}=\\widehat{ADF}$。（2）$AM=BN$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "（1）看绕圆心转半圈时点 $A,C$ 的像。（2）两弦和直径的交点也互换。",
+      "level2_hint": "（1）图中 $C,F$ 位于直径两侧，等弦确定相应圆心角。（2）把 $AM$ 整条线段映过去。",
+      "level3_solution": "（1）中心对称把 $A$ 送到 $B$。由等弦 $AC=BF$ 及 $C,F$ 在直径两侧，$\\widehat{AC}$ 与 $\\widehat{BF}$ 的角位置对应，故 $C$ 的像为 $F$。$CD$ 的像为过 $F$ 且与 $CD$ 平行的弦，因此正是 $FE$，$D$ 的像为 $E$。弧 $BEC$ 整段被送到弧 $ADF$，两弧等长。\n（2）直径 $AB$ 关于 $O$ 不变，弦 $CD,EF$ 互换，故交点 $M,N$ 互换。于是线段 $AM$ 被送到 $BN$，长度相等。",
+      "answer": "（1）$\\widehat{BEC}=\\widehat{ADF}$。（2）$AM=BN$。",
+      "related_ids": [
+        "e23",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 2 · 印刷第 55 页（PDF 第 122 页）",
+      "image_path": "./assets/images/vol5/lec10/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 等根、等腰与托勒密定理",
+      "stem": "如图，$\\triangle ABC$ 是 $\\odot O$ 的内接三角形，$AC=BC$，$D$ 为 $\\odot O$ 中 $\\widehat{AB}$ 上一点，延长 $DA$ 至点 $E$，使 $CE,CD$ 是关于 $x$ 的方程 $\\frac14x^2-(2m-3)x+4m^2-12m+9=0$ 的两根。\n（1）求证 $AE=BD$。\n（2）若 $AC\\perp BC$，求证 $AD+BD=\\sqrt2CD$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆周角、切弦角与相似",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "（1）先化二次式为完全平方。（2）对圆内接四边形用托勒密。",
+      "level2_hint": "（1）$CE=CD$ 使 $\\triangle CDE$ 与 $\\triangle CAB$ 相似。（2）托勒密给 $AD+BD=(AB/AC)CD$。",
+      "level3_solution": "（1）原式为 $[x/2-(2m-3)]^2=0$，二次项系数固定非零，有等根 $4m-6$。实际几何中 $CD,CE>0$，因而 $m>3/2$ 且 $CE=CD$。图中 $D$ 在不含 $C$ 的弧 $AB$ 上，所以 $\\angle CDE=\\angle CDA=\\angle CBA$，又 $CE=CD$、$CA=CB$，得 $\\triangle CDE\\sim\\triangle CAB$。由托勒密定理 $AB\\cdot CD=AC\\cdot BD+BC\\cdot AD$，于是 $DE=\\frac{AB}{AC}CD=BD+AD$。因 $A$ 在线段 $DE$ 内，$AE=DE-AD=BD$。\n（2）上式已经得到 $AD+BD=(AB/AC)CD$。若 $AC\\perp BC$，由等腰直角三角形的勾股定理 $AB=\\sqrt2AC$，代入即得。",
+      "answer": "（1）$AE=BD$。（2）$AD+BD=\\sqrt2CD$。",
+      "related_ids": [
+        "c02",
+        "e22",
+        "w07"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 3 · 印刷第 56 页（PDF 第 123 页）",
+      "image_path": "./assets/images/vol5/lec10/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 正方形对角线与截弦",
+      "stem": "如图，四边形 $ABCD$ 为正方形，$\\odot O$ 过正方形的顶点 $A$ 和对角线的交点 $P$，分别交 $AB,AD$ 于点 $F,E$。\n（1）求证 $DE=AF$。\n（2）若 $\\odot O$ 的半径为 $\\frac{\\sqrt3}{2}$，$AB=\\sqrt2+1$，求 $\\frac{AE}{ED}$ 的值。\n编校说明：图示 $E$ 在 $AD$ 的靠 $A$ 一半。正文若不附此位置条件，有两个解。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "弧、弦与全等"
+      ],
+      "level1_hint": "（1）以 $A$ 为原点，沿两正交边设坐标。（2）圆心是两条弦的中垂线交点。",
+      "level2_hint": "（1）把 $P$ 代入圆方程。（2）用 $AE+AF$ 和 $AE^2+AF^2$ 解两个边段。",
+      "level3_solution": "（1）设正方形边长为 $s$，$A=(0,0),D=(s,0),B=(0,s)$，令 $E=(e,0),F=(0,f)$。因圆过 $A,E,F$，方程为 $x^2+y^2-ex-fy=0$。将 $P=(s/2,s/2)$ 代入，得 $e+f=s$，所以 $DE=s-e=f=AF$。\n（2）圆心 $(e/2,f/2)$ 与 $A$ 的距离为 $\\sqrt3/2$，故 $e^2+f^2=3$。于是 $(e-f)^2=6-(1+\\sqrt2)^2=(\\sqrt2-1)^2$，所以 $\\{e,f\\}=\\{1,\\sqrt2\\}$。二者均在 $(0,s)$ 且代回确能确定所需圆。原图 $e<s/2$，所以 $e=1,f=\\sqrt2$，$AE/ED=e/f=\\sqrt2/2$。若允许图形反射交换两边，另一比为 $\\sqrt2$。",
+      "answer": "（1）$DE=AF$。（2）图示为 $\\frac{\\sqrt2}{2}$，仅凭文字也可能为 $\\sqrt2$。",
+      "related_ids": [
+        "v03",
+        "w12",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 4 · 印刷第 56 页（PDF 第 123 页）",
+      "image_path": "./assets/images/vol5/lec10/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 相交两圆的两条对称割线",
+      "stem": "两个圆相交于点 $A$ 和 $B$，由点 $A$ 作两个圆的切线，分别与两个圆相交于点 $M$ 和 $N$。直线 $BM$ 和 $BN$ 分别与两个圆交于另外两点 $P$ 和 $Q$（$P$ 在 $BM$ 上，$Q$ 在 $BN$ 上）。求证 $MP=NQ$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "取 $B=(0,0),A=(0,1)$，两圆方程只差横坐标的系数。",
+      "level2_hint": "在过 $B$ 的任意射线上，两圆的另外两个交点相距等于系数差乘方向余弦的绝对值。",
+      "level3_solution": "将 $AB$ 归一为 $1$。两圆方程分别为 $x^2+y^2+u x-y=0$ 与 $x^2+y^2+v x-y=0$，其中 $u\\ne v$。第二圆在 $A$ 的切线是 $y=1-vx$，代入第一圆得到另一交点 $M=((v-u)/(1+v^2),(1+uv)/(1+v^2))$。交换 $u,v$ 同理得到 $N$。因此 $BM,BN$ 的方向向量可取 $(v-u,1+uv)$、$(u-v,1+uv)$，归一后的横向分量的绝对值相等。任取经过 $B$ 的直线，令其单位方向为 $(\\alpha,\\beta)$，以点 $(t\\alpha,t\\beta)$ 代入两圆，除去公共根 $t=0$，另两个参数分别为 $\\beta-u\\alpha,\\beta-v\\alpha$。两点距离是 $|u-v||\\alpha|$，故两条割线上的相应距离 $MP,NQ$ 相等。",
+      "answer": "$MP=NQ$。",
+      "related_ids": [
+        "v03",
+        "w12",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 5 · 印刷第 57 页（PDF 第 124 页）",
+      "image_path": "./assets/images/vol5/lec10/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 相等半径与新外接圆",
+      "stem": "半径为 $R$ 的两圆之一过平行四边形 $ABCD$ 的顶点 $A$ 和 $B$，而另一圆过顶点 $D$ 和 $C$，点 $M$ 是两圆除 $B$ 外的另一个交点。求证 $\\triangle AMD$ 的外接圆半径长也为 $R$。\n编校说明：题目所称三角形要求 $A,M,D$ 三点互异且不共线，图中满足，交点与顶点重合时此问不成立。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等"
+      ],
+      "level1_hint": "两圆的公共弦 $BM$ 垂直平分圆心连线。",
+      "level2_hint": "取以 $B$ 为原点的位置向量，利用菱形和关于弦 $AM$ 的反射。",
+      "level3_solution": "记圆心为 $O_1,O_2$，以 $B$ 为原点，把对应点记为粗体位置向量。由于 $BO_1=O_1M=MO_2=O_2B=R$，四边形 $BO_1MO_2$ 是菱形，故 $\\mathbf m=\\mathbf o_1+\\mathbf o_2$。把 $O_1$ 关于 $AM$ 的中点作中心对称，得新点 $O'$，其位置向量为 $\\mathbf a+\\mathbf m-\\mathbf o_1=\\mathbf a+\\mathbf o_2$，到 $A,M$ 的距离都为 $R$。平行四边形给出 $\\mathbf d-\\mathbf a=\\mathbf c$，所以 $DO'=|\\mathbf c-\\mathbf o_2|=CO_2=R$。于是 $O'$ 是所求外接圆的圆心。",
+      "answer": "$\\triangle AMD$ 的外接圆半径为 $R$。",
+      "related_ids": [
+        "e21",
+        "v01",
+        "v03"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 6 · 印刷第 57 页（PDF 第 124 页）",
+      "image_path": "./assets/images/vol5/lec10/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 切线所平行的弦与点幂",
+      "stem": "如图，$\\triangle ABC$ 内接于 $\\odot O$，$AB$ 的延长线与过点 $C$ 的切线相交于点 $D$，$BE$ 与 $AC$ 相交于点 $F$，且 $CB=CE$。求证：（1）$BE\\parallel DG$。（2）$CB^2-CF^2=BF\\cdot FE$。图中的 $G$ 在过 $C$ 的切线上。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆周角、切弦角与相似",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "（1）连 $CO$，找 $BE$ 的中垂线。（2）在 $F$ 处用相交弦定理。",
+      "level2_hint": "（1）等弦端点到 $O,C$ 分别等距。（2）先用切弦角相似得 $CB^2=CA\\cdot CF$。",
+      "level3_solution": "（1）因 $CB=CE,OB=OE$，故 $CO$ 是 $BE$ 的中垂线。$DG$ 又是过 $C$ 的切线，垂直于 $CO$，所以 $BE\\parallel DG$。\n（2）由切弦角定理及 $BE\\parallel DG$，图中 $\\angle CBF=\\angle CAB$。又 $\\angle BCF=\\angle BCA$，所以 $\\triangle BCF\\sim\\triangle ACB$，得到 $CB^2=CA\\cdot CF$。由于 $F$ 位于弦 $AC$ 内，$CB^2-CF^2=CF(CA-CF)=CF\\cdot FA$。相交弦定理给出 $CF\\cdot FA=BF\\cdot FE$。",
+      "answer": "（1）$BE\\parallel DG$。（2）$CB^2-CF^2=BF\\cdot FE$。",
+      "related_ids": [
+        "e22",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 7 · 印刷第 58 页（PDF 第 125 页）",
+      "image_path": "./assets/images/vol5/lec10/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 过切点的双圆角关系",
+      "stem": "如图，$\\triangle ABC$ 内接于 $\\odot O_1$，$AB=AC$，$\\odot O_2$ 与 $BC$ 相切于点 $B$，与 $AB$ 相交于点 $E$，与 $\\odot O_1$ 相交于点 $D$，直线 $AD$ 交 $\\odot O_2$ 于点 $F$，交 $CB$ 的延长线于点 $G$。求证 $\\angle G=\\angle AFE$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "先反射 $E$，构造一个与 $BC$ 平行的弦。",
+      "level2_hint": "在两圆中分别用有向圆周角，把反射像识别成 $F$。",
+      "level3_solution": "令 $F'$ 是 $E$ 关于 $\\odot O_2$ 过 $B$ 且垂直于 $BC$ 的直径的对称点，则 $F'$ 在 $\\odot O_2$ 上，$EF'\\parallel BC$。以下线间有向角按 $180^\\circ$ 取模。圆 $O_2$ 给出 $\\angle(BD,DF')=\\angle(BE,EF')=\\angle(AB,BC)$，其中以两条直线记角。圆 $O_1$ 给出 $\\angle(BD,DA)=\\angle(BC,CA)$。因 $AB=AC$，两腰对于 $BC$ 的互补倾斜给出 $\\angle(AB,BC)=\\angle(BC,CA)$，所以 $D,A,F'$ 共线，$F'=F$。在原图的点序中，$EF\\parallel BC$ 使 $\\angle AFE$ 与 $\\angle AGB$ 为同位角，故相等。",
+      "answer": "$\\angle G=\\angle AFE$。",
+      "related_ids": [
+        "e23",
+        "c02",
+        "e21"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 8 · 印刷第 58 页（PDF 第 125 页）",
+      "image_path": "./assets/images/vol5/lec10/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 圆弧三等分与弦三等分",
+      "stem": "已知，如图 $M,N$ 为 $\\odot O$ 中劣弧 $\\widehat{AB}$ 的三等分点，$E,F$ 为弦 $AB$ 的三等分点，连接 $ME$ 并延长，交直线 $NF$ 于点 $P$，连接 $AP,BP$ 交 $\\odot O$ 于 $C,D$ 两点，求证 $\\angle AOB=3\\angle APB$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "弧、弦与全等",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "用弧中点和弦中点的公共对称轴放置坐标。",
+      "level2_hint": "设劣弧圆心角为 $6u$，借助三倍角公式求 $ME$ 的斜率。",
+      "level3_solution": "归一化半径为 $1$，取 $O$ 为原点并令弧 $AB$ 在下方。设 $\\angle AOB=6u$，于是 $0<u<30^\\circ$。令 $s=\\sin3u$，则 $A=(-s,-\\cos3u),B=(s,-\\cos3u)$、$M=(-\\sin u,-\\cos u)$、$E=(-s/3,-\\cos3u)$。$ME$ 的斜率为 $\\frac{\\cos u-\\cos3u}{\\sin u-\\sin3u/3}=\\frac{4\\cos u\\sin^2u}{4\\sin^3u/3}=3\\cot u>0$。由对称，$P$ 的横坐标为 $0$，且高出弦 $AB$ 的距离为 $(s/3)\\cdot3\\cot u=s\\cot u$。于是以 $P$ 到弦的垂线平分顶角，半角正切为 $s/(s\\cot u)=\\tan u$，所以 $\\angle APB=2u$。",
+      "answer": "$\\angle AOB=3\\angle APB$。",
+      "related_ids": [
+        "e21",
+        "e13",
+        "e23"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 9 · 印刷第 59 页（PDF 第 126 页）",
+      "image_path": "./assets/images/vol5/lec10/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 直径垂弦与面积比",
+      "stem": "如图，已知在 $\\odot O$ 中，直径 $AB=4$，点 $E$ 是 $OA$ 上任意一点，过 $E$ 作弦 $CD\\perp AB$，点 $F$ 是 $\\widehat{BC}$ 上一点，连接 $AF$ 交 $CE$ 于 $H$，连接 $AC,CF,BD,OD$。\n（1）求证 $\\triangle ACH\\sim\\triangle AFC$。\n（2）猜想 $AH\\cdot AF$ 与 $AE\\cdot AB$ 的数量关系，并说明你的猜想。\n（3）探究：当点 $E$ 位于何处时，$S_{\\triangle AEC}:S_{\\triangle BOD}=1:4$？并加以说明。\n编校说明：$E=A$ 时垂线是切线，不能得到题中的非退化弦。例图取非退化的 $F,H$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆周角、切弦角与相似",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "（1）把 $\\angle ACH$ 写成 $\\angle ABC$。（2）结合直角三角形的射影定理。（3）两三角形用同一条直径作为底边所在直线。",
+      "level2_hint": "（1）利用 $CH\\perp AB$ 与 $\\angle ACB=90^\\circ$。（2）两边都可以化为 $AC^2$。（3）$CE=DE$，两高相同。",
+      "level3_solution": "（1）$AH$ 与 $AF$ 同射线，所以 $\\angle CAH=\\angle FAC$。因 $CH\\perp AB$ 且 $\\angle ACB=90^\\circ$，得 $\\angle ACH=90^\\circ-\\angle CAB=\\angle ABC$。同弧 $AC$ 所对的圆周角相等，故 $\\angle AFC=\\angle ABC$，两角对应相等即相似。\n（2）相似给出 $AH/AC=AC/AF$，所以 $AH\\cdot AF=AC^2$。在直角三角形 $ACB$ 中，$E$ 是 $C$ 在斜边 $AB$ 上的射影，故 $AC^2=AE\\cdot AB$。\n（3）由垂径定理 $CE=DE>0$，将 $AE,BO$ 作两个三角形的底，面积比为 $AE/BO=AE/2$。令其等于 $1/4$ 得 $AE=1/2$，与 $0<AE\\le2$ 一致，唯一。",
+      "answer": "（1）$\\triangle ACH\\sim\\triangle AFC$。（2）$AH\\cdot AF=AE\\cdot AB$。（3）$AE=\\frac12$，即 $OE=\\frac32$。",
+      "related_ids": [
+        "e22",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 10 · 印刷第 59 页（PDF 第 126 页）",
+      "image_path": "./assets/images/vol5/lec10/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "例 11 · 三条弦的角与长度恒等式",
+      "stem": "如图，$AB,AC,AD$ 是圆中的三条弦，点 $E$ 在 $AD$ 上，且 $AB=AC=AE$。请你说明以下各式成立的理由：（1）$\\angle CAD=2\\angle DBE$。（2）$AD^2-AB^2=BD\\cdot DC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "弧、弦与全等",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "（1）将圆周角表示为对应弧度的一半。（2）把弦长表示为半径乘以半圆心角的正弦。",
+      "level2_hint": "记从 $A$ 出发依次过 $B,D,C$ 的弧度坐标为 $0,2u,2v,2\\pi-2u$。",
+      "level3_solution": "（1）依图让 $A,B,D,C$ 在圆上的弧度位置依次为 $0,2u,2v,2\\pi-2u$。这里最后一个等式来自 $AB=AC$，且 $0<u<v<\\pi-u$。于是 $\\angle BAD=v-u,\\angle CAD=\\pi-u-v,\\angle ABD=\\pi-v$。因 $AE=AB$，$\\angle ABE=(\\pi-v+u)/2$。$E$ 在 $AD$ 内，$BE$ 位于 $\\angle ABD$ 内部，遂有 $\\angle DBE=\\angle ABD-\\angle ABE=(\\pi-u-v)/2$。\n（2）记半径为 $R$，则 $AD=2R\\sin v,AB=2R\\sin u,BD=2R\\sin(v-u),DC=2R\\sin(v+u)$。代入并用 $\\sin(v-u)\\sin(v+u)=\\sin^2v-\\sin^2u$ 得所证式。",
+      "answer": "（1）$\\angle CAD=2\\angle DBE$。（2）$AD^2-AB^2=BD\\cdot DC$。",
+      "related_ids": [
+        "e21",
+        "e13",
+        "e23"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 经典例题 · 例 11 · 印刷第 60 页（PDF 第 127 页）",
+      "image_path": "./assets/images/vol5/lec10/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 1 · 切割线与比例方程",
+      "stem": "如图，已知 $AB$ 是 $\\odot O$ 的直径，弦 $CD$ 与 $AB$ 交于点 $E$，过点 $A$ 作圆的切线与 $CD$ 的延长线交于点 $F$，如果 $DE=\\frac34CE,AC=8\\sqrt5,D$ 为 $EF$ 的中点，则 $AB=$ ______。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "设 $CE=4t,DE=3t$ 并求 $EF,FD,FC$。",
+      "level2_hint": "由切割线定理求出 $AF$，再用投影求 $AE,AC$。",
+      "level3_solution": "设 $t>0$，$CE=4t,DE=3t$，因 $D$ 为 $EF$ 中点，所以 $FD=3t,FE=6t,FC=10t$。切割线定理给出 $AF^2=FD\\cdot FC=30t^2$。令 $\\theta=\\angle CEB$，图中为锐角，则 $\\sin\\theta=AF/FE$，故 $\\sin^2\\theta=5/6,\\cos^2\\theta=1/6$。$AC$ 的水平、竖直分量的长度分别是 $10t\\cos\\theta,4t\\sin\\theta$，所以 $AC^2=30t^2$。已知 $AC^2=320$，得 $t^2=32/3$。又 $AE=6t/\\sqrt6$，相交弦定理给 $AE\\cdot EB=12t^2$，因此 $EB=2\\sqrt6\\,t$。两段相加 $AB=3\\sqrt6\\,t=24$。",
+      "answer": "$24$。",
+      "related_ids": [
+        "e13",
+        "c01",
+        "e12"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 思维拓展 · 拓展 1 · 印刷第 61 页（PDF 第 128 页）",
+      "image_path": "./assets/images/vol5/lec10/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 2 · 切线、反演与圆周角",
+      "stem": "如图，$PA$ 为 $\\odot O$ 的切线，$PBC$ 为 $\\odot O$ 的割线，$AD\\perp OP$ 于点 $D$，$\\triangle ADC$ 的外接圆与 $BC$ 的另一个交点为 $E$。证明 $\\angle BAE=\\angle ACB$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "对圆 $ADC$ 作以 $P$ 为中心、以 $PA$ 为半径的反演。",
+      "level2_hint": "反演把 $A,D,C$ 分别送到 $A,O,B$，可直接计算新圆的横截距。",
+      "level3_solution": "取 $P=(0,0),B=(b,0),C=(c,0)$，其中 $0<b<c$。令 $A=(a_x,a_y),O=(s,k),s=(b+c)/2$。由切割线定理 $PA^2=bc=\\lambda$，由切线垂半径得 $\\mathbf A\\cdot\\mathbf O=\\lambda$。$D$ 是 $A$ 在 $PO$ 上的射影，故 $PD\\cdot PO=\\lambda$。以 $P$ 为中心、以 $\\sqrt\\lambda$ 为半径反演，$A,D,C$ 分别变为 $A,O,B$。$\\triangle ADC$ 的外接圆不过 $P$：否则因 $AD\\perp DP$，它以 $AP$ 为直径，便有 $AC\\perp CP$，迫使 $a_x=c$；但 $a_x\\le PA=\\sqrt{bc}<c$。因此其反演像是圆 $AOB$。圆 $PAO$ 的方程是 $|\\mathbf X|^2-\\mathbf O\\cdot\\mathbf X=0$，圆 $AOB$ 的方程可以写为 $|\\mathbf X|^2-\\mathbf O\\cdot\\mathbf X+K(\\mathbf A\\cdot\\mathbf X-\\lambda)=0$。代入 $B$ 得 $K=(s-b)/(a_x-c)$，其中 $a_x\\le\\sqrt{bc}<c$，分母非零。圆 $AOB$ 的两横截距乘积是 $-K\\lambda$，除以 $b$ 得反演后的另一横截距为 $-Kc$，故反演前点 $E$ 的横坐标是 $e=-b/K=2b(c-a_x)/(c-b)>b$。最后 $AE^2=\\lambda+e^2-2ea_x$，代入 $e$ 化得 $AE^2=\\lambda(e-b)^2/b^2$，故 $AE/AP=(e-b)/b=BE/BP$。由角平分线逆定理，$AB$ 平分 $\\angle PAE$；再用切弦角定理 $\\angle PAB=\\angle ACB$ 即得。",
+      "answer": "$\\angle BAE=\\angle ACB$。",
+      "related_ids": [
+        "c02",
+        "e22",
+        "w07"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 思维拓展 · 拓展 2 · 印刷第 61 页（PDF 第 128 页）",
+      "image_path": "./assets/images/vol5/lec10/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 3 · 用反演交换割线的两交点",
+      "stem": "如图，$PA$ 为 $\\odot O$ 的切线，$PBC$ 为 $\\odot O$ 的割线，$AD\\perp OP$ 于点 $D$。证明 $AD^2=BD\\cdot CD$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "从 $P$ 作反演，$B$ 与 $C$ 互换。",
+      "level2_hint": "直角三角形射影定理给出 $PD\\cdot PO=PA^2$，从而 $D$ 的像是 $O$。",
+      "level3_solution": "记 $PA^2=\\lambda=PB\\cdot PC$，后一个等式来自切割线定理。在直角三角形 $PAO$ 中，$PD\\cdot PO=PA^2$。于是以 $P$ 为中心、半径 $\\sqrt\\lambda$ 的反演交换 $B,C$，并把 $D$ 送到 $O$。两点 $X,Y$ 的像的距离为 $\\lambda|XY|/(PX\\cdot PY)$，可由两共角三角形相似直接得出。设圆半径为 $R$，可得 $BD=R\\,PB\\cdot PD/\\lambda$ 与 $CD=R\\,PC\\cdot PD/\\lambda$，相乘得 $R^2 PD^2/\\lambda=R^2\\lambda/PO^2$。由直角三角形 $PAO$ 的面积公式 $AD\\cdot PO=PA\\cdot R$，所以后一个数就是 $AD^2$。",
+      "answer": "$AD^2=BD\\cdot CD$。",
+      "related_ids": [
+        "e13",
+        "c01",
+        "e12"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 思维拓展 · 拓展 3 · 印刷第 62 页（PDF 第 129 页）",
+      "image_path": "./assets/images/vol5/lec10/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 4 · 内切两圆中的两个等腰三角形",
+      "stem": "如图，$\\odot O$ 的直径为 $AB$，$\\odot O_1$ 过点 $O$，且与 $\\odot O$ 内切于点 $B$。$C$ 为 $\\odot O$ 上的点，$OC$ 与 $\\odot O_1$ 交于点 $D$，且 $OD>CD$。点 $E$ 在 $OD$ 上，且 $DC=DE$，$BE$ 的延长线与 $\\odot O_1$ 交于点 $F$，求证 $\\triangle BOC\\sim\\triangle DO_1F$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "坐标、三角函数与取值",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "将大圆半径取为 $1$，小圆直径就是 $OB$。",
+      "level2_hint": "以复数表示 $C$ 的单位方向，计算 $\\frac{E-B}{D-B}$ 的辐角。",
+      "level3_solution": "取 $O=0,B=1$，用复数 $z=e^{i\\theta}$ 表示 $C$，反射可令 $\\theta>0$。小圆直径是 $OB$，所以 $D$ 为 $B$ 到 $OC$ 的垂足，$D=z\\cos\\theta=(z^2+1)/2$。$OD>CD$ 给出 $\\cos\\theta>1/2$，非退化时 $0<\\theta<60^\\circ$。由于 $DE=DC=1-\\cos\\theta$，$E=z(2\\cos\\theta-1)=z^2+1-z$。于是 $\\frac{E-B}{D-B}=\\frac{2z}{z+1}$。又 $z+1=2\\cos(\\theta/2)e^{i\\theta/2}$，故 $\\angle DBF=\\angle DBE=\\theta/2$。小圆的弦 $DF$ 对应圆心角为 $\\theta$，与 $\\angle BOC$ 相等；两个三角形各以两条半径为腰，故相似。",
+      "answer": "$\\triangle BOC\\sim\\triangle DO_1F$。",
+      "related_ids": [
+        "w04",
+        "e13",
+        "e23"
+      ],
+      "source_ref": "讲义 · 原书第 10 讲 · 思维拓展 · 拓展 4 · 印刷第 62 页（PDF 第 129 页）",
+      "image_path": "./assets/images/vol5/lec10/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 两条等弧与垂足分段",
+      "stem": "已知点 $A,B,C,D$ 顺次在 $\\odot O$ 上，$\\widehat{AB}=\\widehat{BD}$，$BM\\perp AC$ 于 $M$，求证 $AM=DC+CM$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "弧、弦与全等"
+      ],
+      "level1_hint": "把 $B$ 看作含 $C$ 的弧 $AD$ 的中点。",
+      "level2_hint": "在 $AC$ 过 $C$ 的延长线上，取 $CY=CD$，用外角平分线对称。",
+      "level3_solution": "在 $AC$ 过 $C$ 的延长线上取 $Y$，使 $CY=CD$。由等弧知 $BA=BD$，且 $CB$ 所在直线平分 $\\angle DCY$，故 $Y$ 是 $D$ 关于直线 $CB$ 的像，有 $BY=BD=BA$。所以 $BM$ 是 $AY$ 的中垂线。根据圆上的点序，弧 $DC$ 短于弧 $DB$，从而 $DC<DB$，且 $AC>DC$（在包含 $B,C$ 的弧 $AD$ 上，$\\widehat{AC}$ 与 $\\widehat{DC}$ 的和小于整圆，且前者较长，比较较小的对应圆心角仍得严格不等式）。因此 $M$ 在线段 $AC$ 内，$AM=MY=DC+CM$。",
+      "answer": "$AM=DC+CM$。",
+      "related_ids": [
+        "e21",
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 1 · 印刷第 83 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol5/lec10/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 等腰三角形外接圆的垂足",
+      "stem": "如图，等腰 $\\triangle ABC$ 中，$AC=BC$，$\\odot O$ 为 $\\triangle ABC$ 的外接圆，$D$ 为 $\\widehat{BC}$ 上一点，$CE\\perp AD$ 于 $E$。求证 $AE=BD+DE$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "弧、弦与全等"
+      ],
+      "level1_hint": "用 $C$ 作为弧 $AB$ 的中点，参照本讲例 1。",
+      "level2_hint": "在 $AD$ 过 $D$ 的延长线上取 $Y$，使 $DY=DB$。",
+      "level3_solution": "由 $AC=BC$，点 $C$ 平分含有 $D$ 的弧 $AB$。故 $DC$ 所在直线平分 $\\angle ADB$ 的外角。在射线 $AD$ 过 $D$ 的部分取 $Y$ 使 $DY=DB$，则 $Y$ 与 $B$ 关于直线 $DC$ 对称，所以 $CY=CB=CA$。因此直线 $CE$ 是 $AY$ 的中垂线。$D$ 在弧 $BC$ 上而该弧位于含 $C$ 的弧 $AB$ 内，$AD>BD$，所以中点 $E$ 在 $AD$ 内，$AE=EY=DE+BD$。",
+      "answer": "$AE=BD+DE$。",
+      "related_ids": [
+        "e21",
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 2 · 印刷第 83 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol5/lec10/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 正方形外接圆上的第三条弦",
+      "stem": "如图，$\\odot O$ 外接于正方形 $ABCD$，$P$ 为 $\\widehat{AD}$ 上一点，且 $AP=1,PB=2\\sqrt2$，求 $PC$ 的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "在圆内接四边形 $PABC$ 中找托勒密定理的两条对角线。",
+      "level2_hint": "对角线 $AC$ 是正方形边长的 $\\sqrt2$ 倍。",
+      "level3_solution": "设正方形边长为 $s>0$。圆内接四边形 $PABC$ 的对角线是 $PB,AC$。由托勒密定理，$PB\\cdot AC=PA\\cdot BC+PC\\cdot AB$。代入 $AC=\\sqrt2s,AB=BC=s$，约去 $s$ 得 $PC=\\sqrt2 PB-PA=4-1=3$。",
+      "answer": "$PC=3$。",
+      "related_ids": [
+        "v03",
+        "h04",
+        "h05"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 3 · 印刷第 83 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol5/lec10/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 双角条件确定对角线分点比",
+      "stem": "如图，四边形 $ABCD$ 内接于圆，$AB=AD$，且其对角线交于点 $E$，点 $F$ 在线段 $AC$ 上，使得 $\\angle BFC=\\angle BAD$。若 $\\angle BAD=2\\angle DFC$，求 $\\frac{BE}{DE}$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "圆周角、切弦角与相似",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "分别记 $\\angle BAF=\\alpha,\\angle FAD=\\beta,\\angle DFC=\\theta$。",
+      "level2_hint": "用外角和正弦定理，由 $AF$ 的两种表示消去边长。",
+      "level3_solution": "令 $\\alpha=\\angle BAF,\\beta=\\angle FAD,\\theta=\\angle DFC$。由外角定理与题意 $\\alpha+\\beta=2\\theta,\\angle ABF=\\beta,\\angle ADF=\\theta-\\beta$。在 $\\triangle ABF$ 与 $\\triangle ADF$ 用正弦定理，并用 $AB=AD$，得 $\\sin\\beta/\\sin2\\theta=\\sin(\\theta-\\beta)/\\sin\\theta$。由 $0<\\beta<\\theta<90^\\circ$ 可化为 $\\sin2\\theta\\cot\\beta=1+2\\cos^2\\theta$。最后，$\\triangle ABE$ 与 $\\triangle ADE$ 以 $BE,DE$ 为底时高相等，以 $AE$ 为一边时面积比又是 $AB\\sin\\alpha/(AD\\sin\\beta)$，所以 $BE/DE=\\sin(2\\theta-\\beta)/\\sin\\beta=\\sin2\\theta\\cot\\beta-\\cos2\\theta=2$。",
+      "answer": "$\\frac{BE}{DE}=2$。",
+      "related_ids": [
+        "h15",
+        "e12",
+        "e21"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 4 · 印刷第 84 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol5/lec10/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 正方形内半圆的外切线",
+      "stem": "已知：如图，正方形的边长为 $2a$，以 $BC$ 为直径在正方形内作半圆，过 $A$ 作半圆的切线，切半圆于 $F$，交 $DC$ 于 $E$，交 $BC$ 延长线于 $P$，求 $CP$ 的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "以底边为横轴，令 $P=(p,0)$。",
+      "level2_hint": "圆心到直线 $AP$ 的距离等于半径。",
+      "level3_solution": "取 $B=(0,0),C=(2a,0),A=(0,2a),O=(a,0)$。设 $P=(p,0)$，按图 $p>2a>0$。$AP$ 方程为 $2ax+py=2ap$，圆心距该直线为 $2a(p-a)/\\sqrt{4a^2+p^2}$。令其等于 $a$，因两边正而可平方，得 $3p^2-8ap=0$，从而 $p=8a/3$。它满足 $p>2a$，并使垂足在上半圆，故有效。$CP=p-2a=2a/3$。",
+      "answer": "$CP=\\frac{2a}{3}$。",
+      "related_ids": [
+        "e12",
+        "e13",
+        "h12"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 5 · 印刷第 84 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol5/lec10/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 中点割线与切线条件",
+      "stem": "如图，$PA$ 切 $\\odot O$ 于 $A$ 点，割线 $PBC$ 交 $\\odot O$ 于 $B,C$ 两点，$D$ 为 $PC$ 中点，$AD$ 的延长线交 $\\odot O$ 于 $E$，且 $BE^2=DE\\cdot AE$。求证 $2BP^2=AD\\cdot DE$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "把 $D$ 在割线上的位置写成坐标，再将 $E$ 表示成沿 $AD$ 延长的点。",
+      "level2_hint": "先用点 $D$ 的幂消去 $AD\\cdot DE$，再展开 $BE^2=DE\\cdot AE$。",
+      "level3_solution": "取 $P=(0,0),B=(b,0),D=(d,0),C=(2d,0)$，因 $D$ 在弦 $AE$ 内，$0<b<d$。设 $A=(x,y)$、$k=DE/AD>0$，则 $E=D-k(A-D)$。切割线定理给 $x^2+y^2=2bd$，相交弦定理给 $kAD^2=d(d-b)$。将 $BE^2=(d-b)^2+2k(d-b)(d-x)+k^2AD^2$ 与 $DE\\cdot AE=k(1+k)AD^2$ 相等，消去同项后得到 $2k(d-x)=b$，所以 $d-x>0$。又 $AD^2=2bd-d^2+2d(d-x)$。把它代入 $2d(d-b)(d-x)=bAD^2$，整理得 $d(d-2b)\\bigl(2(d-x)+b\\bigr)=0$。后一个因子正，故 $d=2b$。于是 $AD\\cdot DE=d(d-b)=2b^2=2BP^2$。",
+      "answer": "$2BP^2=AD\\cdot DE$。",
+      "related_ids": [
+        "e12",
+        "e13",
+        "h12"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 复习巩固 · 习题 6 · 印刷第 84 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol5/lec10/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 1 · 同心圆的双切线与圆环",
+      "stem": "如图，在以 $O$ 为圆心的两个同心圆中，$AB$ 经过圆心 $O$，且与小圆相交于点 $A$、与大圆相交于点 $B$。小圆的切线 $AC$ 与大圆相交于点 $D$，且 $CO$ 平分 $\\angle ACB$。\n（1）试判断 $BC$ 所在直线与小圆的位置关系，并说明理由。\n（2）试判断线段 $AC,AD,BC$ 之间的数量关系，并说明理由。\n（3）若 $AB=8\\ \\mathrm{cm},BC=10\\ \\mathrm{cm}$，求大圆与小圆围成的圆环的面积。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "（1）比较圆心到两条角边的距离。（2）连小圆在 $BC$ 上的切点与 $O$。（3）先求 $AC$，再由（2）求 $AD$。",
+      "level2_hint": "（1）把 $CA$ 关于角平分线 $CO$ 反射。（2）切线长定理使 $CT=CA$，勾股定理给 $BT=AD$。（3）圆环面积为 $\\pi AD^2$。",
+      "level3_solution": "（1）$CO$ 是内角平分线，反射固定圆心 $O$，把切线 $CA$ 送到 $CB$，所以 $BC$ 也与小圆相切。令切点为 $T$。\n（2）$CT=CA$，且 $\\angle OTB=\\angle OAD=90^\\circ$。设两圆半径分别为 $r,R$，从两勾股关系可知 $BT^2=OB^2-OT^2=R^2-r^2=OD^2-OA^2=AD^2$。图中 $T$ 在 $BC$ 内，故 $BC=CT+TB=AC+AD$。\n（3）因 $AC\\perp AB$，在直角三角形 $ACB$ 中 $AC=\\sqrt{10^2-8^2}=6\\ \\mathrm{cm}$，所以 $AD=4\\ \\mathrm{cm}$。圆环面积为 $\\pi(R^2-r^2)=\\pi AD^2=16\\pi\\ \\mathrm{cm}^2$。",
+      "answer": "（1）$BC$ 与小圆相切。（2）$BC=AC+AD$。（3）$16\\pi\\ \\mathrm{cm}^2$。",
+      "related_ids": [
+        "e22",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 1 · 印刷第 85 页（PDF 第 87 页）",
+      "image_path": "./assets/images/vol5/lec10/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 2 · 切线条件的原书错排题",
+      "stem": "原书题干：如图，直线 $B$ 切 $C$ 于点 $\\odot O$，点 $OC$ 为直线 $\\odot O_1$ 上一点，直线 $D$ 交 $OD>CD$ 于点 $E$、$OD$，点 $DC=DE$ 在线段 $\\odot O_1$ 上，连结 $F$，且 $\\triangle BOC\\sim\\triangle DO_1F$。\n（1）求证：$BD$ 为 $OB$ 的切线。\n（2）若 $\\odot O_1$，$\\angle ODB=90^\\circ$，求弦 $DC=DE$ 的长。\n编校说明：本题文字严重错排，原图只标出 $O,A,B,C,D,P$，多个定义与数值缺失，不能据此补出唯一原题。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "（1）先核对“切线”对应的是圆还是线段。（2）对照原图检查 $E,F,O_1$。",
+      "level2_hint": "（1）若把 $OB$ 看作半径，正确的切线判定涉及与 $OB$ 垂直。（2）检查和（1）合用是否出现两个直角。",
+      "level3_solution": "（1）线段 $OB$ 自身没有题目所说的圆切线；若补读为 $BD$ 是 $\\odot O$ 在 $B$ 处的切线，则必须从明确条件证明 $OB\\perp BD$。现有正文连直线、点和两圆的关联都混排，图亦没有 $E,F,O_1$，不能由此推出唯一命题。\n（2）若沿用上述常见补读，同时保留原印 $\\angle ODB=90^\\circ$，则非退化三角形 $OBD$ 的 $B,D$ 两角都为直角，矛盾。主条件又没有可确定 $DC,DE$ 的长度与尺度，因此原式无法给出长度。",
+      "answer": "（1）原文无法判定。（2）原文无法确定数值。",
+      "related_ids": [
+        "e22",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 2 · 印刷第 85 页（PDF 第 87 页）",
+      "image_path": "./assets/images/vol5/lec10/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 3 · 内角平分线给出切线与圆径",
+      "stem": "原书题干：如图，$\\triangle BOC\\sim\\triangle$ 的直径，$DO_1F$ 平分 $\\angle BAF$ 交 $\\odot O$ 于点 $E$，过点 $E$ 作直线与 $AF$ 垂直交 $AF$ 延长线于 $D$ 点，且交 $AB$ 延长线于 $C$ 点。\n（1）求证 $CD$ 与 $\\odot O$ 相切于点 $E$。\n（2）若 $CE\\cdot DE=\\frac{15}{4},AD=3$，求 $\\odot O$ 的直径。\n编校说明：首句错排，按图应读作“$AB$ 是 $\\odot O$ 的直径，$AE$ 平分 $\\angle BAF$ 交 $\\odot O$ 于点 $E$”，图示 $F$ 在圆上。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "（1）依据弧相等，找 $BF$ 的中垂线。（2）以 $D$ 为原点，$CD$ 为横轴。",
+      "level2_hint": "（1）连圆心与 $BF$ 中点，用三角形中位线。（2）由 $O,A,C$ 共线、$OA=OE$ 与 $CE\\cdot DE$ 联立。",
+      "level3_solution": "（1）按校订，$\\angle BAE=\\angle EAF$，故对应弧 $BE,EF$ 相等，$E$ 在 $BF$ 的中垂线上。记 $M$ 为 $BF$ 中点，$O$ 是 $AB$ 中点，所以 $OM\\parallel AF$。于是 $OE\\parallel AF$。又 $CD\\perp AF$ 且过 $E$，故 $CD$ 是 $\\odot O$ 在 $E$ 处的切线。\n（2）记 $DE=x>0,CE=y>0$，则 $xy=15/4$。取 $D=(0,0),A=(0,3),E=(-x,0),C=(-x-y,0)$。令圆半径为 $R$，则 $O=(-x,R)$。$O,A,C$ 共线给 $\\frac{3-R}{x}=\\frac3{x+y}$，所以 $R=\\frac{3y}{x+y}=\\frac{45}{4x^2+15}$。由 $OA=R$ 又得 $x^2+(3-R)^2=R^2$，即 $x^2+9=6R$。联立得 $(4x^2-9)(x^2+15)=0$，所以 $x=3/2$，舍去负的平方值。此时 $R=15/8$，直径 $15/4$，$x,y,R$ 都与图示位置一致。",
+      "answer": "（1）$CD$ 与 $\\odot O$ 相切于 $E$。（2）直径为 $\\frac{15}{4}$。",
+      "related_ids": [
+        "e12",
+        "e13",
+        "h12"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 3 · 印刷第 86 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol5/lec10/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 4 · 等边三角形的外接圆与根",
+      "stem": "如图，设 $P$ 是正三角形 $ABC$ 外接圆 $O$ 的劣弧 $BC$ 上的一点，$AP$ 交 $BC$ 于 $P$。\n（1）$PA^2=BC^2+PB\\cdot PC$。\n（2）求证 $PB,PC$ 是方程 $x^2-PA\\cdot x+PA\\cdot PD=0$ 的两个根。\n编校说明：原文第一句的交点印为 $P$，依图和第二问应为 $D$；第一问为待证明的式子。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "（1）先用托勒密定理求和，再用余弦定理。（2）由相同圆周角知 $PD$ 平分 $\\angle BPC$。",
+      "level2_hint": "（1）$\\angle BPC=120^\\circ$。（2）将 $\\triangle BPC$ 面积拆给 $\\triangle BPD,\\triangle DPC$。",
+      "level3_solution": "（1）记 $PB=u,PC=v,BC=s$。托勒密给 $PA\\cdot s=u\\cdot s+v\\cdot s$，所以 $PA=u+v$。由于 $\\angle BAC=60^\\circ$，$\\angle BPC=120^\\circ$。余弦定理给 $s^2=u^2+v^2+uv$，故 $PA^2=s^2+uv$。\n（2）圆周角给 $\\angle BPD=\\angle DPC=60^\\circ$，因此把 $S_{BPC}$ 按 $PD$ 分开，得到 $uv\\sin120^\\circ=PD(u+v)\\sin60^\\circ$，即 $uv=PD\\cdot PA$。所以 $x^2-PA\\,x+PA\\cdot PD=(x-u)(x-v)$。两段为正实数，$u=v$ 当且仅当 $P$ 是劣弧中点，此时两个实根相等。",
+      "answer": "（1）$PA^2=BC^2+PB\\cdot PC$。（2）两根为 $PB,PC$，弧中点时为等根。",
+      "related_ids": [
+        "e22",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 4 · 印刷第 86 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol5/lec10/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 5 · 两直线相交的乘积与切线判定",
+      "stem": "如图，$\\triangle ABC$ 内接于 $\\odot O$，$P$ 为 $\\odot O$ 外一点，作 $\\angle CPD=\\angle A$，使 $PD$ 交 $\\odot O$ 于 $D,E$ 两点，并与 $AB,AC$ 分别交于点 $M,N$。\n（1）求证 $DN\\cdot NE=MN\\cdot NP$。\n（2）若 $PD\\parallel CB$，求证 $PC$ 是 $\\odot O$ 的切线。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "（1）相交弦定理先把左边改成 $AN\\cdot NC$。（2）用平行性匹配切弦角。",
+      "level2_hint": "（1）用顶角和对顶角得到 $\\triangle AMN\\sim\\triangle PCN$。（2）$\\angle CPD$ 与切点 $C$ 处对应的切弦角相等。",
+      "level3_solution": "（1）在点 $N$ 用相交弦定理得 $DN\\cdot NE=AN\\cdot NC$。由已知，$\\angle MAN=\\angle CPN$，又 $\\angle ANM=\\angle PNC$ 是对顶角，所以 $\\triangle AMN\\sim\\triangle PCN$，有 $AN/PN=MN/CN$。交叉相乘得 $AN\\cdot NC=MN\\cdot NP$。\n（2）按图的点序，$PD\\parallel CB$，于是射线 $CP$ 与射线 $CB$ 的夹角的补角为 $\\angle CPD$，即它和 $\\angle CAB$ 构成切弦角逆定理的对应关系。过 $C$ 作圆的切线，在图中 $P$ 的一侧与弦 $CB$ 所夹角也为 $180^\\circ-\\angle CAB$。若给定一条射线与 $CB$ 的同侧夹角相等，则方向唯一，因而 $PC$ 正是该切线。",
+      "answer": "（1）$DN\\cdot NE=MN\\cdot NP$。（2）$PC$ 是 $\\odot O$ 的切线。",
+      "related_ids": [
+        "e22",
+        "h07",
+        "h10"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 5 · 印刷第 87 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol5/lec10/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 6 · 垂足反射与直径圆点幂",
+      "stem": "如图，已知 $AB$ 是 $\\odot O$ 的直径，$C$ 是圆上一点，延长 $BC$ 至 $D$，使 $CD=BC$，连接 $AD$，过 $C$ 作 $CE\\perp AD$ 于 $E$，$BE$ 交 $\\odot O$ 于 $F$。求证 $EF\\cdot EB=AE\\cdot DE$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "从 $B$ 向 $AD$ 再作一个垂足 $T$。",
+      "level2_hint": "投影保持中点，且 $\\angle ATB=90^\\circ$。",
+      "level3_solution": "过 $B$ 向 $AD$ 作垂线，垂足为 $T$。因 $C$ 是 $BD$ 中点，其垂直投影 $E$ 是 $TD$ 的中点，所以 $ET=ED$。由 $\\angle ATB=90^\\circ$ 知 $T$ 在以 $AB$ 为直径的圆上。于是过 $E$ 的两条割线分别在 $A,T$ 与 $B,F$ 交圆，根据点幂有 $EA\\cdot ET=EB\\cdot EF$。把 $ET$ 换成 $ED$，即得结论。",
+      "answer": "$EF\\cdot EB=AE\\cdot DE$。",
+      "related_ids": [
+        "v03",
+        "h04",
+        "h05"
+      ],
+      "source_ref": "练习册 · 原书第 10 讲 · 补充练习 · 练习 6 · 印刷第 87 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol5/lec10/w12.webp"
+    },
+    {
+      "id": "v01",
+      "title": "弧中点垂足的数值变式",
+      "stem": "在 $\\triangle ABC$ 中，$AC=13,BC=5$。外接圆上含 $C$ 的弧 $AB$ 的中点为 $M$，从 $M$ 向 $AC$ 作垂足 $X$。求 $AX,XC$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等"
+      ],
+      "level1_hint": "在 $AC$ 的 $C$ 外侧取 $Y$ 使 $CY=5$。",
+      "level2_hint": "说明 $X$ 是 $AY$ 的中点且仍在 $AC$ 内。",
+      "level3_solution": "令 $Y$ 在线段 $AC$ 过 $C$ 的延长线上，并令 $CY=CB$。$CM$ 是相应外角的平分线所在直线，所以 $B,Y$ 关于 $CM$ 对称。由 $MA=MB$ 得到 $MA=MY$，$X$ 是 $AY$ 的中点。因 $AY=13+5=18$，所以 $AX=9<13$，$XC=13-9=4$。",
+      "answer": "$AX=9,XC=4$。",
+      "related_ids": [
+        "e21",
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "相交弦的缺失长度",
+      "stem": "圆内两弦 $AB,CD$ 交于 $E$，$AE=3,BE=8,CE=4$，求 $DE$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "将同一交点的两对长度相乘。",
+      "level2_hint": "由于 $E$ 在两条弦内部，乘积用普通正长度。",
+      "level3_solution": "相交弦定理给 $AE\\cdot BE=CE\\cdot DE$。代入正长度得到 $3\\cdot8=4DE$，除以 $4$ 得 $DE=6$。$E$ 为弦内部点，结果为正，也符合 $DE$ 取普通长度的约定。",
+      "answer": "$DE=6$。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e22"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "正方形外接圆与变式弦长",
+      "stem": "$ABCD$ 为正方形，$P$ 在外接圆的劣弧 $DA$ 内。若 $PA=3,PB=5\\sqrt2$，求 $PC$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "取圆内接四边形 $PABC$。",
+      "level2_hint": "对角线 $AC$ 长为边长的 $\\sqrt2$ 倍，消去边长。",
+      "level3_solution": "设正方形边长 $s>0$。由 $PABC$ 的托勒密定理，$PB\\cdot AC=PA\\cdot BC+PC\\cdot AB$。代入正方形的边长 $s$ 与对角线长 $\\sqrt2s$，得 $PA+PC=\\sqrt2PB=10$。再减去 $PA=3$ 得 $PC=7$。",
+      "answer": "$PC=7$。",
+      "related_ids": [
+        "w12",
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "切割线的乘积",
+      "stem": "从圆外点 $P$ 作切线 $PA$ 和割线 $PBC$，点序为 $P,B,C$，$PB=4,PC=9$。求 $PA$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "计算点 $P$ 对圆的幂。",
+      "level2_hint": "切线的两交点可以看成重合。",
+      "level3_solution": "因 $P,B,C$ 依序在同一直线上，$PB,PC$ 都为从 $P$ 量起的正长度。切割线定理给 $PA^2=PB\\cdot PC=36$。长度取正值得 $PA=6$。",
+      "answer": "$PA=6$。",
+      "related_ids": [
+        "h07",
+        "h10",
+        "v02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "切点向圆心连线的射影",
+      "stem": "从圆外点 $P$ 作切线 $PA$，圆心为 $O$，已知 $PO=10,PA=8$。$AD\\perp PO$ 于 $D$，再任作一条实际穿过圆内部的割线 $PBC$。求 $BD\\cdot CD$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "先在直角三角形 $PAO$ 中求 $OA,AD$。",
+      "level2_hint": "用本讲的反演恒等式，$BD\\cdot CD=AD^2$。",
+      "level3_solution": "$OA$ 垂直 $PA$，所以 $OA=\\sqrt{10^2-8^2}=6$。用两种底高计算 $\\triangle PAO$ 的面积，得 $AD\\cdot PO=PA\\cdot OA=48$，故 $AD=24/5$。由以 $P$ 为反演中心时 $B,C$ 互换、$D$ 映到 $O$ 所得恒等式 $BD\\cdot CD=AD^2$，故乘积为 $576/25$。",
+      "answer": "$\\frac{576}{25}$。",
+      "related_ids": [
+        "w09",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "从坐标求两个切点",
+      "stem": "在圆 $(x-3)^2+y^2=1$ 外取原点 $P=(0,0)$。求所有从 $P$ 作切线所得的切点坐标，并核对其切线长。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "切点 $A=(x,y)$ 同时满足圆方程与 $PA\\perp OA$。",
+      "level2_hint": "用 $(x,y)\\cdot(x-3,y)=0$ 消去二次项。",
+      "level3_solution": "若 $A$ 是切点，则 $x^2+y^2-6x+8=0$ 且由垂直关系有 $x^2+y^2-3x=0$。相减得 $x=8/3$，进而 $y^2=8/9$，因此恰有两个候选。两点满足圆方程且半径与过 $P$ 的直线垂直，所以都是切点。$PA^2=x^2+y^2=3x=8$；沿横轴的割线交点横坐标为 $2,4$，点幂也给出 $PA^2=2\\cdot4=8$。",
+      "answer": "切点 $\\left(\\frac83,\\pm\\frac{2\\sqrt2}{3}\\right)$，切线长 $2\\sqrt2$。",
+      "related_ids": [
+        "h12",
+        "h14",
+        "c01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "正方形内圆弧的半径",
+      "stem": "边长为 $5$ 的正方形 $ABCD$ 的对角线交于 $P$。某圆经过 $A,P$，另与 $AD,AB$ 分别交于边内点 $E,F$。若 $AE=2$，求 $AF$ 与圆半径。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "弧、弦与全等",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "取 $A$ 为坐标原点，写出圆的截距式。",
+      "level2_hint": "代入 $P=(5/2,5/2)$ 求另一截弦，再取从 $A$ 到圆心的距离。",
+      "level3_solution": "设 $AF=f$。沿 $AD,AB$ 选直角坐标，圆方程为 $x^2+y^2-2x-fy=0$。将 $P=(5/2,5/2)$ 代入得 $2+f=5$，故 $f=3$，符合边内条件。配方得圆心 $(1,3/2)$，与 $A$ 的距离为 $\\sqrt{1+9/4}=\\sqrt{13}/2$。该圆代入也确实过 $A,P,E,F$。",
+      "answer": "$AF=3$，半径为 $\\frac{\\sqrt{13}}{2}$。",
+      "related_ids": [
+        "h09",
+        "h11",
+        "h01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "正三角形劣弧给出的三条长度",
+      "stem": "正三角形 $ABC$ 外接圆的劣弧 $BC$ 上有点 $P$，满足 $PB=3,PC=5$。$AP$ 与 $BC$ 交于 $D$。求 $PA,BC,PD$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "分别用托勒密、余弦定理和面积拆分。",
+      "level2_hint": "$\\angle BPC=120^\\circ$，$PD$ 平分它。",
+      "level3_solution": "托勒密定理给 $PA=PB+PC=8$。由 $\\angle BPC=120^\\circ$，余弦定理得 $BC^2=3^2+5^2+3\\cdot5=49$，因此 $BC=7$。又 $\\angle BPD=\\angle DPC=60^\\circ$，故由 $PBC$ 的面积拆分得到 $3\\cdot5\\sin120^\\circ=(3+5)PD\\sin60^\\circ$，于是 $PD=15/8$。",
+      "answer": "$PA=8,BC=7,PD=\\frac{15}{8}$。",
+      "related_ids": [
+        "h07",
+        "h10",
+        "w07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "等弦配置的对边乘积",
+      "stem": "圆上的点 $A,B,D,C$ 依次排列，$AB=AC=5,AD=7$。求 $BD\\cdot DC$，并说明结果与半径无关。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "弧、弦与全等",
+        "圆周角、切弦角与相似"
+      ],
+      "level1_hint": "记两条较长弦相对的半圆心角为 $u,v$。",
+      "level2_hint": "用 $\\sin(v-u)\\sin(v+u)=\\sin^2v-\\sin^2u$ 消去角。",
+      "level3_solution": "记半径为 $R$，从 $A$ 依次经过 $B,D,C$ 的弧度位置可取为 $0,2u,2v,2\\pi-2u$，点序保证 $0<u<v<\\pi-u$。于是 $BD\\cdot DC=4R^2\\sin(v-u)\\sin(v+u)=4R^2(\\sin^2v-\\sin^2u)$。由弦长公式，这等于 $AD^2-AB^2$，固定的两条弦长已经决定乘积，等于 $49-25=24$。",
+      "answer": "$BD\\cdot DC=24$。",
+      "related_ids": [
+        "h08",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "c01",
+      "title": "由点幂乘积反求半径和射影",
+      "stem": "从圆外点 $P$ 作切线 $PA$，圆心为 $O$，$AD\\perp PO$ 于 $D$。另有割线 $PBC$，已知 $PA=10,BD\\cdot CD=36$。求 $OA,PO,PD$，并验证能构成这样的图形。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "圆幂、托勒密与反演",
+        "坐标、三角函数与取值"
+      ],
+      "level1_hint": "先由本讲的反演恒等式确定 $AD$。",
+      "level2_hint": "直角三角形中 $AD=PA\\cdot OA/PO$，配合勾股定理反解。",
+      "level3_solution": "设 $R=OA,L=PO$。反演法给 $AD^2=BD\\cdot CD=36$，故 $AD=6$。直角三角形的面积又给 $6L=10R$，因此 $R=3L/5$。勾股定理 $L^2=100+R^2$ 联立得到 $L=25/2$ 与 $R=15/2$，只取长度正根。射影定理给 $PD=PA^2/PO=8$。反过来取半径 $15/2$，在离圆心 $25/2$ 处取 $P$，它在圆外。由勾股定理对应切线长为 $10$，沿 $PO$ 作割线即有两交点，所求乘积确为 $AD^2=36$。",
+      "answer": "$OA=\\frac{15}{2},PO=\\frac{25}{2},PD=8$。",
+      "related_ids": [
+        "e13",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "劣弧上角平分线段的取值范围",
+      "stem": "设 $ABC$ 为边长 $s>0$ 的正三角形，$P$ 取其外接圆的劣弧 $BC$ 除端点外的任一点，$AP$ 交 $BC$ 于 $D$。求 $PD$ 的取值范围，说明是否有最大值并给出取等位置。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "圆周角、切弦角与相似",
+        "圆幂、托勒密与反演"
+      ],
+      "level1_hint": "设 $u=PB,v=PC$，先将 $PD$ 化为 $uv$ 的函数。",
+      "level2_hint": "由 $(u-v)^2=s^2-3uv$ 限制 $uv$，并用弧上连续移动核对整个取值范围。",
+      "level3_solution": "令 $u=PB,v=PC$。托勒密给 $PA=u+v$，余弦定理给 $s^2=u^2+v^2+uv$。$\\angle BPD=\\angle DPC=60^\\circ$，按 $PD$ 分割 $\\triangle BPC$ 的面积得到 $PD=uv/(u+v)=uv/\\sqrt{s^2+uv}$。设 $w=uv$，则 $(u-v)^2=s^2-3w\\ge0$，故 $0<w\\le s^2/3$。函数 $w/\\sqrt{s^2+w}$ 的导数为 $(s^2+w/2)/(s^2+w)^{3/2}>0$。当 $P$ 为劣弧中点时，$u=v$，$w=s^2/3$ 可达；当 $P$ 趋向任一端点时，$w$ 连续趋向 $0$。由连续性，中间每个 $w$ 都能取得，但 $0$ 不取。代入最大值可得上界 $s/(2\\sqrt3)$。",
+      "answer": "$0<PD\\le \\frac{s}{2\\sqrt3}$，当且仅当 $P$ 为劣弧 $BC$ 中点时取最大值。",
+      "related_ids": [
+        "h03",
+        "h13",
+        "e22"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "弧、弦与全等",
+      "when": "遇到等弦、弧中点、弦中垂线或连续对称配置。",
+      "content": "等弧对应等弦。弧中点位于该弦的中垂线上。有相同半径的两圆相交时，两个交点和两个圆心构成菱形。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h04",
+        "h05",
+        "h06",
+        "h08",
+        "h09",
+        "h11",
+        "w01",
+        "w02",
+        "w03",
+        "w12",
+        "v01",
+        "v03",
+        "e21",
+        "e23"
+      ]
+    },
+    {
+      "title": "圆周角、切弦角与相似",
+      "when": "需要把直线夹角换到同一圆上，或由角关系建立线段乘积。",
+      "content": "同一弧所对的圆周角相等。切弦角等于对应弧上的圆周角。借助两角判定相似后，按对应点顺序写出比例。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h07",
+        "h08",
+        "h10",
+        "h13",
+        "h15",
+        "w04",
+        "w07",
+        "w08",
+        "w10",
+        "w11",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    },
+    {
+      "title": "圆幂、托勒密与反演",
+      "when": "涉及一个点所引切割线、多条弦的乘积或共圆四边形的六条边。",
+      "content": "圆幂统一弦、割线和切线的乘积。托勒密定理写作两条对角线的积等于两对对边乘积之和。以切线长为半径从外点反演，交换每一条割线上的两个交点。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h07",
+        "h10",
+        "h12",
+        "h13",
+        "h14",
+        "w03",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "v02",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "e22",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "坐标、三角函数与取值",
+      "when": "需要计算弦长、投影、多个解或最值时。",
+      "content": "直径或切点半径可用作坐标轴。弦长为圆半径的两倍乘以半圆心角正弦。解得候选值后，应核验图形范围、交点存在与边界退化。",
+      "question_ids": [
+        "h09",
+        "h11",
+        "h12",
+        "h14",
+        "h15",
+        "w04",
+        "w05",
+        "w06",
+        "w09",
+        "e12",
+        "e13",
+        "e21",
+        "c01"
+      ]
+    }
+  ]
+}
