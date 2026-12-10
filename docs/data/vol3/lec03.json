@@ -1,0 +1,1588 @@
+{
+  "id": "lec03",
+  "title": "全等三角形的性质和判定",
+  "handout_summary": [
+    {
+      "title": "对应元素",
+      "content": "按全等式顶点顺序写下对应顶点，再找对应边、角。两段的和或差也必须匹配，计算后核对单位。"
+    },
+    {
+      "title": "尺规与边角判定",
+      "content": "列出两形对应的三个元素，核对夹角、夹边位置；使用 SSS、SAS、ASA、AAS 或直角条件下的 HL。"
+    },
+    {
+      "title": "线段拼减",
+      "content": "先核对同一直线上各点的顺序，用等式两边加去同一段，再把结论送入全等判定。"
+    },
+    {
+      "title": "直角三角形",
+      "content": "明确直角顶点，斜边与一直角边已知可用 HL；也可计算勾股关系。斜边中点到三个顶点等距。"
+    },
+    {
+      "title": "反例与构造",
+      "content": "按交点的定义检查切点、端点和反向射线；构造反例时核对所有原条件和至少一个不对应的长度或角。"
+    },
+    {
+      "title": "对称与刚性",
+      "content": "找出反射轴或旋转中心，逐点确定像，使用长度角度不变。"
+    },
+    {
+      "title": "逐图计数",
+      "content": "以顶点集合编号，先剔除共线和缺边情形，再按反射或旋转成对；映到自身的三角形另计。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 34,
+          "image_path": "./assets/images/vol3/lec03/map01.webp",
+          "caption": "知识互联网"
+        },
+        {
+          "page": 34,
+          "text": "第 3 讲　全等三角形的性质和判定\n全等三角形的性质和判定 → 全等三角形的定义及性质；全等三角形的常用判定方法。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　全等三角形的定义及性质",
+      "blocks": [
+        {
+          "page": 35,
+          "image_path": "./assets/images/vol3/lec03/guide01.webp",
+          "caption": "板块一　全等三角形的定义及性质"
+        },
+        {
+          "page": 35,
+          "text": "思维探究训练\n全等图形：能够完全重合的两个图形就是全等图形。\n全等三角形：能够完全重合的两个三角形叫全等三角形。\n完全重合时，互相重合的顶点为对应顶点，互相重合的角为对应角，互相重合的边为对应边。\n如图，若 $\\triangle ABC$ 与 $\\triangle A'B'C'$ 全等，记作“$\\triangle ABC\\cong\\triangle A'B'C'$”，其中顶点 $A,B,C$ 分别与顶点 $A',B',C'$ 对应。图中依次有边 $AB,BC,CA$，与 $A'B',B'C',C'A'$ 对应。\n注意：寻找全等三角形的对应角、对应边的一般规律是：\n（1）把其中一个图形通过平移、翻折或旋转，能与另一个图形完全重合，则重合的边就是对应边，重合的角就是对应角。表示两个三角形全等时，要把对应字母写在对应位置上。\n（2）有公共边时，则公共边为对应边；有公共角时，则公共角为对应角（对顶角为对应角）；最大边与最大边（最小边与最小边）为对应边；最大角与最大角（最小角与最小角）为对应角。\n全等三角形的性质：\n（1）全等三角形的对应边相等，\n（2）全等三角形的对应角相等，\n（3）全等三角形的周长相等，面积相等，\n（4）平移、对称、旋转前后的图形全等。"
+        },
+        {
+          "page": 35,
+          "note": "编校说明：公共边、公共角可用作一组候选对应关系，最终须与其余对应元素一致。一个图形的同一条边也可能与另一个图形中的另一条等长边对应。"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　全等三角形的常用判定方法",
+      "blocks": [
+        {
+          "page": 37,
+          "image_path": "./assets/images/vol3/lec03/guide02.webp",
+          "caption": "板块二　全等三角形的常用判定方法"
+        },
+        {
+          "page": 37,
+          "text": "三角形全等的判定：\n1. 如果两个三角形的三条边分别对应相等，那么这两个三角形全等，简记为 SSS。\n2. 如果两个三角形的两边及这两边的夹角对应相等，那么这两个三角形全等，简记为 SAS。\n3. 如果两个三角形的两个角及这两个角的夹边对应相等，那么这两个三角形全等，简记为 ASA。\n4. 如果两个三角形的两个角及其中的一个角所对的边对应相等，那么这两个三角形全等，简记为 AAS。\n5. 如果两个直角三角形的斜边及一条直角边分别对应相等，那么这两个直角三角形全等，简记为 HL。\n注：三角形全等的判定条件中必须是三个元素，并且一定有一组对应边相等。\n为了理解记忆三角形全等的判定条件，现归纳如下表：\n已知条件｜是否全等｜图形（或反例）｜形式结论\n三边｜是｜三边各有对应长度标记｜SSS\n两边一角：两边及夹角｜是｜两边各有对应长度标记，角位于两边之间｜SAS\n两边一角：两边及对非直角｜否｜同一个非直角、对应两边给出两种落点｜无\n两边一角：两边及对直角｜是｜直角三角形的斜边与一直角边标为相等｜HL\n两角一边：两角及夹边｜是｜标记两底角及其间的底边｜ASA\n两角一边：两角及对边｜是｜标记两底角及其中一角的对边｜AAS\n三角｜否｜两组三个对应角相等的大小三角形｜无\n三角形全等的证明思路：\n在判定两个三角形全等的过程中，五种判定方法到底应该选哪一种，取决于题目中的已知条件。若已知两边对应相等，则找它们的夹角或第三边；若已知一边一角，则找另一组角，或找这个角所相邻的另一组边；若已知两角对应相等，则只需再找任意一组边。\n证明思路图：已知两边 → 找夹角：SAS；找第三边：SSS。已知一边一角 → 任找一角：ASA、AAS；找另一邻边：SAS。已知两角 → 任找一边：ASA、AAS。"
+        },
+        {
+          "page": 37,
+          "note": "编校说明：图中“两边及对非直角：否”指该条件通常不能保证全等；某些具体边长与角度组合仍可唯一确定三角形。"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "除以零！",
+      "blocks": [
+        {
+          "page": 44,
+          "text": "在同学们初学解分式方程时，会得到下面这种神奇的推导过程：\n设 $a=b$，则 $a^2=ab$，两边同时减去 $b^2$ 得到 $a^2-b^2=ab-b^2$，再对两边进行因式分解得到 $(a+b)(a-b)=b(a-b)$，两边除以 $(a-b)$，得到 $a+b=b$，故 $a=0$。\n这是一个毁灭数字的过程！绝对的不合法，因为不承认能除以 0。\n在数学史上，婆罗摩笈多（598－668 年）的著作《Brāhmasphutasiddhānta》被视为最早讨论零的数学和定义涉及零的算式的文本。但当中对除以零的论述并不正确，根据婆罗摩笈多，“一个正或负整数除以零，成为以零为分母的分数。零除以正或负整数是零或以零为分子、该正或负整数为分母的分数。零除以零是零。”830 年，摩诃吠罗在其著作《Ganita Sara Samgraha》中试图纠正婆罗摩笈多的错误，但不成功：“一数字除以零会维持不变。”婆什迦罗第二也尝试解决此问题，他令 $\\frac n0=\\infty$，虽然此定义有一定道理，但会导致所有满足该条件的 $n$ 值都相同的悖论。\n直到近代的复分析中，将复平面加上一个无穷远点，构成了黎曼球面，这才使得除以零变得有意义：$\\frac10=\\infty$。"
+        },
+        {
+          "page": 44,
+          "image_path": "./assets/images/vol3/lec03/reading01.webp",
+          "caption": "除以零！"
+        },
+        {
+          "page": 44,
+          "note": "编校说明：前面推导里 $a-b=0$，不可用它做除数。末句是复变函数 $z\\mapsto 1/z$ 在黎曼球面上的延拓记法，表示它把 $0$ 映到 $\\infty$。在实数和复数的通常四则运算中，除数仍须非零。"
+        }
+      ]
+    },
+    {
+      "id": "workbook-title",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册题扉",
+      "blocks": [
+        {
+          "page": 36,
+          "text": "第 3 讲　全等三角形的性质和判定"
+        },
+        {
+          "page": 36,
+          "image_path": "./assets/images/vol3/lec03/workbook-title.webp",
+          "caption": "练习册题扉"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "板块一 · 经典例题",
+        "pages": "35–36",
+        "count": 2,
+        "question_ids": [
+          "h01",
+          "h02"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "板块二 · 经典例题",
+        "pages": "38–40",
+        "count": 6,
+        "question_ids": [
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展训练",
+        "pages": "41–43",
+        "count": 4,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "37–39",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "40–42",
+        "count": 9,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 34,
+        "last_page": 45,
+        "pages": [
+          {
+            "page": 34,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 3 讲题扉及定义性质、判定方法两支。",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 35,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块一知识导航、例 1 第（1）问。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 36,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 1 第（2）问及例 2 三问。",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "板块二知识导航、判定条件表和证明思路图。",
+            "question_ids": [],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 3 第（1）–（3）问及思考。",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 3 第（4）问、例 4 的填空证明及例 5。",
+            "question_ids": [
+              "h03",
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 6 两问、例 7–8。",
+            "question_ids": [
+              "h06",
+              "h07",
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1 四小问及拓展 2 尺规作图。",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 42,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3 阅读式作图问题及两幅备用图。",
+            "question_ids": [
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 43,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 4 两问。",
+            "question_ids": [
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 44,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "除以零！",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 45,
+            "kinds": [
+              "学习笔记",
+              "空白页"
+            ],
+            "description": "分色学习笔记页。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 36,
+        "last_page": 42,
+        "pages": [
+          {
+            "page": 36,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 3 讲练习册题扉。",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "习题 1 五小问。",
+            "question_ids": [
+              "w01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "习题 2 两问及习题 3–5。",
+            "question_ids": [
+              "w02",
+              "w03",
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "习题 6–7。",
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "练习 1–3，包含图形计数和两种边长对应。",
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "练习 4–6，均有配图。",
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 42,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "练习 7–9，练习 8 有四个待判命题。",
+            "question_ids": [
+              "w14",
+              "w15",
+              "w16"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "边边角中的两解与边界",
+      "motivation": "讲义拓展 2 的已知角不是两已知边的夹角，作图交点可能不止一个。",
+      "derivation": "固定射线 $AB$，令 $\\angle BAC=\\theta$ 为锐角，$AC=b$。垂足 $H$ 满足 $AH=b\\cos\\theta$、$CH=b\\sin\\theta$。若指定 $BC=a$，以 $C$ 为圆心作圆，交点相对 $H$ 的有向距离为 $\\pm\\sqrt{a^2-CH^2}$。根号内非负只是直线交点条件，还要舍去落在 $A$ 或反向延长线的候选。",
+      "example": "取 $b=6,\\theta=30^\\circ,a=\\sqrt{13}$。有 $CH=3$、$AH=3\\sqrt3$、$BH=2$，两交点距 $A$ 均为正，故 $AB=3\\sqrt3\\pm2$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "用轴对称找全等搭档",
+      "motivation": "练习册补充 1 的图中，真正重复的不是数字而是反射下的对应三角形。",
+      "derivation": "若 $AB=AD$ 且 $CB=CD$，$A,C$ 都在 $BD$ 的垂直平分线上。绕直线 $AC$ 反射交换 $B,D$。轴上的不同两点组成一条底边，这条底边若和 $B,D$ 都有连线，就产生一对全等三角形。含 $BD$、第三顶点在轴上的三角形在该反射下映到自身。",
+      "example": "轴上画出 $X,Y,Z$ 并与轴外镜像点 $B,D$ 全部相连。底边有 $XY,XZ,YZ$ 三条，所以得到三对由反射直接保证的全等三角形。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "在图中找出已经给出的第三个条件",
+      "motivation": "有时题干只写一两组等边，第三组其实是公共边、对顶角或平行线所成角。",
+      "derivation": "先明确欲证全等的两个三角形和对应顺序。若共有一条边，把它当作一组等边候选；若有平行线或相交直线，找夹角、内错角或对顶角。最后按 SSS、SAS、ASA、AAS 或 HL 的条件核对，不能用两边和非夹角代替 SAS。",
+      "example": "若 $AC,BD$ 交于 $O$ 且 $AO=CO$、$BO=DO$，对顶角 $\\angle AOB=\\angle COD$ 给出夹角。依 SAS 得 $\\triangle AOB\\cong\\triangle COD$，从而 $AB=CD$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 按顶点次序找对应元素",
+      "stem": "（1）如果 $\\triangle ABC\\cong\\triangle DEF$，则 $AB$ 的对应边是 ______，$AC$ 的对应边是 ______，$\\angle C$ 的对应角是 ______，$\\angle DEF$ 的对应角是 ______。两个三角形的周长 $C_{\\triangle ABC}$ ______ $C_{\\triangle DEF}$，两个三角形的面积 $S_{\\triangle ABC}$ ______ $S_{\\triangle DEF}$（填“$>$”“$=$”“$<$”）。\n（2）如图，已知 $\\triangle ABE\\cong\\triangle DCE$，$AE=2\\text{ cm}$，$BE=1.5\\text{ cm}$，$\\angle A=25^\\circ$，$\\angle B=48^\\circ$，那么 $DE=$ ______，$EC=$ ______，$\\angle C=$ ______，$\\angle D=$ ______。图中 $AD$ 与 $BC$ 交于 $E$。",
+      "answer": "（1）$DE$、$DF$、$\\angle F$、$\\angle ABC$、$=$、$=$。\n（2）$2\\text{ cm}$、$1.5\\text{ cm}$、$48^\\circ$、$25^\\circ$。",
+      "level1_hint": "写出两个全等式中左右各字母对应的顶点。",
+      "level2_hint": "看哪个顶点在同一个位置，再按两个顶点定对应边。",
+      "level3_solution": "（1）全等式依次给出 $A\\leftrightarrow D$、$B\\leftrightarrow E$、$C\\leftrightarrow F$。因此六空依次填 $DE$、$DF$、$\\angle F$、$\\angle ABC$、$=$、$=$。最后两空来自全等图形周长和面积分别相等。\n（2）对应为 $A\\leftrightarrow D$、$B\\leftrightarrow C$、$E\\leftrightarrow E$。因此四空依次填 $DE=AE=2\\text{ cm}$，$EC=BE=1.5\\text{ cm}$，$\\angle C=\\angle B=48^\\circ$，$\\angle D=\\angle A=25^\\circ$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "对应元素"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w07",
+        "v01"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 32–33 页（PDF 第 35–36 页）",
+      "image_path": "./assets/images/vol3/lec03/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 对应边相等后减去公共线段",
+      "stem": "如图，$\\triangle ACE\\cong\\triangle DBF$，$AD=8$，$BC=2$。图中 $A,B,C,D$ 依次共线，$E,F$ 分居直线 $AD$ 两侧。\n（1）求证：$AB=CD$。\n（2）求证：$CE\\parallel BF$。\n（3）求 $AC$ 的长度。",
+      "answer": "（1）$AB=CD$。（2）$CE\\parallel BF$。（3）$AC=5$。",
+      "level1_hint": "写出 $AC$ 对应的线段。",
+      "level2_hint": "从两条等长线段分别减去 $BC$，再找以 $AD$ 为截线的一对角。",
+      "level3_solution": "（1）由顶点次序有 $AC=DB$。因为 $AC=AB+BC$、$DB=DC+CB$，相减得 $AB=CD$。\n（2）对应角 $\\angle ACE=\\angle DBF$。两角位于截线 $AD$ 两侧，是内错角，因此 $CE\\parallel BF$。\n（3）将 $AD=AB+BC+CD$ 与 $AB=CD$ 联立，得 $AB=CD=(8-2)/2=3$。于是 $AC=AB+BC=3+2=5$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "对应元素",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 33 页（PDF 第 36 页）",
+      "image_path": "./assets/images/vol3/lec03/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 四种全等条件的尺规作图",
+      "stem": "尺规作图：\n（1）已知 $\\triangle ABC$，画一个 $\\triangle A'B'C'$，使 $A'B'=AB$、$A'C'=AC$、$B'C'=BC$，并判断 $\\triangle A'B'C'$ 和 $\\triangle ABC$ 是否全等。\n（2）已知 $\\triangle ABC$，画一个 $\\triangle A'B'C'$，使 $A'B'=AB$、$A'C'=AC$、$\\angle A'=\\angle A$，并判断是否全等。\n（3）已知 $\\triangle ABC$，画一个 $\\triangle A'B'C'$，使 $B'C'=BC$、$\\angle B'=\\angle B$、$\\angle C'=\\angle C$，并判断是否全等。思考：若将 $\\angle C'=\\angle C$ 改成 $\\angle A'=\\angle A$ 呢？画出的两个三角形全等吗？\n（4）已知 $\\mathrm{Rt}\\triangle ABC$，画一个 $\\mathrm{Rt}\\triangle A'B'C'$，使 $B'C'=BC$、$A'B'=AB$，并判断是否全等。原图直角在 $C$，取作图三角形直角在 $C'$。",
+      "answer": "（1）全等，SSS。（2）全等，SAS。（3）全等，ASA；改给 $\\angle A$ 仍全等，AAS。（4）全等，HL。",
+      "level1_hint": "每问先选一条线段或一个角作起点，再确定剩下的顶点。",
+      "level2_hint": "依次尝试圆与圆、角的两边、射线与射线、射线与圆的交点。",
+      "level3_solution": "（1）作 $B'C'=BC$，分别以 $B',C'$ 为圆心、以 $AB,AC$ 为半径画弧，取同侧一个交点作 $A'$。三边对应相等，依 SSS 全等；选另一个交点只是镜像。\n（2）作 $\\angle B'A'C'=\\angle A$，在两射线上分别截取 $A'B'=AB$、$A'C'=AC$，连接 $B'C'$。已知两边和夹角，依 SAS 全等。\n（3）作 $B'C'=BC$，在同侧分别作以 $B'C'$、$C'B'$ 为始边且等于 $\\angle B$、$\\angle C$ 的射线，交点为 $A'$。两角和夹边已知，依 ASA 全等。若改给 $\\angle A$，先由内角和得 $\\angle C'=180^\\circ-\\angle A'-\\angle B'=\\angle C$ 再照做，也可直接按 AAS 判定。\n（4）作 $B'C'=BC$，过 $C'$ 作垂线，以 $B'$ 为圆心、$AB$ 为半径画弧，与垂线交于 $A'$。因为 $AB>BC$，有非退化交点。同为直角三角形、斜边和一直角边对应相等，依 HL 全等。编校说明：这里按原图把直角作在对应的点 $C'$。若只要求作任意直角三角形而不指定直角顶点，也能在 $B'$ 处以 $AB$ 和 $BC$ 为两直角边作出另一种图形；它通常与原三角形不全等。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定"
+      ],
+      "related_ids": [
+        "w01",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 35–36 页（PDF 第 38–39 页）",
+      "image_path": "./assets/images/vol3/lec03/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · SSS 证明逐空填写",
+      "stem": "已知：如图，$AB=DE$、$AC=DF$、$BE=CF$。图中 $B,E,C,F$ 依次共线。求证：$\\angle A=\\angle D$。\n分析：要证 $\\angle A=\\angle D$，只要证 ______ $\\cong$ ______。\n证明：$\\because BE=CF$（______）\n$\\therefore BE+EC=CF+EC$（______）\n即 $BC=$ ______。\n在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，\n$AB=$ ______（______），$BC=$ ______（______），$AC=$ ______（______）。\n$\\therefore$ ______ $\\cong$ ______（______）。\n$\\therefore\\angle A=\\angle D$（______）。",
+      "answer": "分析两空：$\\triangle ABC$、$\\triangle DEF$。\n证明各空：已知；等式两边同加 $EC$；$EF$；$DE$、已知；$EF$、已证；$DF$、已知；$\\triangle ABC$、$\\triangle DEF$、SSS；全等三角形的对应角相等。",
+      "level1_hint": "要得到对应角相等，先看哪两个三角形？",
+      "level2_hint": "先从 $BE=CF$ 加上 $EC$，得到缺少的一对边。",
+      "level3_solution": "分析两空为 $\\triangle ABC$、$\\triangle DEF$。\n证明：$BE=CF$（已知），所以 $BE+EC=CF+EC$（等式两边加同一线段，等式仍成立），即 $BC=EF$。\n三行依次填 $DE$（已知）、$EF$（已证）、$DF$（已知）。这三组边对应相等，所以两空为 $\\triangle ABC$、$\\triangle DEF$，判定理由填 SSS。最后理由为“全等三角形的对应角相等”，得到 $\\angle A=\\angle D$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "e32",
+        "w12"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 36 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol3/lec03/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 公共边与角差",
+      "stem": "如图，已知 $AB=DC$、$AC=DB$。$AC$ 与 $BD$ 交于 $O$，$\\angle1=\\angle ABD$，$\\angle2=\\angle DCA$。求证：$\\angle1=\\angle2$。",
+      "answer": "$\\angle1=\\angle2$。",
+      "level1_hint": "哪条边可以同时给两个三角形使用？",
+      "level2_hint": "全等后把两个大角减去两个相等的小角。",
+      "level3_solution": "由于 $AB=DC$、$AC=DB$、$BC=CB$，由 SSS 得 $\\triangle ABC\\cong\\triangle DCB$。故 $\\angle ABC=\\angle DCB$，$\\angle ACB=\\angle DBC$。两组角按图分别相减，$\\angle ABD=\\angle ABC-\\angle DBC=\\angle DCB-\\angle ACB=\\angle DCA$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "对应元素"
+      ],
+      "related_ids": [
+        "w01",
+        "e31",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 36 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol3/lec03/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 平行线与中心对称",
+      "stem": "已知：如图，$AC$ 与 $BD$ 交于 $O$，$AB\\parallel DC$、$AB=DC$。\n（1）求证：$AC$ 与 $BD$ 互相平分。\n（2）若过 $O$ 点作直线 $\\ell$，分别交 $AB,DC$ 于 $E,F$ 两点，求证：$OE=OF$。",
+      "answer": "（1）$AO=CO$、$BO=DO$。（2）$OE=OF$。",
+      "level1_hint": "平行线提供两对什么角？",
+      "level2_hint": "先以 $AB$、$DC$ 为夹边判全等，再用 $O$ 是中点。",
+      "level3_solution": "（1）由平行得 $\\angle BAO=\\angle DCO$、$\\angle ABO=\\angle CDO$，且 $AB=CD$。依 ASA，$\\triangle ABO\\cong\\triangle CDO$，得到 $AO=CO$、$BO=DO$，故两线段互相平分。\n（2）绕 $O$ 旋转 $180^\\circ$，由（1）把 $A$ 映到 $C$、$B$ 映到 $D$，所以直线 $AB$ 映到 $CD$。过 $O$ 的直线 $\\ell$ 映到自身，因此交点 $E$ 映到 $F$，得到 $OE=OF$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "对称与刚性"
+      ],
+      "related_ids": [
+        "e33",
+        "w01",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 37 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 两次比较直角三角形",
+      "stem": "已知：如图，$DE\\perp AC$、$BF\\perp AC$、$AD=BC$、$DE=BF$，垂足 $E,F$ 在 $AC$ 上，$D,B$ 分居 $AC$ 两侧。求证：$AB\\parallel DC$。",
+      "answer": "$AB\\parallel DC$。",
+      "level1_hint": "先用哪两个直角三角形可以推出 $AE=CF$？",
+      "level2_hint": "由 $AE=CF$ 推出 $AF=CE$，再看另一对直角三角形。",
+      "level3_solution": "在直角三角形 $AED$ 与 $CFB$ 中，斜边 $AD=CB$，直角边 $ED=FB$，依 HL 全等，得到 $AE=CF$。所以 $AF=AC-CF=AC-AE=CE$。再以 $AF=CE$、$FB=ED$ 和两个夹角均为直角，依 SAS 得 $\\triangle AFB\\cong\\triangle CED$。于是 $\\angle BAC=\\angle DCA$，内错角相等推出 $AB\\parallel DC$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 37 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 重合时中点、垂足和角平分线对应",
+      "stem": "证明：全等三角形对应边上的中线、高线、对应角的平分线分别相等。",
+      "answer": "对应的中线、高线和角平分线段分别相等。",
+      "level1_hint": "把两个三角形完全重合后，中点和垂足如何对应？",
+      "level2_hint": "全等变换保长度、角度和平行垂直；再利用这些点的唯一性。",
+      "level3_solution": "把一个三角形用保持距离和角度的平移、旋转或翻折移动到与另一个完全重合。对应边上的中点彼此重合，所以中线相等。连接顶点并垂直到对边所在直线的垂足唯一，故垂足也重合，因而两高线相等（垂足在延长线上也一样）。对应角的内角平分射线唯一，与对边交点亦对应，因此对应角的角平分线段相等。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "对称与刚性",
+        "对应元素"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 37 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 检验四种全等猜想",
+      "stem": "下列 $4$ 个命题：\n（1）有两边及其中对应一边上的高对应相等的两个三角形全等。\n（2）有两边及第三边上的高对应相等的两个三角形全等。\n（3）一边及其他两边上的高对应相等的两个三角形全等。\n（4）三角形 $6$ 个边、角元素中，有 $5$ 个元素分别相等的两个三角形全等。\n上述说法是否正确？若正确，请说明理由；若不正确，请举出反例。",
+      "answer": "（1）错误。（2）错误。（3）错误。（4）正确。",
+      "level1_hint": "高线只确定点到直线的距离。点能否向不同方向移动？",
+      "level2_hint": "前三问可找不同底边或互为补角的配置，最后一问分已知的三个元素中含哪些边。",
+      "level3_solution": "（1）错误。令 $A=(0,0),B=(4,0)$，分别取 $C=(1,2)$ 或 $C=(-1,2)$。两形都有 $AB=4,AC=\\sqrt5$，且 $AB$ 上的高为 $2$，但 $BC$ 分别为 $\\sqrt{13},\\sqrt{29}$。\n（2）错误。取 $A=(0,2),B=(3,0)$，分别取 $C=(1,0)$ 或 $C=(-1,0)$。两组 $AB=\\sqrt{13},AC=\\sqrt5$，且 $BC$ 上的高均为 $2$，底边分别为 $2,4$。\n（3）错误。固定 $BC=1$，一组三角形取 $\\angle B=30^\\circ,\\angle C=45^\\circ$，另一组取 $\\angle B=30^\\circ,\\angle C=135^\\circ$。两组内角和均可补足，且 $AB,AC$ 上的高分别为 $BC\\sin B,BC\\sin C$，一一相等，两组角却不同。\n（4）正确。若已知的五个对应元素含三边，依 SSS 全等。若只含两边，则三个角均已知，从中取这两边的夹角，依 SAS 全等。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "w15",
+        "e13",
+        "v03",
+        "e11"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 38 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol3/lec03/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 边边角的交点数",
+      "stem": "尺规作图：已知线段 $a,b$ 和角 $\\alpha$，求作 $\\triangle ABC$，使得 $BC=a$、$AC=b$、$\\angle A=\\alpha$。这样的三角形有几个？",
+      "answer": "按图作出两个；一般情形依 $a,b,\\alpha$ 可为 $0$、$1$ 或 $2$ 个，分类见解析。",
+      "level1_hint": "顶点 $B$ 要同时在哪一条射线上和哪个圆上？",
+      "level2_hint": "作 $C$ 到 $AB$ 所在直线的垂足，比较圆半径与垂距、以及与 $AC$ 的大小。",
+      "level3_solution": "作角 $\\angle XAY=\\alpha$，在射线 $AX$ 上截取 $AC=b$。以 $C$ 为圆心、$a$ 为半径画弧，与射线 $AY$ 的非端点交点作 $B$；每个交点给一个解。以下均以 $a,b>0$、$0^\\circ<\\alpha<180^\\circ$ 为前提。\n若 $\\alpha$ 为锐角，$C$ 到 $AY$ 的垂足在射线内部，令垂距 $h=b\\sin\\alpha$。当 $a<h$ 无交点；$a=h$ 有一个切点；$h<a<b$ 有两个内部交点；$a\\ge b$ 时只有一个非端点交点（$a=b$ 时另一交点恰为 $A$）。若 $\\alpha\\ge90^\\circ$，垂足在 $A$ 或射线反向延长线上，沿正向离 $C$ 越来越远，此时仅在 $a>b$ 时有一个非端点交点。原示意图画的是锐角、$h<a<b$ 的情形，作图会得到两个。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "w15",
+        "e13",
+        "v03",
+        "e11"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 38 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol3/lec03/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 锐角射线上的唯一交点条件",
+      "stem": "阅读下列材料，回答问题：\n在数学兴趣课上，李老师提出一个问题：“如图 1，已知线段 $AB$ 和 $\\angle BAC$（$\\angle BAC$ 为锐角）。试在射线 $AC$ 上取一点 $D$，使得对于相同长度的 $BD$，构成的 $\\triangle ABD$ 唯一确定，作出图形，并说明理由。”\n小明同学说出了自己的解题思路：过点 $B$ 作 $BD\\perp AC$ 于 $D$，此时，构成的 $\\triangle ABD$ 是唯一确定的。\n李老师说：“小明同学画出的三角形是正确的，但是他的解答不够全面。”\n对于李老师所提出的问题，请给出你认为正确的解答（在备用图中画出对应的图形，不写作法，保留作图痕迹）。",
+      "answer": "唯一确定当且仅当 $BD=BH$ 或 $BD\\ge AB$，其中 $H$ 是从 $B$ 到 $AC$ 的垂足。",
+      "level1_hint": "可以把固定 $BD$ 的点看成哪个圆与射线的交点？",
+      "level2_hint": "从圆与射线相切、经过端点、越过端点三种情况比较有几个合法交点。",
+      "level3_solution": "设 $H$ 是 $B$ 在射线 $AC$ 上的垂足，$r=BD$。若 $r=BH$，圆与直线相切，唯一解为 $D=H$。若 $r<BH$ 无解；若 $BH<r<AB$，垂足两侧有两个射线内部的交点，$AD$ 长度不同。若 $r=AB$，一个交点是端点 $A$，不能成三角形，另一个是 $A$ 关于 $H$ 的对称点；若 $r>AB$，靠近 $A$ 的那个交点已经在反向延长线上，剩下一个合法交点。\n因此两幅备用图可分别画 $D=H$，以及以 $B$ 为圆心、$AB$ 为半径所得的不等于 $A$ 的交点 $D$；第二类也可画取更大半径的情形。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "w15",
+        "e13",
+        "v03",
+        "e11"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 39 页（PDF 第 42 页）",
+      "image_path": "./assets/images/vol3/lec03/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 中点长度与垂直投影",
+      "stem": "在 $\\triangle ABC$ 中，$D$ 为 $AB$ 的中点，分别延长 $CA,CB$ 到点 $E,F$，使 $DE=DF$；过 $E,F$ 分别作 $CA,CB$ 的垂线，相交于 $P$。设线段 $PA,PB$ 的中点分别为 $M,N$。求证：\n（1）$\\triangle DEM\\cong\\triangle FDN$。\n（2）$\\angle PAE=\\angle PBF$。",
+      "answer": "（1）$\\triangle DEM\\cong\\triangle FDN$。（2）$\\angle PAE=\\angle PBF$。",
+      "level1_hint": "两个直角三角形的斜边中点是哪两个点？",
+      "level2_hint": "第（1）问用中位线和斜边中线。第（2）问把垂足条件写成两个方向上的等式。",
+      "level3_solution": "（1）$M,N$ 分别是直角三角形 $AEP,BFP$ 的斜边中点，故 $EM=PA/2$、$FN=PB/2$。在 $\\triangle PAB$ 中，由中位线得到 $DN=PA/2$、$DM=PB/2$，再加 $DE=FD$，由 SSS 得 $\\triangle DEM\\cong\\triangle FDN$。\n（2）以 $C$ 为原点，令 $u,v$ 为沿 $CA,CB$ 的单位向量，记 $A=a u$、$B=b v$、$E=e u$、$F=f v$，并设 $s=e-a>0$、$t=f-b>0$、$c=u\\cdot v$。这里 $|c|<1$。由 $D=(au+bv)/2$ 和 $DE^2=DF^2$ 展开得 $es-ft=c(eb-fa)$。又 $sf-te=eb-fa$，所以 $t(f-ce)=s(e-cf)$。\n因 $P$ 在两条垂线上，有 $P\\cdot u=e,P\\cdot v=f$。由 $v-cu$ 垂直于 $u$ 且其长度为 $\\sqrt{1-c^2}$，得 $PE=|f-ce|/\\sqrt{1-c^2}$；同理 $PF=|e-cf|/\\sqrt{1-c^2}$。故 $PE/AE=PF/BF$。这两个比是两锐角的正切，两角相等。若 $PE$ 或 $PF$ 为零，则等式迫使两者都零，$P$ 同为两条相交射线的交点 $C$，与 $e,f>0$ 矛盾。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "直角三角形"
+      ],
+      "related_ids": [
+        "w04",
+        "e12",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 40 页（PDF 第 43 页）",
+      "image_path": "./assets/images/vol3/lec03/h12.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 五种对应元素的辨认",
+      "stem": "（1）已知下图中的两个三角形全等，则 $\\angle\\alpha$ 度数是（　）。左图 $a,c$ 的夹角为 $50^\\circ$，另外两角分别为 $58^\\circ$ 和 $72^\\circ$；右图 $\\alpha$ 是 $a,c$ 的夹角。\nA. $72^\\circ$　B. $60^\\circ$　C. $58^\\circ$　D. $50^\\circ$\n（2）如图所示，若 $\\triangle ABC\\cong\\triangle AEF$，$AB=AE$，$\\angle B=\\angle E$，则对应结论 ① $AC=AF$；② $\\angle FAB=\\angle EAB$；③ $EF=BC$；④ $\\angle EAB=\\angle FAC$ 中，正确结论共有（　）。\nA. 1 个　B. 2 个　C. 3 个　D. 4 个\n（3）如图，在 $\\triangle ABC$ 中，$D,E$ 分别是边 $AC,BC$ 上的点，若 $\\triangle ADB\\cong\\triangle EDB\\cong\\triangle EDC$，则 $\\angle C$ 的度数为 ______。\n（4）$\\triangle ABC$ 中，$\\angle BAC:\\angle ACB:\\angle ABC=4:3:2$，且 $\\triangle ABC\\cong\\triangle DEF$，则 $\\angle DEF=$ ______。\n（5）小明把一块三角形的玻璃打碎成了三块，现在要到玻璃店去配一块完全一样的玻璃，那么最省事的办法是（　）。原图 ③ 留下一条完整边和该边两端的原角。\nA. 带 ① 去　B. 带 ② 去　C. 带 ③ 去　D. 带 ① 和 ② 去",
+      "answer": "（1）D，$50^\\circ$。（2）C，3 个。（3）$30^\\circ$。（4）$40^\\circ$。（5）C，带 ③。",
+      "level1_hint": "逐问标出对应的两个顶点或两条可比较的边。",
+      "level2_hint": "（2）用大角减公共角；（3）把 $D$ 处的平角分段；（5）找一条完整的边与两夹角。",
+      "level3_solution": "（1）左图两边 $a,c$ 夹角为 $50^\\circ$，右图同两边的夹角即 $\\alpha$，由全等对应角相等，选 D。\n（2）按 $A\\leftrightarrow A$、$B\\leftrightarrow E$、$C\\leftrightarrow F$，有 $AC=AF$、$BC=EF$。又 $\\angle BAC=\\angle EAF$，按图两角各减 $\\angle BAF$，得 $\\angle FAC=\\angle EAB$。②并不总成立：例如取 $A=(0,1), B=(-2,0),F=(-1,0),C=(1,0),E=(-1,3)$，绕 $A$ 顺时针转 $90^\\circ$ 可使两三角形对应重合，$\\angle EAB=90^\\circ$，而 $\\angle FAB$ 为锐角。故 ①③④ 正确，选 C。\n（3）三全等式使 $\\angle ADB=\\angle EDB=\\angle EDC$。因 $A,D,C$ 共线，这三角之和为 $180^\\circ$，各为 $60^\\circ$。而 $\\angle DEB=\\angle DEC$ 且它们互补，故均为 $90^\\circ$，在 $\\triangle EDC$ 中 $\\angle C=30^\\circ$。\n（4）九份对应 $180^\\circ$，每份 $20^\\circ$，所以 $\\angle ABC=40^\\circ$。全等式中 $B$ 对应 $E$，故 $\\angle DEF=40^\\circ$。\n（5）③ 包含完整的一边以及该边两端的原内角。按 ASA 可以由这三个元素唯一确定原来的三角形，用单块 ③ 即可。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对应元素",
+        "尺规与边角判定"
+      ],
+      "related_ids": [
+        "h05",
+        "e31",
+        "h06",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol3/lec03/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 对应边、周长和高线",
+      "stem": "（1）如果 $\\triangle ABC\\cong\\triangle DEF$，且 $\\triangle ABC$ 的周长是 $100\\text{ cm}$，$A,B$ 分别与 $D,E$ 对应，且 $AB=30\\text{ cm}$，$DF=25\\text{ cm}$，那么 $BC$ 的长为 ______。\n（2）已知 $\\triangle ABC\\cong\\triangle DEF$，$BC=EF=5\\text{ cm}$，$\\triangle ABC$ 的面积是 $20\\text{ cm}^2$，那么 $\\triangle DEF$ 中 $EF$ 边上的高是 ______ $\\text{cm}$。",
+      "answer": "（1）$45\\text{ cm}$。（2）$8$。",
+      "level1_hint": "分别找周长中剩余的一边和面积公式中的未知量。",
+      "level2_hint": "第一问先将 $DF$ 对应到 $AC$；第二问先指出两三角形面积相同。",
+      "level3_solution": "（1）全等式中 $A,C$ 对应 $D,F$，所以 $AC=DF=25\\text{ cm}$。由周长得到 $BC=100-30-25=45\\text{ cm}$。\n（2）$\\triangle DEF$ 的面积也是 $20\\text{ cm}^2$。设 $EF$ 对应的高为 $h\\text{ cm}$，代入三角形面积公式 $\\tfrac12\\cdot5h=20$，解得 $h=8$，故应填 $8$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对应元素"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "v01",
+        "v02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol3/lec03/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 镜面对称配对计数",
+      "stem": "如图，已知 $OA=OB$、$OC=OD$，$AD,BC$ 相交于 $E$。图中 $O,C,A$ 和 $O,D,B$ 分别依次共线，且连接 $OE$。则图中全等三角形有（　）对。A. 5　B. 4　C. 3　D. 2",
+      "answer": "B，4 对。",
+      "level1_hint": "沿 $\\angle AOB$ 的平分线翻折时哪些点互换？",
+      "level2_hint": "分别检查带 $O,E$、只带 $O$、只带 $E$ 的小三角形。",
+      "level3_solution": "关于 $\\angle AOB$ 的平分线翻折，$A\\leftrightarrow B$、$C\\leftrightarrow D$，直线 $AD$、$BC$ 互换。交点 $E$ 保持不动，故折线为 $OE$。按图中线段枚举，成对的三角形是 $\\triangle OAD$ 与 $\\triangle OBC$、$\\triangle OAE$ 与 $\\triangle OBE$、$\\triangle OCE$ 与 $\\triangle ODE$、$\\triangle ACE$ 与 $\\triangle BDE$，共四对。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "e22",
+        "e23",
+        "c02",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol3/lec03/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 公共斜边已有，补一边或一角",
+      "stem": "在 $\\triangle ABD$ 和 $\\triangle ACD$ 中，$\\angle C=\\angle B=90^\\circ$，要使 $\\triangle ABD\\cong\\triangle ACD$，需增加的条件是 ______。（至少写出四个答案。）",
+      "answer": "例如分别可加 $AB=AC$、$BD=CD$、$\\angle BAD=\\angle CAD$、$\\angle BDA=\\angle CDA$。",
+      "level1_hint": "斜边是否已知为同一条？",
+      "level2_hint": "可任选一条对边或一组锐角，再决定用 HL 还是角边判定。",
+      "level3_solution": "两个直角三角形已有公共斜边 $AD$。若加 $AB=AC$ 或 $BD=CD$，分别有一组对应直角边相等，依 HL 全等。若加 $\\angle BAD=\\angle CAD$ 或 $\\angle BDA=\\angle CDA$，则与原有的直角构成两组对应角，再以公共边 $AD$ 依 AAS 全等。四个条件分别使用即可。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形",
+        "尺规与边角判定"
+      ],
+      "related_ids": [
+        "e12",
+        "h12",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol3/lec03/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 对称线段与外角",
+      "stem": "已知：如图，$A,B,C,D$ 四点依次在一条直线上，且 $AB=CD$、$\\angle A=\\angle D$、$AE=DF$。求证：$\\angle ECD=\\angle FBA$。",
+      "answer": "$\\angle ECD=\\angle FBA$。",
+      "level1_hint": "两段相等线段加中间同一段会得到哪两条边？",
+      "level2_hint": "先凭 SAS 求出图里的小角，再看它们的邻补角。",
+      "level3_solution": "由 $AB=CD$ 得 $AC=AB+BC=CD+BC=DB$。在 $\\triangle AEC$ 与 $\\triangle DFB$ 中，$AE=DF$、$AC=DB$，而夹角 $\\angle EAC=\\angle FDB$。依 SAS 得全等，所以 $\\angle ECA=\\angle FBD$。由于 $CA,CD$ 和 $BA,BD$ 各为反向射线，两个小角的补角 $\\angle ECD$ 与 $\\angle FBA$ 也相等。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "e32",
+        "h04",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol3/lec03/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 由平行所成角判全等",
+      "stem": "如图，$AC\\parallel DE$、$BC\\parallel EF$、$AC=DE$，$A,F,B,D$ 依次共线。求证：$AF=BD$。",
+      "answer": "$AF=BD$。",
+      "level1_hint": "平行线和共线横线给哪两组对应角？",
+      "level2_hint": "用 $AC=DE$ 配两个角判全等，再各减 $FB$。",
+      "level3_solution": "由 $AC\\parallel DE$ 及底边共线，得到 $\\angle CAB=\\angle EDF$，由 $BC\\parallel EF$ 得 $\\angle CBA=\\angle EFD$。又 $AC=DE$，依 AAS 得 $\\triangle ABC\\cong\\triangle DFE$，所以 $AB=DF$。图中 $AB=AF+FB$，$DF=FB+BD$，相减得 $AF=BD$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "e32",
+        "h04",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol3/lec03/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 共用斜边的 HL",
+      "stem": "已知：如图，在 $\\mathrm{Rt}\\triangle ABC$ 和 $\\mathrm{Rt}\\triangle BAD$ 中，$AB$ 为斜边，$AC=BD$，$BC,AD$ 相交于 $E$。求证：$AD=BC$。",
+      "answer": "$AD=BC$。",
+      "level1_hint": "两形的斜边是否为同一条直线段？",
+      "level2_hint": "以 $AB$ 和已知直角边相等使用 HL。",
+      "level3_solution": "$\\angle ACB$ 和 $\\angle BDA$ 为直角，两个直角三角形共用斜边 $AB=BA$，直角边 $AC=BD$。按对应次序 $A\\leftrightarrow B$、$B\\leftrightarrow A$、$C\\leftrightarrow D$，依 HL 得 $\\triangle ABC\\cong\\triangle BAD$。因此对应的另一组直角边 $BC$ 与 $AD$ 相等。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形",
+        "对应元素"
+      ],
+      "related_ids": [
+        "v02",
+        "h05",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol3/lec03/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "补充练习 · 练习 1 · 用轴对称数带不同顶点的三角形",
+      "stem": "如图所示，$AB=AD$、$BC=DC$，$E,F$ 在 $AC$ 上，$AC$ 与 $BD$ 相交于 $P$。图中有几对全等三角形？请找出来，并简述理由。原图 $A,E,P,F,C$ 依次共线，$B,D$ 都与这条线上的五点相连。",
+      "answer": "$10$ 对。每对为 $\\triangle BXY\\cong\\triangle DXY$，底边 $XY$ 依次可取 $AE,AP,AF,AC,EP,EF,EC,PF,PC,FC$。",
+      "level1_hint": "哪一条线是 $BD$ 的垂直平分线？",
+      "level2_hint": "从 $AC$ 所在直线上的五个点任取两个作为底边，比较以 $B$、$D$ 为顶点的图形。",
+      "level3_solution": "因 $AB=AD$、$CB=CD$，两点 $A,C$ 都在 $BD$ 的垂直平分线上，所以关于 $AC$ 翻折将 $B$、$D$ 互换，并固定 $A,E,P,F,C$。对每条底边 $XY$，$\\triangle BXY\\cong\\triangle DXY$。十条底边为 $AE,AP,AF,AC,EP,EF,EC,PF,PC,FC$；它们各给一对。含 $BD$ 的四个三角形在翻折中各自保持不变。按图中条件共得到上述十对；特殊点位另有等长时可能产生附加的全等关系。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "e23",
+        "e22",
+        "c02",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 2 · 将未知两边与已知两边匹配",
+      "stem": "一个三角形的三条边的长分别是 $3,5,7$，另一个三角形的三条边的长分别是 $3,3x-2,2x-1$。若这两个三角形全等，则 $x$ 的值是 ______。",
+      "answer": "$3$。",
+      "level1_hint": "边长的书写顺序是否已经给出了对应关系？",
+      "level2_hint": "公共边 3 配好后，检查两种配法的 $x$ 是否一致。",
+      "level3_solution": "由全等，除共同边长 $3$ 外，$3x-2$ 与 $2x-1$ 必须分别为 $5,7$。若 $3x-2=5$、$2x-1=7$，分别得到 $x=7/3$、$x=4$，不一致。若 $3x-2=7$、$2x-1=5$，两式都给 $x=3$。回代三边为 $3,7,5$，满足三角不等式且由 SSS 全等。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对应元素",
+        "尺规与边角判定"
+      ],
+      "related_ids": [
+        "h05",
+        "e31",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 3 · 两种边对应给两个和",
+      "stem": "一个三角形的三条边的长分别是 $5,7,10$，另一个三角形的三条边的长分别是 $5,3x-2,2y+1$。若这两个三角形全等，则 $x+y$ 的值是 ______ 或 ______。",
+      "answer": "第一空 $\\frac{15}{2}$，第二空 $7$（顺序可交换）。",
+      "level1_hint": "另外两边各有哪两种匹配？",
+      "level2_hint": "把 $3x-2,2y+1$ 分别等于 $7,10$ 或 $10,7$，逐组计算。",
+      "level3_solution": "共同的边长是 $5$，其余两边的长度必须是 $7,10$。第一种 $3x-2=7,2y+1=10$，故 $x=3,y=9/2$，和为 $15/2$。第二种 $3x-2=10,2y+1=7$，得 $x=4,y=3$，和为 $7$。两组回代的边长均为原有三边，按 SSS 合题意。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对应元素",
+        "尺规与边角判定"
+      ],
+      "related_ids": [
+        "h05",
+        "e31",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol3/lec03/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 4 · 全等角对应与外角",
+      "stem": "如图，已知 $\\triangle ABC\\cong\\triangle ADE$，且 $\\angle CAD=10^\\circ$、$\\angle B=25^\\circ$、$\\angle EAB=120^\\circ$，求 $\\angle DFB$ 的度数。$F$ 为 $AD$ 与 $BC$ 所在直线的交点，点序如图。",
+      "answer": "$90^\\circ$。",
+      "level1_hint": "在 $A$ 点能把 $120^\\circ$ 分成哪三块？",
+      "level2_hint": "先求 $\\angle DAB$，再把 $\\angle DFB$ 当作 $\\triangle AFB$ 的外角。",
+      "level3_solution": "由全等，$\\angle BAC=\\angle DAE$。两角与 $\\angle CAD$ 正好拼成 $\\angle EAB=120^\\circ$，所以 $\\angle BAC=(120^\\circ-10^\\circ)/2=55^\\circ$，并得 $\\angle DAB=65^\\circ$。图中 $FD$ 与 $FA$ 为反向射线，$\\angle DFB$ 是 $\\triangle AFB$ 的外角。因此 $\\angle DFB=\\angle FAB+\\angle ABF=65^\\circ+25^\\circ=90^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对应元素"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "v01",
+        "v02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol3/lec03/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 5 · 将等腰外侧线段相减",
+      "stem": "已知：如图，$AB=AC$，$E,D$ 分别为 $AB,AC$ 上的点，$BE=CD$。图中连接 $BD,CE$。求证：$\\angle B=\\angle C$。",
+      "answer": "图中 $\\angle ABD=\\angle ACE$；外层大三角形的两底角也相等。",
+      "level1_hint": "从两条等长腰分别减去题设小线段会得到什么？",
+      "level2_hint": "先比较 $\\triangle ABD$ 与 $\\triangle ACE$，再读取对应角。",
+      "level3_solution": "由 $AB=AC$、$BE=CD$，得 $AE=AB-BE=AC-CD=AD$。在 $\\triangle ABD$ 与 $\\triangle ACE$ 中，$AB=AC$、$AD=AE$，夹角 $\\angle BAD=\\angle CAE$（同一顶角），依 SAS 全等。因此图中 $\\angle ABD=\\angle ACE$。若把孤立的 $\\angle B,\\angle C$ 理解为大三角形的两个底角，也由 $AB=AC$ 直接相等。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "e32",
+        "h04",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol3/lec03/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 6 · 中心对称下数对应全等三角形",
+      "stem": "如图所示，$AB\\parallel CD$、$AC\\parallel DB$、$AB=CD$，$AD$ 与 $BC$ 交于 $O$，$AE\\perp BC$ 于 $E$，$DF\\perp BC$ 于 $F$，那么图中全等的三角形有哪几对？并简单说明理由。",
+      "answer": "$\\triangle ABC\\cong\\triangle DCB$、$\\triangle ABD\\cong\\triangle DCA$、$\\triangle ABO\\cong\\triangle DCO$、$\\triangle ACO\\cong\\triangle DBO$、$\\triangle ABE\\cong\\triangle DCF$、$\\triangle ACE\\cong\\triangle DBF$、$\\triangle AEO\\cong\\triangle DFO$。",
+      "level1_hint": "哪个点是两条对角线的共同中点？",
+      "level2_hint": "绕 $O$ 转半周会交换哪些顶点和垂足？依次列出含 $A$ 与含 $D$ 的对应三角形。",
+      "level3_solution": "图中的四边形 $ABDC$ 是平行四边形，$O$ 平分两条对角线。绕 $O$ 转 $180^\\circ$，$A\\leftrightarrow D$，$B\\leftrightarrow C$，且直线 $BC$ 保持不变，故两垂足 $E\\leftrightarrow F$。枚举非退化的所画三角形，成对的是 $ABC/DCB$、$ABD/DCA$、$ABO/DCO$、$ACO/DBO$、$ABE/DCF$、$ACE/DBF$、$AEO/DFO$。这些在半周旋转下各自成对全等。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "e23",
+        "e22",
+        "c02",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 39 页（PDF 第 41 页）",
+      "image_path": "./assets/images/vol3/lec03/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 7 · 由全等后的面积比较对应高",
+      "stem": "如图所示，已知 $AC\\perp BC$、$AD\\perp BD$、$AD=BC$、$CE\\perp AB$、$DF\\perp AB$，垂足分别为 $E,F$。试证明 $CE=DF$。",
+      "answer": "$CE=DF$。",
+      "level1_hint": "两个直角三角形能否先证全等？",
+      "level2_hint": "全等得面积相等，再给它们选同一个底边 $AB$。",
+      "level3_solution": "直角三角形 $BCA$ 和 $ADB$ 中，斜边都是 $AB$，且直角边 $BC=AD$，依 HL 得两三角形全等，面积相同。它们都可以 $AB$ 为底，所对应的高依次为 $CE,DF$。等式 $\\tfrac12 AB\\cdot CE=\\tfrac12 AB\\cdot DF$ 中约去同一个非零系数，即得 $CE=DF$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形",
+        "对应元素"
+      ],
+      "related_ids": [
+        "v02",
+        "h12",
+        "h05",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 7 · 印刷第 40 页（PDF 第 42 页）",
+      "image_path": "./assets/images/vol3/lec03/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "补充练习 · 练习 8 · 区分夹角和非夹角",
+      "stem": "下面有四个命题：\n① 两个三角形有两边及一角对应相等，则两个三角形全等。\n② 两个三角形有两角及一边对应相等，则两个三角形全等。\n③ 两个三角形的三条边分别对应相等，则两个三角形全等。\n④ 两个三角形的三个角分别对应相等，则两个三角形全等。\n其中真命题是（　）。A. ②、③　B. ①、③　C. ③、④　D. ②、④",
+      "answer": "A，② 和 ③。",
+      "level1_hint": "角若只是其中一条边的对角，两个三角形可能有几种形状？",
+      "level2_hint": "用 SAS、ASA、AAS、SSS 和相似缩放逐项排查。",
+      "level3_solution": "① 假。两边与一个非夹角可能有两个解，例如取 $AC=4,BC=3,\\angle A=30^\\circ$，圆与射线有两个内部交点。② 真。给两角后第三角也确定，任意对应一边相等可用 ASA 或 AAS。③ 真，正是 SSS。④ 假。边长为 $1$ 与 $2$ 的等边三角形角均为 $60^\\circ$，但边长不等。故选 A。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "e13"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 8 · 印刷第 40 页（PDF 第 42 页）",
+      "image_path": "./assets/images/vol3/lec03/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "补充练习 · 练习 9 · 斜边上的动点与固定第四点",
+      "stem": "设 $P$ 为等腰直角三角形 $ACB$ 斜边 $AB$ 上任意一点，$PE$ 垂直 $AC$ 于点 $E$，$PF$ 垂直 $BC$ 于点 $F$，$PG$ 垂直 $EF$ 于点 $G$，延长 $GP$ 并在其延长线上取一点 $D$，使得 $PD=PC$。试证：$BC\\perp BD$，且 $BC=BD$。",
+      "answer": "$BC\\perp BD$，且 $BC=BD$。",
+      "level1_hint": "以直角顶点为原点，怎样写出 $E,F$ 的坐标？",
+      "level2_hint": "$EF$ 的垂直方向可写成把 $PC$ 的两坐标互换，再选背离 $G$ 的方向。",
+      "level3_solution": "在 $P$ 是斜边内点时，取 $C=(0,0)$、$A=(a,0)$、$B=(0,a)$（$a>0$），设 $P=(s,t)$，则 $s,t>0$ 且 $s+t=a$。$E=(s,0),F=(0,t)$，故 $EF$ 的方向为 $(-s,t)$，与 $(t,s)$ 垂直。直线 $EF$ 的方程为 $tx+sy=st$，点 $P$ 左端为 $2st>st$，所以从垂足 $G$ 朝 $P$ 的方向是 $(t,s)$。它的长度等于 $PC=\\sqrt{s^2+t^2}$，故唯一所求 $D=P+(t,s)=(a,a)$。因此 $BC$ 竖直、$BD$ 水平，且两者长度均为 $a$。\n编校说明：原文写“斜边上任意一点”。若 $P=A$ 或 $P=B$，会有 $G=P$，无法按原题定义“延长 $GP$”。构造按斜边内点理解；极限时的 $D$ 仍为 $(a,a)$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 9 · 印刷第 40 页（PDF 第 42 页）",
+      "image_path": "./assets/images/vol3/lec03/w16.webp"
+    },
+    {
+      "id": "v01",
+      "title": "变式 1 · 按次序对应角",
+      "stem": "若 $\\triangle ABC\\cong\\triangle RPQ$，$\\angle ABC=68^\\circ$，$AC=9\\text{ cm}$，求 $\\angle P$ 与 $RQ$。",
+      "answer": "$\\angle P=68^\\circ$，$RQ=9\\text{ cm}$。",
+      "level1_hint": "只看全等式的字母顺序，哪个顶点对应 $P$？",
+      "level2_hint": "写下 $A\\leftrightarrow R$、$B\\leftrightarrow P$、$C\\leftrightarrow Q$。",
+      "level3_solution": "由全等式的先后顺序，$A,B,C$ 依次对应 $R,P,Q$。因此第二个顶点上的角等于 $\\angle ABC$，即 $\\angle P=68^\\circ$。连接第一、第三个顶点的边彼此对应，故 $RQ=AC=9\\text{ cm}$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "对应元素"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "变式 2 · 共用斜边时求另一条边",
+      "stem": "点 $C,D$ 均在以 $AB$ 为直径的圆上，$AB=13$、$AC=BD=5$。求 $BC,AD$。",
+      "answer": "$BC=AD=12$。",
+      "level1_hint": "圆周角告诉我们哪两个角是直角？",
+      "level2_hint": "先用 HL，再用勾股定理求长度。",
+      "level3_solution": "由直径所对的圆周角为直角，两个三角形分别直角于 $C,D$。它们的斜边都是 $AB$，且 $AC=BD$，所以依 HL 有 $\\triangle ABC\\cong\\triangle BAD$，得 $BC=AD$。由勾股定理，$BC^2=13^2-5^2=144$，取正根即为 $12$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "直角三角形",
+        "对应元素"
+      ],
+      "related_ids": [
+        "w07",
+        "w14",
+        "h05",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "变式 3 · 计算射线上的两种边长",
+      "stem": "已知 $AC=10$、$BC=6$、$\\angle BAC=30^\\circ$，求 $AB$ 的所有可能长度。",
+      "answer": "$AB=5\\sqrt3-\\sqrt{11}$ 或 $5\\sqrt3+\\sqrt{11}$。",
+      "level1_hint": "把从 $C$ 到 $AB$ 的垂足记作 $H$，先求 $AH,CH$。",
+      "level2_hint": "由勾股定理求 $BH$，再分 $B$ 在 $H$ 的哪一侧。",
+      "level3_solution": "设 $H$ 是 $C$ 到 $AB$ 所在直线的垂足。由 $\\angle BAC=30^\\circ$，$AH=5\\sqrt3$、$CH=5$。在直角三角形 $CHB$ 中，$BH=\\sqrt{36-25}=\\sqrt{11}$。因 $AH>BH$，垂足两侧各有一个点位于射线 $AB$ 上，给出 $AB=AH\\pm BH$，两者都正且合题意。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "e11",
+        "h09",
+        "h10",
+        "h11"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "专项入门 · 半径小于垂距",
+      "stem": "$AC=8$，$\\angle BAC=30^\\circ$，当 $BC=3$ 时能否组成三角形？",
+      "answer": "不能组成。",
+      "level1_hint": "先算 $C$ 到候选射线的最短距离。",
+      "level2_hint": "从 $C$ 向含 $AB$ 的直线作垂线，比较直角边与斜边。",
+      "level3_solution": "垂足 $H$ 在候选射线的内部，$CH=AC\\sin30^\\circ=4$。任取射线上一点 $B$，都有 $BC^2=CH^2+HB^2\\ge16$，因此 $BC\\ge4$。给定 $BC=3$ 比垂距还小，无法选出任何顶点 $B$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "v03",
+        "h09",
+        "h10",
+        "h11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "专项进阶 · 相切只给一次",
+      "stem": "$AC=8$，$\\angle BAC=30^\\circ$，$BC=4$，求 $AB$。",
+      "answer": "$4\\sqrt3$。",
+      "level1_hint": "圆的半径恰等于直线到圆心的垂距时会怎样？",
+      "level2_hint": "从 $C$ 向射线的直线作垂线，并先算 $CH$。",
+      "level3_solution": "令 $H$ 为垂足。由 $CH=8\\sin30^\\circ=4$，给定 $BC=CH$，由 $BC^2=CH^2+BH^2$ 可得 $BH=0$。因此 $B=H$，而 $H$ 在射线的正向内部，唯一的长度为 $AB=AH=8\\cos30^\\circ=4\\sqrt3$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "直角三角形"
+      ],
+      "related_ids": [
+        "w04",
+        "h12",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "专项综合 · 核对端点与两解",
+      "stem": "固定 $AC=8$、$\\angle BAC=30^\\circ$，设 $BC=r>0$。求恰有两个不全等的非退化三角形时 $r$ 的范围。",
+      "answer": "$4<r<8$。",
+      "level1_hint": "哪一个圆的半径刚好经过射线端点？",
+      "level2_hint": "必须先过相切阈值，再保证较近的交点还在正向内部。",
+      "level3_solution": "垂距为 $4$，垂足距 $A$ 为 $4\\sqrt3$。要有两个不同直线交点，须 $r>4$。两交点至 $A$ 的有向长度为 $4\\sqrt3\\pm\\sqrt{r^2-16}$，两者均严格为正需要 $r<8$。$r=4$ 为切点，$r=8$ 有一交点为 $A$，两端都不能取。在开区间内两种 $AB$ 取值不同，而另外两边长度固定，所以两形不全等。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "w15"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "专项入门 · 找出轴和对应点",
+      "stem": "$B,D$ 为两个不同点，$AB=AD$、$CB=CD$，$A,C$ 不同。若 $AB=6$，求 $AD$，并写出把 $B$ 映到 $D$ 的反射轴。",
+      "answer": "$AD=6$，反射轴为直线 $AC$。",
+      "level1_hint": "哪些点到 $B,D$ 距离相同？",
+      "level2_hint": "找出过两个等距点的直线，再用垂直平分线的性质。",
+      "level3_solution": "题设给出 $AD=AB=6$。到不同两点 $B,D$ 距离相等的点都位于线段 $BD$ 的垂直平分线上。$A,C$ 均满足且不同，故直线 $AC$ 就是这条垂直平分线。关于它反射将 $B$ 映到 $D$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "对称与刚性"
+      ],
+      "related_ids": [
+        "h06",
+        "h08",
+        "w03",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "专项进阶 · 镜像点与底边组合",
+      "stem": "直线 $\\ell$ 上有四个不同点，与互为 $\\ell$ 的镜像的两个线外点 $B,D$ 全部连线。仅统计以 $\\ell$ 上两点为底、顶点分别为 $B,D$、由反射配成的全等三角形，有多少对？",
+      "answer": "$6$ 对。",
+      "level1_hint": "每对应该按底边的哪两个点编号？",
+      "level2_hint": "对每条底边恰好有一对镜像；不要数含 $BD$ 的三角形。",
+      "level3_solution": "在四个共线点中任选两个作为一条底边，组数为 $\\binom42=6$。每条底边和 $B,D$ 分别构成两个非退化三角形，关于 $\\ell$ 互相重合，故各给一对。不同底边对应不同顶点集合，所以不会重复统计。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "w03",
+        "w08",
+        "w13",
+        "c02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "专项综合 · 已知镜像对数反推点数",
+      "stem": "在直线 $\\ell$ 上取 $n$ 个不同的点，照上题方式全部连到镜像点 $B,D$。若以轴上两点为底得到 $21$ 对由反射保证的全等三角形，求 $n$。",
+      "answer": "$n=7$。",
+      "level1_hint": "把各对按照轴上的无序点对编号。",
+      "level2_hint": "列 $n(n-1)/2=21$，再核对正整数解。",
+      "level3_solution": "每一对由唯一一条底边产生，而每条底边由两个不同的轴上点确定，所以对数为 $n(n-1)/2$。令它等于 $21$，得 $n^2-n-42=(n-7)(n+6)=0$。舍去负数 $-6$，得 $n=7$；直接代回组合数为 $7\\cdot6/2=21$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "w08",
+        "w13",
+        "w03",
+        "c02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "专项入门 · 对顶角是夹角",
+      "stem": "直线 $AC,BD$ 在 $O$ 相交，$AO=CO$、$BO=DO$。若 $AB=8$，求 $CD$。",
+      "answer": "$CD=8$。",
+      "level1_hint": "两已知边的夹角是一对什么角？",
+      "level2_hint": "把对顶角加入后，书写顶点对应次序。",
+      "level3_solution": "因为 $\\angle AOB$、$\\angle COD$ 是对顶角，故相等；它们分别由等长的两组线段夹成。于是由 SAS 得 $\\triangle AOB\\cong\\triangle COD$。对应边 $AB$ 和 $CD$ 等长，所以 $CD=8$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "对应元素"
+      ],
+      "related_ids": [
+        "h05",
+        "w01",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "专项进阶 · 平行线补出两个角",
+      "stem": "$AC,BD$ 在 $O$ 相交，$AB\\parallel CD$、$AB=CD$，已知 $AC=18$，求 $AO$。",
+      "answer": "$AO=9$。",
+      "level1_hint": "同一条平行线组给出两个内错角。",
+      "level2_hint": "用两角和夹边后，再看 $O$ 是什么点。",
+      "level3_solution": "因 $AB\\parallel CD$，有 $\\angle BAO=\\angle DCO$、$\\angle ABO=\\angle CDO$。夹边 $AB=CD$，所以依 ASA，$\\triangle ABO\\cong\\triangle CDO$，得 $AO=CO$。既然 $AC=AO+CO=18$，两段都长 $9$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "线段拼减"
+      ],
+      "related_ids": [
+        "w05",
+        "w06",
+        "h04",
+        "w12"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "专项综合 · 两次全等证平分",
+      "stem": "凸四边形 $ABCD$ 中，$AB=CD$、$AD=BC$，两对角线交于 $O$。证明 $O$ 平分 $AC,BD$。",
+      "answer": "$AO=CO$，$BO=DO$。",
+      "level1_hint": "连接已经画出的 $AC$ 能先判哪一对全等？",
+      "level2_hint": "先由 SSS 得一组平行边，再以交点为顶点用 ASA。",
+      "level3_solution": "由 $AB=CD$、$BC=DA$、$AC=CA$，依 SSS 得 $\\triangle ABC\\cong\\triangle CDA$，故 $\\angle BAC=\\angle DCA$，推出 $AB\\parallel CD$。继而由 $AB=CD$ 和以 $AC,BD$ 为截线的两组内错角，用 ASA 得 $\\triangle ABO\\cong\\triangle CDO$，所以 $AO=CO$ 且 $BO=DO$，两对角线均被 $O$ 平分。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "尺规与边角判定",
+        "对称与刚性"
+      ],
+      "related_ids": [
+        "h06",
+        "h09",
+        "h10",
+        "h11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "二试 1 · 穷尽射线交点的三次边界",
+      "stem": "固定 $AC=10$、$\\angle BAC=60^\\circ$，且要求 $BC$ 为正整数。求能产生两个不全等三角形的所有 $BC$，并求此时两种面积之差。",
+      "answer": "$BC=9$，两种面积之差为 $15\\sqrt2$。",
+      "level1_hint": "垂足到 $C$ 的距离接近哪个整数？",
+      "level2_hint": "找出圆有两处正向交点的区间，并用共同的高比较两种面积。",
+      "level3_solution": "令 $H$ 为 $C$ 到 $AB$ 的垂足，则 $AH=5$、$CH=5\\sqrt3$。设 $BC=r$，交点到 $A$ 的有向距离是 $5\\pm\\sqrt{r^2-75}$。两解须不同且均为正，故 $5\\sqrt3<r<10$。下界介于 $8$ 与 $9$ 之间，只可取 $r=9$。于是两底边为 $5\\pm\\sqrt6$，另两边长度固定且底边不同，确为不全等。共同的高为 $5\\sqrt3$，两面积差为 $\\tfrac12(2\\sqrt6)(5\\sqrt3)=15\\sqrt2$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "尺规与边角判定",
+        "反例与构造"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "w15"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "二试 2 · 分类型数镜像不同三角形",
+      "stem": "直线 $\\ell$ 上有 $n\\ge2$ 个不同点，其中恰有一个是线外两点 $B,D$ 的连线与 $\\ell$ 的交点。$B,D$ 关于 $\\ell$ 对称。将每一对点用线段连接。若不计退化三角形，所有三角形中由反射两两交换的共有 $28$ 对，求 $n$ 和三角形的总数。",
+      "answer": "$n=8$，非退化三角形共 $63$ 个。",
+      "level1_hint": "一个非退化三角形可以带几个线外顶点？",
+      "level2_hint": "先按 1 个或 2 个线外顶点分类，再判断反射是否固定对应的三角形。",
+      "level3_solution": "全在轴上的三点共线，不能成三角形。带一个线外点时，每一条轴上底边恰好对应以 $B,D$ 为顶点的一对镜像三角形，故 $\\binom n2=28$，方程 $(n-8)(n+7)=0$ 得 $n=8$。带两个线外点只能以 $BD$ 为一边；轴上唯一和 $B,D$ 共线的交点不能作第三顶点，其余 $n-1=7$ 个都能。每个这种三角形在反射下保持自身，不计入交换对。总数为 $2\\cdot28+7=63$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "对称与刚性",
+        "逐图计数"
+      ],
+      "related_ids": [
+        "w08",
+        "w13",
+        "e23",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "对应元素",
+      "when": "全等已经给出，或目标是长度、角度、周长、面积之间的对应。",
+      "content": "按全等式顶点顺序写下对应顶点，再找对应边、角。两段的和或差也必须匹配，计算后核对单位。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h05",
+        "h08",
+        "w01",
+        "w02",
+        "w07",
+        "w09",
+        "w10",
+        "w11",
+        "w14",
+        "v01",
+        "v02",
+        "e31"
+      ]
+    },
+    {
+      "title": "尺规与边角判定",
+      "when": "要证全等或给定边角作图。",
+      "content": "列出两形对应的三个元素，核对夹角、夹边位置；使用 SSS、SAS、ASA、AAS 或直角条件下的 HL。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "w01",
+        "w04",
+        "w05",
+        "w06",
+        "w09",
+        "w10",
+        "w12",
+        "w15",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    },
+    {
+      "title": "线段拼减",
+      "when": "对应边还缺一段公共线段，或要由整段得到相等分段。",
+      "content": "先核对同一直线上各点的顺序，用等式两边加去同一段，再把结论送入全等判定。",
+      "question_ids": [
+        "h02",
+        "h04",
+        "h07",
+        "w05",
+        "w06",
+        "w12",
+        "e32"
+      ]
+    },
+    {
+      "title": "直角三角形",
+      "when": "已有垂线、斜边或垂足，要比较长度。",
+      "content": "明确直角顶点，斜边与一直角边已知可用 HL；也可计算勾股关系。斜边中点到三个顶点等距。",
+      "question_ids": [
+        "h07",
+        "h12",
+        "w04",
+        "w07",
+        "w14",
+        "w16",
+        "v02",
+        "e12"
+      ]
+    },
+    {
+      "title": "反例与构造",
+      "when": "给出的两边与角位置不够，或求构图个数。",
+      "content": "按交点的定义检查切点、端点和反向射线；构造反例时核对所有原条件和至少一个不对应的长度或角。",
+      "question_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "w15",
+        "w16",
+        "v03",
+        "e11",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "对称与刚性",
+      "when": "图中有中点、镜像或顶点次序可以由移动确定。",
+      "content": "找出反射轴或旋转中心，逐点确定像，使用长度角度不变。",
+      "question_ids": [
+        "h06",
+        "h08",
+        "w03",
+        "w08",
+        "w13",
+        "e21",
+        "e22",
+        "e23",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "逐图计数",
+      "when": "有许多重叠线段，需要枚举图内全等三角形。",
+      "content": "以顶点集合编号，先剔除共线和缺边情形，再按反射或旋转成对；映到自身的三角形另计。",
+      "question_ids": [
+        "w03",
+        "w08",
+        "w13",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    }
+  ]
+}

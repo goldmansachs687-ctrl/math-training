@@ -1,0 +1,1323 @@
+{
+  "id": "lec04",
+  "title": "全等三角形辅助线初步",
+  "handout_summary": [
+    {
+      "title": "连接与全等",
+      "content": "先列期望全等的一对三角形，补公共对角线、延长线或平行线，再按对应次序使用全等判定。"
+    },
+    {
+      "title": "倍长中线",
+      "content": "以中点为中心将远端顶点转半周，把半条中线变成整条边，并把底边两端互换。然后找平行、全等或同底等高关系。"
+    },
+    {
+      "title": "三角不等式",
+      "content": "将待比较的线段移入同一个非退化三角形，再用两边之和大于第三边、两边之差小于第三边。求范围还需反向验证端点和可达性。"
+    },
+    {
+      "title": "翻折与投影",
+      "content": "明确反射轴或投影方向并逐点判定对应。中点的有向投影等于两端投影的平均，角平分线两侧对应方向具有同一余弦因子。"
+    },
+    {
+      "title": "中点坐标",
+      "content": "可把中点设为原点、底边设为横轴。两端横坐标相反，距离平方相加能消去交叉项，再用勾股或垂直条件。"
+    },
+    {
+      "title": "旋转构造",
+      "content": "固定旋转中心，确认两次直角旋转同向还是反向。保持顶点次序和向量方向，最后根据旋转保距和角度读出结论。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 46,
+          "image_path": "./assets/images/vol3/lec04/map01.webp",
+          "caption": "知识互联网"
+        },
+        {
+          "page": 46,
+          "text": "第 4 讲　全等三角形辅助线初步\n全等三角形辅助线初步 → 全等三角形的添加辅助线初步；倍长中线。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　全等三角形的添加辅助线初步",
+      "blocks": [
+        {
+          "page": 47,
+          "image_path": "./assets/images/vol3/lec04/guide01.webp",
+          "caption": "板块一　全等三角形的添加辅助线初步"
+        },
+        {
+          "page": 47,
+          "text": "思维探究训练\n添加辅助线的目的：凸显和集散\n添加辅助线的基本作图方法：\n（1）连接 ＊＊；\n（2）延长 ＊＊到＊，使＊＊＝＊＊；\n（3）延长＊＊交＊＊的延长线于＊\n（4）在＊＊上，截取＊＊＝＊＊，连接＊＊；\n（5）过点＊，作＊＊的平行线，与＊＊交于点＊；\n（6）过点＊，作＊＊的垂线，垂足为＊。"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　倍长中线",
+      "blocks": [
+        {
+          "page": 49,
+          "image_path": "./assets/images/vol3/lec04/guide02.webp",
+          "caption": "板块二　倍长中线"
+        },
+        {
+          "page": 49,
+          "text": "倍长中线：遇到与三角形的中线相关的问题时，我们常常可以倍长中线，使延长的线段与原中线长度相等，从而构造出 4 对旋转型的全等三角形，使得问题得到解决。"
+        },
+        {
+          "page": 49,
+          "note": "编校说明：原文的 4 对指完整连接两条对角线及对称外边所成图中的对应三角形，具体解题按需取用。"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "全等的起源",
+      "blocks": [
+        {
+          "page": 54,
+          "text": "数学除了记数以外，还需要一套数学符号来表示数和数、数和形的相互关系。\n\n数学符号的发明和使用比数字晚，现在常用的有 200 多个，初中数学涉及的有 20 多个，它们都有一段有趣的经历。\n\n十六世纪法国数学家维叶特用“$=$”表示两量的差别。可是英国牛津大学数学、修辞学教授列考尔德觉得，用两条平行而又相等的直线来表示两数相等是最合适不过的了，于是等于符号“$=$”就从 1540 年开始使用起来。\n\n1591 年，法国数学家韦达在书中大量使用这个符号，才逐渐为人们接受。十七世纪德国莱布尼广泛使用了“$=$”号，他还在几何学中用“$\\sim$”表示相似［北京人教版初三年级学到］，用“$\\cong$”表示全等。这就是全等符号“$\\cong$”的起源。"
+        },
+        {
+          "page": 54,
+          "image_path": "./assets/images/vol3/lec04/reading01.webp",
+          "caption": "全等的起源"
+        },
+        {
+          "page": 54,
+          "note": "编校说明：原文把列考尔德公开使用等号的年份写作 1540。可核对的出版记录为罗伯特·列考尔德 1557 年的《The Whetstone of Witte》，见圣安德鲁斯大学 MacTutor 数学史档案 https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/ 。"
+        }
+      ]
+    },
+    {
+      "id": "workbook-title",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册题扉",
+      "blocks": [
+        {
+          "page": 43,
+          "text": "第 4 讲　全等三角形辅助线初步"
+        },
+        {
+          "page": 43,
+          "image_path": "./assets/images/vol3/lec04/workbook-title.webp",
+          "caption": "练习册题扉"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "板块一 · 经典例题",
+        "pages": "47–48",
+        "count": 3,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "板块二 · 经典例题",
+        "pages": "49–51",
+        "count": 5,
+        "question_ids": [
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展训练",
+        "pages": "52–53",
+        "count": 3,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "44–45",
+        "count": 5,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "46–47",
+        "count": 4,
+        "question_ids": [
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 46,
+        "last_page": 55,
+        "pages": [
+          {
+            "page": 46,
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "第 4 讲题扉及添加辅助线、倍长中线两支。",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 47,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块一知识导航和例 1 两问。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 48,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 2 两问、例 3。",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二倍长中线知识导航和例 4–5。",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 6–7。",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 8 两问。",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1–2。",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3。",
+            "question_ids": [
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "全等的起源。",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 55,
+            "kinds": [
+              "学习笔记",
+              "空白页"
+            ],
+            "description": "分色学习笔记页。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 43,
+        "last_page": 47,
+        "pages": [
+          {
+            "page": 43,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 4 讲练习册题扉。",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 44,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "习题 1–3。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 45,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "习题 4–5。",
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 46,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "练习 1–3。",
+            "question_ids": [
+              "w06",
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 47,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "练习 4 三问。",
+            "question_ids": [
+              "w09"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "中线长度的平方恒等式",
+      "motivation": "倍长中线可用于估计范围。若需要精确算长，取底边中点为坐标原点后两个平方和会约去交叉项。",
+      "derivation": "设 $D$ 是 $BC$ 的中点，取 $D=(0,0)$、$B=(-b,0)$、$C=(b,0)$、$A=(u,v)$。将 $AB^2=(u+b)^2+v^2$、$AC^2=(u-b)^2+v^2$ 相加得 $AB^2+AC^2=2AD^2+2BD^2$。等价地，$4AD^2=2AB^2+2AC^2-BC^2$。",
+      "example": "$AB=5,AC=5,BC=6$ 时，$AD^2=(2\\cdot25+2\\cdot25-36)/4=16$，中线长 $4$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "统一两次直角旋转的转向",
+      "motivation": "正方形在共享顶点两侧时，两个已知旋转方向常相反。把方向统一后，减法会变成加法。",
+      "derivation": "对固定转向记四分之一周旋转为 $J$。相反转向等于 $-J$。若 $\\overrightarrow{AE}=-J\\overrightarrow{AB}$、$\\overrightarrow{AG}=J\\overrightarrow{AC}$，则相减得到 $\\overrightarrow{EG}=J(\\overrightarrow{AB}+\\overrightarrow{AC})=2J\\overrightarrow{AM}$。旋转既给垂直关系，也给两倍长度。",
+      "example": "若 $A=(0,0),B=(1,0),C=(0,1)$，两外顶点为 $E=(0,-1),G=(-1,0)$。$\\overrightarrow{EG}=(-1,1)$，与 $\\overrightarrow{AM}=(1/2,1/2)$ 垂直，其长度是中线长的两倍。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "垂线把中点关系投到一条直线上",
+      "motivation": "讲义拓展 2–3 借助中点，把平面条件变成一个坐标差或两个投影的平均值。",
+      "derivation": "以固定直线为横轴，垂直于它的直线上各点横坐标相等。两点中点的横坐标等于两点横坐标平均值。若两射线与投影轴夹角的绝对值同为 $\\theta<90^\\circ$，其上点到射线端点的长度乘同一个 $\\cos\\theta$ 即得到横坐标。",
+      "example": "若 $B=(1,2),C=(5,-3)$，它们的中点的横坐标为 $(1+5)/2=3$。过中点作竖直线，其上每点横坐标都为 $3$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 连对角线得到公共边",
+      "stem": "（1）在四边形 $ABCD$ 中，$AB=CD$、$AB\\parallel CD$，求证：$AD=BC$。\n（2）如图，已知 $AC=BD$、$AD\\perp AC$、$BC\\perp BD$，求证：$AD=BC$。",
+      "answer": "（1）$AD=BC$，用 SAS。（2）$AD=BC$，用 HL。",
+      "level1_hint": "两幅图分别缺少哪个公共线段？",
+      "level2_hint": "第（1）问连接 $AC$；第（2）问连接两个直角顶点的对边端点。",
+      "level3_solution": "（1）连接 $AC$。由 $AB\\parallel CD$，内错角 $\\angle BAC=\\angle DCA$，又 $AB=CD$、$AC=CA$。由 SAS 得 $\\triangle BAC\\cong\\triangle DCA$，所以对应边 $BC=DA$。\n（2）连接 $CD$。$\\triangle DAC$ 和 $\\triangle CBD$ 都是直角三角形，共有同一条斜边 $DC=CD$，且一条直角边 $AC=BD$。依 HL 得 $\\triangle DAC\\cong\\triangle CBD$，所以对应的另一条直角边 $AD=BC$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "连接与全等"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "v02",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 44 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol3/lec04/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 从相等三段推出整图对称",
+      "stem": "如图，$AB=AE$、$\\angle ABC=\\angle AED$、$BC=ED$，点 $F$ 是 $CD$ 的中点。\n（1）求证：$AF\\perp CD$。\n（2）在连接 $BE$ 后还能得出哪些结论？试说明你的结论。",
+      "answer": "（1）$AF\\perp CD$。（2）例如 $AF$ 垂直平分 $BE$，$BE\\parallel CD$，$BD=CE$。",
+      "level1_hint": "先连哪两条线可以把三个相等条件集中到两个三角形？",
+      "level2_hint": "先得出 $AC=AD$，再利用 $CD$ 的中点建立反射轴。",
+      "level3_solution": "（1）连接 $AC,AD$。由 $AB=AE$、$BC=ED$、夹角 $\\angle ABC=\\angle AED$，依 SAS 得 $\\triangle ABC\\cong\\triangle AED$，故 $AC=AD$。又 $FC=FD$，两点 $A,F$ 都在 $CD$ 的垂直平分线上，因此 $AF\\perp CD$。\n（2）关于 $AF$ 的反射固定 $A$、把 $C$ 映到 $D$。它还把 $B$ 映到 $E$：两圆（以 $A,D$ 为圆心、半径 $AB,BC$）的候选交点在 $AD$ 两侧，而反射后的 $B$ 和 $E$ 在图示的同一侧，故重合。因此 $AF$ 垂直平分 $BE$，$BE\\parallel CD$，四边形 $BCDE$ 是等腰梯形（两底不等时）。反射也给出 $BD=CE$、$\\angle ABF=\\angle AEF$。若两底恰为等长，仍有轴对称和平行结论。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "连接与全等",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "w02",
+        "w01",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 45 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol3/lec04/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 把等角射线镜像到同侧",
+      "stem": "在 $\\triangle ABC$ 中，$AB>AC$，$D,E$ 分别是 $AB,AC$ 上一点，且 $\\angle BCD=\\angle CBE=\\frac12\\angle A$。求证：$BD=CE$。",
+      "answer": "$BD=CE$。",
+      "level1_hint": "交换 $B,C$ 的反射会把射线 $CD$ 映成哪条射线？",
+      "level2_hint": "令 $\\angle A=2\\theta$；比较 $\\angle BDC$ 与 $\\angle BEC$ 的和。",
+      "level3_solution": "令 $\\angle A=2\\theta,\\angle ABC=\\beta,\\angle ACB=\\gamma$，则 $\\beta+\\gamma+2\\theta=180^\\circ$。在 $\\triangle BCD$ 与 $\\triangle CBE$ 中分别有 $\\angle BDC=\\gamma+\\theta$、$\\angle BEC=\\beta+\\theta$，两角互补。\n关于 $BC$ 的垂直平分线反射，把 $B,C$ 互换，因两射线与底边夹角同为 $\\theta$，射线 $CD$ 映到 $BE$；设 $D$ 的像为 $D^{\\prime}$，则 $CD^{\\prime}=BD$ 且 $\\angle BD^{\\prime}C=\\angle BDC$。若 $D^{\\prime}=E$，立得 $BD=CE$；否则 $B,D^{\\prime},E$ 在同一射线上，$\\angle BD^{\\prime}C$ 与 $\\angle BEC$ 互补，恰好其中一个是 $\\triangle CD^{\\prime}E$ 对应的外角，故该三角形在 $D^{\\prime}$ 和 $E$ 的内角相等。因此 $CD^{\\prime}=CE$，得结论。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "翻折与投影",
+        "连接与全等"
+      ],
+      "related_ids": [
+        "w02",
+        "w01",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 45 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol3/lec04/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 中线倍长后三边比较",
+      "stem": "已知：$\\triangle ABC$ 中，$AC>AB$，$AM$ 是 $BC$ 上的中线。求证：$\\frac12(AC-AB)<AM<\\frac12(AB+AC)$。",
+      "answer": "$\\frac12(AC-AB)<AM<\\frac12(AB+AC)$。",
+      "level1_hint": "把 $AM$ 变成某个三角形的一条整边。",
+      "level2_hint": "过 $M$ 延长 $AM$ 到 $N$，直到 $MN=AM$，尝试证明 $BN=AC$。",
+      "level3_solution": "延长 $AM$ 到 $N$，使 $MN=AM$。$BM=MC$ 且 $\\angle BMN=\\angle CMA$，由 SAS 得 $\\triangle BMN\\cong\\triangle CMA$，所以 $BN=AC$。三角形 $ABN$ 非退化，边长满足 $BN-AB<AN<BN+AB$。代入 $BN=AC$、$AN=2AM$ 并除以 $2$，得到两个严格不等号。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "倍长中线",
+        "三角不等式"
+      ],
+      "related_ids": [
+        "v01",
+        "w06",
+        "w05",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 46 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol3/lec04/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 两边与同一位置的中线",
+      "stem": "已知：如图，在 $\\triangle ABC$ 和 $\\triangle A^{\\prime}B^{\\prime}C^{\\prime}$ 中，$AB=A^{\\prime}B^{\\prime}$、$AC=A^{\\prime}C^{\\prime}$，$D,D^{\\prime}$ 分别为 $BC,B^{\\prime}C^{\\prime}$ 的中点，且 $AD=A^{\\prime}D^{\\prime}$。求证：$\\triangle ABC\\cong\\triangle A^{\\prime}B^{\\prime}C^{\\prime}$。",
+      "answer": "$\\triangle ABC\\cong\\triangle A^{\\prime}B^{\\prime}C^{\\prime}$。",
+      "level1_hint": "将两条中线都倍长，哪些边变得可以直接比较？",
+      "level2_hint": "先用 SSS 比较倍长后的三角形，再回到中线分出的三角形。",
+      "level3_solution": "延长 $AD,A^{\\prime}D^{\\prime}$ 到 $E,E^{\\prime}$，使 $DE=AD$、$D^{\\prime}E^{\\prime}=A^{\\prime}D^{\\prime}$。绕各自中点转半周，$A,C$ 映到 $E,B$，带撇各点对应同理，故 $BE=AC$、$B^{\\prime}E^{\\prime}=A^{\\prime}C^{\\prime}$。又 $AE=2AD=A^{\\prime}E^{\\prime}$、$AB=A^{\\prime}B^{\\prime}$，由 SSS 得 $\\triangle ABE\\cong\\triangle A^{\\prime}B^{\\prime}E^{\\prime}$。所以 $\\angle BAD=\\angle B^{\\prime}A^{\\prime}D^{\\prime}$。用 $AB=A^{\\prime}B^{\\prime}$、$AD=A^{\\prime}D^{\\prime}$ 和此夹角再用 SAS，得到 $BD=B^{\\prime}D^{\\prime}$。因此 $BC=2BD=B^{\\prime}C^{\\prime}$，原两三角形按 SSS 全等。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "倍长中线",
+        "连接与全等"
+      ],
+      "related_ids": [
+        "v02",
+        "w07",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 46 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol3/lec04/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 等腰条件化去平方差",
+      "stem": "已知 $\\triangle ABC$ 中，$AB=AC$，$CE$ 是 $AB$ 边上的中线，延长 $AB$ 到 $D$，使 $BD=AB$。求证：$CD=2CE$。",
+      "answer": "$CD=2CE$。",
+      "level1_hint": "若把 $AB$ 放到横轴，$E,D$ 的坐标是什么？",
+      "level2_hint": "以 $AB$ 长为 $a$，设 $C=(u,v)$，用 $AC=AB$ 化去 $u^2+v^2$。",
+      "level3_solution": "设 $A=(0,0)$、$B=(a,0)$，则 $E=(a/2,0)$、$D=(2a,0)$，其中 $a=AB>0$。设 $C=(u,v)$，由 $AC=AB$ 有 $u^2+v^2=a^2$。于是 $CD^2=(u-2a)^2+v^2=5a^2-4au$，而 $4CE^2=4[(u-a/2)^2+v^2]=5a^2-4au$。两边为长度的平方，取非负平方根得 $CD=2CE$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "倍长中线",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "e11",
+        "e12",
+        "w09",
+        "c01"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 47 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol3/lec04/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 在两个外作正方形中找相反转向",
+      "stem": "分别以 $\\triangle ABC$ 的边 $AB,AC$ 为边，向三角形的外侧作正方形 $ABDE$ 和正方形 $ACFG$，$M$ 为 $BC$ 中点，求证：$AM\\perp EG$。",
+      "answer": "$AM\\perp EG$。",
+      "level1_hint": "同向旋转能否把 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AC}$ 同时引入？",
+      "level2_hint": "两个正方形位于外侧，故从 $AB$ 到 $AE$ 与从 $AC$ 到 $AG$ 的转向相反。",
+      "level3_solution": "以 $J$ 表示从 $\\overrightarrow{AC}$ 到 $\\overrightarrow{AG}$ 的 $90^\\circ$ 旋转。因正方形均在外侧，$\\overrightarrow{AG}=J\\overrightarrow{AC}$，而 $\\overrightarrow{AE}=-J\\overrightarrow{AB}$。因此 $\\overrightarrow{EG}=J(\\overrightarrow{AC}+\\overrightarrow{AB})$。由于 $M$ 是 $BC$ 的中点，有 $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}$，故 $\\overrightarrow{EG}=2J\\overrightarrow{AM}$，于是垂直。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转构造",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "w05",
+        "v03",
+        "e22",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 47 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol3/lec04/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 倍长中线和折叠共点",
+      "stem": "（1）如图，已知在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$E$ 是 $AD$ 上一点，延长 $BE$ 交 $AC$ 于 $F$，$AF=EF$。求证：$AC=BE$。\n（2）已知 $AD$ 为 $\\triangle ABC$ 的中线，$\\angle ADB,\\angle ADC$ 的平分线分别交 $AB$ 于 $E$、交 $AC$ 于 $F$。求证：$BE+CF>EF$。",
+      "answer": "（1）$AC=BE$。（2）$BE+CF>EF$。",
+      "level1_hint": "第一问把 $AC$ 搬到 $B$ 附近；第二问把 $BE,CF$ 拼到一个共同的点。",
+      "level2_hint": "（1）把 $A$ 关于 $D$ 对称；（2）取射线 $DA$ 上距 $D$ 为 $DB$ 的点。",
+      "level3_solution": "（1）延长 $AD$ 到 $G$，使 $DG=DA$。绕 $D$ 转半周将 $A,C$ 映到 $G,B$，故 $GB=AC$ 且 $GB\\parallel AC$。按图的点序，$\\angle BGE=\\angle FAE$（两条边方向分别反向）且 $\\angle BEG=\\angle FEA$（对顶角）。因 $AF=EF$，$\\angle FAE=\\angle FEA$，故 $\\angle BGE=\\angle BEG$，从而 $BE=BG=AC$。\n（2）在射线 $DA$ 上取 $P$ 使 $DP=DB=DC$。关于角平分线 $DE$ 的反射把 $B$ 映到 $P$，故 $BE=EP$；关于 $DF$ 的反射把 $C$ 映到同一点 $P$，故 $CF=FP$。设 $AD=L$、$BD=d$，角平分线定理给出 $AE/AB=AF/AC=L/(L+d)$，故 $EF\\parallel BC$。令 $Q=EF\\cap AD$，相似得 $DQ=dL/(L+d)<d=DP$，所以 $P$ 不在 $EF$ 上。三角形 $EPF$ 非退化，故 $BE+CF=EP+FP>EF$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "倍长中线",
+        "翻折与投影",
+        "三角不等式"
+      ],
+      "related_ids": [
+        "v01",
+        "w06",
+        "w02",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 48 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol3/lec04/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 在等腰三角形底线两侧比较垂距",
+      "stem": "如图，$\\triangle ABC$ 中，$AB=AC$，$E$ 在 $AB$ 上，$F$ 在 $AC$ 延长线上。若 $BE=CF$，$D=EF\\cap BC$，求证：$D$ 是 $EF$ 的中点。",
+      "answer": "$DE=DF$，故 $D$ 是 $EF$ 的中点。",
+      "level1_hint": "$E,F$ 到底边直线的垂距如何用已知小线段表示？",
+      "level2_hint": "等腰底角相等；比较直线两侧带符号的高度。",
+      "level3_solution": "由 $AB=AC$ 可知底角 $\\angle ABC=\\angle ACB$，记为 $\\theta$。取 $BC$ 所在直线为水平轴，$A$ 一侧为正。图中 $E$ 在底上方，高度为 $BE\\sin\\theta$；$F$ 在底下方，因为 $A,C,F$ 顺次共线，其带符号高度为 $-CF\\sin\\theta$。由 $BE=CF$，两高度和为零，因此 $EF$ 的中点的高度为零，在 $BC$ 所在直线上。$D$ 为交点，所以就是该中点。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点坐标",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "e31",
+        "e32",
+        "w08",
+        "w09"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 49 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol3/lec04/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 以底边中点作坐标原点",
+      "stem": "如图，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，$M,N$ 分别在 $AB,AC$ 上，$DM\\perp DN$。如果 $BM^2+CN^2=DM^2+DN^2$，求证：$AD^2=\\frac14(AB^2+AC^2)$。",
+      "answer": "$AD^2=\\frac14(AB^2+AC^2)$（图示内点条件）。",
+      "level1_hint": "把 $D$ 放在原点后，平方长度之差能否约掉纵坐标？",
+      "level2_hint": "先由平方和求两点横坐标之差，再用垂直条件比较 $BM$ 与 $CN$ 的方向。",
+      "level3_solution": "设 $D=(0,0)$、$B=(-d,0)$、$C=(d,0)$，其中 $d>0$，设 $M=(x,y),N=(u,v)$。展开 $BM^2+CN^2-DM^2-DN^2=2d(x-u+d)=0$，得到 $u=x+d$。而 $DM\\perp DN$ 给出 $x(x+d)+yv=0$。\n因此 $\\overrightarrow{BM}=(x+d,y)$ 与 $\\overrightarrow{CN}=(x,v)$ 的数量积也是 $0$。两向量在图示内点条件下均非零，所以 $AB\\perp AC$。直角三角形的斜边中线满足 $AD=BC/2$，再由 $BC^2=AB^2+AC^2$ 即得结论。\n编校说明：按图取 $M,N$ 为相应边的内点。若允许端点，取 $B=(-1,0),C=(1,0),A=(-1,2),D=(0,0),M=B,N=(0,1)$，垂直和题设平方和仍成立，但 $AD^2=5$，而 $(AB^2+AC^2)/4=3$，因此内点限制不能省略。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点坐标",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "w09",
+        "e11",
+        "e12",
+        "c01"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 49 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol3/lec04/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 以角平分线为投影轴",
+      "stem": "已知：如图，$\\triangle ABC$ 中，$AB>AC$，$AD$ 平分 $\\angle BAC$，$E$ 为 $BC$ 中点，过 $E$ 作 $FG\\perp AD$，交 $AD$ 的延长线于 $H$，交 $AB$ 于 $F$，交 $AC$ 的延长线于 $G$。求证：$CG=\\frac12(AB-AC)$。",
+      "answer": "$CG=\\frac12(AB-AC)$。",
+      "level1_hint": "同一条垂线上的点在 $AD$ 方向上的投影有什么关系？",
+      "level2_hint": "把 $E$ 的投影写成 $B,C$ 投影的平均值，注意两个角的余弦相等。",
+      "level3_solution": "令 $\\theta=\\angle BAD=\\angle DAC$，则 $0<\\theta<90^\\circ$。取 $AD$ 方向为投影正方向，$B,C$ 相对于 $A$ 的投影分别为 $AB\\cos\\theta,AC\\cos\\theta$。因 $E$ 为 $BC$ 中点，其投影为两者平均。又 $EG\\perp AD$，$G$ 与 $E$ 投影相同，且 $G$ 在射线 $AC$ 上，故 $AG\\cos\\theta=(AB+AC)\\cos\\theta/2$。约去正数 $\\cos\\theta$ 并减去 $AC$，得所求。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "翻折与投影",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "e31",
+        "e32",
+        "w08",
+        "w09"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 50 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol3/lec04/h11.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 补上公共边再作 SSS",
+      "stem": "已知：如图，$AD=BC$、$AC=BD$，$AC$ 与 $BD$ 交于 $O$。求证：$\\angle C=\\angle D$（即 $\\angle ACB=\\angle BDA$）。",
+      "answer": "$\\angle C=\\angle D$。",
+      "level1_hint": "图里缺一条可以作为公共边的线段。",
+      "level2_hint": "连接 $AB$，再写出使 $C,D$ 对应的三角形次序。",
+      "level3_solution": "连接 $AB$。在 $\\triangle ACB$ 与 $\\triangle BDA$ 中，三组对应边为 $AC=BD$、$CB=DA$、$BA=AB$，所以根据 SSS 可判全等。由 $C\\leftrightarrow D$，全等式的对应角给出 $\\angle ACB=\\angle BDA$，也就是图中的结论。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "连接与全等"
+      ],
+      "related_ids": [
+        "h02",
+        "h03",
+        "h05",
+        "v02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 42 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol3/lec04/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 反射边射线后锁定顶点",
+      "stem": "在凸五边形 $ABCDE$ 中，$\\angle B=\\angle E$、$\\angle C=\\angle D$、$BC=DE$，$M$ 为 $CD$ 中点。求证：$AM\\perp CD$。",
+      "answer": "$AM\\perp CD$。",
+      "level1_hint": "先以 $CD$ 的垂直平分线为轴，$C$ 映到哪里？",
+      "level2_hint": "由凸性和相等的角，依次判断射线 $CB$、$BA$ 的像。",
+      "level3_solution": "关于 $CD$ 的垂直平分线作反射，$C,D$ 互换。因五边形凸，$B,E$ 在直线 $CD$ 同侧，且 $\\angle BCD=\\angle CDE$、$BC=DE$，反射将 $B$ 映到 $E$。再由 $\\angle ABC=\\angle AED$ 及凸性所指定的内侧方向，射线 $BA$ 映到射线 $EA$。同理射线 $EA$ 映到 $BA$。两射线所在直线交于 $A$，故 $A$ 被固定并在反射轴上，$AM$ 就是该轴，垂直 $CD$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "翻折与投影",
+        "连接与全等"
+      ],
+      "related_ids": [
+        "h02",
+        "h03",
+        "h05",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 42 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol3/lec04/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 中点旋转搬运等长线段",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AD$ 交 $BC$ 于点 $D$，点 $E$ 是 $BC$ 中点，$EF\\parallel AD$ 交 $CA$ 的延长线于点 $F$、交 $AB$ 于点 $G$，若 $BG=CF$，求证：$AD$ 为 $\\triangle ABC$ 的角平分线。",
+      "answer": "$\\angle BAD=\\angle DAC$，即 $AD$ 为 $\\angle BAC$ 的平分线。",
+      "level1_hint": "让 $BG$ 和 $CF$ 在同一点相交可以用哪个中点旋转？",
+      "level2_hint": "作 $G$ 关于 $E$ 的对称点 $G^{\\prime}$，比较 $\\triangle CG^{\\prime}F$ 的两个底角。",
+      "level3_solution": "作点 $G^{\\prime}$ 与 $G$ 关于 $E$ 对称。$E$ 是 $BC$ 中点，所以绕 $E$ 转半周把 $BG$ 映到 $CG^{\\prime}$，得 $CG^{\\prime}=BG=CF$。因 $G^{\\prime},E,G,F$ 共线，等腰三角形 $CG^{\\prime}F$ 的底角相等。图中 $G^{\\prime}C\\parallel BA$、$G^{\\prime}F\\parallel DA$、$FG^{\\prime}\\parallel AD$，而 $F,C,A$ 共线且 $F\\to C$ 同 $A\\to C$ 方向，故两底角分别等于 $\\angle BAD$ 和 $\\angle DAC$。因此 $AD$ 平分 $\\angle BAC$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转构造",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "c02",
+        "h02",
+        "h03",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 42 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol3/lec04/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 中点半周旋转构成等腰三角形",
+      "stem": "如图所示，已知 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，$E,F$ 分别在 $BD,AD$ 上，$DE=CD$、$EF=AC$。求证：$EF\\parallel AB$。",
+      "answer": "$EF\\parallel AB$。",
+      "level1_hint": "点 $D$ 平分哪条线段？绕中点转半周会把 $E$ 送到哪里？",
+      "level2_hint": "将 $F$ 的像记作 $G$，比较 $CG$、$CA$ 后用等腰三角形的反射轴。",
+      "level3_solution": "绕 $D$ 转半周，$E$ 映到 $C$、$F$ 映到 $G$，因此 $CG=EF=AC$ 且 $CG\\parallel EF$。$C$ 在 $AG$ 的垂直平分线上，所以关于 $AG$ 的垂直平分线的反射把直线 $AC$ 映到 $GC$。又 $AG$ 与 $AD$ 共线、$AD$ 是角平分线，关于 $AD$ 的反射把 $AC$ 映到 $AB$。这两反射轴互相垂直，它们对同一方向所得的像相差一个半周，方向平行。故 $AB\\parallel GC\\parallel EF$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转构造",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "c02",
+        "h02",
+        "h03",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol3/lec04/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 两个直角等腰条件给相反转向",
+      "stem": "如图所示，$\\angle BAC=\\angle DAE=90^\\circ$，$M$ 是 $BE$ 的中点，$AB=AC$、$AD=AE$。求证：$AM\\perp CD$。",
+      "answer": "$AM\\perp CD$。",
+      "level1_hint": "两个相等直角要用哪两组同向旋转？",
+      "level2_hint": "按图取从 $AB$ 到 $AC$ 的 $90^\\circ$ 旋转，比较 $AE$ 与 $AD$ 的转向。",
+      "level3_solution": "设 $J$ 为以 $A$ 为中心将 $\\overrightarrow{AB}$ 旋到 $\\overrightarrow{AC}$ 的方向上的 $90^\\circ$ 旋转。由图中的射线次序和等长直角条件，有 $\\overrightarrow{AC}=J\\overrightarrow{AB}$、$\\overrightarrow{AD}=-J\\overrightarrow{AE}$。因此 $\\overrightarrow{CD}=-J(\\overrightarrow{AE}+\\overrightarrow{AB})=-2J\\overrightarrow{AM}$，最后一步用了 $M$ 为 $BE$ 中点。于是 $CD$ 与 $AM$ 垂直。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转构造",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h07",
+        "v03",
+        "e22",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol3/lec04/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "补充练习 · 练习 1 · 三角不等式的充分性和必要性",
+      "stem": "在 $\\triangle ABC$ 中，$AB=5$、$AC=9$，则 $BC$ 边上的中线 $AD$ 的长的取值范围是什么？",
+      "answer": "$2<AD<7$。",
+      "level1_hint": "把中线延长一倍后可以和哪两条已知边组成三角形？",
+      "level2_hint": "三边关系给出开区间；反向检查每个长是否真能由三角形构成。",
+      "level3_solution": "延长 $AD$ 到 $E$，使 $DE=AD$，则绕 $D$ 转半周使 $AC$ 映到 $EB$，所以 $EB=9$。在 $\\triangle ABE$ 中有 $9-5<AE<9+5$，而 $AE=2AD$，故 $2<AD<7$。反之任取此范围中的 $r$，三边 $5,9,2r$ 满足严格三角不等式，可作三角形 $ABE$；取 $AE$ 的中点 $D$ 并把 $B$ 关于 $D$ 反射到 $C$，得到符合原条件的三角形及 $AD=r$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "倍长中线",
+        "三角不等式"
+      ],
+      "related_ids": [
+        "h04",
+        "h08",
+        "v01",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol3/lec04/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "补充练习 · 练习 2 · 夹角大小转为同一三角形的对边比较",
+      "stem": "如图，$\\triangle ABC$ 中，$AB<AC$，$AD$ 是中线。求证：$\\angle DAC<\\angle DAB$。",
+      "answer": "$\\angle DAC<\\angle DAB$。",
+      "level1_hint": "能否将两个待比较的角搬到同一个三角形内？",
+      "level2_hint": "倍长中线后使用同一三角形中大边对大角。",
+      "level3_solution": "延长 $AD$ 到 $E$ 使 $DE=AD$。半周旋转使 $A,C$ 映到 $E,B$，得到 $BE=AC$ 且 $BE\\parallel AC$。在三角形 $ABE$ 中，$BE>AB$，故对角 $\\angle BAE>\\angle BEA$。按平行关系和射线方向，$\\angle BAE=\\angle DAB$、$\\angle BEA=\\angle DAC$，从而取得所需严格不等号。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "倍长中线",
+        "连接与全等"
+      ],
+      "related_ids": [
+        "h05",
+        "v02",
+        "h10",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol3/lec04/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "补充练习 · 练习 3 · 梯形中位线组成等腰三角形",
+      "stem": "已知：如图，梯形 $ABCD$ 中，$AD\\parallel BC$，$M$ 为 $CD$ 中点，$AM$ 平分 $\\angle DAB$，$AD+BC=AB$。求证：$BM$ 平分 $\\angle ABC$。",
+      "answer": "$\\angle ABM=\\angle MBC$，即 $BM$ 平分 $\\angle ABC$。",
+      "level1_hint": "过 $M$ 作底边的平行线，能得到哪条中位线？",
+      "level2_hint": "让这条线交 $AB$ 于 $N$，检查 $BN,MN$ 是否相等。",
+      "level3_solution": "过 $M$ 作 $MN\\parallel BC$ 交 $AB$ 于 $N$。由梯形中位线性质，$N$ 为 $AB$ 中点且 $MN=(AD+BC)/2$。已知 $AD+BC=AB$，故 $MN=AB/2=BN$。于是 $\\triangle BMN$ 为等腰三角形，$\\angle NBM=\\angle BMN$。由 $MN\\parallel BC$ 和图示点序，$\\angle BMN=\\angle MBC$；而 $\\angle NBM=\\angle ABM$，故 $BM$ 平分 $\\angle ABC$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "连接与全等",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "e13"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol3/lec04/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 4 · 三种中线条件的定量计算",
+      "stem": "（1）在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$AB=\\sqrt2$、$AD=\\sqrt6$、$AC=\\sqrt{26}$。求 $\\angle ADB$ 的大小。\n（2）已知：如图，在 $\\triangle ABC$ 中，$AB=5$、$AC=3$，$BC$ 边上的中线 $AD=2$，求 $\\triangle ABC$ 的面积。\n（3）已知：在 $\\triangle ABC$ 中，$BC=2$，$BC$ 边上的中线 $AD=1$，且 $AB+AC=\\frac52$，求 $\\triangle ABC$ 的面积。",
+      "answer": "（1）$30^\\circ$。（2）$6$。（3）$\\frac9{16}$。",
+      "level1_hint": "分别尝试中线平方恒等式、倍长中线和斜边中线逆定理。",
+      "level2_hint": "平方和可以求半底边；倍长后可得到三边都知道的三角形。",
+      "level3_solution": "（1）用 $D$ 为原点、$BC$ 为横轴，写 $B=(-b,0),C=(b,0),A=(u,v)$，则 $AB^2+AC^2=2AD^2+2b^2$。代入得 $b^2=8$，即 $BD=2\\sqrt2$。在 $\\triangle ADB$ 中，$AB^2+AD^2=2+6=8=BD^2$，故 $\\angle BAD=90^\\circ$，且 $\\sin\\angle ADB=AB/BD=1/2$，所以 $\\angle ADB=30^\\circ$。\n（2）延长 $AD$ 到 $E$ 使 $DE=AD$，则 $BE=AC=3$、$AE=4$、$AB=5$。因此 $\\triangle ABE$ 在 $E$ 为直角，面积为 $3\\cdot4/2=6$。又 $CE\\parallel AB$（半周旋转把 $AB$ 映到 $EC$），故 $\\triangle ABC$ 与 $\\triangle ABE$ 同底同高，面积亦为 $6$。\n（3）由于 $AD=BD=CD=1$，点 $A$ 在以 $BC$ 为直径的圆上，$\\angle BAC=90^\\circ$。故 $AB^2+AC^2=4$，而 $(AB+AC)^2=25/4$，相减得到 $2AB\\cdot AC=9/4$。因此 $S_{\\triangle ABC}=AB\\cdot AC/2=9/16$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "倍长中线",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "h10",
+        "h06",
+        "e11",
+        "e12"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 45 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol3/lec04/w09.webp"
+    },
+    {
+      "id": "v01",
+      "title": "变式 1 · 从两边确定中线的开区间",
+      "stem": "在 $\\triangle ABC$ 中，$AB=3$、$AC=11$，$AD$ 是边 $BC$ 上的中线，求 $AD$ 的所有可能取值。",
+      "answer": "$4<AD<7$。",
+      "level1_hint": "将中线变成一条完整三角形边。",
+      "level2_hint": "先倍长中线，再检查所得区间中的每个长度都能反向构造。",
+      "level3_solution": "倍长 $AD$ 至 $E$，则 $BE=AC=11$。$\\triangle ABE$ 的三边条件给出 $8<AE<14$，故 $4<AD<7$。反过来，任意 $4<r<7$ 都可用 $3,11,2r$ 作出非退化三角形 $ABE$，以 $AE$ 的中点 $D$ 反射 $B$ 到 $C$，便有 $AC=11$ 且 $AD=r$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "倍长中线",
+        "三角不等式"
+      ],
+      "related_ids": [
+        "h04",
+        "h08",
+        "w06",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "变式 2 · 倍长后成为直角三角形",
+      "stem": "若 $AB=6$、$AC=8$ 且 $BC$ 边上的中线 $AD=5$，求 $\\triangle ABC$ 的面积。",
+      "answer": "$24$。",
+      "level1_hint": "把中线倍长后，三边是否满足一个熟悉的平方关系？",
+      "level2_hint": "设 $E$ 为 $A$ 关于 $D$ 的对称点，并比较 $C,E$ 到 $AB$ 的高度。",
+      "level3_solution": "将 $AD$ 倍长至 $E$，则 $BE=AC=8$、$AE=10$。$AB^2+BE^2=6^2+8^2=10^2=AE^2$，故 $\\triangle ABE$ 是以 $AB,BE$ 为直角边的直角三角形，面积为 $24$。由对称 $CE\\parallel AB$，$\\triangle ABC$ 和 $\\triangle ABE$ 同底同高，故同为 $24$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "倍长中线",
+        "连接与全等"
+      ],
+      "related_ids": [
+        "h05",
+        "w07",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "变式 3 · 旋转也给出长度倍数",
+      "stem": "如例 7，在 $AB,AC$ 外侧作正方形 $ABDE,ACFG$，取 $BC$ 中点 $M$。若 $AM=5$，求 $EG$。",
+      "answer": "$10$。",
+      "level1_hint": "图中的 $90^\\circ$ 旋转会改变长度吗？",
+      "level2_hint": "把 $\\overrightarrow{EG}$ 化成中线向量的旋转。",
+      "level3_solution": "设 $J$ 为把 $AC$ 的方向转到 $AG$ 的四分之一周旋转。两正方形在外侧，故 $\\overrightarrow{AG}=J\\overrightarrow{AC}$，$\\overrightarrow{AE}=-J\\overrightarrow{AB}$。由中点关系得 $\\overrightarrow{EG}=2J\\overrightarrow{AM}$。旋转保长度，因此 $EG=2\\cdot5=10$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "旋转构造",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h07",
+        "w05",
+        "e22",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "专项入门 · 已知两边和中线求底边",
+      "stem": "$D$ 为 $BC$ 中点，$AB=5$、$AC=7$、$AD=\\sqrt{13}$。求 $BC$。",
+      "answer": "$4\\sqrt6$。",
+      "level1_hint": "总有哪两个量的平方平均与中线平方相差 $BD^2$？",
+      "level2_hint": "将数据代进中线平方恒等式，最后别忘了 $BC$ 是 $BD$ 的两倍。",
+      "level3_solution": "中线平方恒等式给出 $4AD^2=2AB^2+2AC^2-BC^2$。移项得 $BC^2=2(25+49)-4\\cdot13=96$。因为 $BC$ 是正长度，得到 $BC=\\sqrt{96}=4\\sqrt6$；该数在 $2$ 与 $12$ 之间，符合三角不等式。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点坐标",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h06",
+        "h10",
+        "w09",
+        "c01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "专项进阶 · 由三边求中线",
+      "stem": "$AB=6$、$AC=8$、$BC=10$，$D$ 为 $BC$ 中点。求 $AD$，并说明它为何等于 $BD$。",
+      "answer": "$AD=BD=5$。",
+      "level1_hint": "三边是否满足勾股关系？",
+      "level2_hint": "既可用平方恒等式，也可用直角三角形斜边中点的性质。",
+      "level3_solution": "因为 $6^2+8^2=10^2$，三角形在 $A$ 处为直角，而 $D$ 是斜边中点。因此 $D$ 到三个顶点都等距，故 $AD=BD=10/2=5$。中线恒等式也给出 $4AD^2=2(36+64)-100=100$，与结果一致。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点坐标",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h06",
+        "h10",
+        "w09",
+        "c01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "专项综合 · 钝角增加一个长度限制",
+      "stem": "$AB=5$、$AC=7$ 且 $\\angle BAC$ 为钝角，$D$ 为 $BC$ 中点。求 $AD$ 的取值范围。",
+      "answer": "$1<AD<\\frac{\\sqrt{74}}2$。",
+      "level1_hint": "钝角给对边 $BC$ 增加了什么严格限制？",
+      "level2_hint": "先写 $BC$ 的范围，再借助中线平方恒等式转换成 $AD$ 的范围。",
+      "level3_solution": "由余弦定理，$\\angle BAC$ 为钝角恰当 $BC^2>5^2+7^2=74$。三角不等式还要求 $BC<12$，所以 $74<BC^2<144$。利用 $4AD^2=148-BC^2$，得到 $4<4AD^2<74$，即 $1<AD<\\sqrt{74}/2$。反过来任取这个区间的中线长，算得 $\\sqrt{74}<BC<12$，三边确实构成三角形且该角为钝角，两端均不能取。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点坐标",
+        "三角不等式"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "w06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "专项入门 · 按外侧转向算顶点",
+      "stem": "取 $A=(0,0)$、$B=(2,0)$、$C=(1,3)$，在两边外作正方形 $ABDE,ACFG$。求 $E,G$ 的坐标。",
+      "answer": "$E=(0,-2),G=(-3,1)$。",
+      "level1_hint": "两条从 $A$ 发出的正方形邻边分别朝三角形的哪一侧？",
+      "level2_hint": "对 $AB$ 顺时针旋转，对 $AC$ 逆时针旋转，均转 $90^\\circ$。",
+      "level3_solution": "因为 $C$ 在有向边 $AB$ 的左侧，外作的 $AE$ 由 $(2,0)$ 顺时针转 $90^\\circ$ 得 $(0,-2)$，故 $E=(0,-2)$。因为 $B$ 在有向边 $AC$ 的右侧，外作的 $AG$ 由 $(1,3)$ 逆时针转得 $(-3,1)$，因此 $G=(-3,1)$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转构造",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "h06",
+        "h07",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "专项进阶 · 逆向读取中线",
+      "stem": "在 $AB,AC$ 外作正方形 $ABDE,ACFG$，$M$ 为 $BC$ 中点。已知 $EG=12$，求 $AM$。",
+      "answer": "$6$。",
+      "level1_hint": "先判断相减的是同向还是相反转向的向量。",
+      "level2_hint": "对一边使用 $J$，另一边使用 $-J$，再代入中点等式。",
+      "level3_solution": "取使 $\\overrightarrow{AC}$ 旋到 $\\overrightarrow{AG}$ 的 $90^\\circ$ 旋转 $J$。另一外侧正方形给 $\\overrightarrow{AE}=-J\\overrightarrow{AB}$。因此 $\\overrightarrow{EG}=J(\\overrightarrow{AB}+\\overrightarrow{AC})=2J\\overrightarrow{AM}$，取长度得 $AM=EG/2=6$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转构造",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h07",
+        "w05",
+        "v03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "专项综合 · 同向旋转给出底边",
+      "stem": "$A,B,C$ 不共线。将射线 $AB,AC$ 分别绕 $A$ 同向旋转 $90^\\circ$，使点 $B,C$ 依次到 $E,G$。证明 $EG=BC$ 且 $EG\\perp BC$。",
+      "answer": "$EG=BC$ 且 $EG\\perp BC$。",
+      "level1_hint": "与两个外作正方形相比，这次有什么不同？",
+      "level2_hint": "把 $E,G$ 看作一次整体旋转的像，而不是两次独立构造。",
+      "level3_solution": "两点是同一个以 $A$ 为中心的 $90^\\circ$ 旋转的像。记该旋转的线性部分为 $J$，则 $\\overrightarrow{EG}=J\\overrightarrow{AC}-J\\overrightarrow{AB}=J\\overrightarrow{BC}$。故此处取的是两向量的差，对应底边 $BC$；旋转保长且将方向改变一个直角，因此 $EG=BC$ 且 $EG\\perp BC$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转构造"
+      ],
+      "related_ids": [
+        "h07",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "专项入门 · 比较同一竖直线的横坐标",
+      "stem": "$B=(2,6),C=(8,-2)$，$E$ 为 $BC$ 中点。过 $E$ 的竖直线交横轴于 $H$，求 $E,H$ 的坐标。",
+      "answer": "$E=(5,2),H=(5,0)$。",
+      "level1_hint": "中点坐标怎样由两个端点直接计算？",
+      "level2_hint": "竖直线上的点横坐标不变，横轴上纵坐标为零。",
+      "level3_solution": "由中点公式，$E=((2+8)/2,(6-2)/2)=(5,2)$。经过 $E$ 的竖直线上每一点横坐标都等于 $5$；由于 $H$ 还在横轴上，它的纵坐标为 $0$，所以 $H=(5,0)$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点坐标",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "h09",
+        "h11",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "专项进阶 · 由一条等角方向中线分配长度",
+      "stem": "$\\angle BAC$ 的内角平分线为 $\\ell$，$AB=14$、$AC=6$。过 $BC$ 的中点作 $\\ell$ 的垂线，与射线 $AC$ 交于 $G$，求 $CG$。",
+      "answer": "$4$。",
+      "level1_hint": "沿角平分线投影后，两边的长度各要乘什么？",
+      "level2_hint": "先求 $AG$ 的投影，再约去两条边共同的余弦因子。",
+      "level3_solution": "令两边与 $\\ell$ 的夹角为 $\\theta$。两端点 $B,C$ 的投影分别为 $14\\cos\\theta,6\\cos\\theta$，中点和 $G$ 的投影均为 $10\\cos\\theta$。又 $G$ 在 $AC$ 上，所以其投影等于 $AG\\cos\\theta$。因 $\\cos\\theta>0$，得 $AG=10$，点 $G$ 在 $C$ 外，故 $CG=10-6=4$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "翻折与投影",
+        "中点坐标"
+      ],
+      "related_ids": [
+        "h09",
+        "h11",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "专项综合 · 从平方和及垂直反算坐标",
+      "stem": "$D=(0,0)$、$B=(-3,0)$、$C=(3,0)$、$M=(-1,2)$。点 $N$ 满足 $DM\\perp DN$ 且 $BM^2+CN^2=DM^2+DN^2$。求 $N$ 与直线 $BM,CN$ 的交点 $A$。",
+      "answer": "$N=(2,1),A=(0,3)$。",
+      "level1_hint": "平方和相减后，试先得到 $N$ 的横坐标。",
+      "level2_hint": "把 $N$ 写成 $(u,v)$，利用两个独立方程后再求直线交点。",
+      "level3_solution": "设 $N=(u,v)$。平方和相减得 $BM^2+CN^2-DM^2-DN^2=12-6u$，所以 $u=2$。垂直给 $(-1)u+2v=0$，故 $v=1$，即 $N=(2,1)$。直线 $BM$ 的方程为 $y=x+3$，直线 $CN$ 的方程为 $y=3-x$，联立得 $A=(0,3)$。回代可核对平方和同为 $10$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点坐标"
+      ],
+      "related_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "二试 1 · 三边和中线同时确定面积",
+      "stem": "三角形满足 $AB=5,AC=7$，且 $BC$ 上的中线 $AD=4$。求 $BC$、$\\angle BAC$ 的锐钝性及 $\\triangle ABC$ 的面积。",
+      "answer": "$BC=2\\sqrt{21}$，$\\angle BAC$ 为钝角，面积 $10\\sqrt3$。",
+      "level1_hint": "先用中线长度锁定第三边，再由三边反推角。",
+      "level2_hint": "用中线恒等式求 $BC^2$，并用余弦定理保留正确符号。",
+      "level3_solution": "由中线平方恒等式，$BC^2=2(25+49)-4\\cdot16=84$，所以 $BC=2\\sqrt{21}$。因为 $2<2\\sqrt{21}<12$，三边确能组成三角形。余弦定理给出 $\\cos\\angle BAC=(25+49-84)/(2\\cdot5\\cdot7)=-1/7$，故该角为钝角。其正弦为 $\\sqrt{1-1/49}=4\\sqrt3/7$，面积为 $\\tfrac12\\cdot5\\cdot7\\cdot4\\sqrt3/7=10\\sqrt3$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "中点坐标",
+        "倍长中线"
+      ],
+      "related_ids": [
+        "h10",
+        "w09",
+        "h06",
+        "e11"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "二试 2 · 找出外作正方形的等距轨迹",
+      "stem": "在 $\\triangle ABC$ 的边 $AB,AC$ 外侧作正方形 $ABDE,ACFG$。设 $M$ 为 $BC$ 中点、$T$ 为 $EG$ 中点。求满足 $QE=QG$ 的点 $Q$ 的轨迹，并证明该轨迹经过 $A$ 当且仅当 $AB=AC$。",
+      "answer": "轨迹为过 $T$ 且平行于 $AM$ 的直线，且它经过 $A$ 当且仅当 $AB=AC$。",
+      "level1_hint": "等距轨迹本身是一条什么线？",
+      "level2_hint": "用两个方向相反的 $90^\\circ$ 旋转把这条轨迹与中线联系起来。",
+      "level3_solution": "非退化三角形中 $A\\ne M$。令 $J$ 为把 $AC$ 转为 $AG$ 的固定直角旋转，外作条件给 $\\overrightarrow{EG}=J(\\overrightarrow{AC}+\\overrightarrow{AB})=2J\\overrightarrow{AM}$，所以 $E\\ne G$，且 $EG\\perp AM$。点 $Q$ 到 $E,G$ 等距当且仅当在 $EG$ 的垂直平分线上，即过 $T$ 且平行于 $AM$ 的直线。此直线经过 $A$ 等价于 $AE=AG$，而两正方形给 $AE=AB$、$AG=AC$，故又等价于 $AB=AC$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "旋转构造",
+        "翻折与投影"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "h09",
+        "h11"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "连接与全等",
+      "when": "目标图形之间缺少一边或一对角，已知条件分散。",
+      "content": "先列期望全等的一对三角形，补公共对角线、延长线或平行线，再按对应次序使用全等判定。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h05",
+        "w01",
+        "w02",
+        "w07",
+        "w08",
+        "v02"
+      ]
+    },
+    {
+      "title": "倍长中线",
+      "when": "题目出现中点与中线，需要搬运长度、角、面积。",
+      "content": "以中点为中心将远端顶点转半周，把半条中线变成整条边，并把底边两端互换。然后找平行、全等或同底等高关系。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "w05",
+        "w06",
+        "w07",
+        "w09",
+        "v01",
+        "v02",
+        "v03",
+        "e11",
+        "e12",
+        "e22",
+        "c01"
+      ]
+    },
+    {
+      "title": "三角不等式",
+      "when": "求一条中线的长度范围，或证严格的路线比较。",
+      "content": "将待比较的线段移入同一个非退化三角形，再用两边之和大于第三边、两边之差小于第三边。求范围还需反向验证端点和可达性。",
+      "question_ids": [
+        "h04",
+        "h08",
+        "w06",
+        "v01",
+        "e13"
+      ]
+    },
+    {
+      "title": "翻折与投影",
+      "when": "图中有轴对称、角平分线或垂直投影。",
+      "content": "明确反射轴或投影方向并逐点判定对应。中点的有向投影等于两端投影的平均，角平分线两侧对应方向具有同一余弦因子。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h08",
+        "h09",
+        "h11",
+        "w02",
+        "w03",
+        "w04",
+        "e31",
+        "e32",
+        "c02"
+      ]
+    },
+    {
+      "title": "中点坐标",
+      "when": "需处理平方和或精确计算中点、坐标与长度。",
+      "content": "可把中点设为原点、底边设为横轴。两端横坐标相反，距离平方相加能消去交叉项，再用勾股或垂直条件。",
+      "question_ids": [
+        "h06",
+        "h09",
+        "h10",
+        "h11",
+        "w08",
+        "w09",
+        "e11",
+        "e12",
+        "e13",
+        "e21",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    },
+    {
+      "title": "旋转构造",
+      "when": "有正方形、直角等腰三角形或需要搬运线段。",
+      "content": "固定旋转中心，确认两次直角旋转同向还是反向。保持顶点次序和向量方向，最后根据旋转保距和角度读出结论。",
+      "question_ids": [
+        "h07",
+        "w03",
+        "w04",
+        "w05",
+        "v03",
+        "e21",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    }
+  ]
+}

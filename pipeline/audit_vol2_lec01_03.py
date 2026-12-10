@@ -88,7 +88,7 @@ def check_questions(lecture, data, questions):
     require(not mismatched, f"{lecture} 同模型首题不重合：{', '.join(mismatched)}")
 
 
-def check_content(lecture, data, crops):
+def check_content(lecture, data, crops, volume="vol2"):
     images = set()
     question_images = {
         DOCS / question["image_path"][2:]
@@ -105,7 +105,7 @@ def check_content(lecture, data, crops):
                         f"{lecture}{location} 的行内公式含控制字符，检查 LaTeX 转义")
         math_spans += len(spans)
         if value.startswith("./assets/images/"):
-            require(value.startswith(f"./assets/images/vol2/{lecture}/"), f"{lecture}{location} 图片位置错误")
+            require(value.startswith(f"./assets/images/{volume}/{lecture}/"), f"{lecture}{location} 图片位置错误")
             images.add(DOCS / value[2:])
     for image in images:
         require(image.is_file() and 0 < image.stat().st_size <= 150_000, f"图片缺失或超限：{image.name}")

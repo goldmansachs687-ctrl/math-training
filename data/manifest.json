@@ -252,6 +252,67 @@
           "data_path": "./data/vol2/lec15.json"
         }
       ]
+    },
+    {
+      "id": "vol3",
+      "title": "第 3 期",
+      "chapter_start": 8,
+      "lectures": [
+        {
+          "id": "lec01",
+          "number": 1,
+          "chapter": "三角形篇章",
+          "title": "几何命题与推理证明",
+          "status": "ready",
+          "data_path": "./data/vol3/lec01.json"
+        },
+        {
+          "id": "lec02",
+          "number": 2,
+          "chapter": "三角形篇章",
+          "title": "三角形的性质",
+          "status": "ready",
+          "data_path": "./data/vol3/lec02.json"
+        },
+        {
+          "id": "lec03",
+          "number": 3,
+          "chapter": "三角形篇章",
+          "title": "全等三角形的性质和判定",
+          "status": "ready",
+          "data_path": "./data/vol3/lec03.json"
+        },
+        {
+          "id": "lec04",
+          "number": 4,
+          "chapter": "三角形篇章",
+          "title": "全等三角形辅助线初步",
+          "status": "ready",
+          "data_path": "./data/vol3/lec04.json"
+        },
+        {
+          "id": "lec05",
+          "number": 5,
+          "chapter": "三角形篇章",
+          "title": "与角平分线相关的全等模型",
+          "status": "ready",
+          "data_path": "./data/vol3/lec05.json"
+        },
+        {
+          "id": "lec06",
+          "number": 6,
+          "chapter": "三角形篇章",
+          "title": "全等三角形综合",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec07",
+          "number": 7,
+          "chapter": "三角形篇章",
+          "title": "面积问题和面积方法",
+          "status": "coming_soon"
+        }
+      ]
     }
   ]
 }

@@ -21,6 +21,9 @@ from check_vol2_lec10_11 import verify_lec10 as verify_vol2_lec10, verify_lec11 
 from check_vol2_lec12_13 import verify_vol2_lec12, verify_vol2_lec13
 from check_vol2_lec14 import verify as verify_vol2_lec14
 from check_vol2_lec15 import verify as verify_vol2_lec15
+from check_vol3_lec01_02 import verify_lec01 as verify_vol3_lec01, verify_lec02 as verify_vol3_lec02
+from check_vol3_lec03_04 import verify_lec03 as verify_vol3_lec03, verify_lec04 as verify_vol3_lec04
+from check_vol3_lec05_06 import verify_lec05 as verify_vol3_lec05
 from check_original import verify as check_original, verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,6 +94,11 @@ LECTURE_CHECKS = {
     ("vol2", "lec13"): verify_vol2_lec13,
     ("vol2", "lec14"): verify_vol2_lec14,
     ("vol2", "lec15"): verify_vol2_lec15,
+    ("vol3", "lec01"): verify_vol3_lec01,
+    ("vol3", "lec02"): verify_vol3_lec02,
+    ("vol3", "lec03"): verify_vol3_lec03,
+    ("vol3", "lec04"): verify_vol3_lec04,
+    ("vol3", "lec05"): verify_vol3_lec05,
 }
 
 
@@ -100,6 +108,9 @@ def verify(volume_id, lecture_id, data):
     key = (volume_id, lecture_id)
     if key not in LECTURE_CHECKS:
         raise ValueError(f"{volume_id}/{lecture_id} 尚未登记数学验算")
+    if volume_id == "vol3":
+        from audit_vol3 import validate_questions
+        validate_questions(data)
     LECTURE_CHECKS[key](data)
     return len(data["questions"])
 

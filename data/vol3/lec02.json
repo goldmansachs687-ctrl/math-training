@@ -1,0 +1,1903 @@
+{
+  "id": "lec02",
+  "title": "三角形的性质",
+  "handout_summary": [
+    {
+      "title": "追内外角并核定凹角与转角周数",
+      "content": "先确定所指的是三角形内角、凹顶点大于 $180^\\circ$ 的内角，还是绘出的较小角。交叉图可拆为简单多边形，借对顶角替换交点角。也可沿闭合折线走，将转角写成夹角的有符号补角，并按连续方向跨越同一基准的次数计算净转周数。"
+    },
+    {
+      "title": "严格三角不等式与相似缩放",
+      "content": "给两边时，第三边严格介于差的绝对值与和之间。等腰需检查哪条边可以作腰。多个距离比较时用交点把长边拆成小段后相加；固定面积给出各底边与高的乘积相等，可对高的倒数使用三角不等式。临界相等通常意味着退化，须核对点是否允许取到边或端点。"
+    },
+    {
+      "title": "将交角化为两个已知半角",
+      "content": "确定两半角用的是原内角还是原外角，再在以原两顶点为底边的新三角形中列角和。两内角平分线的相应交角为 $90^\\circ+\\angle A/2$，两外角为 $90^\\circ-\\angle A/2$，一内一外为 $\\angle A/2$。逐次构造时可重复同一个减半等式。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-preview",
+      "book": "workbook",
+      "title": "预习模块",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 21,
+              "text": "第 2 讲　三角形的性质"
+            },
+            {
+              "page": 21,
+              "image_path": "./assets/images/vol3/lec02/workbook-title.webp",
+              "caption": "练习册题扉"
+            }
+          ]
+        },
+        {
+          "id": "preview-definition",
+          "title": "一、三角形的定义与分类",
+          "blocks": [
+            {
+              "page": 22,
+              "text": "预习模块\n一、三角形的定义与分类\n表头：定义／示例剖析。\n三角形的定义：由三条不在同一条直线上的线段首尾顺次连结组成的平面图形叫做三角形。三角形具有稳定性。\n表示法及读法：三角形用符号“$\\triangle$”表示，顶点是 $A,B,C$ 的三角形记作“$\\triangle ABC$”，读作“三角形 $ABC$”。$\\triangle ABC$ 的三边有时也用 $a,b,c$ 表示。\n示例：顶点 $A$ 的对边 $BC$ 或 $a$；顶点 $B$ 的对边 $AC$ 或 $b$；顶点 $C$ 的对边 $AB$ 或 $c$。\n三角形的内角：三角形的每两条边所组成的角叫做三角形的内角，简称三角形的角。$\\angle A,\\angle B,\\angle C$ 是三角形的内角。\n三角形的外角：三角形的任意一边与另一边的反向延长线所组成的角叫做三角形的外角。如图，$\\angle BAD,\\angle CBE,\\angle ACF$ 是 $\\triangle ABC$ 的外角。其中 $D$ 在 $CA$ 的延长线上，$E$ 在 $AB$ 的延长线上，$F$ 在 $BC$ 的延长线上。\n三角形的分类：按角分类为直角三角形和斜三角形，斜三角形分锐角三角形、钝角三角形；按边分类为不等边三角形（三边都不相等）和等腰三角形，等腰三角形分底边和腰不相等的等腰三角形、等边三角形。\n示意图依次画出锐角三角形、直角三角形、钝角三角形、不等边三角形、等腰三角形、等边三角形。\n注意：每个三角形至少有两个锐角，而至多有一个钝角。三角形的三个内角中，最大的一个内角是锐角（直角或钝角）时，该三角形即为锐角三角形（直角三角形或钝角三角形）。"
+            },
+            {
+              "page": 22,
+              "image_path": "./assets/images/vol3/lec02/preview-definition-a.webp",
+              "caption": "定义和内角表"
+            },
+            {
+              "page": 22,
+              "image_path": "./assets/images/vol3/lec02/preview-definition-b.webp",
+              "caption": "外角和分类表"
+            }
+          ]
+        },
+        {
+          "id": "preview-relations",
+          "title": "二、三角形的边角关系",
+          "blocks": [
+            {
+              "page": 23,
+              "text": "二、三角形的边角关系\n表头：定义／示例剖析。\n三角形三条边的关系\n三角形三边关系定理：三角形任意两边之和大于第三边。\n三角形三边关系定理的推论：三角形任意两边之差小于第三边。\n即 $a,b,c$ 三条线段可组成三角形 $\\Leftrightarrow |b-c|<a<b+c\\Leftrightarrow$ 两条较小的线段之和大于最大的线段。\n注意：在应用三边关系定理及推论时，可以简化为：当三条线段中最长的线段小于另两条线段之和时，或当三条线段中最短的线段大于另两条线段之差时，即可组成三角形。\n示例：$a+c>b,|a-c|<b$；$a+b>c,|a-b|<c$；$b+c>a,|b-c|<a$。图中 $a=BC,b=CA,c=AB$。\n三角形内角和定理：三角形三个内角和等于 $180^\\circ$。在 $\\triangle ABC$ 中，$\\angle A+\\angle B+\\angle C=180^\\circ$。\n三角形内角和定理的三个推论：\n① 推论 1：直角三角形的两个锐角互余。\n② 推论 2：三角形的一个外角等于与它不相邻的两个内角的和。\n③ 推论 3：三角形的一个外角大于任意一个与它不相邻的内角。\n示例：图中三个内角分别标成 $\\angle1,\\angle2,\\angle3$，$E$ 在 $BA$ 延长线上、$F$ 在 $CB$ 延长线上、$D$ 在 $AC$ 延长线上。$\\angle ABF=\\angle1+\\angle3$，$\\angle BCD=\\angle1+\\angle2$，$\\angle CAE=\\angle2+\\angle3$；$\\angle ABF>\\angle1,\\angle ABF>\\angle3$，$\\angle BCD>\\angle1,\\angle BCD>\\angle2$，$\\angle CAE>\\angle2,\\angle CAE>\\angle3$。\n三角形的外角和：每个顶点处取一个外角再相加，叫三角形的外角和。三角形的外角和等于 $360^\\circ$。\n注意：三角形的外角与相邻的内角互为邻补角，因为每个内角均有两个邻补角，因此三角形共有六个外角，其中有三个与另外三个相等。每个顶点处的两个外角是相等的。\n图中各顶点处取一个外角，标为 $\\angle1,\\angle2,\\angle3$，有 $\\angle1+\\angle2+\\angle3=360^\\circ$。"
+            },
+            {
+              "page": 23,
+              "image_path": "./assets/images/vol3/lec02/preview-relations-a.webp",
+              "caption": "三边关系和三角形内角和原图"
+            },
+            {
+              "page": 23,
+              "image_path": "./assets/images/vol3/lec02/preview-relations-b.webp",
+              "caption": "内角和推论和外角和原图"
+            }
+          ]
+        },
+        {
+          "id": "preview-lines",
+          "title": "三、三角形高、中线与角平分线",
+          "blocks": [
+            {
+              "page": 24,
+              "text": "三、三角形高、中线与角平分线\n表头：定义／示例剖析。\n三角形的三条高所在的直线交于一点，这一点称为三角形的垂心，常用大写字母 $H$ 表示。\n$\\angle BHC=180^\\circ-\\angle BAC$，\n$\\angle CHA=180^\\circ-\\angle CBA$，\n$\\angle AHB=180^\\circ-\\angle ACB$。\n注意：锐角三角形的垂心在三角形内部。直角三角形的垂心在直角处。钝角三角形的垂心在三角形外部。\n示例：两幅图分别画出锐角、钝角三角形 $ABC$，高足 $D,E,F$ 分别在 $BC,CA,AB$ 所在直线上，高线交于 $H$。\n三角形的三条中线交于一点，这一点称为三角形的重心，常用大写字母 $G$ 表示。\n注意：三条中线把三角形分成面积相等的 6 份。重心分每条中线比为 $2:1$。图中 $D,E,F$ 分别为 $BC,CA,AB$ 的中点，$AD,BE,CF$ 交于 $G$。\n三角形的三条角平分线交于一点，这一点称为三角形的内心，常用大写字母 $I$ 表示。\n$\\angle BIC=90^\\circ+\\frac12\\angle BAC$，\n$\\angle CIA=90^\\circ+\\frac12\\angle CBA$，\n$\\angle AIB=90^\\circ+\\frac12\\angle ACB$。\n注意：内心到三边距离相等。图中 $AD,BE,CF$ 为三条内角平分线，交于 $I$。"
+            },
+            {
+              "page": 24,
+              "image_path": "./assets/images/vol3/lec02/preview-lines-a.webp",
+              "caption": "三条高与垂心示例图表"
+            },
+            {
+              "page": 24,
+              "image_path": "./assets/images/vol3/lec02/preview-lines-b.webp",
+              "caption": "三条中线及角平分线示例图表"
+            },
+            {
+              "page": 24,
+              "note": "编校说明：垂心一栏前三个角度等式对锐角三角形同时成立。钝角三角形要按实际射线方向判断取角或其补角；直角三角形垂心与一个顶点重合时，有的三点角没有定义。重心的 $2:1$ 指从顶点到重心的长度比重心到边中点的长度。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 18,
+          "text": "第 2 讲　三角形的性质\n知识互联网\n三角形的性质，分为「两大模型与角度关系」「两大模型与边长关系」「角平分线模型」「倒角综合」。"
+        },
+        {
+          "page": 18,
+          "image_path": "./assets/images/vol3/lec02/map01.webp",
+          "caption": "第 2 讲题扉和知识互联网"
+        }
+      ],
+      "book": "handout",
+      "kind": "map"
+    },
+    {
+      "id": "guide01",
+      "title": "板块一　两大模型与角度关系",
+      "blocks": [
+        {
+          "page": 19,
+          "text": "思维探究训练\n板块一　两大模型与角度关系\n知识导航\n表头：模型／性质。\n“飞镖”模型：$A$ 为上方尖点，$B,C$ 在下方两侧，$D$ 在折线 $BDC$ 的凹入处。$\\angle BDC=\\angle A+\\angle B+\\angle C$（其中 $\\angle B$ 是 $\\angle ABD$，$\\angle C$ 是 $\\angle ACD$）。\n“8”字模型：线段 $AD$、$BC$ 在 $O$ 相交，$AB$ 与 $CD$ 分处交点上、下。$\\angle A+\\angle B=\\angle C+\\angle D$，四个角是 $\\triangle AOB$ 和 $\\triangle COD$ 除交点外的四个内角。\n飞镖模型结论的常用证明方法：左图把 $CD$ 延长到与 $BA$ 相交的 $E$；中图把 $BD$ 延长到 $E$；右图连接 $AC$，把三个尖角与三角形内角和联系起来。"
+        },
+        {
+          "page": 19,
+          "image_path": "./assets/images/vol3/lec02/guide01.webp",
+          "caption": "两种倒角模型和三种飞镖辅助线原图"
+        }
+      ],
+      "book": "handout",
+      "kind": "guide"
+    },
+    {
+      "id": "guide02",
+      "title": "板块二　两大模型与边长关系",
+      "blocks": [
+        {
+          "page": 21,
+          "text": "板块二　两大模型与边长关系\n知识导航\n表头：模型／性质。\n“飞镖”模型：$D$ 在 $\\triangle ABC$ 内，连 $BD$、$CD$ 形成凹入的折线，外侧对应线段为 $AB$、$AC$。$AB+AC>BD+CD$。\n“8”字模型：$AD$、$BC$ 交于 $O$，线段 $AB$ 在交点一侧，$CD$ 在另一侧。$AB+CD<AD+BC$。"
+        },
+        {
+          "page": 21,
+          "image_path": "./assets/images/vol3/lec02/guide02.webp",
+          "caption": "两种模型的边长关系原图"
+        }
+      ],
+      "book": "handout",
+      "kind": "guide"
+    },
+    {
+      "id": "guide03",
+      "title": "板块三　角平分线模型",
+      "blocks": [
+        {
+          "page": 23,
+          "text": "板块三　角平分线模型\n知识导航\n表头：模型／性质。\n图 1：$BP,CP$ 分别是 $\\angle ABC$ 和 $\\angle ACB$ 的角平分线。图中 $P$ 位于三角形内部，则 $\\angle P=90^\\circ+\\frac12\\angle A$。\n图 2：$BP,CP$ 分别是 $\\angle ABC$ 和 $\\angle ACB$ 的外角平分线。图中 $P$ 在 $BC$ 的另一侧，则 $\\angle P=90^\\circ-\\frac12\\angle A$。\n图 3：$BP$ 是 $\\angle ABC$ 的角平分线，$CP$ 是 $\\angle ACB$ 的外角平分线。图中延长 $BC$ 越过 $C$，则 $\\angle P=\\frac12\\angle A$。\n三行中的 $\\angle P$ 均指两条角平分线在 $P$ 处形成的 $\\angle BPC$。"
+        },
+        {
+          "page": 23,
+          "image_path": "./assets/images/vol3/lec02/guide03.webp",
+          "caption": "两内、两外及一内一外三种角平分线模型原图"
+        }
+      ],
+      "book": "handout",
+      "kind": "guide"
+    },
+    {
+      "id": "reading01",
+      "title": "$\\sqrt n$ 的连分数展开",
+      "blocks": [
+        {
+          "page": 32,
+          "text": "$\\sqrt n$ 的连分数展开\n连分数是丢番图逼近的重要工具，一般算法较繁，但是通过取整法对二次无理数进行展开，却是比较容易理解的。\n对于一般实数 $a$，我们可以将其写成整数与分数之和，即 $a=[a]+\\{a\\}=[a]+\\left(\\frac1{\\{a\\}}\\right)^{-1}$（注，$[\\cdot]$，即括号内一个数有两种含义，一为连分数符号，常叫欧拉括号，另一种即高斯取整符号，如 $[1.5]=1$ 等），则其形式连分数为 $a=[[a],1/\\{a\\}]$。对于非平方自然数 $n$，若 $[\\sqrt n]=k$，则 $\\sqrt n=k+\\sqrt n-k=k+\\left(\\frac1{\\sqrt n-k}\\right)^{-1}$，于是连分数可以写成 $\\sqrt n=\\left[k,\\frac1{\\sqrt n-k}\\right]$。若要求出完整的简单连分数，再将第二项的分母有理化，写出其整数部与分数部，整数部即第二部分商，分数部的倒数即形式上的第三部分商，继续这一模式：整、分部分离 → 分数部取倒 → 分母有理化 → ……，最后便得到 $\\sqrt n$ 的简单连分数。\n例如：求 $\\sqrt7$ 的连分数。\n$[\\sqrt7]=2\\Rightarrow\\sqrt7=2+\\sqrt7-2=\\left[2,\\frac1{\\sqrt7-2}=\\frac{2+\\sqrt7}3=1+\\frac{\\sqrt7-1}3\\right]$\n$=\\left[2,1,\\frac3{\\sqrt7-1}=\\frac{1+\\sqrt7}2=1+\\frac{\\sqrt7-1}2\\right]=\\left[2,1,1,\\frac2{\\sqrt7-1}=\\frac{1+\\sqrt7}3=1+\\frac{\\sqrt7-2}3\\right]$\n$=\\left[2,1,1,1,\\frac3{\\sqrt7-2}=2+\\sqrt7\\right]=[2,\\dot1,1,1,\\dot4]$。"
+        },
+        {
+          "page": 32,
+          "image_path": "./assets/images/vol3/lec02/reading01.webp",
+          "caption": "根号 n 的连分数展开原页"
+        },
+        {
+          "page": 32,
+          "note": "编校说明：当 $a$ 为整数时，$\\{a\\}=0$，简单连分数在首项 $[a]$ 即终止。末行点标记的周期是 $1,1,1,4$；两个点之间的所有项循环。"
+        }
+      ],
+      "book": "handout",
+      "kind": "reading"
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 19–26",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 27–31",
+        "count": 5,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "预习测试",
+        "pages": "PDF 25–28",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "基础过关测试",
+        "pages": "PDF 29–30",
+        "count": 8,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 31–33",
+        "count": 6,
+        "question_ids": [
+          "w16",
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 34–35",
+        "count": 5,
+        "question_ids": [
+          "w22",
+          "w23",
+          "w24",
+          "w25",
+          "w26"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 18,
+        "last_page": 33,
+        "pages": [
+          {
+            "page": 18,
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ],
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "本讲题扉与四个板块。"
+          },
+          {
+            "page": 19,
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "飞镖、8 字模型的角关系，三种证明辅助线及例 1。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 21,
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": [
+              "guide02"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "飞镖、8 字模型的边长关系及例 3。"
+          },
+          {
+            "page": 22,
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 4、例 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 23,
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": [
+              "guide03"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "三种角平分线交角的图表及例 6 开头。"
+          },
+          {
+            "page": 24,
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 25,
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 7、例 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 26,
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 9、例 10在本页的题目、小问与配图。"
+          },
+          {
+            "page": 27,
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 1、拓展 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 28,
+            "question_ids": [
+              "h12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 29,
+            "question_ids": [
+              "h13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 30,
+            "question_ids": [
+              "h14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 31,
+            "question_ids": [
+              "h15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 32,
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "利用取整和倒数展开根式并计算根号 7。"
+          },
+          {
+            "page": 33,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 21,
+        "last_page": 35,
+        "pages": [
+          {
+            "page": 21,
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ],
+            "kinds": [
+              "题扉"
+            ],
+            "description": "本讲练习册题扉。"
+          },
+          {
+            "page": 22,
+            "question_ids": [],
+            "content_ids": [
+              "preview-definition"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "三角形的定义、表示、内外角和分类。"
+          },
+          {
+            "page": 23,
+            "question_ids": [],
+            "content_ids": [
+              "preview-relations"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "三边关系、三角形内角和三个推论及外角和。"
+          },
+          {
+            "page": 24,
+            "question_ids": [],
+            "content_ids": [
+              "preview-lines"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "高、中线、角平分线及垂心、重心、内心。"
+          },
+          {
+            "page": 25,
+            "question_ids": [
+              "w01"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 1在本页的题目、小问与配图。"
+          },
+          {
+            "page": 26,
+            "question_ids": [
+              "w02",
+              "w03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 27,
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 4、练习 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 28,
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 6、练习 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 29,
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10",
+              "w11"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "原书基础过关测试，含练习 1、练习 2、练习 3、练习 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 30,
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14",
+              "w15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "原书基础过关测试，含练习 5、练习 6、练习 7、练习 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 31,
+            "question_ids": [
+              "w16",
+              "w17"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 32,
+            "question_ids": [
+              "w18",
+              "w19"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 3、习题 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 33,
+            "question_ids": [
+              "w20",
+              "w21"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 5、习题 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 34,
+            "question_ids": [
+              "w22",
+              "w23",
+              "w24"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 35,
+            "question_ids": [
+              "w25",
+              "w26"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "三角不等式与边长的可取范围",
+      "motivation": "从预习测试的边长题推广到未知高度。",
+      "derivation": "给定两边 $b,c$，第三边必须满足 $|b-c|<a<b+c$。等腰题要分不同腰长验证。对同一三角形，由面积公式 $ah_a=bh_b=ch_c$，使用高度的倒数来检验边长范围。",
+      "example": "例：两边为 $5,9$，第三边为正整数。严格范围为 $4<x<14$，所以 $x$ 可以从 $5$ 取到 $13$，两端外的 $4,14$ 会使三点共线。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "内外角平分线交角",
+      "motivation": "从例 6 对照三种交角并练习反推顶角。",
+      "derivation": "设原三角形顶角为 $a$。在以原三角形的一边作底的新三角形中，两底角分别取对应的内角或外角的一半。用内角和，两个内平分线交角是 $90^\\circ+a/2$，两个外平分线交角是 $90^\\circ-a/2$。一内一外时可由外角减半后再减另一内角的半角，得到 $a/2$。",
+      "example": "例：当 $a=80^\\circ$，三种交角依次为 $130^\\circ,50^\\circ,40^\\circ$。例如第一种中两个底角的半角和为 $50^\\circ$，由内角和得 $130^\\circ$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "凹多边形与自交折线的角度和",
+      "motivation": "从例 1、例 2 的多种图形出发，建立适合统一检查的角关系。",
+      "derivation": "简单 $n$ 边形内角总和为 $(n-2)180^\\circ$。遇到凹内角，标出的小角要用全角减去。对闭合的自交折线，按方向累计有向转角；转过的周数必须从边的实际顺序确定。",
+      "example": "例：一个简单六边形只有一个凹角，对应外侧小角为 $110^\\circ$。凹内角是 $250^\\circ$，其余五角和为 $720^\\circ-250^\\circ=470^\\circ$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 五角星与六个尖角之和",
+      "stem": "（1）如图 1，则 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E=$____。五条线段依次连接 $A,C,E,B,D,A$。\n（2）如图 2，$\\angle1=105^\\circ$，则 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F=$____。图中依次连接 $A,B,C,D,E,F,A$，$\\angle1$ 是 $BC,EF$ 的交点处朝向 $C,E$ 的夹角。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "交叉图中的两对顶角相等，可以用来转移角和。",
+      "level2_hint": "第一图可将相交线截成两个三角形；第二图从标角处把六角分成两组三角形或凹四边形。",
+      "level3_solution": "（1）沿 $A\\to C\\to E\\to B\\to D\\to A$ 的路线走，图中各处均同向转弯。以竖直朝上为基准，转动的方向在 $E,D$ 两处从一侧穿过该朝向，因此完整路线方向累计转过两周。故五次转角之和 $720^\\circ$，而转角分别是五个尖角的补角，尖角和为 $5\\cdot180^\\circ-720^\\circ=180^\\circ$。\n（2）记 $O=BC\\cap EF$。沿图可分出两个凹四边形 $ABOF$ 和 $EDCO$，它们在 $O$ 的凹内角分别为 $360^\\circ-\\angle BOF$ 与 $360^\\circ-\\angle COE$。这两个小角对顶而相等，均为 $105^\\circ$。由每个四边形的内角和均为 $360^\\circ$，得两组三个顶角的和各为 $105^\\circ$，共 $210^\\circ$。",
+      "answer": "（1）$180^\\circ$。\n（2）$210^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 19 页",
+      "image_path": "./assets/images/vol3/lec02/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 交叉三角形和凹多边形",
+      "stem": "（1）如图 1，求 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F=$____。上方为 $AB$，中部为 $FC$，$AD,BE$ 在上中两线之间交叉且各自穿过 $FC$。\n（2）如图 2，求 $\\angle A+\\angle B+\\angle C+\\angle D=$____。这是有两个凹角的六边形，凹口外侧小角为 $100^\\circ,120^\\circ$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "交叉处可以把角分配到几个三角形。",
+      "level2_hint": "凹顶点的内角是 $360^\\circ$ 减去标出的小角。",
+      "level3_solution": "（1）记 $O=AD\\cap BE$，$P=BE\\cap FC$，$Q=AD\\cap FC$。三个外侧三角形 $AOB,FEP,CDQ$ 的内角总和为 $540^\\circ$；它们在 $O,P,Q$ 的三个角分别等于 $\\triangle OPQ$ 的对顶角，和为 $180^\\circ$，扣除它们得六个端点角之和为 $360^\\circ$。\n（2）六边形内角和为 $720^\\circ$，两个凹内角分别为 $360^\\circ-100^\\circ=260^\\circ$ 和 $360^\\circ-120^\\circ=240^\\circ$，所以其余四角之和为 $720^\\circ-260^\\circ-240^\\circ=220^\\circ$。",
+      "answer": "（1）$360^\\circ$。\n（2）$220^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 20 页",
+      "image_path": "./assets/images/vol3/lec02/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 中线不等式的两次三角比较",
+      "stem": "在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，问 $AD+BD>\\frac12(AB+AC)$ 成立吗？为什么？",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "同一条中线可把原三角形分成哪两个三角形？",
+      "level2_hint": "把两条含 $AD$ 的三角不等式相加，再使用 $BD=CD$。",
+      "level3_solution": "在 $\\triangle ABD$ 中，$AD+BD>AB$。在 $\\triangle ACD$ 中，$AD+CD>AC$。两式相加得到 $2AD+BD+CD>AB+AC$，而中线条件给 $BD=CD$。代换后两边同除以正数 $2$，即 $AD+BD>\\frac12(AB+AC)$。",
+      "answer": "成立。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 21 页",
+      "image_path": "./assets/images/vol3/lec02/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 交叉对角线与四边形周长",
+      "stem": "如图，$AC,BD$ 是四边形 $ABCD$ 的对角线，且 $AC,BD$ 相交于点 $O$，求证：\n（1）$AB+CD<AC+BD$。\n（2）$AC+BD>\\frac12(AB+BC+CD+AD)$。图中 $O$ 位于两条对角线的内部。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "利用交点把每条对角线拆成两段。",
+      "level2_hint": "对每条外边对应的小三角形写“边长小于两边之和”。",
+      "level3_solution": "（1）由 $\\triangle AOB$、$\\triangle COD$ 的三角不等式，$AB<AO+BO$、$CD<CO+DO$。相加的右侧为 $(AO+CO)+(BO+DO)=AC+BD$。\n（2）另两边同理满足 $BC<BO+CO$、$AD<AO+DO$，故 $BC+AD<AC+BD$。与第（1）问的不等式加起来，再除以 $2$，得到 $\\frac12(AB+BC+CD+AD)<AC+BD$。",
+      "answer": "（1）$AB+CD<AC+BD$。\n（2）$AC+BD>\\frac12(AB+BC+CD+AD)$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 22 页",
+      "image_path": "./assets/images/vol3/lec02/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 两直角三角形斜边差的比较",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AD\\perp BC$，$D$ 在 $BC$ 上，$\\angle ABC>\\angle ACB$，$P$ 是 $AD$ 上的任意一点，求证 $AC+BP<AB+PC$。图中 $P$ 位于 $A,D$ 之间。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "同一高度下的两条斜边，怎样用平方差求它们的差？",
+      "level2_hint": "先由角大小知 $CD>BD$，然后比较在 $A$ 和 $P$ 两个高度的斜边差。",
+      "level3_solution": "由大角对大边，$AC>AB$。利用 $AD\\perp BC$ 有 $AC^2-AB^2=CD^2-BD^2>0$，于是 $CD>BD$。同理 $PC^2-PB^2=CD^2-BD^2$。若 $P\\ne A$，则 $PD<AD$，勾股定理给 $PC+PB<AC+AB$。于是 $PC-PB=(CD^2-BD^2)/(PC+PB)>(CD^2-BD^2)/(AC+AB)=AC-AB$，移项得到结论。\n编校说明：按图 $P$ 在 $AD$ 的内部时严格成立，$P=D$ 也满足；若“任意一点”包括 $P=A$，原不等式须在该端点改为等号。",
+      "answer": "$P\\ne A$ 时 $AC+BP<AB+PC$；若含端点 $P=A$，则等号成立。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 22 页",
+      "image_path": "./assets/images/vol3/lec02/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 内外角平分线与迭代减半",
+      "stem": "（1）如图，$BF,CG$ 分别是 $\\triangle ABC$ 的外角平分线，$FB,GC$ 的延长线相交于 $H$ 点。若 $\\angle A=\\angle H$，则 $\\angle A$ 的度数是____。\n（2）如图，$\\triangle ABC$ 中，$\\angle A=96^\\circ$，延长 $BC$ 到 $D$，$\\angle ABC$ 与 $\\angle ACD$ 的角平分线相交于 $A_1$，$\\angle A_1BC$ 与 $\\angle A_1CD$ 的角平分线相交于点 $A_2$，依次类推，$\\angle A_4BC$ 与 $\\angle A_4CD$ 的角平分线相交于 $A_5$，则 $\\angle A_5=$____、$\\angle A_{2015}=$____。\n（3）如图，点 $M$ 是 $\\triangle ABC$ 两个内角的平分线的交点，点 $N$ 是 $\\triangle ABC$ 两个外角的平分线的交点，如果 $\\angle CMB:\\angle CNB=3:2$，那么 $\\angle CAB=$____度。内外平分线都取 $B,C$ 两顶点。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "先分别理解两个内角、两个外角以及一内一外的三种关系。",
+      "level2_hint": "在由平分线和 $BC$ 构成的新三角形里，用内角和或外角定理。",
+      "level3_solution": "（1）设原内角为 $B,C$。反向延长外角平分线到 $H$ 后，$\\angle HBC=(180^\\circ-B)/2$、$\\angle BCH=(180^\\circ-C)/2$。所以 $\\angle H=(B+C)/2=90^\\circ-\\angle A/2$。令 $\\angle A=\\angle H$，解得 $60^\\circ$。\n（2）任设 $A_0=A$。在 $\\triangle A_iBC$ 中，$C$ 处外角等于 $A_i,B$ 两内角之和。设 $\\angle A_iBC=b_i$，则 $\\angle A_{i+1}CD=(\\angle A_i+b_i)/2$，而 $\\angle A_{i+1}BC=b_i/2$。再应用外角定理，两式相减给 $\\angle A_{i+1}=\\angle A_i/2$。故 $\\angle A_5=96^\\circ/32=3^\\circ$，$\\angle A_{2015}=3^\\circ/2^{2010}$。\n（3）设 $a=\\angle CAB$。内角平分线给 $\\angle CMB=180^\\circ-(B+C)/2=90^\\circ+a/2$，外角平分线给 $\\angle CNB=90^\\circ-a/2$。联立 $2(90^\\circ+a/2)=3(90^\\circ-a/2)$，得 $a=36^\\circ$。",
+      "answer": "（1）$60^\\circ$。\n（2）两空依次是 $3^\\circ,\\frac{3}{2^{2010}}{}^\\circ$。\n（3）$36$。",
+      "related_ids": [
+        "v02",
+        "w07"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 23、24 页",
+      "image_path": "./assets/images/vol3/lec02/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 两角平分线和外侧角的平均",
+      "stem": "已知如图，$\\angle B=34^\\circ$，$\\angle D=40^\\circ$，$AM,CM$ 分别平分 $\\angle BAD$ 和 $\\angle BCD$。图中 $BC$ 向右，$D$ 在 $C$ 上方，$A$ 在 $BC$ 下方，$M$ 在 $BC$ 上方。\n（1）求 $\\angle M$ 的大小。\n（2）当 $\\angle B,\\angle D$ 为任意角时，探索 $\\angle M$ 与 $\\angle B,\\angle D$ 间的数量关系，并对结论加以证明。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "把所有射线相对于同一条向右水平线测量。",
+      "level2_hint": "角平分线的方向角是两边方向角的平均数；在 $D$ 处比较 $AD,CD$ 的方向。",
+      "level3_solution": "（1）由下述关系，$\\angle M=(34^\\circ+40^\\circ)/2=37^\\circ$。\n（2）以 $BC$ 向右为零方向，逆时针为正。设 $AD,CD$ 的方向角分别为 $u,v$。按图，$AB$ 的方向角为 $180^\\circ-\\angle B$，$CB$ 的为 $180^\\circ$；由角平分，$AM$ 的方向角为 $(180^\\circ-\\angle B+u)/2$，$CM$ 的为 $(180^\\circ+v)/2$。两条射线反向到 $M$ 后夹角不变，故 $\\angle M=(\\angle B+v-u)/2$。在 $D$ 同时反转 $AD,CD$，其夹角是 $v-u=\\angle D$，代入得结论。",
+      "answer": "（1）$37^\\circ$。\n（2）$\\angle AMC=\\frac12(\\angle B+\\angle D)$（按图中相对位置）。",
+      "related_ids": [
+        "v02",
+        "w07"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 25 页",
+      "image_path": "./assets/images/vol3/lec02/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两端平均产生顶角平均",
+      "stem": "如图所示，$DC$ 平分 $\\angle ADB$，$EC$ 平分 $\\angle AEB$，试探索 $\\angle DCE$ 与 $\\angle DBE$ 和 $\\angle DAE$ 的关系。图中 $A,C,B$ 在 $DE$ 同侧，$DC,EC$ 在两端对应角的内部。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "分别写出 $\\triangle ADE,\\triangle BDE,\\triangle CDE$ 的内角和。",
+      "level2_hint": "由平分线，$C$ 对应三角形的两个底角是另外两组底角的平均数。",
+      "level3_solution": "由图中射线顺序和两条平分线，$\\angle CDE=(\\angle ADE+\\angle BDE)/2$，$\\angle CED=(\\angle AED+\\angle BED)/2$。将这两式相加，代入 $\\angle DCE=180^\\circ-\\angle CDE-\\angle CED$。再分别用 $\\angle DAE=180^\\circ-\\angle ADE-\\angle AED$ 与 $\\angle DBE=180^\\circ-\\angle BDE-\\angle BED$ 化简，得到 $\\angle DCE=(\\angle DAE+\\angle DBE)/2$。",
+      "answer": "$\\angle DCE=\\frac12(\\angle DBE+\\angle DAE)$。",
+      "related_ids": [
+        "v02",
+        "w07"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 25 页",
+      "image_path": "./assets/images/vol3/lec02/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 翻折后两个补角的三种配置",
+      "stem": "如图，由图 1 的 $\\triangle ABC$ 沿 $DE$ 折叠得到图 2、图 3、图 4。$D,E$ 分别在原来的 $AB,AC$ 上，折后的点仍记 $A$。\n（1）如图 2，猜想 $\\angle BDA+\\angle CEA$ 与 $\\angle A$ 的关系，并说明理由。\n（2）如图 3，猜想 $\\angle BDA$ 和 $\\angle CEA$ 与 $\\angle A$ 的关系，并说明理由。\n（3）如图 4，猜想 $\\angle BDA$ 和 $\\angle CEA$ 与 $\\angle A$ 的关系，无需说明理由。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "给折前 $\\triangle ADE$ 的两个底角命名。",
+      "level2_hint": "翻折把每条原边和对应折后边相对于折痕反射，角可能需要用补角来表示。",
+      "level3_solution": "（1）设折前 $\\angle ADE=u,\\angle AED=v$。折前的 $DA$ 与 $DB$ 反向，$EA$ 与 $EC$ 反向，反射使折后 $DA,EA$ 分别转过 $2u,2v$ 的有向角。因此较小夹角 $\\angle BDA=|180^\\circ-2u|$，$\\angle CEA=|180^\\circ-2v|$。图 2 中 $u,v$ 都不超过 $90^\\circ$，所以两角之和为 $360^\\circ-2(u+v)=2\\angle A$。\n（2）图 3 中折前 $u<90^\\circ,v>90^\\circ$，故 $\\angle BDA=180^\\circ-2u$、$\\angle CEA=2v-180^\\circ$，相减为 $360^\\circ-2(u+v)=2\\angle A$。\n（3）图 4 中折前 $u>90^\\circ,v<90^\\circ$，所以应反过来用 $\\angle CEA-\\angle BDA=2\\angle A$。",
+      "answer": "（1）$\\angle BDA+\\angle CEA=2\\angle A$。\n（2）$\\angle BDA-\\angle CEA=2\\angle A$。\n（3）$\\angle CEA-\\angle BDA=2\\angle A$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 9 · PDF 第 26 页",
+      "image_path": "./assets/images/vol3/lec02/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 同补角与平行判断",
+      "stem": "如图，$\\triangle ADE$ 和 $\\triangle ABC$ 中，$\\angle EAD=\\angle AED=\\angle BAC=\\angle BCA=45^\\circ$，又有 $\\angle BAD=\\angle BCF$。\n（1）求 $\\angle ECF+\\angle DAC+\\angle ECA$ 的度数。\n（2）判断 $ED$ 与 $FC$ 的位置关系，并加以证明。图中从 $AC$ 向上依次经过 $AD,AB,AE$；从 $CA$ 向上依次经过 $CE,CB,CF$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "第一问先把 $C$ 处两角相加。",
+      "level2_hint": "第二问可用同一水平基线比较 $ED$、$FC$ 的方向。",
+      "level3_solution": "（1）记 $t=\\angle BAD=\\angle BCF$。由图中次序，$\\angle DAC=45^\\circ-t$，$\\angle ECF+\\angle ECA=\\angle ACF=45^\\circ+t$。相加得 $90^\\circ$。\n（2）因 $\\angle EAD=45^\\circ$，$\\angle EAC=45^\\circ+\\angle DAC=90^\\circ-t$。故 $EA$ 相对向下竖直向左偏 $t$，而 $ED$ 相对 $EA$ 向右转 $45^\\circ$，从向右水平向下偏 $45^\\circ+t$。$FC$ 与 $CF$ 反向，也由向右水平向下偏 $\\angle ACF=45^\\circ+t$，所以同向平行。",
+      "answer": "（1）$90^\\circ$。\n（2）$ED\\parallel FC$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 10 · PDF 第 26 页",
+      "image_path": "./assets/images/vol3/lec02/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 八芒星尖角之和",
+      "stem": "如图，求 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G+\\angle H$ 八个角的和。图中路线按 $A,D,G,B,E,H,C,F,A$ 依次连接。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "顺着八条边走，用尖角的补角记录每次转弯。",
+      "level2_hint": "每次都同向转动，数方向越过竖直朝上方向的次数。",
+      "level3_solution": "沿 $A\\to D\\to G\\to B\\to E\\to H\\to C\\to F\\to A$ 走，图上各处都向同一方向转弯，实际转量等于 $180^\\circ$ 减对应尖角。按图中各边朝向，连续转动从竖直向上方向经过三次，分别发生在 $D,B,C$，因此回到原方向共转三周 $1080^\\circ$。所求和为 $8\\cdot180^\\circ-1080^\\circ=360^\\circ$。",
+      "answer": "$360^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 27 页",
+      "image_path": "./assets/images/vol3/lec02/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 四个图中内角和的转换",
+      "stem": "（1）如图，$\\triangle ABC$ 中 $\\angle A=80^\\circ$，剪去 $\\angle A$ 后得到四边形 $BCED$，则 $\\angle1+\\angle2=$____。\n（2）如图，$\\triangle ABC$ 中，$\\angle1=\\frac13\\angle ABC$，$\\angle2=\\frac13\\angle ACB$，$\\angle BDC=130^\\circ$，求 $\\angle A$ 的度数。\n（3）如图，$\\angle AFE=88^\\circ$，$\\angle BCD=135^\\circ$，则 $\\angle A+\\angle B+\\angle D+\\angle E=$____。图中 $F,C$ 为凹顶点。\n（4）如图，$\\triangle ABC$ 与 $\\triangle ADE$ 有一个公共顶点 $A$，且 $B,A,E$ 共线，$D$ 在边 $AC$ 上，$\\angle E$ 与 $\\angle C$ 的平分线交于点 $F$。若 $\\angle B=40^\\circ$，$\\angle EDA=56^\\circ$，则 $\\angle EFC=$____。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "先识别每个角属于哪个三角形或多边形。",
+      "level2_hint": "末图与文字若不能对上，按明确的文字条件作图；两个共线方向可以作为同一基准。",
+      "level3_solution": "（1）原三角形中 $\\angle B+\\angle C=100^\\circ$，四边形的角和为 $360^\\circ$，扣去这两个角得到 $260^\\circ$。\n（2）$\\triangle BDC$ 中 $\\angle1+\\angle2=180^\\circ-130^\\circ=50^\\circ$。根据三等分关系，$\\angle B+\\angle C=150^\\circ$，所以 $\\angle A=30^\\circ$。\n（3）六边形的六角和为 $720^\\circ$。$F,C$ 是凹顶点，内角分别为 $272^\\circ,225^\\circ$，故其余四角和为 $223^\\circ$。\n（4）编校说明：原题下方配图误放了另一道题的 $O,A,B,C,E,F$ 图，没有标出本题的点 $D$，这里保留原图并按文字解答。令 $a=\\angle BAC$，取 $AC$ 为向右水平线且 $B$ 在其上方。由于 $B,A,E$ 依次共线，$\\angle EAD=180^\\circ-a$，故 $\\angle AED=a-56^\\circ$；又 $\\angle ACB=140^\\circ-a$。射线 $EF$ 在 $EA$ 与 $ED$ 之间，其逆时针方向角为 $a-(a-56^\\circ)/2$；$CF$ 的方向角为 $180^\\circ-(140^\\circ-a)/2$。两射线相交于 $F$，同时反向后夹角不变，故 $\\angle EFC=180^\\circ-\\frac12(140^\\circ-a)-\\frac12(a+56^\\circ)=82^\\circ$。",
+      "answer": "（1）$260^\\circ$。\n（2）$30^\\circ$。\n（3）$223^\\circ$。\n（4）按文字条件 $\\angle EFC=82^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 27、28 页",
+      "image_path": "./assets/images/vol3/lec02/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 交叉星形的外侧尖角",
+      "stem": "（1）如图，已知 $\\angle\\alpha=133^\\circ,\\angle\\beta=83^\\circ$，求 $\\angle A+\\angle B+\\angle C+\\angle D=$____。四个尖角分列中央四边形的左右两侧。\n（2）如图，$\\angle1+\\angle2+\\cdots+\\angle15=$____。图中循 $A,O,N,M,L,K,J,I,H,G,F,E,D,C,B,A$ 连线，编号即相应顶点夹角。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "外侧三角形在交点的角可以替换为中央多边形对应的对顶角。",
+      "level2_hint": "第二问以有向折线追踪转角的总周数。",
+      "level3_solution": "（1）取左右两个交点，中央四边形的另外两个角与左右三角形在交点的角分别对顶，故左右三角形各尖角和是 $360^\\circ$ 减去这两个中心角。中央四边形内角和也是 $360^\\circ$，扣除相同两角后只剩 $\\angle\\alpha+\\angle\\beta=216^\\circ$。\n（2）沿题中顶点顺序追踪，图中各标号处都同向转弯，转角为 $180^\\circ-\\angle i$。从起点走一周，方向在 $N,K,H,E,B$ 五处从顺序的一侧穿过竖直向上方向，其他转弯没有穿过该方向，所以净转五周，即 $1800^\\circ$。尖角总和为 $15\\cdot180^\\circ-1800^\\circ=900^\\circ$。",
+      "answer": "（1）$216^\\circ$。\n（2）$900^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 29 页",
+      "image_path": "./assets/images/vol3/lec02/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 三角形内部一点的距离和上下界",
+      "stem": "已知如图，$P$ 为 $\\triangle ABC$ 内任意一点。求证 $\\frac12(AB+BC+AC)<PA+PB+PC<AB+BC+AC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "下界用三组最短距离；上界可延长从顶点经过 $P$ 的线段。",
+      "level2_hint": "先证 $PA+PB<AC+BC$，然后轮换顶点。",
+      "level3_solution": "在 $\\triangle APB,\\triangle BPC,\\triangle CPA$ 中，两边之和大于第三边，相加得 $2(PA+PB+PC)>AB+BC+AC$。上界方面，延长 $AP$ 交 $BC$ 于 $Q$。由于 $PB<PQ+QB$，所以 $PA+PB<PA+PQ+QB=AQ+QB$。又 $AQ<AC+CQ$，故 $PA+PB<AC+CQ+QB=AC+BC$。轮换三顶点，同理得到 $PB+PC<AB+AC$、$PC+PA<AB+BC$。三式相加再除以 $2$ 即得上界。",
+      "answer": "所列两个严格不等式同时成立。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 30 页",
+      "image_path": "./assets/images/vol3/lec02/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 5 · 从边上点推广到内部点",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB>AC>BC$，$P$ 为三角形内任意一点，连接 $AP$ 并延长交 $BC$ 于 $D$。求证：\n（1）$AB+AC>AD+BC$。\n（2）$AB+AC>AP+BP+CP$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "第一问可以在 $BC$ 上给 $D$ 一个位置参数。",
+      "level2_hint": "第二问过 $P$ 作平行于 $BC$ 的线，比较缩小的三角形。",
+      "level3_solution": "（1）令 $t=BD/BC\\in(0,1)$。以 $B,C$ 的直线为横轴，将 $A$ 到该直线的垂直距离记为 $h$，横坐标记为 $r$，$B$ 取 $0$，记 $s=BC$。则 $AD^2=h^2+(r-ts)^2=(1-t)AB^2+tAC^2-t(1-t)s^2<AB^2$。于是 $AD<AB$，又 $BC<AC$，相加即得。\n（2）过 $P$ 作与 $BC$ 平行的线交 $AB,AC$ 于 $U,V$。由平行线比例，$AP/AD=AU/AB=AV/AC=UV/BC$。将（1）的不等式两边乘以这个正比例，得 $AP+UV<AU+AV$。又 $BP<BU+UP$、$CP<CV+VP$，而 $UP+VP=UV$。故 $AP+BP+CP<AP+UV+BU+CV<AU+AV+BU+CV=AB+AC$。",
+      "answer": "（1）$AB+AC>AD+BC$。\n（2）$AB+AC>AP+BP+CP$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 31 页",
+      "image_path": "./assets/images/vol3/lec02/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "练习 1 · 三角形的稳定性",
+      "stem": "（1）下列图形中，具有稳定性的是（　）。A. 有两条对角线的四边形。B. 下方四边形上接三角形。C. 两个互相交叠的四边形。D. 带两条内部连杆的六边形。\n（2）造房子时屋顶常用三角结构，从数学角度来看，是应用了____；而活动挂架则利用了四边形的____。\n（3）如图，小明做了一个方形框架，发现很容易变形，请你帮他选择一个最好的加固方案（　）。A. 横杆。B. 对角斜杆。C. 竖杆。D. 横竖十字杆。\n（4）如图，一扇窗户打开后，用窗钩 $AB$ 可将其固定，这里所运用的几何原理是____。图中 $O$ 为转轴一侧的固定点，$OA,OB,AB$ 构成三角形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "判断连杆把一个框架分成了哪些形状。",
+      "level2_hint": "单固定三边便决定形状，而四边固定仍可能左右滑动。",
+      "level3_solution": "（1）A 的对角线把外框分成三边均固定的三角形，各顶点相对位置就固定。B 的下框、C 的四边框和 D 的上部仍留有能变形的多边形。\n（2）屋架用三角框约束形状；活动挂架正是靠四边形的角能够改变来伸缩。\n（3）B 的斜杆连接相对的两个角，把方框变成两个三边固定的三角形。横、竖杆没有完成这种约束。\n（4）窗铰链处 $O$、墙上固定点 $A$、窗上的扣点 $B$ 构成三角形，窗钩固定 $AB$ 后三边长均固定，所以开合角也固定。",
+      "answer": "（1）A。\n（2）两空：三角形的稳定性，易变形性。\n（3）B。\n（4）三角形的稳定性。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 1 · PDF 第 25 页",
+      "image_path": "./assets/images/vol3/lec02/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "练习 2 · 逐组选成三角形的边",
+      "stem": "（1）下列不能构成三角形三边长的数组是（　）。A. $|-2|,|-3|,|-4|$。B. $\\frac12,\\frac13,\\frac14$。C. $a^2+1,2a^2+1,3a^2+1$。D. $5^2,12^3,13^3$。\n（2）下列线段能否组成三角形。A. $1,2,3$。B. $2,3,4$。C. $3^2,4^2,5^2$。D. $a^2+1,a^2+2,a^2+3\\ (a\\ne0)$。\n（3）如图，为了估计池塘岸边 $A,B$ 两点的距离，小方在池塘的一侧选取一点 $O$，测得 $OA=15$ 米，$OB=10$ 米，$A,B$ 间的距离不可能是（　）。A. $5$ 米。B. $10$ 米。C. $15$ 米。D. $20$ 米。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "每组只需比较哪两个数的和与第三个数？",
+      "level2_hint": "边长必须满足严格不等式。长度等于差或者等于和都只会退化成共线。",
+      "level3_solution": "（1）A 中 $2+3>4$，B 中 $1/3+1/4=7/12>1/2$，C 中两个小数之和比最大数大 $1$。D 中 $25+1728=1753<2197$，不能。\n（2）A 中 $1+2=3$，C 中 $9+16=25$，均等号退化。B 中 $2+3>4$。D 中两小边之和减去大边为 $a^2>0$。\n（3）三角不等式给 $15-10<AB<15+10$，四个选项中只有 $5$ 米不满足严格下界。",
+      "answer": "（1）D。\n（2）B、D 能组成；A、C 不能。\n（3）A。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 2 · PDF 第 26 页",
+      "image_path": "./assets/images/vol3/lec02/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "练习 3 · 边长与周长范围逐空计算",
+      "stem": "（1）已知三角形的两边 $a=10,b=15$，则第三条边 $c$ 的取值范围是____，周长 $L$ 的取值范围是____。\n（2）一个等腰三角形的两边长分别为 $3$ 和 $5$，则它的周长为____。\n（3）一个等腰三角形的两边长分别为 $2$ 和 $5$，则它的周长为____。\n（4）已知三角形三边的长均为整数，其中某两条边长之差为 $5$，若此三角形周长为奇数，则第三边长的最小值为____。\n（5）已知三角形的周长为 $60$，则最长边 $c$ 的取值范围是____。\n（6）已知三角形中，最长边为 $9$，则三角形周长 $L$ 的取值范围是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "把边长大小与三角不等式放在同一个范围里。",
+      "level2_hint": "等腰题分别假设较小边或较大边为腰，逐一检查。",
+      "level3_solution": "（1）由 $15-10<c<15+10$，再两端加 $25$ 得周长范围。\n（2）$(3,3,5)$ 和 $(3,5,5)$ 都满足三角不等式，周长分别为 $11,13$。\n（3）$(2,2,5)$ 不合法，$(2,5,5)$ 合法，周长 $12$。\n（4）相差 $5$ 的两边和为奇数，因此第三边为偶数，且必须大于 $5$；$(1,6,6)$ 验证 $6$ 可以达到。\n（5）三边平均值为 $20$，故 $c\\ge20$；$c<60-c$ 给出 $c<30$。对所列每个 $c$，取另两边同为 $(60-c)/2$ 就能构成，且不超过 $c$。\n（6）另两边的和严格大于 $9$，且各不大于 $9$，所以 $18<L\\le27$。在该范围内令另两边各为 $(L-9)/2$ 即可构造。",
+      "answer": "（1）$5<c<25$，$30<L<50$。\n（2）$11$ 或 $13$。\n（3）$12$。\n（4）$6$。\n（5）$20\\le c<30$。\n（6）$18<L\\le27$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 3 · PDF 第 26 页",
+      "image_path": "./assets/images/vol3/lec02/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "练习 4 · 变换三条边后的严格不等式",
+      "stem": "判断说理，正确的说明理由，错误的举出反例。已知 $\\triangle ABC$ 的三边分别为 $x,y,z$。\n（1）以 $x^2,y^2,z^2$ 为三边的三角形一定存在。\n（2）以 $\\frac1x,\\frac1y,\\frac1z$ 为三边的三角形一定存在。\n（3）以 $\\frac12(x+y),\\frac12(y+z),\\frac12(z+x)$ 为三边的三角形一定存在。\n（4）以 $\\frac1{x+y},\\frac1{y+z},\\frac1{z+x}$ 为三边的三角形一定存在。\n（5）以 $|x-y|+1,|y-z|+1,|z-x|+1$ 为三边的三角形一定存在。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "先找可能最大的一边，比较它与其余两边的和。",
+      "level2_hint": "反例可以寻找正好变成等号的数组。",
+      "level3_solution": "（1）取 $3,4,5$，平方后 $9+16=25$，退化。\n（2）取 $1,2,2$，倒数后 $1/2+1/2=1$，退化。\n（3）任意新两边之和减第三边等于一个原边长。例如前两边之和减去第三边得 $y>0$，循环同理。\n（4）不妨 $x\\le y\\le z$，最大边是 $1/(x+y)$。由于 $z<x+y$，所以 $x+z<2(x+y)$ 且 $y+z<2(x+y)$，两项倒数分别大于 $1/[2(x+y)]$，相加大于最大边。\n（5）利用 $|x-z|\\le|x-y|+|y-z|$，而右侧两项各加 $1$ 比左侧单项加 $1$ 多出至少 $1$；轮换可得三条严格不等式。",
+      "answer": "（1）错。\n（2）错。\n（3）对。\n（4）对。\n（5）对。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 预习测试 4 · PDF 第 27 页",
+      "image_path": "./assets/images/vol3/lec02/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "练习 5 · 内外角和两条高",
+      "stem": "（1）三角形一个外角小于与它相邻的内角，这个三角形是（　）。A. 直角三角形　B. 锐角三角形　C. 钝角三角形　D. 不能确定。\n（2）$\\triangle ABC$ 中，若 $\\angle A:\\angle B:\\angle C=2:2:1$，则 $\\angle A=$____$^\\circ$，$\\angle C=$____$^\\circ$。\n（3）若一个三角形的三个外角的度数之比为 $3:4:2$，那么这个三角形是（　）。A. 锐角三角形　B. 直角三角形　C. 钝角三角形　D. 不能确定。\n（4）如图，$BD$ 和 $CE$ 是 $\\triangle ABC$ 的高，交于 $H$，已知 $\\angle DBC=25^\\circ,\\angle ECB=40^\\circ$，则 $\\angle A=$____。图中 $D,E$ 分别在 $AC,AB$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "外角与相邻内角相加为平角。",
+      "level2_hint": "垂足分别产生直角三角形，从其中求 $B,C$。",
+      "level3_solution": "（1）若内角为 $a$，则 $180^\\circ-a<a$，所以 $a>90^\\circ$，选 C。\n（2）总共五份，每份 $36^\\circ$，所以 $A=72^\\circ,C=36^\\circ$。\n（3）外角和为 $360^\\circ$，每份 $40^\\circ$，外角是 $120^\\circ,160^\\circ,80^\\circ$。对应内角是 $60^\\circ,20^\\circ,100^\\circ$，故为钝角三角形。\n（4）由 $BD\\perp AC$ 得 $\\angle C=90^\\circ-25^\\circ=65^\\circ$，由 $CE\\perp AB$ 得 $\\angle B=90^\\circ-40^\\circ=50^\\circ$，因此 $\\angle A=65^\\circ$。",
+      "answer": "（1）C。\n（2）两空为 $72,36$。\n（3）C。\n（4）$65^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 预习测试 5 · PDF 第 27 页",
+      "image_path": "./assets/images/vol3/lec02/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "练习 6 · 整数角、排序约束和三角形类型",
+      "stem": "（1）已知三角形的三个内角分别为 $\\alpha,\\beta,\\gamma$，且 $\\alpha\\ge\\beta\\ge\\gamma,\\alpha=2\\gamma$，则 $\\beta$ 的取值范围是____。\n（2）在 $\\triangle ABC$ 中，三个内角的度数均为整数，且 $\\angle A<\\angle B<\\angle C,4\\angle C=7\\angle A$，则 $\\angle B$ 的度数为____。\n（3）已知 $\\triangle ABC$ 中，$\\angle A$ 为最小角，$\\angle B$ 为最大角，$2\\angle B=5\\angle A$，若 $\\angle B$ 的最大值为 $a$、最小值为 $b$，求 $a+b$ 的值。\n（4）$\\triangle ABC$ 的内角 $\\angle A,\\angle B,\\angle C$ 满足 $3\\angle A>5\\angle B,3\\angle C\\le2\\angle B$，则这个三角形是（　）。A. 锐角三角形　B. 直角三角形　C. 钝角三角形　D. 不能确定。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "用内角和消去一个角，把排序条件写成不等式。",
+      "level2_hint": "若要求整数，可先从倍数关系得到最小公共整数单位。",
+      "level3_solution": "（1）$\\beta=180^\\circ-3\\gamma$。从 $\\gamma\\le\\beta\\le2\\gamma$ 解出 $36^\\circ\\le\\gamma\\le45^\\circ$，故 $\\beta$ 的范围为 $45^\\circ$ 到 $72^\\circ$。\n（2）角度用度数计，因 $\\gcd(4,7)=1$，写作 $A=4k,C=7k,B=180-11k$。两严格不等式给 $k<12$ 和 $k>10$，整数 $k=11$，故 $B=59^\\circ$。\n（3）$B=5A/2,C=180^\\circ-7A/2$，再由 $A\\le C\\le B$ 得 $30^\\circ\\le A\\le40^\\circ$，因此 $75^\\circ\\le B\\le100^\\circ$，和为 $175^\\circ$。这里最小、最大允许与另一角并列；若要求严格唯一，则两端是下确界、上确界。\n（4）$B+C\\le B+2B/3=5B/3<A$，又 $A+B+C=180^\\circ$，可知 $A>90^\\circ$，故选 C。",
+      "answer": "（1）$45^\\circ\\le\\beta\\le72^\\circ$。\n（2）$59^\\circ$。\n（3）$175^\\circ$。\n（4）C。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 预习测试 6 · PDF 第 28 页",
+      "image_path": "./assets/images/vol3/lec02/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 7 · 外角、内角平分线与垂心",
+      "stem": "（1）已知如图，$\\triangle ABC$ 的一条外角平分线是 $CE$，$F$ 是 $CA$ 延长线上一点，$FG\\parallel EC$ 交 $AB$ 于点 $G$。已知 $\\angle DCE=50^\\circ,\\angle ABC=40^\\circ$，求 $\\angle FGA$ 的度数。图中 $D$ 在 $BC$ 的延长线上。\n（2）已知如图，$\\triangle ABC$ 的三条角平分线交于点 $P$，过 $P$ 作 $PH\\perp BC$ 于 $H$。求证 $\\angle BPD=\\angle CPH$。图中 $A,P,D$ 共线，$D$ 在 $BC$ 上。\n（3）已知如图，$\\triangle ABC$ 中 $\\angle A=50^\\circ$，三条高所在直线交于点 $H$，求 $\\angle BHC$ 的度数。图中三垂足和 $H$ 都在三角形内或边上。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "角平分线将同一角分成两半，找出补角与外角。",
+      "level2_hint": "第三小问可用两个垂足的直角作为四边形内角条件。",
+      "level3_solution": "（1）因 $GF\\parallel CE$，$GF$ 与向右水平线夹 $50^\\circ$；$GA$ 与 $BC$ 都向右，夹角为 $40^\\circ$。图中两个射线在同侧，相减得 $10^\\circ$。\n（2）$\\angle BPD$ 是 $\\triangle ABP$ 的外角，等于 $(\\angle A+\\angle B)/2=90^\\circ-\\angle C/2$。直角三角形 $CPH$ 中，$CH$ 和 $CB$ 同向，$\\angle PCH=\\angle C/2$，故 $\\angle CPH=90^\\circ-\\angle C/2$，两角相等。\n（3）设 $E$ 为 $B$ 到 $AC$ 的垂足，$F$ 为 $C$ 到 $AB$ 的垂足。由 $AEHF$ 四边形内角和，$\\angle EHF=360^\\circ-90^\\circ-90^\\circ-50^\\circ=130^\\circ$。按图 $\\angle BHC$ 与它为对顶角。\n编校说明：题图采取锐角三角形；如果只给 $A=50^\\circ$ 并允许 $B$ 或 $C$ 为钝角，两个高的相应射线改变方向，较小的 $\\angle BHC$ 改为 $50^\\circ$。若 $B$ 或 $C$ 为直角，则 $H$ 与该顶点重合，所问角不定义。",
+      "answer": "（1）$10^\\circ$。\n（2）$\\angle BPD=\\angle CPH$。\n（3）按图为 $130^\\circ$。",
+      "related_ids": [
+        "v02",
+        "h06"
+      ],
+      "source_ref": "练习册 · 预习测试 7 · PDF 第 28 页",
+      "image_path": "./assets/images/vol3/lec02/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 1 · 五角星连杆怎样加固",
+      "stem": "图中的五角星是用螺栓将两端打有孔的 $5$ 根木条连接而构成的，它的形状不稳定。如果用在图中木条交叉点打孔加装螺栓的办法来达到使其形状稳定的目的，且所加螺栓尽可能少，那么需要添加螺栓（　）。A. $1$ 个　B. $2$ 个　C. $3$ 个　D. $4$ 个。图中只有五个外尖端先用螺栓，内部交叉处可另装。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "在一个内部交叉点打孔后，附近是否出现了刚性的三角形？",
+      "level2_hint": "先固定相交两杆的角度，再看剩下两杆怎样与固定端点连接。",
+      "level3_solution": "把五个尖端按木条连接顺序记为 $A,B,C,D,E$。在交叉点 $X=AB\\cap CD$ 加一枚螺栓后，$\\triangle XBC$ 三边固定，因此 $AB,CD$ 的夹角固定，$A,D$ 的相对位置也固定。其余两杆 $DE,EA$ 与固定的距离 $AD$ 形成第二个刚性三角形，所以整架稳定。原架未加时不稳定，故最少一枚。",
+      "answer": "A，$1$ 个。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 基础过关测试 1 · PDF 第 29 页",
+      "image_path": "./assets/images/vol3/lec02/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 2 · 三角不等式决定绝对值符号",
+      "stem": "$a,b,c$ 为三角形的三边长，化简 $|a+b+c|-|a-b-c|-|a-b+c|-|a+b-c|$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "用严格三角不等式决定每个绝对值的正负。",
+      "level2_hint": "只有 $a-b-c$ 为负；去绝对值后按同类项合并。",
+      "level3_solution": "三角形边长正，且 $a<b+c,b<a+c,c<a+b$。所以 $a+b+c,a-b+c,a+b-c$ 都正，而 $a-b-c$ 为负。去掉绝对值后，被减去的三项之和是 $(b+c-a)+(a-b+c)+(a+b-c)=a+b+c$，原式为零。",
+      "answer": "$0$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 基础过关测试 2 · PDF 第 29 页",
+      "image_path": "./assets/images/vol3/lec02/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 3 · 两边给定的周长区间",
+      "stem": "已知三角形的两边为 $8,10$，则周长 $l$ 的取值范围是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "先求未知边的两个端点。",
+      "level2_hint": "周长恒等于未知边加 $18$。",
+      "level3_solution": "设第三边为 $x$。严格三角不等式给 $10-8<x<10+8$，即 $2<x<18$。周长 $l=x+18$，故 $20<l<36$；任意满足此条件的 $l$ 都对应合法边长 $x=l-18$。",
+      "answer": "$20<l<36$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 基础过关测试 3 · PDF 第 29 页",
+      "image_path": "./assets/images/vol3/lec02/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 4 · 周长固定时最长边的范围",
+      "stem": "已知三角形周长为 $L$，求最长边 $a$ 的取值范围。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "最长边至少是三边平均值。",
+      "level2_hint": "让另两边相等，可验证范围内每个值都能达到。",
+      "level3_solution": "由三边各自不超过 $a$ 得 $L\\le3a$，即 $a\\ge L/3$。由于三角形另外两边之和严格大于最长边，$L-a>a$，故 $a<L/2$。对区间中任意 $a$，令其余边长同为 $(L-a)/2$，二者不超过 $a$，且和大于 $a$，所以全区间都可以取得。",
+      "answer": "$\\frac L3\\le a<\\frac L2$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 基础过关测试 4 · PDF 第 29 页",
+      "image_path": "./assets/images/vol3/lec02/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 5 · 外角式中锐角的最多个数",
+      "stem": "已知 $\\triangle ABC$ 的三个内角为 $\\angle A,\\angle B,\\angle C$，令 $\\angle\\alpha=\\angle B+\\angle C,\\angle\\beta=\\angle C+\\angle A,\\angle\\gamma=\\angle A+\\angle B$，则 $\\angle\\alpha,\\angle\\beta,\\angle\\gamma$ 中锐角的个数至多为（　）。A. $1$ 个　B. $2$ 个　C. $3$ 个　D. $0$ 个。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "每个所给新角都是一个旧内角的补角。",
+      "level2_hint": "如果两个新角都是锐角，两个旧内角会怎样？",
+      "level3_solution": "由内角和，$\\angle\\alpha=180^\\circ-\\angle A$，所以 $\\alpha$ 是锐角恰好当 $A$ 为钝角。另两组同理。原三角形至多有一个钝角，否则两个钝角之和超过 $180^\\circ$。例如内角为 $100^\\circ,40^\\circ,40^\\circ$ 时确有一个新锐角，故最多为一个。",
+      "answer": "A，至多 $1$ 个。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 5 · PDF 第 30 页",
+      "image_path": "./assets/images/vol3/lec02/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 6 · 角序与最大最小角差",
+      "stem": "在锐角三角形 $\\triangle ABC$ 中，$AB>BC>AC$，且最大内角比最小内角大 $24^\\circ$，则 $\\angle A$ 的取值范围是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "先把边大小顺序转换为其对角大小顺序。",
+      "level2_hint": "令最小角为 $t$，最大角立即可表示为 $t+24^\\circ$。",
+      "level3_solution": "由大边对大角，$\\angle C>\\angle A>\\angle B$。令 $\\angle B=t$，则 $\\angle C=t+24^\\circ$，$\\angle A=156^\\circ-2t$。条件 $t<156^\\circ-2t<t+24^\\circ$ 解得 $44^\\circ<t<52^\\circ$。其中最大的 $C$ 小于 $76^\\circ$，符合锐角限制；换算 $\\angle A$ 得 $(52^\\circ,68^\\circ)$。",
+      "answer": "$52^\\circ<\\angle A<68^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 6 · PDF 第 30 页",
+      "image_path": "./assets/images/vol3/lec02/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "练习 7 · 两个角差与内角和",
+      "stem": "在 $\\triangle ABC$ 中，若 $\\angle B-\\angle A=15^\\circ,\\angle C-\\angle B=60^\\circ$，则 $\\angle C=$____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "以最小的 $\\angle A$ 作未知量。",
+      "level2_hint": "把三个角都用 $\\angle A$ 和常数表示后相加。",
+      "level3_solution": "设 $\\angle A=t$。则 $\\angle B=t+15^\\circ$，$\\angle C=t+75^\\circ$。内角和给 $3t+90^\\circ=180^\\circ$，所以 $t=30^\\circ$，故 $\\angle C=105^\\circ$。",
+      "answer": "$105^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 7 · PDF 第 30 页",
+      "image_path": "./assets/images/vol3/lec02/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "练习 8 · 用面积把三条高化为倒数边长",
+      "stem": "不等边三角形 $\\triangle ABC$ 的两条高长度为 $4$ 和 $12$，若第三条高的长也是整数，试求它的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "同一个三角形的面积怎样用三条底和三条高表示？",
+      "level2_hint": "三边长与对应高成反比，把三角不等式用高的倒数写出。",
+      "level3_solution": "设第三条高为 $h$，三角形面积为 $S>0$。三边长分别为 $2S/4,2S/12,2S/h$，约去正因子 $2S$ 后，三角不等式为 $1/6<1/h<1/3$，即 $3<h<6$。整数候选 $4,5$ 中，$h=4$ 会使两条对应边相等，违反不等边条件。取 $5$ 时倒数三边满足严格不等式，构造后整体缩放可使高度恰为 $4,12,5$。",
+      "answer": "$5$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 基础过关测试 8 · PDF 第 30 页",
+      "image_path": "./assets/images/vol3/lec02/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "习题 1 · 一顶点移动时交叉折线角和",
+      "stem": "将图 1 中线段 $AD$ 上一点 $E$（点 $A,D$ 除外）向下拖动，依次可得图 2、图 3、图 4。分别探究图 2、图 3、图 4 中 $\\angle A,\\angle B,\\angle C,\\angle D,\\angle E\\ (\\angle AED)$ 之间有什么关系？\n（1）图 2 中 $E$ 位于线段 $BC$ 的上方。\n（2）图 3 中 $E$ 在线段 $BC$ 上。\n（3）图 4 中 $E$ 位于线段 $BC$ 的下方。三图都依次连接 $A,C,B,D,E,A$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "观察三图沿同一顺序走时，每次转弯的方向。",
+      "level2_hint": "比较连续方向经过水平向右的次数，求总转角。",
+      "level3_solution": "（1）沿 $A\\to C\\to B\\to D\\to E\\to A$ 走，各顶点按图均顺时针转弯，转量为 $180^\\circ$ 减该顶点角。连续方向在 $D,A$ 两次越过向右的水平方向，总转量为 $720^\\circ$，故五角和为 $900^\\circ-720^\\circ=180^\\circ$。\n（2）$E$ 移到 $BC$ 上不改变其两邻边指向所形成的转弯次序；沿图仍在 $D,A$ 经过向右的水平朝向，总转两周，故同为 $180^\\circ$。\n（3）在图 4，$E$ 移到 $BC$ 下方仍形成五个同向转弯，向右方向的两次穿越同样发生在 $D,A$，于是仍从五个平角中扣掉 $720^\\circ$。",
+      "answer": "（1）五角之和为 $180^\\circ$。\n（2）五角之和仍为 $180^\\circ$。\n（3）五角之和仍为 $180^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 31 页",
+      "image_path": "./assets/images/vol3/lec02/w16.webp"
+    },
+    {
+      "id": "w17",
+      "title": "习题 2 · 七芒星的尖角和",
+      "stem": "如图，$\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G=$（　）。A. $100^\\circ$　B. $120^\\circ$　C. $150^\\circ$　D. $180^\\circ$。图中七条边按 $A,D,G,C,F,B,E,A$ 连接。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "把尖角看成路径在该点转角的补角。",
+      "level2_hint": "先判断转向都相同，再记录方向穿过同一基准多少次。",
+      "level3_solution": "沿 $A,D,G,C,F,B,E,A$ 的顺序走，每处实际转角与对应尖角互补，方向都为逆时针。以竖直向上为基准，从图上的边方向可见在 $D,C,E$ 三处各穿过一次，故总转角为 $3\\cdot360^\\circ$。尖角和为 $7\\cdot180^\\circ-3\\cdot360^\\circ=180^\\circ$。",
+      "answer": "D，$180^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 31 页",
+      "image_path": "./assets/images/vol3/lec02/w17.webp"
+    },
+    {
+      "id": "w18",
+      "title": "习题 3 · 三种七顶点图形的角度和",
+      "stem": "（1）已知如图（1）所示，在图形 $ABCDEFG$ 中，求 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G$。$CD,FG$ 交于 $H$。\n（2）如图（2）所示，$\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G$ 的值等于____。折线依次为 $A,F,D,B,G,E,C,A$。\n（3）如图（3）所示，$\\angle1+\\angle2+\\angle3+\\angle4+\\angle5+\\angle6+\\angle7$ 的度数为____。折线依次为 $1,5,6,7,2,3,4,1$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "交叉路径可以按补角追方向，也可以把图拆成简单多边形。",
+      "level2_hint": "第一图交点处的两个相反小角相等，但外面多边形要取反角。",
+      "level3_solution": "（1）交点 $H$ 将路线分成五边形 $ABCHG$ 和四边形 $EFHD$。$H$ 在五边形的内角为凹角，与四边形的 $H$ 内角互补成一周，故原七角和为 $540^\\circ+360^\\circ-360^\\circ=540^\\circ$。\n（2）沿所列顶点路径，每处均作同向转弯，方向转过两周。以水平向右为基准，在 $G,A$ 两处由一侧转过该方向，故角和为 $7\\cdot180^\\circ-720^\\circ=540^\\circ$。\n（3）沿 $1,5,6,7,2,3,4,1$ 每处仍同向转弯，方向在 $6,4$ 两处越过水平向右方向，共转两周。所以标角和为 $7\\cdot180^\\circ-720^\\circ=540^\\circ$。",
+      "answer": "（1）$540^\\circ$。\n（2）$540^\\circ$。\n（3）$540^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 32 页",
+      "image_path": "./assets/images/vol3/lec02/w18.webp"
+    },
+    {
+      "id": "w19",
+      "title": "习题 4 · 交叉路线分解成七边形与两个三角形",
+      "stem": "如图，求 $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G+\\angle H+\\angle I$ 的值。图中折线按字母顺序连接，$BC$ 与 $DE$ 相交，$FG$ 与 $HI$ 相交。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "把两处交叉点分别看作一个内部三角形的尖端。",
+      "level2_hint": "分离的外部多边形在这两个交点处各有一个凹角。",
+      "level3_solution": "记 $P=BC\\cap DE,Q=FG\\cap HI$。图可拆成七边形 $ABPEFQI$ 与两个三角形 $PCD,QGH$。七边形在 $P,Q$ 为凹角，分别与对应三角形在 $P,Q$ 的内角相加为 $360^\\circ$。因此原来九个角的和等于这些多边形的内角总和减去两周，即 $(7-2)180^\\circ+2\\cdot180^\\circ-2\\cdot360^\\circ=540^\\circ$。",
+      "answer": "$540^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 32 页",
+      "image_path": "./assets/images/vol3/lec02/w19.webp"
+    },
+    {
+      "id": "w20",
+      "title": "习题 5 · 一内一外的两种交换方式",
+      "stem": "如右图所示，在 $\\triangle ABC$ 中，$CD,BE$ 是外角平分线，$BD,CE$ 是内角平分线，$BE,CE$ 交于 $E$，$BD,CD$ 交于 $D$，试探索 $\\angle D$ 与 $\\angle E$ 的关系。图中 $BC$ 延长线两端为 $F,G$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "每个新三角形里都用了一个内角和一个外角的半角。",
+      "level2_hint": "在 $D$ 或 $E$ 所在的三角形用外角定理。",
+      "level3_solution": "设 $b=\\angle ABC,c=\\angle ACB$。在 $\\triangle BCD$ 中，$\\angle DBC=b/2$，$\\angle DCG=(180^\\circ-c)/2$，用外角定理得 $\\angle BDC=\\angle DCG-\\angle DBC=(180^\\circ-b-c)/2$。对 $\\triangle BCE$，同理由外角 $\\angle EBF=(180^\\circ-b)/2$ 减去 $\\angle BCE=c/2$，也得到 $\\angle BEC=(180^\\circ-b-c)/2$。两角均为 $\\angle A/2$。",
+      "answer": "$\\angle D=\\angle E=\\frac12\\angle A$。",
+      "related_ids": [
+        "v02",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 33 页",
+      "image_path": "./assets/images/vol3/lec02/w20.webp"
+    },
+    {
+      "id": "w21",
+      "title": "习题 6 · 三段延长线上的等角消元",
+      "stem": "如图所示，已知 $\\triangle ABC$，延长 $CA,AB,BC$ 到 $D,E,F$，连接 $DE,EF,FD$，使得 $\\angle AED=\\angle BFE=\\angle CDF$。若 $\\angle ABC=60^\\circ,\\angle DFE=50^\\circ$，求 $\\angle BAC$ 及 $\\angle EDF$ 的度数。图中原三角形在 $\\triangle DEF$ 内部。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "给三个相等角命名，写出 $F$ 处大角的两个部分。",
+      "level2_hint": "在 $\\triangle CDF$ 与 $\\triangle BEF$ 分别使用内角和，公共角会消去。",
+      "level3_solution": "设 $\\angle BAC=a$，三个相等角为 $t$。则 $\\angle ACB=120^\\circ-a$，$\\angle DCF=180^\\circ-\\angle ACB=60^\\circ+a$。由三角形 $CDF$，$\\angle DFC=120^\\circ-a-t$，加上 $\\angle CFE=t$ 给 $50^\\circ=120^\\circ-a$，故 $a=70^\\circ$。又 $\\angle EBF=120^\\circ$，在 $\\triangle BEF$ 得 $\\angle BEF=60^\\circ-t$。加上 $\\angle AED=t$ 得 $\\angle DEF=60^\\circ$，于是 $\\angle EDF=180^\\circ-60^\\circ-50^\\circ=70^\\circ$。",
+      "answer": "$\\angle BAC=70^\\circ$，$\\angle EDF=70^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 33 页",
+      "image_path": "./assets/images/vol3/lec02/w21.webp"
+    },
+    {
+      "id": "w22",
+      "title": "练习 1 · 等差三边与高的比值",
+      "stem": "在不等边三角形中，如果有一条边长等于另两条边长的平均值，那么最大边上的高与最小边上的高的比值 $k$ 的取值范围是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "把三条边写成公差为正的等差数列。",
+      "level2_hint": "高的比值等于对应边长的反比，用三角不等式限制公差。",
+      "level3_solution": "三边由小到大可写作 $a,a+d,a+2d$，其中 $a,d>0$。三角不等式化为 $a+(a+d)>a+2d$，即 $d<a$。高与对应底边成反比，故 $k=a/(a+2d)$，因 $0<d/a<1$ 而有 $1/3<k<1$。反过来每个此范围内的 $k$ 给出 $d/a=(1/k-1)/2\\in(0,1)$，可构造对应三边。",
+      "answer": "$\\frac13<k<1$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 34 页",
+      "image_path": "./assets/images/vol3/lec02/w22.webp"
+    },
+    {
+      "id": "w23",
+      "title": "练习 2 · 分别在中线两侧使用三角不等式",
+      "stem": "已知如图，$\\triangle ABC$ 中 $M$ 为 $BC$ 中点，求证 $AM+BM>\\frac12(AB+AC)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "把中线两边的小三角形分别列出。",
+      "level2_hint": "相加后把 $CM$ 换成 $BM$。",
+      "level3_solution": "在不共线的三点 $A,B,M$ 中，$AB<AM+BM$；同理 $AC<AM+CM$。两式相加得到 $AB+AC<2AM+BM+CM$。由于 $BM=CM$，这就化为 $AB+AC<2(AM+BM)$，除以 $2$ 即得结论。",
+      "answer": "$AM+BM>\\frac12(AB+AC)$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 34 页",
+      "image_path": "./assets/images/vol3/lec02/w23.webp"
+    },
+    {
+      "id": "w24",
+      "title": "练习 3 · 极值角差约束下任一角的范围",
+      "stem": "已知三角形有一个内角是 $(180-x)^\\circ$，最大角与最小角之差是 $24^\\circ$，求 $x$ 的取值范围。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "所给内角可能是最小、中间或最大角。",
+      "level2_hint": "给最小角设一个参数，再由排序求它的区间。",
+      "level3_solution": "以度数计，设最小角为 $m$，最大角为 $m+24$，中间角为 $156-2m$。由 $m\\le156-2m\\le m+24$ 得 $44\\le m\\le52$。因此最小角遍历 $[44,52]$，中间角遍历 $[52,68]$，最大角遍历 $[68,76]$，三段合成 $[44,76]$。因 $180-x$ 是任一个角，取补后得 $104\\le x\\le136$，两端有两个角并列。",
+      "answer": "$104\\le x\\le136$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 34 页",
+      "image_path": "./assets/images/vol3/lec02/w24.webp"
+    },
+    {
+      "id": "w25",
+      "title": "练习 4 · 三个复杂图形的尖角与多边形和",
+      "stem": "（1）如图，$\\angle1=27.5^\\circ,\\angle2=95^\\circ,\\angle3=38.5^\\circ$，则 $\\angle4$ 的大小为____。图中 $D$ 在 $AB$ 上，$E$ 在 $AC$ 上，$CD,BE$ 相交。\n（2）如图，$\\angle A+\\angle B+\\angle C+\\angle D+\\angle E=$____。折线依次为 $A,B,C,D,E,A$。\n（3）如图，$\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F+\\angle G+\\angle H+\\angle I+\\angle J=$____。折线按字母顺序闭合，$FG,IJ$ 相交。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "第一图把交点旁的角放到一个小三角形里。",
+      "level2_hint": "第二图追踪转角，第三图拆成一个凹多边形与一个小多边形。",
+      "level3_solution": "（1）设 $O=BE\\cap CD$。在 $\\triangle BDO$ 中，$\\angle BDO=180^\\circ-95^\\circ-38.5^\\circ=46.5^\\circ$。这个角是 $\\triangle ADC$ 在 $D$ 的外角，所以 $\\angle4=46.5^\\circ-27.5^\\circ=19^\\circ$。\n（2）循五顶点走，各处均同向转弯，方向在 $B,E$ 两处越过竖直向上方向，故走完共转两周。五个小角分别与该处转角互补，角和为 $5\\cdot180^\\circ-720^\\circ=180^\\circ$。\n（3）设 $P=FG\\cap IJ$。路线拆成八边形 $ABCDEFPJ$ 和四边形 $PGHI$。$P$ 在八边形中是凹内角，与四边形在 $P$ 的对应角相加为一周。故十个标角和为 $6\\cdot180^\\circ+2\\cdot180^\\circ-360^\\circ=1080^\\circ$。",
+      "answer": "（1）$19^\\circ$。\n（2）$180^\\circ$。\n（3）$1080^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 35 页",
+      "image_path": "./assets/images/vol3/lec02/w25.webp"
+    },
+    {
+      "id": "w26",
+      "title": "练习 5 · 借相等的半径比较斜边",
+      "stem": "已知如图，在 $\\triangle ABC$ 中取一点 $P$，使得 $CP=CB$，求证 $AB>AP$。图中 $P$ 在三角形内部。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "目标不等式两边可同时加上一个相等的长度。",
+      "level2_hint": "延长 $AP$ 交对边 $BC$，用折线短于三角形外侧两边的结论。",
+      "level3_solution": "延长 $AP$ 交 $BC$ 于 $Q$。在 $\\triangle PQC$ 中 $PC<PQ+QC$，在 $\\triangle ABQ$ 中 $AQ<AB+BQ$。所以 $AP+PC<AP+PQ+QC=AQ+QC<AB+BQ+QC=AB+BC$。因 $PC=BC$，两边减去该相同长度，就得到 $AP<AB$。",
+      "answer": "$AB>AP$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 35 页",
+      "image_path": "./assets/images/vol3/lec02/w26.webp"
+    },
+    {
+      "id": "v01",
+      "title": "非退化边长的整数枚举",
+      "stem": "三角形两边为 $7,11$，第三边是整数，求最小与最大值。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "用已知两边的差与和作为开区间端点。",
+      "level2_hint": "恰好达到端点时三点共线。",
+      "level3_solution": "设第三边为 $x$。三角不等式要求 $11-7<x<11+7$，即 $4<x<18$。在这个开区间中最小整数是 $5$，最大整数是 $17$，二者都能组成真正的三角形。",
+      "answer": "最小 $5$，最大 $17$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "内角平分线交角的反推",
+      "stem": "在 $\\triangle ABC$ 中，$B,C$ 的内角平分线交于 $I$，$\\angle BIC=122^\\circ$，求 $\\angle A$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "将 $I$ 处角写成两底角的剩余角。",
+      "level2_hint": "两个半角相加等于 $(180^\\circ-\\angle A)/2$。",
+      "level3_solution": "在 $\\triangle BIC$ 中，两个底角之和是 $(\\angle B+\\angle C)/2=(180^\\circ-\\angle A)/2$。因此 $\\angle BIC=90^\\circ+\\angle A/2$。代入 $122^\\circ$，减去 $90^\\circ$ 并乘 $2$ 得 $\\angle A=64^\\circ$。",
+      "answer": "$64^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "凹多边形的两个缺口",
+      "stem": "一个非自交六边形有两个凹角，相应外侧小角分别是 $72^\\circ,108^\\circ$，求其余四个内角之和。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "外侧小角与凹的内角合成一周。",
+      "level2_hint": "先算六边形内角和，再减去两个凹内角。",
+      "level3_solution": "凹内角分别为 $360^\\circ-72^\\circ=288^\\circ$ 和 $360^\\circ-108^\\circ=252^\\circ$。六边形内角和是 $4\\cdot180^\\circ=720^\\circ$，所以其余四角的和为 $720^\\circ-288^\\circ-252^\\circ=180^\\circ$。",
+      "answer": "$180^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "等腰三角形的底腰互换",
+      "stem": "等腰三角形两边长为 $4,7$，求所有可能的周长。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "分别判断较小边作腰、较大边作腰。",
+      "level2_hint": "检验每组三边的严格三角不等式。",
+      "level3_solution": "若腰长为 $4$，三边为 $4,4,7$，有 $4+4>7$，周长为 $15$。若腰长为 $7$，三边为 $4,7,7$，也满足严格三角不等式，周长为 $18$。两种腰长已经穷尽。",
+      "answer": "$15$ 或 $18$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "最短边给定时的周长区间",
+      "stem": "三角形最长边固定为 $13$，最短边固定为 $5$，求周长范围。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "第三边必须同时满足排序条件和三角不等式。",
+      "level2_hint": "对第三边设元，先求下界。",
+      "level3_solution": "设第三边为 $x$，排序给 $5\\le x\\le13$；严格三角不等式 $5+x>13$ 又给 $x>8$。所以 $x\\in(8,13]$，周长 $L=18+x$，范围为 $(26,31]$。该范围中所有 $x$ 都满足两项限制。",
+      "answer": "$26<L\\le31$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "不等边三角形的整数高",
+      "stem": "不等边三角形的两条高分别为 $6,15$，第三条高是整数。求其可能值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "把三条高的倒数视为与边长成比例的三条数。",
+      "level2_hint": "用两已知倒数的差与和夹住第三个倒数。",
+      "level3_solution": "设第三条高为 $h$，由面积公式，$1/6,1/15,1/h$ 必须能组成三角形。因此 $1/10<1/h<7/30$，即 $30/7<h<10$。整数候选为 $5,6,7,8,9$，其中 $6$ 会让两条对应边等长，须排除。其余倒数组成三角形后整体缩放可使指定的两个高度分别为 $6,15$。",
+      "answer": "$5,7,8,9$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "由顶角求外角平分线交角",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A=74^\\circ$，$B,C$ 的外角平分线相交于 $J$，求较小的 $\\angle BJC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "在以 $BC$ 为底的新三角形中，两个底角是原来外角的一半。",
+      "level2_hint": "先求两底角的和，再从 $180^\\circ$ 中减去。",
+      "level3_solution": "两邻底角总和为 $((180^\\circ-\\angle B)+(180^\\circ-\\angle C))/2$。因为 $\\angle B+\\angle C=106^\\circ$，新两底角和为 $127^\\circ$。新三角形内角和是 $180^\\circ$，所以顶角为 $53^\\circ$。",
+      "answer": "$53^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "一内一外角平分线的交角",
+      "stem": "$\\triangle ABC$ 的 $\\angle A=48^\\circ$。$B$ 的内角平分线与 $C$ 处以 $BC$ 的延长线作边的外角平分线交于 $P$，求 $\\angle BPC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "在新三角形中，$C$ 点外角等于另两个内角之和。",
+      "level2_hint": "先将原 $C$ 外角写成 $\\angle A+\\angle B$，再把对应半角相减。",
+      "level3_solution": "设 $BC$ 延长至 $D$，则 $\\angle ACD=\\angle A+\\angle B$。故 $\\angle PCD=(\\angle A+\\angle B)/2$，而 $\\angle PBC=\\angle B/2$。在 $\\triangle BPC$ 中，$C$ 处的外角 $\\angle PCD$ 等于不相邻的两个内角之和，所以 $\\angle BPC=\\angle PCD-\\angle PBC=\\angle A/2=24^\\circ$。",
+      "answer": "$24^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "两种平分线交角之比反求顶角",
+      "stem": "在 $\\triangle ABC$ 中，$B,C$ 的内角平分线交于 $I$，它们的外角平分线交于 $J$。若 $\\angle BIC:\\angle BJC=5:3$，求 $\\angle A$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "两个交角分别比 $90^\\circ$ 大、小同一个角度。",
+      "level2_hint": "设半顶角为 $t$，用比例式求 $t$。",
+      "level3_solution": "设 $t=\\angle A/2$。在 $\\triangle BIC,\\triangle BJC$ 用各底角的半角条件，可得 $\\angle BIC=90^\\circ+t$，$\\angle BJC=90^\\circ-t$。由 $3(90^\\circ+t)=5(90^\\circ-t)$ 得 $8t=180^\\circ$，所以 $\\angle A=45^\\circ$。",
+      "answer": "$45^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "单一凹角的五边形",
+      "stem": "一个简单五边形恰有一个凹内角，其对应外侧小角为 $95^\\circ$。求其余四个内角的和。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "凹内角和外侧小角合为整周。",
+      "level2_hint": "五边形可分成三个三角形，内角总和为 $540^\\circ$。",
+      "level3_solution": "该顶点的内角等于 $360^\\circ-95^\\circ=265^\\circ$。任意简单五边形内角和是 $3\\cdot180^\\circ=540^\\circ$，因此剩余四个内角相加为 $540^\\circ-265^\\circ=275^\\circ$。",
+      "answer": "$275^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "宁选最小角作未知数",
+      "stem": "一个三角形的三个角从小到大构成公差为 $18^\\circ$ 的等差数列，求三个角。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "写成相邻差都是同一个常数的形式。",
+      "level2_hint": "三个角总和是 $180^\\circ$。",
+      "level3_solution": "设最小角为 $a$，另两角分别为 $a+18^\\circ,a+36^\\circ$。内角和给 $3a+54^\\circ=180^\\circ$，故 $a=42^\\circ$。代回可知另两角为 $60^\\circ,78^\\circ$，它们均为正且符合角差。",
+      "answer": "$42^\\circ,60^\\circ,78^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "八顶点同向转弯的总周数",
+      "stem": "一条闭合折线有八个角，每处均同向转弯，从头走到尾累计转过 $1080^\\circ$。若其中七个较小夹角都为 $40^\\circ$，求另一个顶点的较小夹角。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "多边形追角"
+      ],
+      "level1_hint": "较小夹角与每次转弯量互补。",
+      "level2_hint": "先用总转量算八角和，再减去七个已知的角。",
+      "level3_solution": "每个转角是对应夹角的补角，故八角和与总转角相加为 $8\\cdot180^\\circ=1440^\\circ$。转量给定为 $1080^\\circ$，八角和为 $360^\\circ$。去掉七个 $40^\\circ$，所求角为 $80^\\circ$。",
+      "answer": "$80^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "最长边与三点距离和的最优上界",
+      "stem": "固定非退化三角形 $ABC$，其中 $AB$ 为最长边，$AC\\ge BC$。求内部点 $P$ 的 $PA+PB+PC$ 的上确界，证明并说明内部能否取到。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "三角边长"
+      ],
+      "level1_hint": "比较三个顶点处的距离和。",
+      "level2_hint": "先将内部点表示为顶点与对边上一点的凸组合，再对每段长使用三角不等式。",
+      "level3_solution": "令射线 $AP$ 与 $BC$ 交于 $D$。记 $t=AP/AD$ 和 $s=BD/BC$，两者都在 $(0,1)$。对固定点 $X$，因为 $\\overrightarrow{XP}=(1-t)\\overrightarrow{XA}+t\\overrightarrow{XD}$，三角不等式给 $XP\\le(1-t)XA+tXD$；同理 $XD\\le(1-s)XB+sXC$。将三式对 $X=A,B,C$ 相加，所得上界是三个顶点处距离和的加权平均，不超过 $AB+AC$。取 $X=B$ 时，$\\overrightarrow{BA},\\overrightarrow{BD}$ 不共线且 $0<t<1$，所以第一个估计严格，任何内部点都取不到。让 $P$ 沿一条内部射线趋近 $A$，三段长连续，和趋近 $AB+AC$，故该上界正是上确界。",
+      "answer": "上确界为 $AB+AC$，任何内部点都不能取到。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "内外角平分线的不变量及反算",
+      "stem": "在任意非退化 $\\triangle ABC$ 中，$I$ 为 $B,C$ 两个内角平分线的交点，$J$ 为 $B,C$ 两个外角平分线的交点。证明 $\\angle BIC+\\angle BJC$ 恒定。若 $\\angle BIC$ 是 $\\angle BJC$ 的三倍，求 $\\angle A$。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "角平分线"
+      ],
+      "level1_hint": "两组新三角形的角平分线分别平分内角与补角。",
+      "level2_hint": "将内外平分线交角都表示为同一个顶角的函数。",
+      "level3_solution": "记 $\\angle A=a$。在 $\\triangle BIC$ 中，两底角之和为 $(180^\\circ-a)/2$，所以 $\\angle BIC=90^\\circ+a/2$。在 $\\triangle BJC$ 中，两底角之和为反向外角的一半之和 $(180^\\circ+a)/2$，所以 $\\angle BJC=90^\\circ-a/2$。相加恒为 $180^\\circ$。若前者为后者的三倍，则 $90^\\circ+a/2=270^\\circ-3a/2$，解得 $a=90^\\circ$，在非退化范围内。",
+      "answer": "和恒为 $180^\\circ$，给定比例时 $\\angle A=90^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "追内外角并核定凹角与转角周数",
+      "when": "遇到外角、星形折线、凹多边形或多个角的等式时。",
+      "content": "先确定所指的是三角形内角、凹顶点大于 $180^\\circ$ 的内角，还是绘出的较小角。交叉图可拆为简单多边形，借对顶角替换交点角。也可沿闭合折线走，将转角写成夹角的有符号补角，并按连续方向跨越同一基准的次数计算净转周数。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h13",
+        "w05",
+        "w06",
+        "w12",
+        "w13",
+        "w14",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w21",
+        "w24",
+        "w25",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "严格三角不等式与相似缩放",
+      "when": "涉及边长、周长、等腰分类、距离和上界或底与高成反比时。",
+      "content": "给两边时，第三边严格介于差的绝对值与和之间。等腰需检查哪条边可以作腰。多个距离比较时用交点把长边拆成小段后相加；固定面积给出各底边与高的乘积相等，可对高的倒数使用三角不等式。临界相等通常意味着退化，须核对点是否允许取到边或端点。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h05",
+        "h14",
+        "h15",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w15",
+        "w22",
+        "w23",
+        "w26",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "将交角化为两个已知半角",
+      "when": "题目给两个内角平分线、两个外角平分线或一内一外交于一点时。",
+      "content": "确定两半角用的是原内角还是原外角，再在以原两顶点为底边的新三角形中列角和。两内角平分线的相应交角为 $90^\\circ+\\angle A/2$，两外角为 $90^\\circ-\\angle A/2$，一内一外为 $\\angle A/2$。逐次构造时可重复同一个减半等式。",
+      "question_ids": [
+        "h06",
+        "h07",
+        "h08",
+        "w07",
+        "w20",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    }
+  ]
+}

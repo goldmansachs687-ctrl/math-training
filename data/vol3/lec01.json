@@ -1,0 +1,2161 @@
+{
+  "id": "lec01",
+  "title": "几何命题与推理证明",
+  "handout_summary": [
+    {
+      "title": "明确量词，逐向检查命题",
+      "content": "先指出变量的范围，分清祈使、疑问、开放式和可判真假的陈述。将前件与后件分开，按“交换、分别否定、分别否定再交换”写三种命题。原命题和逆否命题同真同假。证明充分或必要时分别验证两个方向，做不到的一向给出具体反例。全称命题的否定为至少一例违反；“且”和“或”互换后还要分别否定成分。"
+    },
+    {
+      "title": "过折点作平行线或累计有向转角",
+      "content": "过折点作与所给线平行的辅助线，用内错角和同旁内角分拆折角。斜射线在基准线同侧时取差，异侧时取和，必要时先取补角。对多折点，转角大小是 $180^\\circ$ 减较小夹角，顺逆转分别取正负，比较首末方向，并确认有没有额外绕行。"
+    },
+    {
+      "title": "数轴坐标与共同角度基准",
+      "content": "用坐标差的绝对值表示距离，中点位置取两个坐标的平均数。未知点到定点的距离给出左右两种位置，逐一核对。角度问题可统一从一条固定射线量起，优先比较相邻射线。度、分、秒按 $60$ 进退位。"
+    },
+    {
+      "title": "先确定截线，再识别角的相对位置",
+      "content": "先找两角共有的截线，再检查它们相对于截线在同侧还是异侧，且是否处于两交点之间。被截线平行时，同位角或内错角相等，同旁内角互补；各自的逆命题也成立。计数时对每条截线分别枚举被截的两线。"
+    },
+    {
+      "title": "先数点对或线对，再处理重合",
+      "content": "将每对点或直线作为起始计数。同一直线上的几个点可能产生同一条线；同点相交的几对直线可能产生同一个交点。平行线不产生交点。构造时可分平行组，按组间乘积计数，并检查没有额外的三线共点。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-preview",
+      "book": "workbook",
+      "title": "预习模块",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 3,
+              "text": "第 1 讲　几何命题与推理证明"
+            },
+            {
+              "page": 3,
+              "image_path": "./assets/images/vol3/lec01/workbook-title.webp",
+              "caption": "练习册第 1 讲题扉"
+            }
+          ]
+        },
+        {
+          "id": "preview-lines",
+          "title": "一、点与线",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "预习模块\n几何图形的基本要素：点、线、面\n点没有大小，线没有粗细，面没有厚薄。\n\n一、点与线\n表头：定义／示例剖析。\n直线：能够向两端无限延伸的线。\n① 用两个大写字母来表示，这两个大写字母表示直线上的点，不分先后顺序，如图（1）直线 $AB$，也可以写作直线 $BA$。\n② 用一个小写字母来表示，如直线 $l$，如图（2）。\n射线：直线上的一点和这点一旁的部分叫射线，这个点叫做射线的端点。\n① 用两个大写字母来表示。第一个大写字母表示射线的端点，第二个大写字母表示射线上的点。如射线 $OA$，如图（3），但不能写作射线 $AO$。\n② 用一个小写字母来表示，如射线 $l$，如图（4）。\n线段：直线上两点和中间的部分叫线段，这两个点叫线段的端点。\n① 用两个大写字母来表示，这两个大写字母表示线段的两个端点，无先后顺序之分。如线段 $AB$，如图（5），也可以写作线段 $BA$。\n② 也可以用一个小写字母来表示：如线段 $l$，如图（6）。\n公理：① 经过两点有且只有一条直线，也称为“两点确定一条直线”。② 两点之间的连线中，线段最短，简称“两点之间，线段最短”。\n中点：把线段分成两条相等的线段的点叫做这条线段的中点。\n如图（7），点 $O$ 是线段 $AB$ 的中点，记为：$AO=BO=\\frac12AB$。"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol3/lec01/preview-lines-a.webp",
+              "caption": "直线、射线两行原图"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol3/lec01/preview-lines-b.webp",
+              "caption": "线段、公理、中点三行原图"
+            }
+          ]
+        },
+        {
+          "id": "preview-angles",
+          "title": "二、角",
+          "blocks": [
+            {
+              "page": 5,
+              "text": "二、角\n角的定义\n定义 1：有公共端点的两条射线组成的图形叫角，这个公共端点是角的顶点，这两条射线是角的两条边。\n定义 2：角由一条射线绕着它的端点旋转到另一个位置所成的图形，处于初始位置的那条射线叫做角的始边，终止位置的那条射线叫做角的终边。\n注意点：角的两条边是射线，是无限延伸的。\n角的表示方法\n① 用三个大写字母来表示，顶点一定要写在中间，如图（1），可记为 $\\angle BOA$，但不能写成 $\\angle BAO$ 或 $\\angle ABO$。\n② 用一个大写字母来表示，这个大写字母一定要表示角的顶点，而且以它为顶点的角有且只有一个。如图（2）。\n③ 用数字来表示角，如图（3）。\n④ 用希腊字母来表示角，如图（4）。\n图（1）至（4）依次标出 $\\angle AOB,\\angle A,\\angle1,\\angle\\alpha$。\n\n角的相关计算\n1 度＝60 分（$1^\\circ=60'$），1 分＝60 秒（$1'=60''$），1 周角＝$360^\\circ$，1 平角＝$180^\\circ$，1 直角＝$90^\\circ$。\n1 周角＝2 平角，1 平角＝2 直角。\n\n余角与补角\n互为补角定义：如果两个角的和是 $\\angle MON=180^\\circ$，那么这两个角互为补角，简称互补。\n如图（5）：直线 $AB$，$\\angle1+\\angle2=180^\\circ$，所以 $\\angle1$ 与 $\\angle2$ 互补。反之，因为 $\\angle1$ 与 $\\angle2$ 互补，所以 $\\angle1+\\angle2=180^\\circ$。图中 $A,O,B$ 共线，$OC$ 把平角分成 $\\angle2$ 和 $\\angle1$。\n互为余角定义：如果两个锐角的和是 $90^\\circ$，那么这两个角互为余角，简称互余。\n如图（6）：$\\angle1+\\angle2=90^\\circ$，所以 $\\angle1$ 与 $\\angle2$ 互余。反之，因为 $\\angle1$ 与 $\\angle2$ 互余，所以 $\\angle1+\\angle2=90^\\circ$。图中 $OA\\perp OB$，$OC$ 把直角分成 $\\angle2$ 和 $\\angle1$。\n角平分线：从一个角的顶点出发的一条射线，如果把这个角分成两个相等的角，这条射线就叫这个角的平分线。\n如图（7）：射线 $OC$ 是 $\\angle AOB$ 的角平分线，则 $\\angle1=\\angle2=\\frac12\\angle AOB$。"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol3/lec01/preview-angles-a.webp",
+              "caption": "角的定义、表示方法、单位换算原图"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol3/lec01/preview-angles-b.webp",
+              "caption": "余角、补角、角平分线原图"
+            },
+            {
+              "page": 5,
+              "note": "编校说明：互补的条件是两个角的度数之和为 $180^\\circ$。定义无需指定 $\\angle MON$，两角也无需相邻。"
+            }
+          ]
+        },
+        {
+          "id": "preview-intersect",
+          "title": "三、平面内两条直线位置关系",
+          "blocks": [
+            {
+              "page": 6,
+              "text": "三、平面内两条直线位置关系：\n① 相交：1 个公共点（两条直线相交，有且只有一个交点。）\n② 平行：0 个公共点。\n\n（1）两条直线相交：\n表头：图形／位置关系／定义／示例剖析。图中直线 $AB$、$CD$ 相交于 $O$，四个角依次标为 $\\angle1,\\angle2,\\angle3,\\angle4$。\n邻补角：互为邻补角的两个角有一条公共边，它们的另一条边互为反向延长线。注意互为邻补角与互为补角的区别！\n示例：$\\angle1$ 与 $\\angle2$，$\\angle2$ 与 $\\angle3$，$\\angle3$ 与 $\\angle4$，$\\angle4$ 与 $\\angle1$。\n对顶角：互为对顶角的两个角有一个公共顶点，并且角的两边互为反向延长线。性质：对顶角相等。\n示例：$\\angle1$ 与 $\\angle3$，$\\angle2$ 与 $\\angle4$。\n\n（2）三线八角：\n如图，在平面内，直线 $l$ 与直线 $a,b$ 分别相交于点 $P,Q$，可称为“直线 $a,b$ 被直线 $l$ 所截”，得到八个角，直线 $l$ 叫做截线。这八个角中，每两个角之间的位置关系除了对顶角与邻补角之外，还有：\n表头：位置关系／定义／示例剖析。\n同位角：两个角都在截线 $l$ 的同旁，且分别处在直线 $a,b$ 的同侧。例：$\\angle1$ 与 $\\angle5$，$\\angle2$ 与 $\\angle6$，$\\angle3$ 与 $\\angle7$，$\\angle4$ 与 $\\angle8$。\n内错角：两个角在截线 $l$ 的两旁，且都在直线 $a,b$ 之间。例：$\\angle2$ 与 $\\angle8$，$\\angle3$ 与 $\\angle5$。\n同旁内角：两个角都在截线 $l$ 的同旁，且都在直线 $a,b$ 之间。例：$\\angle2$ 与 $\\angle5$，$\\angle3$ 与 $\\angle8$。"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol3/lec01/preview-intersect-a.webp",
+              "caption": "相交、平行和邻补角、对顶角原图"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol3/lec01/preview-intersect-b.webp",
+              "caption": "三线八角及组对原图"
+            },
+            {
+              "page": 6,
+              "note": "编校说明：开头的分类以同一平面内两条不同直线为对象。如果两条直线重合，会有无穷多个公共点。"
+            }
+          ]
+        },
+        {
+          "id": "preview-parallel",
+          "title": "三、平面内两条直线位置关系（续）",
+          "blocks": [
+            {
+              "page": 7,
+              "text": "（3）平行线：\n表头：定义／示例剖析。\n平行线的概念：在同一平面内，永不相交的两条直线称为平行线。用“$\\parallel$”表示。示例：$a\\parallel b,AB\\parallel CD$ 等。\n平行公理：经过直线外一点，有且只有一条直线与这条直线平行。示例：过直线 $a$ 外一点 $A$ 作 $b\\parallel a,c\\parallel a$，则 $b$ 与 $c$ 重合。图中 $A$ 标在重合的 $b(c)$ 上。\n平行公理推论：如果两条直线都和第三条直线平行，那么这两条直线也互相平行。示例：图中 $c,b,a$ 为不同直线，若 $b\\parallel a,c\\parallel a$，则 $b\\parallel c$。\n平行线的性质：两直线平行，同位角相等；两直线平行，内错角相等；两直线平行，同旁内角互补。示例：若 $a\\parallel b$，则 $\\angle1=\\angle2$；若 $a\\parallel b$，则 $\\angle2=\\angle3$；若 $a\\parallel b$，则 $\\angle3+\\angle4=180^\\circ$。\n平行线的判定：同位角相等，两直线平行；内错角相等，两直线平行；同旁内角互补，两直线平行。示例：若 $\\angle1=\\angle2$，则 $a\\parallel b$；若 $\\angle2=\\angle3$，则 $a\\parallel b$；若 $\\angle3+\\angle4=180^\\circ$，则 $a\\parallel b$。\n两幅截线图标号相同：$\\angle1$ 在上交点右上方，$\\angle3$ 在上交点左下方，$\\angle2$、$\\angle4$ 依次在下交点右上及左上方。"
+            },
+            {
+              "page": 7,
+              "image_path": "./assets/images/vol3/lec01/preview-parallel-a.webp",
+              "caption": "平行线的概念、公理和推论原图"
+            },
+            {
+              "page": 7,
+              "image_path": "./assets/images/vol3/lec01/preview-parallel-b.webp",
+              "caption": "平行线的性质和判定原图"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "chapter08",
+      "book": "handout",
+      "kind": "map",
+      "title": "第八章　三角形篇章",
+      "blocks": [
+        {
+          "page": 5,
+          "text": "8 Triangle\n第八章　三角形篇章\n第01讲　几何命题与推理证明\n第02讲　三角形的性质\n第03讲　全等三角形的性质和判定\n第04讲　全等三角形辅助线初步\n第05讲　与角平分线相关的全等模型\n第06讲　全等三角形综合\n第07讲　面积问题和面积方法"
+        },
+        {
+          "page": 5,
+          "image_path": "./assets/images/vol3/lec01/chapter08.webp",
+          "caption": "第八章　三角形篇章"
+        }
+      ]
+    },
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 6,
+          "text": "第 1 讲　几何命题与推理证明\n知识互联网\n几何命题与推理证明，下分「命题与逻辑连接词」「四种命题之间的关系」「平行线的模型与构造」。"
+        },
+        {
+          "page": 6,
+          "image_path": "./assets/images/vol3/lec01/map01.webp",
+          "caption": "知识互联网"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　命题与逻辑连接词",
+      "blocks": [
+        {
+          "page": 7,
+          "text": "思维探究训练\n板块一　命题与逻辑连接词\n知识导航\n\n一、命题\n用语言、符号或式子表达的，能够判断真假的语句叫做命题，一般可以用一个小写英文字母表示，如 $p,q,r,\\ldots$。其中判断为真的命题叫做真命题，判断为假的命题叫做假命题。\n一般来说，命题是陈述句，祈使句与疑问句都不是命题。\n例：下面是命题的有 $\\underline{\\hspace{1cm}}$。\n① 求证：$\\sqrt3$ 是无理数；\n② 对任意实数 $x$，有 $x^2+4x+4\\ge0$；\n③ 你是初一的学生吗？\n④ 一个正整数不是质数就是合数。\n解：① 祈使句，不是命题。\n② 真命题；\n③ 是疑问句，不涉及真假，不是命题。\n④ 是假命题，正整数 1 既不是质数，也不是合数。\n\n二、逻辑联结词：且（$\\land$）、或（$\\lor$）、非（$\\neg$）。\n1. 且：用逻辑联结词“且”把命题 $p$ 和 $q$ 联结起来，就得到一个新命题，记作 $p\\land q$，读作“$p$ 且 $q$”。只有 $p,q$ 都是真命题时，$p\\land q$ 才是真命题。只要 $p,q$ 中有假命题，$p\\land q$ 就是假命题。\n2. 或：用逻辑联结词“或”把命题 $p$ 或 $q$ 联结起来，就得到一个新命题，记作 $p\\lor q$，读作“$p$ 或 $q$”。如果 $p,q$ 两个命题中，至少有一个是真命题（包括：$p$ 对 $q$ 错，$p$ 错 $q$ 对，$p$ 对 $q$ 对），则 $p\\lor q$ 是真命题。如果 $p\\lor q$ 是假命题，则 $p,q$ 一定都是假命题。\n3. 非：一般地，对命题 $p$ 加以否定，就得到一个新的命题，记作 $\\neg p$，读作“非 $p$”或“$p$ 的否定”。\n（1）$p$ 与 $\\neg p$ 的真假性一定不同。$p$ 真，则 $\\neg p$ 假；$p$ 假，则 $\\neg p$ 真。\n（2）$\\neg(\\neg p)=p$ 成立，即双重否定等于肯定。\n4. 不含逻辑联结词的命题称为简单命题。含有逻辑联结词的命题称为复合命题。\n（1）复合命题的真假判断有真值表如下：\n表头依次是 $p,q,p\\land q,p\\lor q,\\neg p$。\n真，真，真，真，假。\n真，假，假，真，假。\n假，真，假，真，真。\n假，假，假，假，真。\n（2）常用的下面词语与它的否定词：\n正面词语／否定：等于／不等于，大于／不大于，小于／不小于，是／不是，都是／不都是，都不是／至少有一个是，至少有一个／一个也没有，至多有一个／至少有两个。"
+        },
+        {
+          "page": 7,
+          "image_path": "./assets/images/vol3/lec01/guide01.webp",
+          "caption": "板块一　命题与逻辑连接词"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　四种命题之间的关系",
+      "blocks": [
+        {
+          "page": 9,
+          "text": "板块二　四种命题之间的关系\n知识导航\n1. 命题的四种形式：\n命题“如果 $p$，则 $q$”是由条件 $p$ 和结论 $q$ 组成的，对 $p,q$ 进行“换位”和“换质（否定）”后，可以构成四种不同形式的命题。\n（1）原命题：如果 $p$，则 $q$；\n（2）原命题的逆命题：如果 $q$，则 $p$；\n（3）原命题的否命题：如果非 $p$，则非 $q$；\n（4）原命题的逆否命题：如果非 $q$，则非 $p$。\n例：原命题：如果两个角是对顶角，则这两个角相等。\n逆命题：如果两个角相等，则这两个角是对顶角。\n否命题：如果两个角不是对顶角，则这两个角不相等。\n逆否命题：如果两个角不相等，则这两个角不是对顶角。\n不难看出，原命题和逆否命题同为真命题，逆命题和否命题同为假命题。\n2. 命题“如果 $p$，则 $q$”的四种形式之间有如下关系：\n（1）逆命题与否命题互为逆否命题；\n（2）互为逆否命题的两个命题等价（同真或同假）。因此证明原命题，也可以改证它的逆否命题。\n（3）互逆或互否的两个命题不等价。\n关系图：左上“如果 $p$，则 $q$”，右上“如果 $q$，则 $p$”，左下“如果 $\\neg p$，则 $\\neg q$”，右下“如果 $\\neg q$，则 $\\neg p$”。横向互逆，纵向互否，两条对角线均为互为逆否。\n3. 注意命题的否定与否命题之间的区别。命题的否定与原来命题的真假一定是不同的，而否命题与原命题之间的真假没有关系。\n4. 充分条件、必要条件\n当命题“如果 $p$，则 $q$”经过推理证明断定是真命题时，我们就说 $p$ 可以推出 $q$，记作 $p\\Rightarrow q$，读作“$p$ 推出 $q$”。称 $p$ 是 $q$ 的充分条件，$q$ 是 $p$ 的必要条件。\n一般地，如果 $p\\Rightarrow q$，且 $q\\Rightarrow p$，则称 $p$ 是 $q$ 的充分且必要条件，简称 $p$ 是 $q$ 的充要条件，记作 $p\\Leftrightarrow q$，显然 $q$ 也是 $p$ 的充要条件，此时又常说“$q$ 当且仅当 $p$”或“$p$ 与 $q$ 等价”。\n如果 $p\\Rightarrow q$，且 $q\\nRightarrow p$，则称 $p$ 是 $q$ 的充分不必要条件，称 $q$ 为 $p$ 的必要不充分条件。\n例：① 两个角是对顶角 $\\Rightarrow$ 两个角相等。前者是后者的充分不必要条件，后者是前者的必要不充分条件。\n② 两直线平行 $\\Leftrightarrow$ 同位角相等。二者等价，互为充要条件。"
+        },
+        {
+          "page": 9,
+          "image_path": "./assets/images/vol3/lec01/guide02.webp",
+          "caption": "板块二　四种命题之间的关系"
+        },
+        {
+          "page": 9,
+          "note": "编校说明：原文说互逆或互否的命题“不等价”，指从形式上不能保证同真同假。具体命题可能同时为真，例如同一截线下的平行线与同位角相等可双向推出。"
+        }
+      ]
+    },
+    {
+      "id": "guide03",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三　平行线的模型与构造",
+      "blocks": [
+        {
+          "page": 11,
+          "text": "板块三　平行线的模型与构造\n知识导航\n表头：模型／示例剖析。\n猪蹄模型：图中直线 $a$ 在上、$b$ 在下，折线折点处朝左的角标为 $\\angle1$，与 $a,b$ 的夹角分别标为 $\\angle2,\\angle3$。若 $a\\parallel b$，则 $\\angle1=\\angle2+\\angle3$。\n铅笔模型：图中直线 $a$ 在上、$b$ 在下，折线从 $a$ 向右下至尖端再转向左下回到 $b$。$\\angle1,\\angle2,\\angle3$ 分别在上端、尖端、下端。若 $a\\parallel b$，则 $\\angle1+\\angle2+\\angle3=360^\\circ$。"
+        },
+        {
+          "page": 11,
+          "image_path": "./assets/images/vol3/lec01/guide03.webp",
+          "caption": "板块三　平行线的模型与构造"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "古代的分式",
+      "blocks": [
+        {
+          "page": 16,
+          "text": "世界上系统叙述分数的最早著作，人们一直认为是公元前 1 世纪我国的《九章算术》。它给出了相当完整的分数运算法则，基本上和现在的算法一致。但该书介绍分数除法（称之为“经分”，）却采用先将两个分数通分，使分子相除的方法，即 $\\frac ab\\div\\frac cd=\\frac{ad}{bd}\\div\\frac{bc}{bd}=\\frac{ad}{bc}$（术曰：以人数为法，钱数为实，实如法而一，有分者通之）。而分数除法的颠倒相乘法，过去人们认为是公元 3 世纪刘徽创造的，但在 1984 年初，在湖北江陵张家山一座汉墓中出土了一批数学竹简，约有 200 余支完好，其中一支背面有“算数书”三字，学术界因此将其定名为《算数书》。有学者认定《算数书》实际成书年代公元前 2 世纪或更早一些时间。张家山汉简《算数书》是一部数学问题集，共有 69 个章题，大多数算题由题文、答案、术构成，内容可归纳成算术和几何两大类，包括分数的性质和四则运算。文物界认为，《算数书》的绝大多数内容和题目产生于秦或先秦，因此，《算数书》取代了《九章算术》成为目前所知道的中国传统数学最早的著作。对于分数除法，《算数书》有明确的颠倒相乘法。（术曰：下有半，因而倍之；下有三分，因而三之；下有四分，因而四之。）\n关于分数的运算，3000 多年前古埃及人把所有分数转化成分子是 1 的分数再进行运算，这使计算非常复杂。巴比伦人用 60 进分数运算也很麻烦。\n公元 9 世纪，印度数学家摩珂毗罗才提出了分数除法法则，把除数颠倒相乘。这比《算数书》晚了 1000 多年。"
+        },
+        {
+          "page": 16,
+          "image_path": "./assets/images/vol3/lec01/reading01.webp",
+          "caption": "古代的分式"
+        },
+        {
+          "page": 16,
+          "note": "编校说明：公式要求 $b,d\\ne0$，且作除数的分数 $c/d\\ne0$，因而 $c\\ne0$。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "知识导航例题",
+        "pages": "PDF 7",
+        "count": 1,
+        "question_ids": [
+          "h16"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 8–13",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 14–15",
+        "count": 5,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "预习测试",
+        "pages": "PDF 8–11",
+        "count": 10,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "基础过关测试",
+        "pages": "PDF 12–14",
+        "count": 8,
+        "question_ids": [
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 15–16",
+        "count": 7,
+        "question_ids": [
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23",
+          "w24",
+          "w25"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 17–20",
+        "count": 8,
+        "question_ids": [
+          "w26",
+          "w27",
+          "w28",
+          "w29",
+          "w30",
+          "w31",
+          "w32",
+          "w33"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 5,
+        "last_page": 17,
+        "pages": [
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "chapter08"
+            ],
+            "kinds": [
+              "章扉",
+              "目录"
+            ],
+            "description": "第八章题扉及七讲目录。"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ],
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "本讲题扉及三个板块的知识互联网。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "h16"
+            ],
+            "content_ids": [
+              "guide01"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "命题概念、四项辨析、联结词、真值表和否定词表。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 1、例 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [],
+            "content_ids": [
+              "guide02"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "四种命题形式及互逆、互否、互为逆否的关系图，充分与必要条件。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 3、例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [
+              "guide03"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "两种平行线模型图表，随后为例 5。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 6、例 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "h08",
+              "h09",
+              "h10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 8、例 9、例 10在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 1、拓展 2、拓展 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 4、拓展 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 16,
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "古代分数除法的通分法和颠倒相乘法。"
+          },
+          {
+            "page": 17,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 3,
+        "last_page": 20,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ],
+            "kinds": [
+              "题扉"
+            ],
+            "description": "本讲练习册题扉。"
+          },
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [
+              "preview-lines"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "预习模块，点、线、面及直线、射线、线段和中点图表。"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "preview-angles"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "角的定义与表示、角度单位、余角、补角和角平分线图表。"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "preview-intersect"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "相交与平行的概念，邻补角、对顶角及三线八角图表。"
+          },
+          {
+            "page": 7,
+            "question_ids": [],
+            "content_ids": [
+              "preview-parallel"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "平行线、公理、推论、性质和判定及对应示例图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 4、练习 5、练习 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 7、练习 8、练习 9在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "w10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 10在本页的题目、小问与配图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "原书基础过关测试，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "w14",
+              "w15",
+              "w16"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "原书基础过关测试，含练习 4、练习 5、练习 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "w17",
+              "w18"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "基础练习"
+            ],
+            "description": "原书基础过关测试，含练习 7、练习 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "w19",
+              "w20",
+              "w21",
+              "w22"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2、习题 3、习题 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 16,
+            "question_ids": [
+              "w23",
+              "w24",
+              "w25"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 5、习题 6、习题 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 17,
+            "question_ids": [
+              "w26",
+              "w27",
+              "w28"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 18,
+            "question_ids": [
+              "w29",
+              "w30"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 19,
+            "question_ids": [
+              "w31",
+              "w32"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 6、练习 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "w33"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 8在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "充分、必要和量词的双向判断",
+      "motivation": "从例 4 的三个条件关系练习开始。",
+      "derivation": "把两个条件看作两个解集。若 $A$ 的解集包含于 $B$ 的解集，则 $A$ 充分；若反向包含，则 $A$ 必要。两向皆真才是充要。否定一个组合条件时，逐层检查量词和逻辑联结词。",
+      "example": "例：$x=4$ 是 $x^2=16$ 的充分不必要条件。前者的解集只有 $4$，包含于后者的 $\\{-4,4\\}$；反例 $x=-4$ 表明逆向不成立。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "平行折线与有向转角",
+      "motivation": "从例 5 的单折点推广到多个折点。",
+      "derivation": "给顺、逆转规定相反符号。每个折点的转角大小为 $180^\\circ$ 减较小夹角。沿图连续跟踪方向，累计量能直接读到末段相对于首段的方向。若首末反向且没有额外绕转，总转量的绝对值为 $180^\\circ$。",
+      "example": "例：三个折点连续同向共转半周，而第一个和第二个内角分别是 $120^\\circ,135^\\circ$。其转量分别是 $60^\\circ,45^\\circ$，剩下转 $75^\\circ$，第三内角为 $105^\\circ$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "由直线对数到不同交点数",
+      "motivation": "从补充练习 1、2 的点线计数出发，识别容易重复计算的情形。",
+      "derivation": "两两不平行的 $n$ 条线给出 $\\binom n2$ 对。但若恰有三线在一处相交，那三对只构成一个交点，要扣去 $2$。在构造中可以安排平行组，组内线对不贡献交点，再用坐标检查有无三线共点。",
+      "example": "例：四条不同直线中，只有三条过同一点，第四条不经过该点，所有直线两两不平行。共有 $\\binom42=6$ 对线，三线共点在计数中多出现两次，所以实际有 $4$ 个交点。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h16",
+      "title": "知识导航例题：选择命题",
+      "stem": "下面是命题的有____。① 求证：$\\sqrt3$ 是无理数。② 对任意实数 $x$，有 $x^2+4x+4\\ge0$。③ 你是初一的学生吗？④ 一个正整数不是质数就是合数。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "判断句子是否以陈述的方式作出断言。",
+      "level2_hint": "即使实际是假的，只要陈述本身可以判真假，也属于命题。",
+      "level3_solution": "① 是要求证明的祈使句，③ 是疑问句，它们没有作出可判真假的断言。② 是全称陈述，因为 $x^2+4x+4=(x+2)^2\\ge0$，所以为真。④ 同样是断言，但 $1$ 既不是质数也不是合数，因此④是假命题。",
+      "answer": "②、④。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 知识导航例题 1 · PDF 第 7 页",
+      "image_path": "./assets/images/vol3/lec01/h16.webp"
+    },
+    {
+      "id": "h01",
+      "title": "例 1 · 命题与真假的辨析",
+      "stem": "判断下列句子是不是命题，并说明理由。如果是命题，同时请判断真假。\n（1）$8$ 小于 $10$。\n（2）$8$ 大于 $10$ 吗？\n（3）$x$ 大于 $y$。\n（4）任何一个大于 $2$ 的偶数可表成两个素数之和。\n（5）21 世纪末，中国男足将勇夺世界杯。\n（6）我在撒谎。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "先判断它是否作出可判真假的陈述。",
+      "level2_hint": "区分未知真假、缺少变量条件和自指导致矛盾。",
+      "level3_solution": "（1）这是陈述，且 $8<10$ 成立。\n（2）问句只提出问题，没有作出断言。\n（3）例如取 $x=2,y=1$ 成立，换成 $x=1,y=2$ 就不成立，未指定值或量词时这是开放句。\n（4）量词“任何”使它成为明确的全称陈述，这就是强哥德巴赫猜想，尚无完整证明或反例。\n（5）所述事件未来可能发生也可能不发生，陈述可以按事实核定；目前不能据此断言真或假。\n（6）若“撒谎”只指此句，则说真意味着这句假，说假又意味着这句真，没有一致的二值赋值。\n编校说明：（5）原句对“世纪末”及赛事的指代较宽，明确范围后可作事实陈述。第（6）句若指其他一段已经明确的发言，可按该发言真假判断，无须作自指解读。",
+      "answer": "（1）真命题。\n（2）不是命题。\n（3）没有指定 $x,y$ 时不是命题。\n（4）是命题，真假尚未确定。\n（5）按指代明确的未来赛事陈述理解，是命题，目前真假未定。\n（6）若指这句话本身，不是有确定真值的命题。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 8 页",
+      "image_path": "./assets/images/vol3/lec01/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 直接否定与量词否定",
+      "stem": "写出下列命题的否定。\n（1）我和姚明一样高。\n（2）我是全宇宙最帅的。\n（3）有些三角形不是直角三角形。\n（4）有些三角形是直角三角形。\n（5）所有的质数都是奇数。\n（6）质数不都是奇数。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "找出每句的判断词以及全称或存在量词。",
+      "level2_hint": "否定“有些”要变成“所有都不”；否定“所有都”要变成“至少有一个不”。",
+      "level3_solution": "（1）“一样高”是两个身高的相等关系，在原比较对象不变的前提下，否定等于得到不相等。\n（2）保留主语和评价范围，把“是全宇宙最帅的”整体否定，得到“不是全宇宙最帅的”。\n（3）令属性为“不是直角三角形”。要使没有任何三角形拥有该属性，每一个三角形都必须是直角三角形。\n（4）“有些是”的否定为“不存在是”，即所有三角形都不是直角三角形。\n（5）只要有一个质数不是奇数，全称说法就不成立，因此用“至少有一个”。\n（6）原句“不都是”已是对全称说法的否定，再否定便恢复全称判断。",
+      "answer": "（1）我和姚明不一样高。\n（2）我不是全宇宙最帅的。\n（3）所有三角形都是直角三角形。\n（4）所有三角形都不是直角三角形。\n（5）至少有一个质数不是奇数。\n（6）所有质数都是奇数。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 8 页",
+      "image_path": "./assets/images/vol3/lec01/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 四种命题与不等式",
+      "stem": "写出命题“若 $a>b$，则 $a-1>b-1$”的逆命题、否命题、逆否命题，并判断四个命题的真假。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "给条件与结论分别标上名称。",
+      "level2_hint": "互换两部分得到逆命题；严格大于的否定是小于或等于。",
+      "level3_solution": "原命题从 $a>b$ 两边同时减 $1$ 可得。逆命题从 $a-1>b-1$ 两边同时加 $1$ 可得。否命题把原条件和结论分别否定，因减去同一个数保持非严格不等号，所以成立。逆否命题在分别否定后再交换条件和结论，由两边同时加 $1$ 可证，四句均为真。",
+      "answer": "原命题真。逆命题：若 $a-1>b-1$，则 $a>b$，真。否命题：若 $a\\le b$，则 $a-1\\le b-1$，真。逆否命题：若 $a-1\\le b-1$，则 $a\\le b$，真。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 10 页",
+      "image_path": "./assets/images/vol3/lec01/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 双向检查充分和必要",
+      "stem": "用“充分不必要”“必要不充分”“充要”和“既不充分也不必要”填空。\n（1）$A:x=1$，$B:x>0$，则 $A$ 是 $B$ 的____条件。\n（2）$A:x=1$，$B:x^2-2x+1\\le0$，则 $A$ 是 $B$ 的____条件。\n（3）$A:x^2=1$，$B:x=1$，则 $A$ 是 $B$ 的____条件。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "分别检验 $A\\Rightarrow B$ 和 $B\\Rightarrow A$。",
+      "level2_hint": "列出两条件在实数中的解集，使用集合包含关系。",
+      "level3_solution": "（1）$x=1$ 一定满足 $x>0$，故充分；取 $x=2$ 可知 $x>0$ 并不能推出 $x=1$，故不必要。\n（2）$x^2-2x+1=(x-1)^2$，非负的平方不超过零恰好等于零，只能 $x=1$，两向均成立。\n（3）若 $x=1$，则 $x^2=1$，所以 $A$ 必要；而 $x=-1$ 也满足 $x^2=1$，并不满足 $x=1$，所以不充分。",
+      "answer": "（1）充分不必要。\n（2）充要。\n（3）必要不充分。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 10 页",
+      "image_path": "./assets/images/vol3/lec01/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 一个折点的平行线构造",
+      "stem": "（1）已知：如图，$\\angle AEC=\\angle A+\\angle C$，证明 $AB\\parallel CD$。图中 $E$ 在 $A,C$ 右侧，$AB,CD$ 均指向右方。\n（2）如下图所示，$AB\\parallel CD$。求证：$\\angle B+\\angle E+\\angle D=360^\\circ$。图中 $E$ 在 $B,D$ 右侧。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "过折点作一条和已知边平行的辅助线。",
+      "level2_hint": "把折点角拆成两个角，分别用内错角或同旁内角联系端点角。",
+      "level3_solution": "（1）过 $E$ 作位于 $\\angle AEC$ 内的射线 $ET$ 平行 $AB$，方向向左。由内错角得 $\\angle AET=\\angle BAE=\\angle A$。已知 $\\angle AEC=\\angle A+\\angle C$，故 $\\angle TEC=\\angle ECD$。内错角相等得 $ET\\parallel CD$，于是 $AB\\parallel CD$。\n（2）过 $E$ 向左作 $\\angle BED$ 内的射线 $ET\\parallel AB$，它也平行 $CD$。以 $BE$、$DE$ 为截线，分别有 $\\angle B+\\angle BET=180^\\circ$ 与 $\\angle D+\\angle TED=180^\\circ$。两式相加，再用 $\\angle BET+\\angle TED=\\angle E$，即得结论。",
+      "answer": "（1）$AB\\parallel CD$。\n（2）$\\angle B+\\angle E+\\angle D=360^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 11 页",
+      "image_path": "./assets/images/vol3/lec01/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 多折点的角度和",
+      "stem": "（1）如图 1，已知 $MA_1\\parallel NA_4$，探索 $\\angle A_1,\\angle A_2,\\angle A_3,\\angle A_4,\\angle B_1,\\angle B_2$ 之间的关系。折线依次为 $M,A_1,B_1,A_2,B_2,A_3,A_4,N$。\n（2）如图 2，已知 $MA_1\\parallel NA_n$，探索 $\\angle A_1,\\angle A_2,\\ldots,\\angle A_n$ 之间的关系。折线从 $M$ 经各 $A_i$ 到 $N$，始终同向转弯。\n（3）如图 3，已知 $MA_1\\parallel NA_n$，探索 $\\angle A_1,\\ldots,\\angle A_n,\\angle B_1,\\ldots,\\angle B_{n-1}$ 之间的关系。各 $B_i$ 交替位于相邻 $A_i,A_{i+1}$ 之间。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "同一方向的转弯和反向转弯应取不同符号。",
+      "level2_hint": "沿折线依次行进，转角绝对值为 $180^\\circ$ 减该处标记角。比较始末的指向。",
+      "level3_solution": "（1）沿图从 $M$ 到 $N$，顺时针为正。起步向右，最后向左，按图中各段在下行过程的方向变化，净顺转 $180^\\circ$。各 $A_i$ 顺时针转 $180^\\circ-\\angle A_i$，各 $B_j$ 逆时针转 $180^\\circ-\\angle B_j$。故 $4\\cdot180^\\circ-\\sum_i\\angle A_i-2\\cdot180^\\circ+\\sum_j\\angle B_j=180^\\circ$，整理即得。\n（2）每个顶点都朝同一方向顺转，始末反向，且图示弯折没有额外绕圈，故净顺转 $180^\\circ$。于是 $n\\cdot180^\\circ-\\sum_i\\angle A_i=180^\\circ$。\n（3）始末仍反向，顺转有 $n$ 次，逆转有 $n-1$ 次。相减给 $n\\cdot180^\\circ-\\sum_i\\angle A_i-(n-1)\\cdot180^\\circ+\\sum_j\\angle B_j=180^\\circ$，消去常数即得两组角度和相等。",
+      "answer": "（1）$\\sum_{i=1}^4\\angle A_i=\\angle B_1+\\angle B_2+180^\\circ$。\n（2）$\\sum_{i=1}^n\\angle A_i=(n-1)180^\\circ$。\n（3）$\\sum_{i=1}^n\\angle A_i=\\sum_{i=1}^{n-1}\\angle B_i$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 12 页",
+      "image_path": "./assets/images/vol3/lec01/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 两个角平分线的夹角",
+      "stem": "如图，已知 $AB\\parallel CD$，$\\angle ABE$ 和 $\\angle CDE$ 的平分线相交于 $F$，$\\angle BED=140^\\circ$，求 $\\angle BFD$ 的度数。图中 $A,C$ 分别位于 $B,D$ 左侧，$F$ 在 $E$ 左侧。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先求两个端点角的和。",
+      "level2_hint": "过 $E$ 与 $F$ 分别作平行线，观察两个折点处射线的方向。",
+      "level3_solution": "按图过 $E$ 向左作平行线，分拆 $\\angle BED$ 并两次使用同旁内角互补，得 $\\angle ABE+\\angle CDE=360^\\circ-140^\\circ=220^\\circ$。过 $F$ 作向右的平行射线，分拆 $\\angle BFD$，内错角分别等于 $\\angle ABF,\\angle CDF$。两角都是原端点角的一半，所以 $\\angle BFD=(\\angle ABE+\\angle CDE)/2=110^\\circ$。",
+      "answer": "$110^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 12 页",
+      "image_path": "./assets/images/vol3/lec01/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 交叉图中的平分角",
+      "stem": "如图所示，已知 $AB\\parallel CD$，$BE$ 平分 $\\angle ABC$，$DE$ 平分 $\\angle ADC$。求证：$\\angle E=\\frac12(\\angle A+\\angle C)$。图中两条平行线水平，$E$ 位于 $B,D$ 左侧，所求 $\\angle E=\\angle BED$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先把 $\\angle A,\\angle C$ 移到两个已知角平分位置。",
+      "level2_hint": "过 $E$ 作平行于 $AB,CD$ 的射线，拆分 $\\angle BED$。",
+      "level3_solution": "由 $AB\\parallel CD$，用截线 $BC,AD$ 可得 $\\angle ABC=\\angle BCD=\\angle C$、$\\angle ADC=\\angle BAD=\\angle A$。过 $E$ 向右作平行射线 $ET$，图中 $\\angle BET=\\angle ABE$，$\\angle TED=\\angle CDE$。将两式相加，并代入两个平分角，得 $\\angle BED=\\frac12\\angle ABC+\\frac12\\angle ADC=\\frac12(\\angle C+\\angle A)$。",
+      "answer": "$\\angle BED=\\frac12(\\angle A+\\angle C)$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 五边形角和与平行边",
+      "stem": "如图所示，$AB\\parallel ED$，$\\alpha=\\angle A+\\angle E$，$\\beta=\\angle B+\\angle C+\\angle D$，证明 $\\beta=2\\alpha$。图形为五边形 $ABCDE$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "沿着 $AE$ 看哪两个角是同旁内角。",
+      "level2_hint": "用五边形的总内角和减去 $\\alpha$。",
+      "level3_solution": "截线 $AE$ 与两条平行线 $AB,ED$ 所成的同旁内角为 $\\angle A,\\angle E$，所以 $\\alpha=180^\\circ$。五边形可由一个顶点连接不相邻顶点分成三个三角形，因此所有内角和为 $3\\cdot180^\\circ=540^\\circ$。余下三个角之和 $\\beta=540^\\circ-180^\\circ=360^\\circ=2\\alpha$。",
+      "answer": "$\\alpha=180^\\circ$，$\\beta=360^\\circ$，所以 $\\beta=2\\alpha$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 9 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 垂直折线的方向角",
+      "stem": "如图，直线 $AB\\parallel CD$，$\\angle EFA=30^\\circ$，$\\angle FGH=90^\\circ$，$\\angle HMN=30^\\circ$，$\\angle CNP=50^\\circ$，求 $\\angle GHM$ 的角度。图中 $E,F,G$ 共线，$M,N,P$ 共线，$F$ 在 $AB$ 上，$N$ 在 $CD$ 上。原图未印出下方的 $P$ 标签，按 $MN$ 越过 $N$ 的延长线上一点理解。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "以同一个水平向右方向比较 $HG$ 和 $HM$。",
+      "level2_hint": "用 $FG\\perp GH$ 得出 $HG$ 与水平线的夹角；再移用 $NM$ 的倾斜角。",
+      "level3_solution": "按图，$FG$ 朝右下并与向右水平线夹 $30^\\circ$，所以与之垂直且朝右上的 $HG$ 从水平线向上偏 $60^\\circ$。$NM$ 与向右水平线夹 $50^\\circ$；由于 $\\angle HMN=30^\\circ$，且图中 $HM$ 比 $NM$ 平缓，$HM$ 与向右水平线夹 $50^\\circ-30^\\circ=20^\\circ$。两射线都在水平线上方，夹角为 $60^\\circ-20^\\circ=40^\\circ$。",
+      "answer": "$40^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 经典例题 10 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 平移比较两组方向角",
+      "stem": "如下右图所示，$AB,CD$ 分别从左端点 $A,C$ 向右延伸到 $B,D$，$\\angle1=\\angle ABE$，$\\angle2=\\angle FCD$。\n（1）已知 $AB\\parallel CD$，$\\angle1=\\angle2$，求证 $BE\\parallel CF$。\n（2）已知 $AB\\parallel CD$，$BE\\parallel CF$，求证 $\\angle1=\\angle2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "过 $C$ 作射线与 $EB$ 同向，再看它和 $CD$ 的夹角。",
+      "level2_hint": "平移保持角度。两射线同在基准线同侧，且与基准线夹角相同，会沿同一方向。",
+      "level3_solution": "（1）过 $C$ 作 $CP$ 与 $EB$ 同向。$AB$ 与 $CD$ 同向，而 $BA,BE$ 分别和 $CD,CP$ 反向，所以 $\\angle PCD=\\angle ABE=\\angle1$。已知 $\\angle2=\\angle FCD=\\angle1$，按图 $CP,CF$ 同在 $CD$ 上侧，故二者重合，于是 $CF\\parallel BE$。\n（2）已知 $BE\\parallel CF$，图中 $BE$ 与 $CF$ 反向，$BA$ 与 $CD$ 也反向。同时把两条射线各反向一次，较小夹角保持不变，所以 $\\angle ABE=\\angle FCD$。",
+      "answer": "（1）$BE\\parallel CF$。\n（2）$\\angle1=\\angle2$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 14 页",
+      "image_path": "./assets/images/vol3/lec01/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 四行真值表判充要",
+      "stem": "在下列结论中，正确的有____。\n①“$p\\land q$ 为真”是“$p\\lor q$ 为真”的充分不必要条件。\n②“$p\\land q$ 为假”是“$p\\lor q$ 为真”的充分不必要条件。\n③“$p\\lor q$ 为真”是“$p\\land q$ 为真”的充分不必要条件。\n④“$p\\lor q$ 为真”是“$\\neg p$ 为假”的必要不充分条件。\n⑤“$\\neg p$ 为真”是“$p\\land q$ 为假”的必要不充分条件。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "把五个说法的两侧分别标成条件 $A,B$。",
+      "level2_hint": "在 $(真,真),(真,假),(假,真),(假,假)$ 四种赋值下检查两个方向。",
+      "level3_solution": "①同时为真一定有至少一个为真，取一真一假知逆向不成立。②同假时“且”为假，“或”也为假，所以前者并不充分。③只要一真一假，“或”为真而“且”为假，所以前者不充分。④“$\\neg p$ 为假”即 $p$ 真，一定推出“或”为真；若 $p$ 假、$q$ 真，“或”为真但 $p$ 假，故必要不充分。⑤$\\,\\neg p$ 真一定推出“且”为假；若 $p$ 真、$q$ 假，后者仍成立却不满足前者，所以前者充分不必要。",
+      "answer": "①、④正确。",
+      "related_ids": [
+        "v01",
+        "w19"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 14 页",
+      "image_path": "./assets/images/vol3/lec01/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 动直线中的角度不变量",
+      "stem": "如图，已知 $CB\\parallel OA$，$\\angle C=\\angle OAB=100^\\circ$，$E,F$ 在 $CB$ 上，且满足 $\\angle FOB=\\angle AOB$，$OE$ 平分 $\\angle COF$。图中顶边点序为 $C,E,F,B$，诸射线均从 $O$ 发出。\n（1）求 $\\angle EOB$ 的度数。\n（2）若平行移动 $AB$，$\\angle OBC:\\angle OFC$ 的值是否随之变化？若变化，找出变化规律；若不变，求出比值。\n（3）平行移动 $AB$ 时，是否存在 $\\angle OEC=\\angle OBA$？若存在，求出其度数；若不存在，请说明理由。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "令 $t=\\angle AOB$，把射线都用与 $OA$ 的夹角表示。",
+      "level2_hint": "$OF$ 的方向角是 $2t$，$OC$ 与水平线夹角固定为 $80^\\circ$。",
+      "level3_solution": "（1）$CB\\parallel OA$ 给出 $\\angle AOC=180^\\circ-\\angle C=80^\\circ$。令 $t=\\angle AOB$，则 $\\angle AOF=2t$。由平分线与图中顺序，$\\angle AOE=(80^\\circ+2t)/2=40^\\circ+t$，所以 $\\angle EOB=40^\\circ$。\n（2）平行线内错角给 $\\angle OBC=t,\\angle OFC=2t$。平行移动时 $0<t<40^\\circ$ 保持图中点序，故比为 $1:2$。\n（3）$\\angle OEC=\\angle AOE=40^\\circ+t$。三角形 $OAB$ 的内角和给 $\\angle OBA=80^\\circ-t$。令两式相等，得到 $t=20^\\circ$，在允许区间内；确可在 $CB$ 上取射线方向角为 $20^\\circ$ 的交点 $B$，过 $B$ 作原 $AB$ 的平行线交 $OA$ 于 $A$。两角均为 $60^\\circ$。",
+      "answer": "（1）$40^\\circ$。\n（2）不变，$1:2$。\n（3）存在，公共角度是 $60^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 14 页",
+      "image_path": "./assets/images/vol3/lec01/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 相对于同向水平线的角差",
+      "stem": "如下图，$AB\\parallel DE$，$\\angle ABC=70^\\circ$，$\\angle CDE=147^\\circ$，求 $\\angle C$ 的度数。图中 $\\angle C=\\angle BCD$，$CB,CD$ 都从 $C$ 指向右上方。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "比较两条斜射线的倾斜程度。",
+      "level2_hint": "在 $C$ 画向右的平行辅助线。",
+      "level3_solution": "过 $C$ 向右作 $CH\\parallel AB$，也有 $CH\\parallel DE$。由平行关系与图中点序，$\\angle BCH=\\angle ABC=70^\\circ$，$\\angle DCH=180^\\circ-\\angle CDE=33^\\circ$。因为 $CD$ 位于 $CH,CB$ 之间，所求 $\\angle BCD=70^\\circ-33^\\circ=37^\\circ$。",
+      "answer": "$37^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 5 · 用转角反推端点角",
+      "stem": "已知如图所示，$AB\\parallel DE$，$\\angle D=116^\\circ$，$\\angle DCB=93^\\circ$，求 $\\angle B$ 的度数。图中 $CB$ 朝右上，$CD$ 朝右下。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先求 $CD$ 相对水平线的锐角。",
+      "level2_hint": "过 $C$ 向右作平行线，分解 $\\angle DCB$。",
+      "level3_solution": "过 $C$ 作向右的射线 $CH\\parallel DE$，也平行于 $AB$。截线 $CD$ 给出 $\\angle DCH=180^\\circ-\\angle CDE=64^\\circ$。由于 $CH$ 位于 $\\angle DCB$ 内，$\\angle HCB=93^\\circ-64^\\circ=29^\\circ$。由内错角相等，$\\angle B=\\angle ABC=\\angle HCB=29^\\circ$。",
+      "answer": "$29^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w08"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "练习 1 · 线段、射线、直线和两点定线",
+      "stem": "（1）下面说法中错误的是（　）。A. 直线 $AB$ 和直线 $BA$ 是同一条直线。B. 射线 $AB$ 和射线 $BA$ 是同一条射线。C. 线段 $AB$ 和线段 $BA$ 是同一条线段。D. 把线段 $AB$ 向两端无限延伸便得到直线 $AB$。\n（2）把弯曲的河道改直，能够缩短航程，这样做的道理是（　）。A. 两点之间，射线最短。B. 两点确定一条直线。C. 两点之间，线段最短。D. 两点之间，直线最短。图示原路线绕行，直道连接同一对端点。\n（3）手枪上瞄准系统设计的数学道理是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "直线、线段和射线在交换两个字母后有什么区别？",
+      "level2_hint": "分清确定直线的公理和比较两点间路径长度的公理。",
+      "level3_solution": "（1）射线 $AB$ 的端点是 $A$，射线 $BA$ 的端点是 $B$，所以 B 错；直线双向延伸、线段只由两端点决定，交换字母均不变。\n（2）河道改直把两端点之间的曲线换为线段，同一对端点之间线段最短，故选 C。\n（3）用两个不同的对准点确定唯一一条瞄准直线，目标位于其延长方向上。",
+      "answer": "（1）B。\n（2）C。\n（3）经过两点有且只有一条直线。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "练习册 · 预习测试 1 · PDF 第 8 页",
+      "image_path": "./assets/images/vol3/lec01/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "练习 2 · 三等分点给出长度比",
+      "stem": "如图，$C$ 是 $AB$ 上任意一点，$D$ 是 $AC$ 的三等分点，$E$ 是 $BC$ 的三等分点，$DE=10\\mathrm{cm}$，求 $AB$ 的长度。图上顺序为 $A,D,C,E,B$，$D$ 靠近 $A$，$E$ 靠近 $B$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "把 $DE$ 分成两段，分别用对应长度的分数表示。",
+      "level2_hint": "注意每条线段有两个三等分点，按图选择靠外的一个。",
+      "level3_solution": "依图，$AD=AC/3,BE=BC/3$，所以 $DC=2AC/3$、$CE=2BC/3$。由于 $C$ 在 $D,E$ 之间，$DE=DC+CE=\\frac23(AC+BC)=\\frac23 AB$。代入 $DE=10\\mathrm{cm}$ 得 $AB=15\\mathrm{cm}$。\n编校说明：单写“三等分点”有两个选择。这里按原图选 $D$ 靠近 $A$、$E$ 靠近 $B$，如果改选两点都靠近 $C$，则 $DE=AB/3$，题目结果会不同。",
+      "answer": "按图 $AB=15\\mathrm{cm}$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 2 · PDF 第 8 页",
+      "image_path": "./assets/images/vol3/lec01/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "练习 3 · 延长线上两中点距离不变",
+      "stem": "如图，线段 $AB=4$，点 $O$ 是线段 $AB$ 上一点，$C,D$ 分别是线段 $OA,OB$ 的中点，小强轻松地求得 $CD=2$。他在反思过程中突发奇想：若点 $O$ 运动到 $AB$ 的延长线上时，原有的结论“$CD=2$”是否仍然成立？请你帮小强画出图形并说明理由。图中原点序为 $A,C,O,D,B$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "给直线定一个坐标，两个中点的坐标都含有同一个量。",
+      "level2_hint": "设 $A=0,B=4,O=t$，分别写出两个中点的坐标。",
+      "level3_solution": "画法：在向右的直线上依次标 $A(0),C(3),B(4),D(5),O(6)$，这是一张延长线示意图。一般取 $A$ 坐标 $0$、$B$ 坐标 $4$，记 $O$ 的坐标为 $t$。无论 $t>4$ 还是 $t<0$，中点公式都给 $C:t/2,D:(t+4)/2$。两个坐标相减得到正数 $2$，所以线段长始终为 $2$。",
+      "answer": "仍成立，$CD=2$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 3 · PDF 第 8 页",
+      "image_path": "./assets/images/vol3/lec01/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "练习 4 · 共线点的两侧分类",
+      "stem": "（1）已知 $A,B,C$ 三点在同一直线上，线段 $AB=9$，$D$ 是线段 $AB$ 的中点，且 $BC:AB=1:3$，则线段 $CD$ 的长等于____。\n（2）已知 $A,B,C,D$ 四点共线，若 $AB=3\\mathrm{cm},BC=2\\mathrm{cm},CD=4\\mathrm{cm}$，画出图形，求 $AD$ 的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "共线不代表点的先后顺序已知。",
+      "level2_hint": "用直线坐标写成 $|b-c|$ 等式，每步分别取正、负方向。",
+      "level3_solution": "（1）在数轴上取 $A=0,B=9,D=4.5$。由 $BC=3$ 得 $C=6$ 或 $12$，因此 $CD=|C-4.5|$ 为 $1.5$ 或 $7.5$。\n（2）以厘米为单位取 $A=0,B=3$。先由 $BC=2$ 得 $C=1$ 或 $5$，再由 $CD=4$ 得四组 $(C,D)=(1,-3),(1,5),(5,1),(5,9)$。按坐标顺序画在四条数轴上即可得到四种图形；四组 $|D-0|$ 依次为 $3,5,1,9$。",
+      "answer": "（1）$1.5$ 或 $7.5$。\n（2）$1,3,5,9\\mathrm{cm}$ 中的一个。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 4 · PDF 第 9 页",
+      "image_path": "./assets/images/vol3/lec01/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "练习 5 · 度分秒逐空换算",
+      "stem": "（1）把 $20.3^\\circ$ 换算成度、分、秒的结果为 ____$^\\circ$ ____$'$。\n（2）$32.43^\\circ=$ ____$^\\circ$ ____$'$ ____$''$。\n（3）$65^\\circ43'12''=$ ____$^\\circ$。\n（4）$51^\\circ49'+24^\\circ21'=$____。\n（5）$39^\\circ41'-24^\\circ45'=$____。\n（6）$23^\\circ13'42''\\times3=$____。\n（7）$12^\\circ13'\\div4=$____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "度、分、秒之间是六十进制。",
+      "level2_hint": "从大的单位向小的单位换算乘 $60$，反向除以 $60$。进位与借位也用 $60$。",
+      "level3_solution": "（1）$0.3\\cdot60=18$ 分，不剩秒。\n（2）$0.43\\cdot60=25.8$ 分，再算 $0.8\\cdot60=48$ 秒。\n（3）$65+43/60+12/3600=65.72$ 度。\n（4）分相加为 $70'$，进位 $1^\\circ$ 余 $10'$，所以 $51+24+1=76$ 度。\n（5）从 $39^\\circ$ 借 $1^\\circ$，改写为 $38^\\circ101'$，减后是 $14^\\circ56'$。\n（6）秒部分 $126''=2'6''$，并入 $39'$ 后为 $41'$，度部分为 $69^\\circ$。\n（7）$12^\\circ13'$ 分成四份，每份先取 $3^\\circ3'$，剩下的 $1'$ 化为 $60''$ 再除以 $4$，每份还得 $15''$。",
+      "answer": "（1）两空依次填 $20,18$，秒为 $0$。\n（2）三空依次填 $32,25,48$。\n（3）$65.72$。\n（4）$76^\\circ10'$。\n（5）$14^\\circ56'$。\n（6）$69^\\circ41'6''$。\n（7）$3^\\circ3'15''$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 5 · PDF 第 9 页",
+      "image_path": "./assets/images/vol3/lec01/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "练习 6 · 互余互补和角平分线",
+      "stem": "（1）如图，将一副三角板的直角顶点重合，可得 $\\angle1=\\angle2$，理由是等角（或同角）的____。若 $\\angle3=50^\\circ$，则 $\\angle COB=$____$^\\circ$。图中两直角 $\\angle AOB,\\angle COD$ 公有角 $\\angle3=\\angle AOD$，$\\angle1=\\angle COA,\\angle2=\\angle DOB$。\n（2）一个角的补角比它的余角的 $4$ 倍少 $15^\\circ$，则这个角的度数为____$^\\circ$。\n（3）如图，$O$ 是直线 $AB$ 上的一点，$\\angle AOD=120^\\circ$，$\\angle AOC=90^\\circ$，$OE$ 平分 $\\angle BOD$，则图中彼此互补的角共有____对。射线从 $OB$ 向 $OA$ 依次经过 $OE,OD,OC$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "先列各已知直角和平角拆成哪些小角。",
+      "level2_hint": "最后一问按五条射线的方向角列出所有角，不能只数邻补角。",
+      "level3_solution": "（1）$\\angle1$ 和 $\\angle2$ 都等于 $90^\\circ-\\angle3$，是同角的余角。于是 $\\angle COB=\\angle1+\\angle AOB=(90^\\circ-50^\\circ)+90^\\circ=130^\\circ$。\n（2）记原角为 $x$，由 $180^\\circ-x=4(90^\\circ-x)-15^\\circ$ 得 $3x=165^\\circ$，所以 $x=55^\\circ$；其余角 $35^\\circ$ 符合条件。\n（3）以 $OB$ 为 $0^\\circ$，五条射线方向依次为 $0^\\circ,30^\\circ,60^\\circ,90^\\circ,180^\\circ$。两两作角得到三个 $30^\\circ$、两个 $60^\\circ$、两个 $90^\\circ$、一个 $120^\\circ$、一个 $150^\\circ$、一个 $180^\\circ$。互补配对为 $30+150$ 的三对、$60+120$ 的两对、$90+90$ 的一对，共六对。",
+      "answer": "（1）两空：余角相等，$130$。\n（2）$55$。\n（3）$6$ 对。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 6 · PDF 第 9 页",
+      "image_path": "./assets/images/vol3/lec01/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 7 · 无图角度的四种位置",
+      "stem": "若 $\\angle AOB=170^\\circ$，$\\angle AOC=70^\\circ$，$\\angle BOD=60^\\circ$，求 $\\angle COD$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "$OC$ 可以位于 $OA$ 的哪一侧？$OD$ 呢？",
+      "level2_hint": "固定 $OA,OB$ 的方向，穷尽每根未知射线的两个对应方向。",
+      "level3_solution": "不妨令 $OA$ 的方向为 $0^\\circ$、$OB$ 的方向为 $170^\\circ$。则 $OC$ 的方向为 $70^\\circ$ 或 $290^\\circ$，$OD$ 的方向为 $110^\\circ$ 或 $230^\\circ$。将两者配对，按较小夹角计算依次得到 $40^\\circ,160^\\circ,180^\\circ,60^\\circ$，四个方向组合均满足给出的三条条件。",
+      "answer": "$40^\\circ,60^\\circ,160^\\circ$ 或 $180^\\circ$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 预习测试 7 · PDF 第 10 页",
+      "image_path": "./assets/images/vol3/lec01/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 8 · 折叠等角和邻补角",
+      "stem": "如图把一张长方形纸片 $ABCD$ 沿 $EF$ 折叠后，$ED$ 交 $BC$ 于点 $G$，点 $D,C$ 分别落在 $D',C'$ 位置上。若 $\\angle EFG=50^\\circ$，那么 $\\angle EGB=$____。图中 $E$ 在 $AD$ 上，$F,G$ 在 $BC$ 上，$G$ 是折后射线 $ED'$ 与 $BC$ 的交点。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "折痕是原射线与折后射线夹角的平分线。",
+      "level2_hint": "用长方形两边平行把 $50^\\circ$ 移到 $E$。",
+      "level3_solution": "因 $AD\\parallel BC$，$\\angle DEF=\\angle EFG=50^\\circ$。翻折使 $ED$ 落到 $ED'$，所以 $\\angle FED'=\\angle DEF=50^\\circ$。图中 $G$ 位于 $ED'$ 上，故 $\\angle GEF=50^\\circ$。在 $\\triangle EGF$ 中，$\\angle EGF=180^\\circ-50^\\circ-50^\\circ=80^\\circ$，其邻补角 $\\angle EGB=100^\\circ$。\n编校说明：原文“$ED$ 交 $BC$”按折后的 $ED'$ 理解，原位置的 $ED$ 与 $BC$ 平行。",
+      "answer": "$100^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 预习测试 8 · PDF 第 10 页",
+      "image_path": "./assets/images/vol3/lec01/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 9 · 交错直线中的角对枚举",
+      "stem": "如图有直线 $AC,AE,CD,DE$，其中 $B$ 为 $AE$ 与 $CD$ 的交点，角按原图标号。\n（1）$\\angle1$ 和 $\\angle9$ 是直线____和直线____被直线____所截得的____角。\n（2）直线 $AC$ 和 $DE$ 被直线 $CD$ 所截得的内错角是____。\n（3）$\\angle8$ 和 $\\angle14$ 是____角，它们是由直线____和直线____被直线____所截得的。\n（4）与 $\\angle16$ 是同位角的是____。\n（5）在标有数字的 $17$ 个角中，内错角共有____对。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "先识别每对角共有的那条截线。",
+      "level2_hint": "枚举时分别以 $AC,AE,CD,DE$ 作截线，避免重复和遗漏。",
+      "level3_solution": "（1）在 $A,B$ 的两角共有截线 $AE$，分别由 $AC,CD$ 与它构成；两角处在截线同侧和相应的同向位置，所以是同位角。\n（2）沿截线 $CD$，$C,D$ 之间的内角候选在 $C$ 为 $2,3$，在 $D$ 为 $10,13$。配截线两侧得 $(2,13),(3,10)$。\n（3）$\\angle8,\\angle14$ 共用的截线是 $AE$；它们分别靠着 $CD,DE$，且都在 $B,E$ 间并在截线同一侧，是同旁内角。\n（4）沿 $AE$ 向标号 $16$ 的同方向位置找，$A,B$ 对应 $1,9$；沿 $DE$ 找，$D$ 对应 $12$。\n（5）分别按截线列标号对：$AC$ 有 $(1,5)$；$AE$ 有 $(1,7),(1,14),(8,17),(9,14)$；$CD$ 有 $(2,9),(3,6),(2,13),(3,10),(7,13),(8,10)$；$DE$ 有 $(13,15),(12,14)$。同一对若成立只会共享一条截线，因此共 $1+4+6+2=13$ 对。",
+      "answer": "（1）$AC,CD,AE$，同位。\n（2）$\\angle2$ 与 $\\angle13$，$\\angle3$ 与 $\\angle10$。\n（3）同旁内；$CD,DE,AE$。\n（4）$\\angle1,\\angle9,\\angle12$。\n（5）$13$ 对。",
+      "related_ids": [
+        "w10",
+        "w16"
+      ],
+      "source_ref": "练习册 · 预习测试 9 · PDF 第 10 页",
+      "image_path": "./assets/images/vol3/lec01/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 10 · 平行证明填空逐步补全",
+      "stem": "如图，$AB\\parallel CD$，$\\angle B=\\angle D$。请说明 $\\angle1=\\angle2$，完成下列填空，把解答过程补充完整。图中 $\\angle1=\\angle DAC,\\angle2=\\angle ACB$。\n解：$\\because AB\\parallel CD$（已知），$\\therefore\\angle BAD+\\angle D=180^\\circ$（____）。\n$\\because\\angle B=\\angle D$（已知），$\\therefore\\angle BAD+$____$=180^\\circ$（等量代换）。\n$\\therefore$____（同旁内角互补，两直线平行）。\n$\\therefore\\angle1=\\angle2$（____）。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "先证明另外两边平行，再把最后一步作为性质。",
+      "level2_hint": "截线 $AD$ 连接原来的平行线，截线 $AB$ 用来判另一组线是否平行。",
+      "level3_solution": "第一空：由 $AB\\parallel CD$ 及截线 $AD$，同旁内角 $\\angle BAD,\\angle D$ 互补。第二空：已知 $\\angle B=\\angle D$，用 $\\angle B$ 替换后仍等于 $180^\\circ$。第三空：以 $AB$ 作截线，两同旁内角互补可判 $AD\\parallel BC$。第四空：以 $AC$ 为截线，平行线 $AD,BC$ 所成的内错角 $\\angle1,\\angle2$ 相等。",
+      "answer": "第一空：两直线平行，同旁内角互补。第二空：$\\angle B$。第三空：$AD\\parallel BC$。第四空：两直线平行，内错角相等。",
+      "related_ids": [
+        "w09",
+        "w16"
+      ],
+      "source_ref": "练习册 · 预习测试 10 · PDF 第 11 页",
+      "image_path": "./assets/images/vol3/lec01/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 1 · 相邻两段的中点距离",
+      "stem": "如图，在一条直线上顺序排列着 $A,B,C$ 三个点，并且量得 $AB=4\\mathrm{cm},BC=10\\mathrm{cm}$，已知 $D,E$ 分别是线段 $AB,BC$ 的中点，那么线段 $DE$ 的长度是（　）。A. $2\\mathrm{cm}$　B. $5\\mathrm{cm}$　C. $7\\mathrm{cm}$　D. $3\\mathrm{cm}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "依点序判断 $DE$ 是两小段相加还是相减。",
+      "level2_hint": "已知两个中点，到 $B$ 的距离分别是对应段长的一半。",
+      "level3_solution": "由于点序为 $A,D,B,E,C$，所以 $DE=DB+BE$。$DB=AB/2=2\\mathrm{cm}$，$BE=BC/2=5\\mathrm{cm}$，故 $DE=7\\mathrm{cm}$。",
+      "answer": "C，$7\\mathrm{cm}$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 1 · PDF 第 12 页",
+      "image_path": "./assets/images/vol3/lec01/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 2 · 同端点中点的差",
+      "stem": "已知如图，$AB=14$，点 $C$ 为线段 $AB$ 上一点，点 $D,E$ 分别为线段 $AB,AC$ 的中点，$ED=1$，求线段 $AC$ 的长。图中顺序为 $A,E,D,C,B$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "$D,E$ 哪个离 $A$ 更近？",
+      "level2_hint": "先由 $AB$ 得 $AD$，再用 $ED$ 得 $AE$。",
+      "level3_solution": "$D$ 是 $AB$ 的中点，所以 $AD=7$。$C$ 在线段 $AB$ 上且 $ED=1$，故 $E$ 位于 $A,D$ 之间。于是 $AE=7-1=6$，因为 $E$ 是 $AC$ 的中点，$AC=2AE=12$。",
+      "answer": "$12$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 2 · PDF 第 12 页",
+      "image_path": "./assets/images/vol3/lec01/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 3 · 同一点引出的两中点距离",
+      "stem": "已知线段 $AB=10\\mathrm{cm}$，$C$ 是直线 $AB$ 上一点，且 $BC=6\\mathrm{cm}$，$M,N$ 分别是 $AB,BC$ 的中点，则线段 $MN$ 的长为____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "“在直线 $AB$ 上”允许 $C$ 在 $B$ 的两边。",
+      "level2_hint": "用同一个数轴取 $A=0,B=10$。",
+      "level3_solution": "以厘米为单位取 $A=0,B=10$，则 $M=5$。$C=4$ 或 $16$，相应 $N=7$ 或 $13$。故线段 $MN$ 的两个可能长度为 $|7-5|=2$ 和 $|13-5|=8$。",
+      "answer": "$2\\mathrm{cm}$ 或 $8\\mathrm{cm}$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 3 · PDF 第 12 页",
+      "image_path": "./assets/images/vol3/lec01/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "练习 4 · 精确度数和度分秒",
+      "stem": "用度、分、秒表示 $38.28^\\circ=$____。用度表示 $86^\\circ30'27''=$____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "小数部分先乘 $60$ 换成分，再处理余数。",
+      "level2_hint": "逆向换算时，分除以 $60$，秒除以 $3600$。",
+      "level3_solution": "第一空：$0.28\\cdot60=16.8$ 分，其中 $0.8$ 分等于 $48$ 秒。第二空：把 $30'$ 化成 $0.5^\\circ$，把 $27''$ 化成 $0.0075^\\circ$，加上 $86^\\circ$ 为 $86.5075^\\circ$。",
+      "answer": "第一空 $38^\\circ16'48''$；第二空 $86.5075^\\circ$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 4 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "练习 5 · 有共同边的两个角平分线",
+      "stem": "如图所示，已知 $OM$ 平分 $\\angle AOC$，$ON$ 平分 $\\angle BOC$；按图从 $OA$ 到 $OC$ 依次经过 $OM,OB,ON$。\n（1）当 $\\angle AOB=90^\\circ,\\angle BOC=30^\\circ$，求 $\\angle MON$ 的度数。\n（2）若 $\\angle AOB=\\alpha,\\angle BOC=\\beta$，求 $\\angle MON$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "用同一个端点射线 $OC$ 度量两条平分线方向。",
+      "level2_hint": "将两个半角相减，观察 $\\beta$ 项如何抵消。",
+      "level3_solution": "（1）$\\angle MOC=(90^\\circ+30^\\circ)/2=60^\\circ$，$\\angle NOC=30^\\circ/2=15^\\circ$，相减为 $45^\\circ$。\n（2）因 $OB$ 在 $\\angle AOC$ 内，$\\angle AOC=\\alpha+\\beta$。两条平分线的角度分别为 $\\angle MOC=(\\alpha+\\beta)/2,\\angle NOC=\\beta/2$，图中 $\\angle MON=\\angle MOC-\\angle NOC=\\alpha/2$。",
+      "answer": "（1）$45^\\circ$。\n（2）$\\frac{\\alpha}{2}$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "练习册 · 基础过关测试 5 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "练习 6 · 五条直线的同位角计数",
+      "stem": "如图，$l_1\\parallel l_2\\parallel l_3$，图中有____对同位角。图中 $l_4,l_5$ 互相相交，且各自与三条平行线相交。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "同位角的两个被截直线是否必须平行？",
+      "level2_hint": "先选截线，再任选它相交的两条直线；每种选法有四对。",
+      "level3_solution": "每种“截线与两条被截线分别相交且交点不同”的选择给四对同位角。以 $l_4$ 或 $l_5$ 为截线时，各与其余四线相交，各有 $\\binom42\\cdot4=24$ 对。以任一 $l_1,l_2,l_3$ 为截线，只能用两条斜线为被截线，各有 $4$ 对。总数为 $2\\cdot24+3\\cdot4=60$。\n编校说明：同位角不要求两被截线平行。若题意特指在 $l_1,l_2,l_3$ 中选两条平行线被截，则为 $2\\binom32\\cdot4=24$。",
+      "answer": "按所有五条线计为 $60$ 对；若仅限定三条已知平行线为被截线，则为 $24$ 对。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "练习册 · 基础过关测试 6 · PDF 第 13 页",
+      "image_path": "./assets/images/vol3/lec01/w16.webp"
+    },
+    {
+      "id": "w17",
+      "title": "练习 7 · 平行线复制角平分线",
+      "stem": "已知如图，$CD$ 平分 $\\angle ACB$，$AC\\parallel DE$，$CD\\parallel EF$，证明 $EF$ 平分 $\\angle DEB$。图中 $D,F$ 在 $AB$ 上，$E$ 在 $CB$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "把 $\\angle ACD$ 平移到 $E$。",
+      "level2_hint": "两组平行关系可依次作用于角的两边。",
+      "level3_solution": "因为 $ED\\parallel CA$ 且 $EF\\parallel CD$，图中这两组有向射线分别同向，所以 $\\angle DEF=\\angle ACD$。又 $EB$ 与 $CB$ 同向，故 $\\angle FEB=\\angle DCB$。由 $CD$ 平分 $\\angle ACB$ 知 $\\angle ACD=\\angle DCB$，从而 $\\angle DEF=\\angle FEB$。图中 $EF$ 位于 $\\angle DEB$ 内，因此 $EF$ 平分它。",
+      "answer": "$EF$ 平分 $\\angle DEB$。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "练习册 · 基础过关测试 7 · PDF 第 14 页",
+      "image_path": "./assets/images/vol3/lec01/w17.webp"
+    },
+    {
+      "id": "w18",
+      "title": "练习 8 · 垂直线与角平分线平移",
+      "stem": "已知如图，在 $\\triangle ABC$ 中，$CE\\perp AB$ 于 $E$，$DF\\perp AB$ 于 $F$，$AC\\parallel ED$，$CE$ 是 $\\angle ACB$ 的角平分线，求证 $\\angle EDF=\\angle BDF$。图中 $D$ 在 $BC$ 上，$E,F$ 在 $AB$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "同垂直于一条直线的两条直线有什么关系？",
+      "level2_hint": "把 $D$ 处两个角分别换成 $C$ 处的角。",
+      "level3_solution": "由 $CE\\perp AB$ 和 $DF\\perp AB$ 得 $CE\\parallel DF$。又 $ED\\parallel AC$，且图中 $DE,CA$ 同向、$DF,CE$ 同向，所以 $\\angle EDF=\\angle ACE$。$DB$ 与 $CB$ 同向，所以 $\\angle BDF=\\angle BCE$。因为 $CE$ 平分 $\\angle ACB$，这两个 $C$ 处的角相等，结论成立。",
+      "answer": "$\\angle EDF=\\angle BDF$。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "练习册 · 基础过关测试 8 · PDF 第 14 页",
+      "image_path": "./assets/images/vol3/lec01/w18.webp"
+    },
+    {
+      "id": "w19",
+      "title": "习题 1 · 整数数量的否定",
+      "stem": "“至多四个”的否定为（　）。A. 至少有四个　B. 至少有五个　C. 有四个　D. 有五个。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "把“至多”翻成一个含等号的不等式。",
+      "level2_hint": "数量是整数，严格大于 $4$ 等价于不小于 $5$。",
+      "level3_solution": "记物件个数为非负整数 $n$。“至多四个”是 $n\\le4$，其否定为 $n>4$。因为 $n$ 是整数，等价条件是 $n\\ge5$，所以选 B。恰好四个属于原断言，不能进入否定断言。",
+      "answer": "B，至少有五个。",
+      "related_ids": [
+        "v01",
+        "h16"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/w19.webp"
+    },
+    {
+      "id": "w20",
+      "title": "习题 2 · 原命题的三种变式",
+      "stem": "写出下述命题的逆命题、否命题、逆否命题。\n（1）若 $x^2+y^2=0$，则 $x,y$ 全为 $0$。\n（2）若 $a+b$ 是偶数，则 $a,b$ 都是偶数。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "否定“都”意味着只需要有一个例外。",
+      "level2_hint": "依次按“交换”“分别否定”“否定后交换”操作。",
+      "level3_solution": "（1）条件为平方和等于零，结论为两数都零。调换给出逆命题。前者的否定为平方和不等于零，后者的否定为至少一个非零，分别否定得否命题，再交换两个否定陈述便是逆否命题。\n（2）条件为和是偶数，结论为两数都是偶数。直接交换得逆命题；分别否定为和不是偶数、至少一个不是偶数，按这个次序得否命题，反向得逆否命题。写出逻辑形式不要求这些命题都为真，例如两奇数的和也可以是偶数。",
+      "answer": "（1）逆：若 $x,y$ 全为 $0$，则 $x^2+y^2=0$。否：若 $x^2+y^2\\ne0$，则 $x,y$ 不全为 $0$。逆否：若 $x,y$ 不全为 $0$，则 $x^2+y^2\\ne0$。\n（2）逆：若 $a,b$ 都是偶数，则 $a+b$ 是偶数。否：若 $a+b$ 不是偶数，则 $a,b$ 不都是偶数。逆否：若 $a,b$ 不都是偶数，则 $a+b$ 不是偶数。",
+      "related_ids": [
+        "v01",
+        "h16"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/w20.webp"
+    },
+    {
+      "id": "w21",
+      "title": "习题 3 · 绝对值等号和充分必要关系",
+      "stem": "用“充分不必要”“必要不充分”“充要”和“既不充分也不必要”填空。\n（1）对于实数 $x,y$，“$x+y\\ne8$”是“$x\\ne2$ 或 $y\\ne6$”的____条件。\n（2）$|x+y|=|x|+|y|$ 是 $xy\\ge0$ 的____条件。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "对两个方向各判断一次，反向不成立时找出反例。",
+      "level2_hint": "可利用逆否推第（1）问；第（2）问可以平方比较。",
+      "level3_solution": "（1）如果 $x=2$ 且 $y=6$，必有两数和为 $8$，故逆否给出 $x+y\\ne8\\Rightarrow x\\ne2$ 或 $y\\ne6$。取 $x=3,y=5$ 见反推不成立，故为充分不必要。\n（2）等式两边非负，可以等价平方。相消 $x^2+y^2$ 得 $2xy=2|xy|$，恰等价于 $xy\\ge0$。",
+      "answer": "（1）充分不必要。\n（2）充要。",
+      "related_ids": [
+        "v01",
+        "h16"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/w21.webp"
+    },
+    {
+      "id": "w22",
+      "title": "习题 4 · 三平行线和一个平分角",
+      "stem": "如图，$AB\\parallel CD\\parallel EF$，$CG$ 平分 $\\angle ACE$，$\\angle A=140^\\circ,\\angle E=110^\\circ$，则 $\\angle DCG=$____。图中 $CA$ 在 $CD$ 下方，$CG,CE$ 在其上方，角 $\\angle A,\\angle E$ 分别为 $\\angle CAB,\\angle CEF$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先算 $\\angle ACD$、$\\angle DCE$。",
+      "level2_hint": "这两个角分别与给定的 $140^\\circ,110^\\circ$ 互补。",
+      "level3_solution": "由三条水平线平行，$\\angle ACD=180^\\circ-140^\\circ=40^\\circ$，$\\angle DCE=180^\\circ-110^\\circ=70^\\circ$。所以 $\\angle ACE=40^\\circ+70^\\circ=110^\\circ$，$\\angle ACG=55^\\circ$。按图从 $CA$ 转到 $CG$ 先经过 $CD$，故 $\\angle DCG=55^\\circ-40^\\circ=15^\\circ$。",
+      "answer": "$15^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 15 页",
+      "image_path": "./assets/images/vol3/lec01/w22.webp"
+    },
+    {
+      "id": "w23",
+      "title": "习题 5 · 按比例切分两个折线角",
+      "stem": "如下图，已知 $AB\\parallel CD$，$\\angle EAF=\\frac14\\angle EAB$，$\\angle ECF=\\frac14\\angle ECD$，求证 $\\angle AFC=\\frac34\\angle AEC$。图中 $F$ 在 $E$ 右侧，$AF,CF$ 在各自给定角内。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先分别将两个折点角都表示为两个端点角之和。",
+      "level2_hint": "过 $E,F$ 各作一条平行于 $AB$ 的水平线。",
+      "level3_solution": "图中两折点处向左画平行于 $AB,CD$ 的辅助射线，由内错角，把两折点分别拆得 $\\angle AEC=\\angle EAB+\\angle ECD$ 和 $\\angle AFC=\\angle FAB+\\angle FCD$。又 $\\angle FAB=\\angle EAB-\\angle EAF=\\frac34\\angle EAB$，同理 $\\angle FCD=\\frac34\\angle ECD$。两式相加即为所求比例。",
+      "answer": "$\\angle AFC=\\frac34\\angle AEC$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 16 页",
+      "image_path": "./assets/images/vol3/lec01/w23.webp"
+    },
+    {
+      "id": "w24",
+      "title": "习题 6 · 同向六次转弯的角度和",
+      "stem": "如图所示，两直线 $AB,CD$ 平行，则 $\\angle1+\\angle2+\\angle3+\\angle4+\\angle5+\\angle6=$（　）。A. $630^\\circ$　B. $720^\\circ$　C. $800^\\circ$　D. $900^\\circ$。图中折线在两平行线之间沿右侧连续作六次同向转弯。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "想象沿折线从 $A$ 出发，最后向 $C$ 的方向走。",
+      "level2_hint": "每次转角与标记角互补，始末方向相反。",
+      "level3_solution": "沿折线从上平行线的左端走到下平行线的左端，出发朝右，离开时朝左。按图的弯折方向，每次转弯是顺时针，整体只转半周，即 $180^\\circ$。因每次转弯量为 $180^\\circ-\\angle i$，六次相加得 $6\\cdot180^\\circ-\\sum_{i=1}^6\\angle i=180^\\circ$。所以角和为 $5\\cdot180^\\circ=900^\\circ$。",
+      "answer": "D，$900^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 16 页",
+      "image_path": "./assets/images/vol3/lec01/w24.webp"
+    },
+    {
+      "id": "w25",
+      "title": "习题 7 · 一个折点的四种相对位置",
+      "stem": "如下图所示，已知 $AB\\parallel CD$，分别探讨下面四个图形中 $\\angle BPD$ 与 $\\angle B,\\angle D$ 的关系。\n（1）图一 $P$ 在 $B,D$ 右侧且在两平行线之间。\n（2）图二 $P$ 在两平行线同一外侧，$PB,PD$ 均向右下方。\n（3）图三 $P$ 在 $B,D$ 左侧且在两平行线之间。\n（4）图四 $P$ 在两平行线同一外侧，$PB,PD$ 均向左下方。各图所给端点角为 $\\angle ABP,\\angle CDP$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "过 $P$ 作一条水平的辅助线。",
+      "level2_hint": "判断两条斜射线相对辅助线同侧还是异侧，再作加法或减法。",
+      "level3_solution": "（1）过 $P$ 向左作平行射线，位于 $\\angle BPD$ 内，两个分角分别和 $\\angle B,\\angle D$ 互补，所以和为 $360^\\circ-\\angle B-\\angle D$。\n（2）过 $P$ 向右作平行射线，图中到 $PB,PD$ 的较小夹角依次为 $\\angle B,\\angle D$，两斜射线在其同侧，且 $PD$ 更陡，故取差 $\\angle D-\\angle B$。\n（3）过 $P$ 向右作平行射线，在 $\\angle BPD$ 内，与 $PB,PD$ 的角分别为 $\\angle B,\\angle D$，直接相加。\n（4）过 $P$ 向左作平行射线，两斜射线在其同侧，到 $PB,PD$ 的锐角分别为 $180^\\circ-\\angle B,180^\\circ-\\angle D$，后者较大，取差得 $\\angle B-\\angle D$。",
+      "answer": "（1）$360^\\circ-\\angle B-\\angle D$。\n（2）$\\angle D-\\angle B$。\n（3）$\\angle B+\\angle D$。\n（4）$\\angle B-\\angle D$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 7 · PDF 第 16 页",
+      "image_path": "./assets/images/vol3/lec01/w25.webp"
+    },
+    {
+      "id": "w26",
+      "title": "练习 1 · 由点或线计数的最大最小",
+      "stem": "（1）已知平面内 $4$ 个点，过其中每两个点作出一条直线，可以作出几条不同的直线？\n（2）平面内两两相交的 $6$ 条直线，其交点个数最少为____个，最多为____个（不考虑重合的情况）。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "每对点给一条线，相同直线是否会被多次得到？",
+      "level2_hint": "比较共线点数和共点直线数。",
+      "level3_solution": "（1）全部四点共线时只有一条。若恰三点共线，另一个点与这三点分别连接得到三条新线，共四条。若任三点不共线，每对点的连线都不同，为 $\\binom42=6$ 条。这三种可以分别由四个共线点、三点共线加一个线外点、正方形四顶点实现。\n（2）至少有一对线，所以至少有一个交点，六条线共点可达到。每对线最多贡献一个新交点，上界为 $\\binom62=15$；取无平行且任三条不共点的六条线可达到上界。",
+      "answer": "（1）$1,4$ 或 $6$ 条。\n（2）最少 $1$ 个，最多 $15$ 个。",
+      "related_ids": [
+        "w27",
+        "e31"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 17 页",
+      "image_path": "./assets/images/vol3/lec01/w26.webp"
+    },
+    {
+      "id": "w27",
+      "title": "练习 2 · 最小夹角和交点个数构造",
+      "stem": "（1）平面上有 $5$ 条直线，其中任意两条都不平行，那么在这 $5$ 条直线两两相交所成的角中，至少有一个角不超过 $36^\\circ$，请说明理由。\n（2）同一平面上的 $6$ 条直线，能不能产生 $16$ 个交点？如果能请画出，如果不能请说明为什么。同一平面上的 $7$ 条直线能不能产生 $16$ 个交点？如果能请画出，如果不能请说明为什么。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "直线方向可看作长度为 $180^\\circ$ 的方向圆。",
+      "level2_hint": "用若干组平行线构造，先确定理想的交叉次数，再避免三线共点。",
+      "level3_solution": "（1）将五个不同方向在 $180^\\circ$ 的方向圆上排序，相邻方向之间的五段间距之和为 $180^\\circ$，所以至少一段不超过 $180^\\circ/5=36^\\circ$。对应两线相交时，该间距就是它们所成的较小的角。\n（2）六条线最多有 $\\binom62=15$ 个交点。七条线可在直角坐标系画三根竖线 $x=0,1,2$、两根横线 $y=0,1$、两根斜线 $y=x+3,x+4$。竖横交点的纵坐标均为 $0$ 或 $1$，竖斜交点纵坐标至少为 $3$，所以没有三线共点；三类交点分别有 $3\\cdot2,3\\cdot2,2\\cdot2$ 个，总数为 $16$。",
+      "answer": "（1）至少有一个角不超过 $36^\\circ$。\n（2）$6$ 条不能；$7$ 条能。",
+      "related_ids": [
+        "w26",
+        "e31"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 17 页",
+      "image_path": "./assets/images/vol3/lec01/w27.webp"
+    },
+    {
+      "id": "w28",
+      "title": "练习 3 · 并联三组角关系作证明",
+      "stem": "（1）已知如图，$\\angle1=\\angle2,\\angle3=\\angle4,\\angle5=\\angle6$，求证 $EC\\parallel FB$。图中 $F,E,A,D$ 共线，$G$ 为 $AB,EC$ 的交点，$\\angle1=\\angle ABF,\\angle2=\\angle DCE,\\angle3=\\angle ECB,\\angle4=\\angle CED,\\angle5=\\angle ABC,\\angle6=\\angle ADC$。\n（2）已知如图，$\\angle BAP+\\angle APD=180^\\circ,\\angle1=\\angle2$，求证 $\\angle E=\\angle F$。图中 $C,P,D$ 共线，$E,F$ 连线与 $AP$ 相交，$\\angle1=\\angle BAE,\\angle2=\\angle CPF$。\n（3）已知如图，$AE$ 平分 $\\angle CAD$，$AE\\parallel BC$，$O$ 为 $\\triangle ABC$ 内一点，$\\angle OBC=\\angle OCB$，求证 $\\angle ABO=\\angle ACO$。图中 $D$ 在 $BA$ 的延长线上。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "用相等的内错角或互补的同旁内角先添加平行关系。",
+      "level2_hint": "再用新得到的平行关系转移目标角，最后对已有的角作相减。",
+      "level3_solution": "（1）$\\angle3=\\angle4$ 是 $EC$ 截 $AD,BC$ 所成的内错角，故 $AD\\parallel BC$。又由 $\\angle5=\\angle6$，将 $\\angle ABC$ 的 $BC$ 边换成同向的 $AD$，并将 $\\angle ADC$ 的两边同时反向，可得 $BA$ 与 $CD$ 和同一方向的夹角相同且图中在同侧，故 $AB\\parallel DC$。由 $\\angle1=\\angle2$，在图中 $BF,CE$ 与同向基准 $BA,CD$ 的方向角一致，得 $BF\\parallel CE$。\n（2）同旁内角互补给 $AB\\parallel CD$。图中 $\\angle BAE=\\angle CPF$，且 $AB$ 与 $PC$ 反向，$AE,PF$ 与各自水平线的位置也相反，由方向角可得 $AE\\parallel PF$。以 $EF$ 为截线，$\\angle AEF=\\angle EFP$ 是内错角。\n（3）由 $AE\\parallel BC$ 且 $B,A,D$ 共线，可知 $\\angle DAE=\\angle ABC$、$\\angle EAC=\\angle ACB$。因 $\\angle DAE=\\angle EAC$，两底角相等。再从两边分别减去相等的 $\\angle OBC,\\angle OCB$，得到 $\\angle ABO=\\angle ACO$。",
+      "answer": "（1）$EC\\parallel FB$。\n（2）$\\angle E=\\angle F$。\n（3）$\\angle ABO=\\angle ACO$。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 17 页",
+      "image_path": "./assets/images/vol3/lec01/w28.webp"
+    },
+    {
+      "id": "w29",
+      "title": "练习 4 · 道路折线与三条平行线",
+      "stem": "（1）如图，一条公路修到湖边时，需拐弯绕湖而过。如果第一次拐的角 $\\angle A$ 是 $120^\\circ$，第二次拐的角 $\\angle B$ 是 $150^\\circ$，第三次拐的角是 $\\angle C$，这时的道路恰好和第一次拐弯之前的道路平行，则 $\\angle C$ 的大小为（　）。A. $120^\\circ$　B. $130^\\circ$　C. $140^\\circ$　D. $150^\\circ$。路线从 $E$ 经 $A,B,C$ 到 $F$，第一处右转，后两处左转。\n（2）已知如图，$AB\\parallel CD\\parallel EF$，$EG$ 平分 $\\angle BED$，$\\angle B=45^\\circ,\\angle D=30^\\circ$，则 $\\angle GEF$ 的大小为____。图中 $EG,EF$ 位于 $\\angle BED$ 内。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "第一问用方向角记录每一次转弯。",
+      "level2_hint": "第二问先把 $\\angle B,\\angle D$ 平移到 $E$ 同一点，再用角平分。",
+      "level3_solution": "（1）首次右转量为 $180^\\circ-120^\\circ=60^\\circ$，第二次左转量为 $180^\\circ-150^\\circ=30^\\circ$。因图中首尾道路同向，第三次需左转 $30^\\circ$ 补回净转量，所以标出的 $\\angle C=150^\\circ$。\n（2）由平行线角关系，$\\angle BEF=\\angle B=45^\\circ$，$\\angle FED=\\angle D=30^\\circ$，故 $\\angle BED=75^\\circ$。平分线给 $\\angle BEG=37.5^\\circ$，而图中 $EG$ 在 $EB,EF$ 之间，于是 $\\angle GEF=45^\\circ-37.5^\\circ=7.5^\\circ$。",
+      "answer": "（1）D，$150^\\circ$。\n（2）$7.5^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 18 页",
+      "image_path": "./assets/images/vol3/lec01/w29.webp"
+    },
+    {
+      "id": "w30",
+      "title": "练习 5 · 五个图中的折线追角",
+      "stem": "求下列图形中角 $x$ 的度数。\n（1）如图 $AB\\parallel CD$，则 $x=$____。折角为 $130^\\circ$，下段斜线与下平行线夹 $40^\\circ$。\n（2）如图 $AB\\parallel DE$，则 $x=$____。图中 $\\angle B=40^\\circ,\\angle C=100^\\circ$。\n（3）如图 $AB\\parallel CD$，则 $x=$____。图中 $\\angle A=135^\\circ,\\angle E=80^\\circ$。\n（4）如图 $AF\\parallel CD$，$AB\\parallel EF$，$BC\\parallel ED$，则 $x=$____。图中 $\\angle BAF=120^\\circ$，$CB$ 与 $CD$ 的反向延长线夹 $40^\\circ$。\n（5）如图 $AB\\parallel CD$，则 $x=$____。图中 $E,F,B$ 共线，$\\angle FED=20^\\circ,\\angle ABF=58^\\circ$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "把分散的角移到共同的平行线方向。",
+      "level2_hint": "先计算每一根斜射线相对于水平的夹角，再根据走向相加、相减或求补。",
+      "level3_solution": "（1）以右方水平为基准，折点的下段斜射线向下偏 $40^\\circ$，上段向上偏 $130^\\circ-40^\\circ=90^\\circ$，故与上方水平线垂直，$x=90^\\circ$。\n（2）过 $C$ 向右作平行射线，其与 $CB$ 的角为 $40^\\circ$，与 $CD$ 的角为 $100^\\circ-40^\\circ=60^\\circ$；$x$ 是后者的同旁内角，等于 $120^\\circ$。\n（3）$EA$ 与向右水平夹 $180^\\circ-135^\\circ=45^\\circ$，$ED$ 与向右水平夹 $80^\\circ-45^\\circ=35^\\circ$，移到 $D$ 得 $x=35^\\circ$。\n（4）$EF$ 与向右水平夹 $180^\\circ-120^\\circ=60^\\circ$，$ED$ 与向右水平夹 $40^\\circ$，两射线分居水平线两侧，$x=60^\\circ+40^\\circ=100^\\circ$。\n（5）$FE$ 与 $FD$ 的夹角 $\\angle EFD=180^\\circ-58^\\circ=122^\\circ$，在 $\\triangle EFD$ 中，$x=180^\\circ-122^\\circ-20^\\circ=38^\\circ$。",
+      "answer": "（1）$90^\\circ$。\n（2）$120^\\circ$。\n（3）$35^\\circ$。\n（4）$100^\\circ$。\n（5）$38^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 18 页",
+      "image_path": "./assets/images/vol3/lec01/w30.webp"
+    },
+    {
+      "id": "w31",
+      "title": "练习 6 · 化为同旁内角和证明平行",
+      "stem": "已知如图，$\\angle1=2\\angle2,\\angle3=2\\angle4,\\angle G+\\angle4=120^\\circ$，求证 $AD\\parallel BC$。图中 $\\angle1=\\angle GBC,\\angle2=\\angle ABG,\\angle3=\\angle BAG,\\angle4=\\angle GAD,\\angle G=\\angle AGB$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "利用 $\\triangle ABG$ 的内角和消去 $\\angle G$。",
+      "level2_hint": "求出 $\\angle2+\\angle4$ 即可计算两个完整的同旁内角之和。",
+      "level3_solution": "由三角形 $ABG$ 内角和，$\\angle2+2\\angle4+\\angle G=180^\\circ$。减去 $\\angle G+\\angle4=120^\\circ$ 得 $\\angle2+\\angle4=60^\\circ$。所需同旁内角 $\\angle ABC=\\angle1+\\angle2=3\\angle2$，$\\angle BAD=\\angle3+\\angle4=3\\angle4$，因此两角和为 $180^\\circ$。它们是 $AB$ 截 $AD,BC$ 所成的同旁内角，所以 $AD\\parallel BC$。",
+      "answer": "$AD\\parallel BC$。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 19 页",
+      "image_path": "./assets/images/vol3/lec01/w31.webp"
+    },
+    {
+      "id": "w32",
+      "title": "练习 7 · 六边形两组对角相等与对边平行",
+      "stem": "如图，已知 $AF\\parallel CD$，$\\angle A=\\angle D$，$\\angle B=\\angle E$，求证 $BC\\parallel EF$。图为凸六边形 $ABCDEF$，$AF$ 在上、$CD$ 在下。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先用第一组相等角建立第二对平行线。",
+      "level2_hint": "把同一方向的射线同时反向，不改夹角。",
+      "level3_solution": "图中 $AF$ 指向右，$DC$ 指向左。由 $\\angle BAF=\\angle CDE$，将 $DC,DE$ 同时反向，就与 $AF,AB$ 同向，推出 $AB\\parallel DE$。再由 $\\angle ABC=\\angle DEF$，因 $BA$ 与 $ED$ 反向，按图的凸顶点方向，$BC$ 与 $EF$ 也反向，即 $BC\\parallel EF$。亦可将各边按六边形周游记录外角：$A,D$ 转角相等且前后的水平边相反，给出 $AB,DE$；同理下一对转角给出 $BC,EF$。",
+      "answer": "$BC\\parallel EF$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 7 · PDF 第 19 页",
+      "image_path": "./assets/images/vol3/lec01/w32.webp"
+    },
+    {
+      "id": "w33",
+      "title": "练习 8 · 三个平行线与平分角练习",
+      "stem": "（1）如图，$DB\\parallel FG\\parallel EC$，$\\angle ABD=60^\\circ,\\angle ACE=36^\\circ$，$AP$ 平分 $\\angle BAC$，求 $\\angle PAG$ 的度数。图中 $F,A,G$ 共线，$AG$ 在 $\\angle BAC$ 内。\n（2）如图，$AB\\parallel EF\\parallel CD$，$EG$ 平分 $\\angle BEF$，$\\angle B+\\angle BED+\\angle D=192^\\circ$，$\\angle B-\\angle D=24^\\circ$，求 $\\angle GEF$ 的度数。\n（3）如图，直线 $AB,CD$ 被 $EF$ 所截，$EG$ 平分 $\\angle BEF$，$FG$ 平分 $\\angle EFD$，且 $\\angle1+\\angle2=90^\\circ$，求证 $AB\\parallel CD$。图中 $\\angle1=\\angle GEF,\\angle2=\\angle EFG$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "先将同组平行线上的角移到同一个顶点。",
+      "level2_hint": "最后一问把两个半角还原成两个同旁内角。",
+      "level3_solution": "（1）由三线平行及图示方向，$\\angle BAG=\\angle ABD=60^\\circ$、$\\angle GAC=\\angle ACE=36^\\circ$，所以 $\\angle BAC=96^\\circ$。平分给 $\\angle BAP=48^\\circ$，从 $60^\\circ$ 中减去得到 $\\angle PAG=12^\\circ$。\n（2）平行给 $\\angle BEF=\\angle B,\\angle FED=\\angle D$，故 $\\angle BED=\\angle B+\\angle D$，原条件给 $\\angle B+\\angle D=96^\\circ$。再和差 $24^\\circ$ 联立得 $\\angle B=60^\\circ,\\angle D=36^\\circ$，因此 $\\angle GEF=\\angle BEF/2=30^\\circ$。\n（3）因两条平分线，$\\angle BEF=2\\angle1,\\angle EFD=2\\angle2$，所以两角和为 $180^\\circ$。两角是 $EF$ 截两直线所成的同旁内角，互补故 $AB\\parallel CD$。",
+      "answer": "（1）$12^\\circ$。\n（2）$30^\\circ$。\n（3）$AB\\parallel CD$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 8 · PDF 第 20 页",
+      "image_path": "./assets/images/vol3/lec01/w33.webp"
+    },
+    {
+      "id": "v01",
+      "title": "别漏掉边界的否定",
+      "stem": "求命题“每个实数 $x$ 都满足 $x^2\\ge1$”的否定，并给出使否定成立的一个实数。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "先变换全称量词。",
+      "level2_hint": "大于或等于的否定是严格小于。",
+      "level3_solution": "全称断言为假，意思是至少有一个同范围的对象违反它。原来 $x^2\\ge1$ 在否定后成为 $x^2<1$，端点 $x=\\pm1$ 不能作为反例。取 $x=0$ 时 $0^2=0<1$，因此否定成立。",
+      "answer": "存在实数 $x$，使 $x^2<1$，例如 $x=0$。",
+      "related_ids": [
+        "h16",
+        "h01"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "有向数轴与中点距离",
+      "stem": "直线 $AB$ 上有一点 $O$，$C,D$ 分别是 $AO,BO$ 的中点。若 $AB=12$，求所有可能的 $CD$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "线段角度基础"
+      ],
+      "level1_hint": "任选一条正方向，把所有点放在同一条数轴上。",
+      "level2_hint": "$C,D$ 坐标中会出现同一个 $\\frac12O$ 项。",
+      "level3_solution": "令 $A=0,B=12,O=t$。不管 $O$ 位于 $A,B$ 之间还是两侧的延长线，中点坐标都是 $C=t/2,D=(12+t)/2$。坐标之差等于 $6$，因此 $CD=6$。",
+      "answer": "只有 $6$。",
+      "related_ids": [
+        "w01",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "平行折线的一个外侧顶角",
+      "stem": "平行直线上的 $AB,CD$ 都向右。点 $P$ 在两线之间且在 $B,D$ 右侧，已知 $\\angle ABP=138^\\circ,\\angle CDP=124^\\circ$，求 $\\angle BPD$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "过 $P$ 作与两直线平行的辅助射线。",
+      "level2_hint": "向左射线把所求角切成两个已知角的补角。",
+      "level3_solution": "过 $P$ 向左作射线 $PT$ 平行于 $AB,CD$。按图形位置 $PT$ 在 $\\angle BPD$ 内。由同旁内角互补，$\\angle BPT=42^\\circ,\\angle TPD=56^\\circ$，相加得 $98^\\circ$。",
+      "answer": "$98^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "集合包含与充分性",
+      "stem": "判断 $x>3$ 是 $x^2>9$ 的什么条件，$x$ 为实数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "分别写出两个条件的解集。",
+      "level2_hint": "反向推理时留意负数分支。",
+      "level3_solution": "若 $x>3$，则 $x$ 和 $3$ 都是非负数，平方保持严格不等号，所以 $x^2>9$。但反向解得 $x>3$ 或 $x<-3$。例如 $x=-4$ 满足平方不等式却不满足前件。",
+      "answer": "充分不必要。",
+      "related_ids": [
+        "h16",
+        "h01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "判断双向蕴含",
+      "stem": "实数 $x$ 满足 $|x|<2$ 和 $-2<x<2$ 是否互为充要条件？",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "绝对值表示数轴上到原点的距离。",
+      "level2_hint": "分别考虑 $x\\ge0$ 与 $x<0$。",
+      "level3_solution": "若 $x\\ge0$，$|x|<2$ 等价于 $x<2$；若 $x<0$，则等价于 $-x<2$，也就是 $x>-2$。两个分支合并正好为 $-2<x<2$，两方向都成立且均不含端点。",
+      "answer": "互为充要条件。",
+      "related_ids": [
+        "h16",
+        "h01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "否定一个带两条条件的断言",
+      "stem": "写出命题“存在实数 $x$，使 $x<1$ 且 $x>4$”的否定，并判断二者真假。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "命题逻辑"
+      ],
+      "level1_hint": "从存在量词及“且”两个层次分别否定。",
+      "level2_hint": "先否定括号里的合取，再把量词换成“任意”。",
+      "level3_solution": "将“存在”改为“任意”，括号内 $x<1$ 与 $x>4$ 同时成立的否定是 $x\\ge1$ 或 $x\\le4$。不存在同时小于 $1$ 且大于 $4$ 的实数，故原命题为假；其否定可由 $x\\ge1$ 与 $x<1$ 两类直接验证。",
+      "answer": "否定为“对任意实数 $x$，都有 $x\\ge1$ 或 $x\\le4$”，原命题假，否定真。",
+      "related_ids": [
+        "h16",
+        "h01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "沿折线转一次弯",
+      "stem": "两平行水平线上，折线从上方的 $B$ 斜向右下到 $P$，再斜向左下到 $D$。向左的水平射线在 $B,D$ 分别与斜边夹 $127^\\circ,115^\\circ$。求 $\\angle BPD$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "过 $P$ 作向左的水平辅助线。",
+      "level2_hint": "计算两条斜边各自与辅助线相夹多少度。",
+      "level3_solution": "从 $P$ 向左作与两已知直线平行的射线，它与两条斜射线组成的两个角各与对应端点角互补，所以分别为 $53^\\circ$ 和 $65^\\circ$。辅助射线位于两个斜射线之间，因此两角相加得 $118^\\circ$。",
+      "answer": "$118^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "同向折线角和反求一角",
+      "stem": "一条有四个折点的折线由向右出发到向左结束，依次顺时针转，总共转过半周。若四个折点的较小内角中，前三个为 $120^\\circ,150^\\circ,140^\\circ$，求第四个。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "每次实际转角与折点内角互补。",
+      "level2_hint": "先求前三个转角之和，再从半周中扣除。",
+      "level3_solution": "前三次分别转过 $60^\\circ,30^\\circ,40^\\circ$，总计 $130^\\circ$。由于全程只有同向的半周转动，第四次转角为 $180^\\circ-130^\\circ=50^\\circ$，因此第四个内角是 $180^\\circ-50^\\circ=130^\\circ$。",
+      "answer": "$130^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "交替弯折中未知的内角",
+      "stem": "一条折线由向右出发到向左结束，净顺时针转 $180^\\circ$。其中三个顺时针弯折的内角依次是 $80^\\circ,100^\\circ,x$，一个逆时针弯折内角为 $70^\\circ$。求 $x$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "平行折线"
+      ],
+      "level1_hint": "把顺时针和逆时针都转化成带符号的角度。",
+      "level2_hint": "分别用内角的补角代替实际转角。",
+      "level3_solution": "取顺时针为正，则三次正转角为 $100^\\circ,80^\\circ,180^\\circ-x$，逆时针转角计为 $-110^\\circ$。净转量等式为 $100^\\circ+80^\\circ+180^\\circ-x-110^\\circ=180^\\circ$，解得 $x=70^\\circ$，所有转角均在允许范围。",
+      "answer": "$x=70^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "一般位置的六点连线",
+      "stem": "六个互异点恰有三个共线，其余任意三点不共线。两两连线后有几条不同直线？",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "先按点对计数，再找被重复数的那条直线。",
+      "level2_hint": "那三个点的三个点对只对应一条直线。",
+      "level3_solution": "六点本有 $\\binom62=15$ 个点对。其中指定的三点两两连线得到同一条线，把原来的三个计数合并成一次，减去 $2$。如果还有两组点对在同一直线上，就会额外出现三点共线，违反条件，所以恰有 $13$ 条。",
+      "answer": "$13$ 条。",
+      "related_ids": [
+        "w26",
+        "w27"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "两组平行线交点数",
+      "stem": "平面有四条互相平行的直线和三条另一方向的互相平行直线，求交点总数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "同组内没有交点。",
+      "level2_hint": "任一交点由两组各一条直线唯一确定。",
+      "level3_solution": "不同方向的两条直线有且只有一个交点。同组两条直线不可能经过同一交点，所以四条第一组直线分别与三条第二组相交，产生 $4\\cdot3=12$ 个彼此不同的交点。",
+      "answer": "$12$ 个。",
+      "related_ids": [
+        "w26",
+        "w27"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "一处三线共点怎样扣重",
+      "stem": "七条直线中恰有三条交于同一点，其余各处没有三线共点，也没有平行直线。求实际交点数。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "按相交直线对计数时，三线共点被算了几次？",
+      "level2_hint": "先用组合数求交点的未扣重计数。",
+      "level3_solution": "共计 $\\binom72=21$ 对直线，因不平行而每对相交。三条共点直线的三种选法给的是同一个交点，应从初始计数去掉 $3-1=2$。其余各对不会贡献重复交点，结果是 $19$。",
+      "answer": "$19$ 个。",
+      "related_ids": [
+        "w26",
+        "w27"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "九条直线构造二十六个交点",
+      "stem": "在平面上画九条直线，恰好只有三类方向，要求它们有 $26$ 个不同交点。提出构造并证明。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "直线计数"
+      ],
+      "level1_hint": "从每一组内部不相交的平行线数量着手。",
+      "level2_hint": "把九条分成三组，枚举组大小，使两两组之间的交点对数恰为 $26$。",
+      "level3_solution": "令四条水平线为 $y=0,1,2,3$，三条竖线为 $x=0,1,2$，两条斜线为 $y=x+10,x+11$。不同组之间两两相交；水平与竖直的交点纵坐标至多为 $3$，竖直与斜线的交点纵坐标至少为 $10$，所以没有三线共点。交点数恰为 $4\\cdot3+4\\cdot2+3\\cdot2=26$。",
+      "answer": "可取 $4,3,2$ 条水平线、竖直线、斜线。",
+      "related_ids": [
+        "w26",
+        "w27"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "同位角总数的三组一般公式",
+      "stem": "三组直线各有 $a,b,c$ 条，组内平行，组间方向不同，且无三线共点。求由全部这些直线组成的同位角对数。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "三线八角"
+      ],
+      "level1_hint": "在每一对同位角中先找共享的截线。",
+      "level2_hint": "一条截线与另外两组所有直线都相交，在不同交点选出两个交点。",
+      "level3_solution": "从第一组选一条作为截线，它与另外两组共 $b+c$ 条直线相交。由于不三线共点，这些交点彼此不同。每选两个交点，就在这两个交点各找到四个相对位置一致的角对，因此第一组贡献 $4a\\binom{b+c}{2}$。对第二组和第三组轮换同理。同位角的一对角只能共享一条截线，故三部分无重复，相加得到公式。",
+      "answer": "$4\\left(a\\binom{b+c}{2}+b\\binom{a+c}{2}+c\\binom{a+b}{2}\\right)$。",
+      "related_ids": [
+        "w09",
+        "w10"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "明确量词，逐向检查命题",
+      "when": "判断命题真假、充分必要、四种命题与量词否定时。",
+      "content": "先指出变量的范围，分清祈使、疑问、开放式和可判真假的陈述。将前件与后件分开，按“交换、分别否定、分别否定再交换”写三种命题。原命题和逆否命题同真同假。证明充分或必要时分别验证两个方向，做不到的一向给出具体反例。全称命题的否定为至少一例违反；“且”和“或”互换后还要分别否定成分。",
+      "question_ids": [
+        "h16",
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h12",
+        "w19",
+        "w20",
+        "w21",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "过折点作平行线或累计有向转角",
+      "when": "平行线和折线构成猪蹄、铅笔或多个连续折点图时。",
+      "content": "过折点作与所给线平行的辅助线，用内错角和同旁内角分拆折角。斜射线在基准线同侧时取差，异侧时取和，必要时先取补角。对多折点，转角大小是 $180^\\circ$ 减较小夹角，顺逆转分别取正负，比较首末方向，并确认有没有额外绕行。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "h14",
+        "h15",
+        "w08",
+        "w22",
+        "w23",
+        "w24",
+        "w25",
+        "w29",
+        "w30",
+        "w32",
+        "w33",
+        "v03",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "数轴坐标与共同角度基准",
+      "when": "点共线但点序不定，运用中点、角平分线或换算度分秒时。",
+      "content": "用坐标差的绝对值表示距离，中点位置取两个坐标的平均数。未知点到定点的距离给出左右两种位置，逐一核对。角度问题可统一从一条固定射线量起，优先比较相邻射线。度、分、秒按 $60$ 进退位。",
+      "question_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "v02"
+      ]
+    },
+    {
+      "title": "先确定截线，再识别角的相对位置",
+      "when": "需要识别内错角、同位角、同旁内角，或用相等、互补反证平行时。",
+      "content": "先找两角共有的截线，再检查它们相对于截线在同侧还是异侧，且是否处于两交点之间。被截线平行时，同位角或内错角相等，同旁内角互补；各自的逆命题也成立。计数时对每条截线分别枚举被截的两线。",
+      "question_ids": [
+        "w09",
+        "w10",
+        "w16",
+        "w17",
+        "w18",
+        "w28",
+        "w31",
+        "c02"
+      ]
+    },
+    {
+      "title": "先数点对或线对，再处理重合",
+      "when": "求直线或交点的个数以及构造并验证一组满足要求的直线时。",
+      "content": "将每对点或直线作为起始计数。同一直线上的几个点可能产生同一条线；同点相交的几对直线可能产生同一个交点。平行线不产生交点。构造时可分平行组，按组间乘积计数，并检查没有额外的三线共点。",
+      "question_ids": [
+        "w26",
+        "w27",
+        "e31",
+        "e32",
+        "e33",
+        "c01"
+      ]
+    }
+  ]
+}

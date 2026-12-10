@@ -1,0 +1,1477 @@
+{
+  "id": "lec05",
+  "title": "与角平分线相关的全等模型",
+  "handout_summary": [
+    {
+      "title": "沿角平分线反射",
+      "content": "让角平分线成为反射轴。轴上点固定，对应角、长度不变，原点与像的连线被轴垂直平分。比较角时先辨内外位置。"
+    },
+    {
+      "title": "作垂线比较到边距离",
+      "content": "从角内点向两边所在直线作垂线，用直角三角形全等或面积求出距离关系。反用判定时，要先辨认点在所求角的内部。"
+    },
+    {
+      "title": "截长补短处理线段和差",
+      "content": "在较长线段上截取较短段，或把一条线段延长，再把剩下的长度用全等、等腰或相似关系辨认出来。核对点的顺序。"
+    },
+    {
+      "title": "反射后构造三角形中位线",
+      "content": "把垂足认作原点与反射像连线的中点。另找一个中点或用坐标比较两个中点的高度，推出平行或半长关系。"
+    },
+    {
+      "title": "沿着等角追出等腰",
+      "content": "先标三角形的角与外角，再用反射把同一角移到目标三角形；两角相等即可推出对应两边相等。必要时用正弦关系辅助。"
+    },
+    {
+      "title": "从面积或相似得到比例",
+      "content": "用等距比较两个三角形面积，或用同高、相似和正弦定理建立线段比。拿到比例后按内分、外分分别还原实际长度。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 48,
+              "image_path": "./assets/images/vol3/lec05/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 48,
+              "text": "第 5 讲 · 与角平分线相关的全等模型"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 56,
+          "image_path": "./assets/images/vol3/lec05/map01.webp",
+          "caption": "讲义第 05 讲讲次题扉与知识互联网"
+        },
+        {
+          "page": 56,
+          "text": "第 5 讲 · 与角平分线相关的全等模型\n与角平分线相关的全等模型分为角平分线的性质及常见辅助线作法、角平分线背景下的截长补短。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "知识导航",
+      "blocks": [
+        {
+          "page": 57,
+          "text": "思维探究训练\n板块一　角平分线的性质及常见辅助线作法\n角平分线的性质与判定：\n（1）定义：从一个角的顶点出发，把这个角分成两个完全相等的角的射线，叫做这个角的角平分线。\n（2）角平分线的性质定理：\n如果一条射线是一个角的平分线，那么它把这个角分成两个相等的角。\n角平分线上的点到这个角的两边的距离相等。\n（3）角平分线的判定定理：\n在角的内部，到一个角两边距离相等的点在这个角的平分线上。\n在解某些题中含有角平分线的问题时，常需添加辅助线，下面介绍几种常用的方法：\n（1）由角的平分线上的一点向角的一边或两边作垂线，如图 1；\n（2）以角的平分线为轴，将图形翻折，在角的平分线两侧构造全等三角形，如图 2；\n（3）当题设有角平分线及角平分线垂直的线段，可延长这条线段与角的另一边相交，构成等腰三角形，可利用等腰三角形的三线合一性质，或中位线定理证题，如图 3。\n（1）过角的一边上的点，作另一边的平行线，与角平分线相交，构成等腰三角形，如图 4；\n（2）过角的一边上的点，作角平分线的平行线，与角的另一条边的反向延长线相交，构成等腰三角形，如图 5。"
+        },
+        {
+          "page": 57,
+          "image_path": "./assets/images/vol3/lec05/guide01.webp",
+          "caption": "原书角平分线辅助线图 1–5"
+        },
+        {
+          "page": 57,
+          "text": "图 1 两边作垂线；图 2 沿角平分线翻折；图 3 延长与角平分线垂直的线段；图 4 作另一边的平行线；图 5 作角平分线的平行线。"
+        },
+        {
+          "page": 57,
+          "note": "编校说明：原书后三种方法的编号接续为（3）（1）（2），此处保留原编号。图 3 对应原文“有角平分线及与角平分线垂直的线段”。"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　角平分线背景下的截长补短",
+      "blocks": [
+        {
+          "page": 63,
+          "text": "知识导航\n截长补短：截长法与补短法，具体做法是在某条线段上截取一条线段与特定线段相等，或是将某条线段延长，使之与特定线段相等，再利用三角形全等的有关性质加以说明。\n截长补短比较适合于与线段的和、差、倍、分等类型相关的题目。如果题目条件或求证结论中含有“$a=b+c$”的条件，在初中阶段，添加辅助线时多考虑“截长补短”。\n在这里，我们重点讲述截长补短法在已知角平分线的题目中的应用，充分地利用截长或补短以及角平分线的对称性，来构造对称全等的模型，这是一类比较常见的与角平分线相关的全等题型。"
+        },
+        {
+          "page": 63,
+          "image_path": "./assets/images/vol3/lec05/guide02.webp",
+          "caption": "原书截长补短知识导航"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "弦图",
+      "blocks": [
+        {
+          "page": 70,
+          "text": "2002 年国际数学家大会在北京召开，大会的会标是我国古代数学家赵爽画的“弦图”，体现了数学研究中的继承和发展。\n赵爽，一名婴，字君卿，是中国在三国时期吴国的数学家。生卒年不详，是否生活在三国时代其实也受质疑，著有《周髀算经注》，即对《周髀算经》的详细注释。依记载，赵爽曾研究过东汉张衡关于天文学的著作《灵宪》和刘洪的《乾象历》。约在公元 222 年，赵爽深入研究《周髀算经》，并写了序言及详细注释，其中有 530 余字对《勾股圆方图》的注文，即《勾股圆方图说》，是数学史上具有价值的文献。\n周朝的《周髀算经》内有勾股定理及《勾股圆方图》，但没有证明定理。而赵爽在《周髀算经注》中有《勾股圆方图说》，解释并证明了勾股定理。\n《勾股圆方图说》的内容有：“勾股各自乘，并之，为弦实。开方除之，即弦。”其中“勾”、“股”为直角三角形的二直角边边长。现代数学多以 $a$ 及 $b$ 代表。“勾股各自乘，并之，为弦实。”是指 $a^2+b^2=c^2$，即现代的勾股定理公式。“弦”为直角三角形的斜边边长，现代数学多以 $c$ 表示。“开方除之，即弦”，开方是找出平方根，全句是指 $\\sqrt{c^2}=c$。证明方法为“按弦图，又可以勾股相乘为朱实二，倍之为朱实四，以勾股之差自相乘为中黄实，加差实，亦成弦实。”即是 $2ab+(b-a)^2=c^2$ 进行演算后将形成 $a^2+b^2=c^2$。"
+        },
+        {
+          "page": 70,
+          "image_path": "./assets/images/vol3/lec05/reading01.webp",
+          "caption": "原书讲读《弦图》"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "58–65",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "66–69",
+        "count": 8,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "49–51",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "52–54",
+        "count": 8,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 56,
+        "last_page": 71,
+        "pages": [
+          {
+            "page": 56,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "知识导航",
+            "question_ids": [],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "板块二　角平分线背景下的截长补短",
+              "例题"
+            ],
+            "description": "板块二　角平分线背景下的截长补短；例题",
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 68,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 69,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h15",
+              "h16"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 70,
+            "kinds": [
+              "弦图"
+            ],
+            "description": "弦图",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 71,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "本讲学习笔记留白页，无正文和题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 48,
+        "last_page": 54,
+        "pages": [
+          {
+            "page": 48,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "翻折点的间距和中点线",
+      "motivation": "讲义的中位线模型里，反射点可能落在边的延长线上。用有向位置可以统一这些情况。",
+      "derivation": "令 $BC=s$，以 $B$ 为原点、向 $C$ 为正，在直线 $BC$ 上量有向位置。沿 $B$ 内角平分线翻折 $A$，像的坐标为 $AB$；沿 $B$ 外角平分线翻折，像的坐标为 $-AB$。沿 $C$ 内角平分线翻折，像的坐标为 $s-AC$；沿 $C$ 外角平分线翻折，像的坐标为 $s+AC$。两个反射垂足是以 $A$ 为公共端点的两条线段的中点；若像不重合，垂足连线平行 $BC$，长度为两有向位置差的绝对值的一半。",
+      "example": "例：若 $AB=5,AC=7,BC=9$，沿 $B$ 内角与 $C$ 外角平分线翻折 $A$，两像的位置是 $5$ 与 $16$，两垂足的距离为 $(16-5)/2=11/2$，且连线平行 $BC$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 用等距性质找第三条角平分线",
+      "tier": "L1",
+      "model_tags": [
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）求证：$\\triangle ABC$ 的三条角平分线交于一点。（2）已知：如图，$\\triangle ABC$ 的两条外角平分线交于点 $P$。求证：$PB$ 平分 $\\angle ABC$。",
+      "level1_hint": "从两条角平分线的交点到三条边所在直线各作垂线。",
+      "level2_hint": "由两组相等距离把第三组距离也连起来，再辨认所求射线的内外位置。",
+      "level3_solution": "（1）取 $\\angle A,\\angle C$ 的内角平分线交点 $I$。角平分线两侧的直角三角形具有公共斜边和相等锐角，故 $I$ 到 $AB,AC$ 的距离相等，也到 $AC,BC$ 的距离相等。于是 $I$ 到 $BA,BC$ 等距。$I$ 在 $\\angle ABC$ 内，故也在其平分线上，三条线共点。\n（2）依图 $P$ 为 $A,C$ 两处外角平分线的交点。到 $AB,AC$ 的距离相等，到 $AC,BC$ 的距离也相等，因此 $P$ 到 $BA,BC$ 等距。图示 $P$ 在 $\\angle ABC$ 内，故 $BP$ 为其内角平分线。对延长线的距离同样取垂线段长度。",
+      "answer": "（1）三条内角平分线共点；（2）$PB$ 平分 $\\angle ABC$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 55 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol3/lec05/h01.webp",
+      "related_ids": [
+        "w02",
+        "w15",
+        "v02"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 从反射全等得相等距离",
+      "tier": "L1",
+      "model_tags": [
+        "沿角平分线反射",
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图，$BD$ 是 $\\angle ABC$ 的平分线，$AB=BC$，点 $P$ 在角平分线上，$PM\\perp AD$ 于 $M$，$PN\\perp CD$ 于 $N$。求证：$PM=PN$。（2）如图，点 $C$ 为线段 $AB$ 上一点，$\\triangle ACM,\\triangle CBN$ 是等边三角形。请你证明：$CF$ 平分 $\\angle AFB$。",
+      "level1_hint": "第（1）问找反射轴；第（2）问找两个顶点为 $C$ 且含交点所在直线的三角形。",
+      "level2_hint": "第（2）问由图 $F=AN\\cap BM$，比较 $\\triangle ACN$ 与 $\\triangle MCB$ 的夹角与两邻边。",
+      "level3_solution": "（1）绕直线 $BD$ 反射，射线 $BA$ 与 $BC$ 交换，而 $AB=BC$，故 $A$ 与 $C$ 互为像，$D,P$ 不动。$AD$ 与 $CD$ 交换，从 $P$ 向两线所作垂线也交换，所以 $PM=PN$。\n（2）按照图，两等边三角形在 $AB$ 同侧，$F=AN\\cap BM$。因为 $CA=CM,\\ CN=CB$ 且 $\\angle ACN=\\angle MCB=120^\\circ$，所以 $\\triangle ACN\\cong\\triangle MCB$（SAS）。对应高相等，即 $C$ 到 $AN$ 与 $BM$ 的距离相等。图中 $C$ 在 $\\angle AFB$ 内，故 $CF$ 平分这个角。\n编校说明：原题文字未单列 $F$ 的定义，原图显示 $F$ 是 $AN$ 与 $BM$ 的交点。",
+      "answer": "（1）$PM=PN$；（2）$CF$ 平分 $\\angle AFB$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 56 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol3/lec05/h02.webp",
+      "related_ids": [
+        "w03",
+        "w04",
+        "w09"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 翻折后用两边之和及两边之差",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "阅读下列学习材料：\n如图 1 所示，$OP$ 平分 $\\angle MON$，$A$ 为 $OM$ 上一点，$C$ 为 $OP$ 上一点。连接 $AC$，在射线 $ON$ 上截取 $OB=OA$，连接 $BC$（如图 2），易证 $\\triangle AOC\\cong\\triangle BOC$。\n请根据上面的学习材料，解答下列各题：\n（1）如图 3 所示，在 $\\triangle ABC$ 中，$AD$ 是 $\\angle BAC$ 的外角平分线，$P$ 是 $AD$ 上异于点 $A$ 的任意一点，试比较 $PB+PC$ 与 $AB+AC$ 的大小，并说明理由。\n（2）如图 4 所示，上题中 $AD$ 是内角平分线，其它条件不变，求证：$PC-PB<AC-AB$。",
+      "level1_hint": "分别将 $B$ 沿外角、内角平分线作反射。",
+      "level2_hint": "外角的像在 $AC$ 反向延长线上；内角的像在 $AC$ 射线上。把 $PB$ 换成 $P$ 到像的距离。",
+      "level3_solution": "（1）学习材料中 $OA=OB,OC$ 公共，$\\angle AOC=\\angle BOC$，所以两三角形按 SAS 全等。将 $B$ 关于外角平分线 $AD$ 反射为 $X$，则 $X,A,C$ 依次共线，$PX=PB$ 且 $AX=AB$。$P\\ne A$，不在直线 $XC$ 上，故 $PB+PC=PX+PC>XC=AB+AC$。\n（2）将 $B$ 关于内角平分线 $AD$ 反射为 $Y$，则 $Y$ 在射线 $AC$ 上，$AY=AB$、$PY=PB$。按图 4，$AB<AC$，故 $Y$ 在 $A,C$ 之间，严格三角不等式给 $PC-PY<YC=AC-AB$。\n编校说明：第（2）问的严格结论需要图 4 所示的 $AB<AC$。若 $AB=AC$，则 $Y=C$，两边都为零。若 $AB>AC$，$C$ 在 $A,Y$ 之间，反而有 $PC-PY>-CY=AC-AB$。",
+      "answer": "（1）$PB+PC>AB+AC$；（2）当 $AB<AC$ 时，$PC-PB<AC-AB$。等边长时取等，$AB>AC$ 时不等号反向。",
+      "source_ref": "讲义 · 例 3 · 印刷第 57 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol3/lec05/h03.webp",
+      "related_ids": [
+        "w04",
+        "e13",
+        "w03"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 用夹角和旋转关系辨认对称",
+      "tier": "L2",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "沿角平分线反射",
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图所示，在 $\\triangle ABC$ 中，$\\angle B=60^\\circ$，$AD,CE$ 分别是 $\\angle BAC,\\angle BCA$ 的平分线，$AD,CE$ 相交于点 $F$。请你判断并写出 $FE$ 与 $FD$ 之间的数量关系。（2）已知：如图，四边形 $ABCD$ 中，$AB+BC=CD+DA$，$\\angle ABC$ 的外角平分线与 $\\angle CDA$ 的外角平分线交于点 $P$。求证：$\\angle APB=\\angle CPD$。",
+      "level1_hint": "第（1）问比较两条线与邻边的夹角；第（2）问把 $A$ 分别沿两条外角平分线翻折。",
+      "level2_hint": "外角反射的两个像到 $C$ 等距、到 $P$ 等距；用有向角表达三个对称轴的角关系。",
+      "level3_solution": "（1）设 $\\angle BAC=\\alpha,\\angle BCA=\\gamma$，故 $\\alpha+\\gamma=120^\\circ$。由三角形内角和，$\\angle BEF=120^\\circ-\\gamma/2$，$\\angle BDF=120^\\circ-\\alpha/2$，二角互补。过内心 $F$ 向 $AB,BC$ 作垂线，所得两垂距相等。垂距分别是 $FE\\sin\\angle BEF$、$FD\\sin\\angle BDF$，两正弦相等且非零，故 $FE=FD$。\n（2）将 $A$ 关于 $PB$ 反射成 $U$，关于 $PD$ 反射成 $V$。依图 $U$ 在 $CB$ 过 $B$ 的延长线上，$V$ 在 $CD$ 过 $D$ 的延长线上。故 $CU=CB+BA=CD+DA=CV$，且 $PU=PA=PV$。所以直线 $PC$ 是 $UV$ 的垂直平分线，关于 $PC$ 的反射交换 $PU,PV$。\n设射线 $PA,PB,PC,PD$ 的方向角分别为 $a,b,c,d$，取图中顺时针方向为正。两次反射给 $PU,PV$ 的方向角 $2b-a,2d-a$；关于 $PC$ 对称给 $(2b-a)+(2d-a)\\equiv2c\\pmod{360^\\circ}$。于是 $b-a\\equiv c-d\\pmod{180^\\circ}$。按图两差同属 $(0,180^\\circ)$（从 $PD$ 到 $PB$ 顺次经过 $PC,PA$），所以 $\\angle APB=\\angle CPD$。",
+      "answer": "（1）$FE=FD$；（2）$\\angle APB=\\angle CPD$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 58 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol3/lec05/h04.webp",
+      "related_ids": [
+        "w02",
+        "w04",
+        "w09"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 内外角反射后都能构造中位线",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "阅读下面学习材料：\n如图 1 所示：$\\triangle ABC$ 中，取 $AB,AC$ 中点 $D,E$，连接 $DE$，则 $DE$ 叫 $\\triangle ABC$ 的中位线（如图 2 所示），可得 $DE\\parallel BC$ 且 $DE=\\frac12BC$。\n（1）如图 3 所示，在 $\\triangle ABC$ 中，$AC>AB$，$M$ 为 $BC$ 的中点，$AD$ 是 $\\angle BAC$ 的平分线。若 $CF\\perp AD$ 且交 $AD$ 的延长线于 $F$，求证：$MF=\\frac12(AC-AB)$。\n（2）如图 4 所示，将（1）中 $AD$ 改成 $\\angle BAC$ 的外角平分线，其它条件不变，则（1）中结论是否依然成立？成立请证明；若不成立，请说明理由。",
+      "level1_hint": "把 $F$ 变成某条线段的中点。",
+      "level2_hint": "让 $C$ 关于直线 $AD$ 的反射点与 $B$ 共线，用中位线处理 $M,F$。",
+      "level3_solution": "（1）设 $C'$ 为 $C$ 关于 $AD$ 的反射点。因 $CF\\perp AD$，$F$ 为 $CC'$ 的中点。内角平分线反射把射线 $AC$ 送到 $AB$，故 $AC'=AC>AB$，$B$ 在 $A,C'$ 之间。在 $\\triangle BCC'$ 中，$M,F$ 分别是 $BC,CC'$ 的中点，所以 $MF=BC'/2=(AC-AB)/2$。\n（2）改为外角平分线后，反射像 $C'$ 在射线 $AB$ 的反向延长线上，$B,A,C'$ 依次共线。$F$ 仍是 $CC'$ 的中点，故 $MF=BC'/2=(AB+AC)/2$。$AB>0$，因此原来半差的结论不成立。",
+      "answer": "（1）$MF=\\frac12(AC-AB)$；（2）不成立，此时 $MF=\\frac12(AB+AC)$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 59 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol3/lec05/h05.webp",
+      "related_ids": [
+        "e13",
+        "w03",
+        "w04"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 从特殊角与截长推出线段加法",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "截长补短处理线段和差",
+        "沿着等角追出等腰"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）已知：如图，$\\triangle ABC$ 中，$AB=AC,\\angle A=108^\\circ$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于 $D$。求证：$BC=AB+CD$。（2）已知：如图，$\\triangle ABC$ 中，$AB=AC,\\angle A=100^\\circ$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于 $D$。求证：$BC=AD+BD$。",
+      "level1_hint": "把 $A$ 沿 $BD$ 翻折到 $BC$ 上，再将目标改写成某段剩下的长度。",
+      "level2_hint": "第（2）问另在 $BC$ 上截取 $BF=BD$，通过两个等腰三角形辨认 $FC$。",
+      "level3_solution": "（1）设 $A$ 关于 $BD$ 的像为 $E$，则 $BE=BA,DE=DA$，且因 $BC$ 对着最大角，$E$ 在线段 $BC$ 内。$\\angle B=\\angle C=36^\\circ$，反射给 $\\angle BED=\\angle BAD=108^\\circ$，故 $\\angle DEC=72^\\circ$。又 $\\angle ECD=36^\\circ$，故 $\\angle CDE=72^\\circ$，从而 $EC=CD$。于是 $BC=BE+EC=AB+CD$。\n（2）同样反射得 $E$，此时 $\\angle B=\\angle C=40^\\circ$，$\\angle EBD=20^\\circ$。在 $\\triangle ABD$ 中，$\\angle BAD=100^\\circ>\\angle ADB=60^\\circ$，故 $BD>BA$；在 $\\triangle BCD$ 中，$\\angle BDC=120^\\circ>\\angle BCD=40^\\circ$，故 $BC>BD$。故可在 $E,C$ 之间取 $F$ 使 $BF=BD$。$\\triangle BDF$ 的两个底角均为 $80^\\circ$，于是 $\\angle DFC=100^\\circ$，在 $\\triangle DFC$ 中 $\\angle FDC=40^\\circ=\\angle DCF$，故 $FC=FD$。又反射给 $\\angle BED=100^\\circ$，所以 $\\angle DEF=80^\\circ=\\angle DFE$，得 $FD=DE=AD$。因此 $BC=BF+FC=BD+AD$。",
+      "answer": "（1）$BC=AB+CD$；（2）$BC=AD+BD$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 60 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol3/lec05/h06.webp",
+      "related_ids": [
+        "w04",
+        "w09",
+        "w10"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 同一点两次翻折与五边形面积",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "截长补短处理线段和差",
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）已知：五边形 $ABCDE$ 中，$AB=AE,BC+DE=CD,\\angle ABC+\\angle AED=180^\\circ$。求证：$AD$ 平分 $\\angle CDE$。（2）如图，在五边形 $ABCDE$ 中，$\\angle B=\\angle E=90^\\circ$，$AB=CD=AE=BC+DE=1$。求此五边形的面积。",
+      "level1_hint": "在 $CD$ 上截出 $CF=BC$，剩下 $DF$ 恰好等于什么？",
+      "level2_hint": "分别以 $C,D$ 为中心确定交换 $B,F$ 与 $E,F$ 的反射轴，观察 $A$ 的两个像是否重合。",
+      "level3_solution": "（1）依图取 $F$ 在线段 $CD$ 内使 $CF=BC$，则 $DF=DE$。以 $\\angle BCF$ 的平分线为轴把 $B$ 反射到 $F$，设 $A$ 的像为 $A_1$；以 $\\angle FDE$ 的平分线为轴把 $E$ 反射到 $F$，设 $A$ 的像为 $A_2$。把 $CD$ 放水平并使五边形在其上方。从 $BC$ 转向 $BA$ 是逆时针转 $\\angle ABC$，对应反射后从 $FC$ 向 $FA_1$ 顺时针转同样的角，所以 $FA_1$ 与正横向 $FD$ 的方向角为 $180^\\circ-\\angle ABC$。在 $E$ 处，从 $EA$ 转向 $ED$ 是逆时针转 $\\angle AED$，对应反射后从 $FA_2$ 向 $FD$ 顺时针转同样的角，所以 $FA_2$ 的方向角为 $\\angle AED$。两方向角都在 $(0,180^\\circ)$ 内，且由两角互补而相等。因此两像均在 $CD$ 上方，且 $FA_1,FA_2$ 重合。$FA_1=AB=AE=FA_2$，所以 $A_1=A_2$。记共同像为 $A'$，有 $CA'=CA,DA'=DA$；两圆交点关于 $CD$ 对称，同一侧只能有一个交点，故 $A'=A$。因此 $A$ 在第二条反射轴上，即 $AD$ 平分 $\\angle CDE$。\n（2）同样构造 $F$。上述证明说明两次反射都固定 $A$，所以 $\\triangle ABC\\cong\\triangle AFC$，$\\triangle AED\\cong\\triangle AFD$。$\\angle AFC=\\angle ABC=90^\\circ$，$AF=AB=1$，$CD=1$。五边形由两对全等三角形组成，面积是 $2S_{\\triangle ACD}=CD\\cdot AF=1$。",
+      "answer": "（1）$AD$ 平分 $\\angle CDE$；（2）面积为 $1$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 61 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol3/lec05/h07.webp",
+      "related_ids": [
+        "w04",
+        "e13",
+        "w03"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 沿等腰直角三角形的斜向轴反射",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：如图，梯形 $ABCD$ 中，$AD\\parallel BC$，$\\triangle BDC$ 为等腰直角三角形，过 $C$ 作 $CH\\perp AB$ 于 $H$，交 $BD$ 于 $E$，联结 $AE$。求证：$AB+AE=CE$。",
+      "level1_hint": "以 $BD$ 为反射轴，将 $A$ 移到 $CH$ 上。",
+      "level2_hint": "按图将 $B,D,C$ 设为 $(0,0),(s,s),(2s,0)$，设 $A=(u,s)$，比较反射像与 $CH$ 的方程。",
+      "level3_solution": "以 $BC$ 为横轴，设 $B=(0,0),D=(s,s),C=(2s,0)$，$s>0$（依图直角在 $D$），$A=(u,s)$。图中 $E$ 在 $BD$ 内，且 $AD$ 向右；由 $CH$ 的方程 $u(x-2s)+sy=0$ 可若 $E=(t,t)$，则 $0<t<s$，解出 $u=st/(2s-t)$，故 $0<u<s$。将 $A$ 关于 $BD$ 反射为 $X=(s,u)$。代入 $CH$ 方程得 $X$ 在 $CH$ 上，且 $t<s<2s$，所以 $E,X,C$ 依次共线。由反射 $EX=EA$，又 $CX=\\sqrt{s^2+u^2}=AB$。因此 $CE=EX+XC=AE+AB$。",
+      "answer": "$AB+AE=CE$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 62 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol3/lec05/h08.webp",
+      "related_ids": [
+        "w04",
+        "e13",
+        "w03"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 用等高和等距各算一次面积比",
+      "tier": "L3",
+      "model_tags": [
+        "作垂线比较到边距离",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）（角平分线定理）$AD$ 是 $\\triangle ABC$ 的角平分线，求证：$\\dfrac{AB}{AC}=\\dfrac{BD}{CD}$。（2）（外角平分线定理）$AE$ 是 $\\triangle ABC$ 的外角平分线，求证：$\\dfrac{AB}{AC}=\\dfrac{BE}{CE}$。",
+      "level1_hint": "以 $BC$ 所在直线为公共底边方向比较面积。",
+      "level2_hint": "再分别以 $AB,AC$ 为底，利用交点到这两条直线的距离相等。",
+      "level3_solution": "（1）$\\triangle ABD,\\triangle ACD$ 对着直线 $BC$ 的高相同，故面积比为 $BD/CD$。分别把 $AB,AC$ 作为底边，因 $D$ 到二者等距，面积比又为 $AB/AC$，因此两比相等。\n（2）图中 $E$ 为外角平分线与直线 $BC$ 的交点。用三角形 $ABE,ACE$ 的无向面积，公共高给面积比 $BE/CE$；把 $AB,AC$ 作底，外角平分线保证两垂距相等，故同一比为 $AB/AC$。若 $AB=AC$，外角平分线平行 $BC$，则没有有限交点 $E$，比例不适用。",
+      "answer": "（1）$AB/AC=BD/CD$；（2）当外角平分线与 $BC$ 相交于有限点 $E$ 时，$AB/AC=BE/CE$。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 63 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol3/lec05/h09.webp",
+      "related_ids": [
+        "w02",
+        "w15",
+        "v02"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 内分与外分的倒数关系",
+      "tier": "L3",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：$AD,AE$ 分别为 $\\triangle ABC$ 的内、外角平分线，求证：$\\dfrac1{BD}+\\dfrac1{BE}=\\dfrac2{BC}$。",
+      "level1_hint": "先用角平分线定理写出两个分点到 $B$ 的距离。",
+      "level2_hint": "依图 $E$ 在 $C$ 的外侧。设 $AB=a,AC=b,BC=c$，此时 $a>b$。",
+      "level3_solution": "在图示 $E$ 位于 $C$ 外侧时，设 $AB=a,AC=b,BC=c$。因 $BE>CE$，外角平分线比例给 $a>b$。由 $BD:DC=a:b$ 得 $BD=ac/(a+b)$；由 $BE:CE=a:b$ 且 $BE-CE=c$，得 $BE=ac/(a-b)$。取倒数相加得到 $(a+b+a-b)/(ac)=2/c$。若 $a<b$，则 $E$ 在 $B$ 外侧，$BE=ac/(b-a)$，同一推导给 $1/BD-1/BE=2/c$。若 $a=b$，无有限点 $E$。\n编校说明：原题的加号成立于图示点序 $B,D,C,E$；外分点在 $B$ 外侧时须用上述减号关系。",
+      "answer": "图示 $E$ 在 $C$ 外侧时，$1/BD+1/BE=2/BC$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 63 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol3/lec05/h10.webp",
+      "related_ids": [
+        "w05",
+        "w06",
+        "w14"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 用正弦比锁定十分角",
+      "tier": "L3",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：如图，$\\triangle ABC$ 中，$\\angle BAC=100^\\circ$，在 $BC$ 边上取点 $D$，使得 $\\angle BAD=80^\\circ,\\angle CAD=20^\\circ$，$CE$ 平分 $\\angle ACB$，联结 $AD,DE$，求 $\\angle CED$ 的大小。",
+      "level1_hint": "将 $\\angle ACE$ 设为一半角未知量。",
+      "level2_hint": "先分别求 $CE/AC$ 和 $CD/AC$，再用正弦二倍角比较过 $E$ 的 $10^\\circ$ 射线。",
+      "level3_solution": "设 $\\angle ACE=\\angle ECB=\\theta$，则 $0<\\theta<40^\\circ$。在 $\\triangle ACE$ 中由正弦定理得 $CE/AC=\\sin100^\\circ/\\sin(80^\\circ-\\theta)=\\cos10^\\circ/\\cos(10^\\circ+\\theta)$；在 $\\triangle ACD$ 中得 $CD/AC=\\sin20^\\circ/\\sin(20^\\circ+2\\theta)$。从 $E$ 朝 $BC$ 一侧作与 $EC$ 夹 $10^\\circ$ 的射线，交射线 $CB$ 于 $X$。因 $\\theta+10^\\circ<50^\\circ$，三角形 $CEX$ 的第三角为 $170^\\circ-\\theta>0$。正弦定理给 $CX=CE\\sin10^\\circ/\\sin(10^\\circ+\\theta)$。代入前式并用 $2\\sin t\\cos t=\\sin2t$，得 $CX/AC=\\sin20^\\circ/\\sin(20^\\circ+2\\theta)=CD/AC$。$X,D$ 同在射线 $CB$ 上，故 $X=D$，所求为 $10^\\circ$。",
+      "answer": "$\\angle CED=10^\\circ$。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 64 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol3/lec05/h11.webp",
+      "related_ids": [
+        "w02",
+        "w11",
+        "w14"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 平分斜边角后两段高度互补",
+      "tier": "L3",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，$AD$ 是斜边 $BC$ 上的高，$BE$ 是 $\\angle ABC$ 的平分线，$AD$ 交 $BE$ 于 $O$，$EF\\perp AD$ 于 $F$。求证：$AF=OD$。",
+      "level1_hint": "把 $BC$ 放在水平线上，比较 $E,O$ 的高度。",
+      "level2_hint": "在 $\\triangle ABD$ 与 $\\triangle ABC$ 中分别用同一个 $B$ 角平分线作内分，再利用 $AB^2=BD\\cdot BC$。",
+      "level3_solution": "设 $AB=p,BD=d,BC=c,AD=h$。由直角三角形 $ABD\\sim CBA$，得 $p^2=dc$。在 $\\triangle ABD$ 中，$BO$ 是 $\\angle ABD$ 的平分线，故 $OD=h\\,d/(p+d)$。在 $\\triangle ABC$ 中，$AE:EC=p:c$。由于 $EF\\perp AD$，所以 $EF\\parallel BC$，相似给 $AF/AD=AE/AC=p/(p+c)$，即 $AF=h\\,p/(p+c)$。由 $p^2=dc$，两分数 $d/(p+d)$ 与 $p/(p+c)$ 相等，故 $AF=OD$。",
+      "answer": "$AF=OD$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 64 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol3/lec05/h12.webp",
+      "related_ids": [
+        "w01",
+        "w07",
+        "w13"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 5 · 外角反射得到周长的一半",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "在 $\\triangle ABC$ 中，$MB,NC$ 分别是三角形的外角 $\\angle ABE,\\angle ACF$ 的角平分线，$AM\\perp BM$、$AN\\perp CN$，垂足分别是 $M,N$。求证：$MN\\parallel BC$，$MN=\\frac12\\times(AB+AC+BC)$。",
+      "level1_hint": "把两个垂足识别成反射线段的中点。",
+      "level2_hint": "分别在 $BE,CF$ 上找出 $A$ 的反射像，再比较两像之间的距离。",
+      "level3_solution": "将 $A$ 关于 $BM$ 与 $CN$ 的反射像依次记为 $X,Y$。依图 $X$ 在 $CB$ 延长线过 $B$ 的一侧，$Y$ 在 $BC$ 延长线过 $C$ 的一侧，且 $BX=BA,CY=CA$。因 $AM\\perp BM,AN\\perp CN$，$M,N$ 分别是 $AX,AY$ 的中点。由 $\\triangle AXY$ 中位线定理，$MN\\parallel XY\\parallel BC$，并且 $MN=XY/2=(AB+BC+AC)/2$。",
+      "answer": "$MN\\parallel BC$，$MN=\\frac12(AB+AC+BC)$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 65 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol3/lec05/h13.webp",
+      "related_ids": [
+        "w03",
+        "w10",
+        "w12"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 6 · 两个内角反射后的平行中位线",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，分别作两角 $\\angle B,\\angle C$ 的平分线 $BE,CF$，$AG\\perp CF$，$AH\\perp BE$。求证：$GH\\parallel BC$。",
+      "level1_hint": "把 $A$ 分别翻折到 $BC$ 的两条方向射线上。",
+      "level2_hint": "令两个像为 $U,V$，说明 $G,H$ 是同一个三角形的两边中点。",
+      "level3_solution": "将 $A$ 关于 $BE$ 反射得 $U$（在射线 $BC$ 上），关于 $CF$ 反射得 $V$（在射线 $CB$ 上），则 $BU=BA,CV=CA$。以 $B$ 为起点沿 $BC$ 量有向距离，$U,V$ 的坐标分别为 $AB,BC-AC$。因 $AB+AC>BC$，两点不重合。$H,G$ 分别为 $AU,AV$ 的中点，故由中位线定理 $GH\\parallel UV$，即 $GH\\parallel BC$。",
+      "answer": "$GH\\parallel BC$。",
+      "source_ref": "讲义 · 拓展 6 · 印刷第 65 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol3/lec05/h14.webp",
+      "related_ids": [
+        "w03",
+        "w10",
+        "w12"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 7 · 两次等腰转换长度",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "截长补短处理线段和差",
+        "沿着等角追出等腰"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "$\\triangle ABC$ 内，$\\angle BAC=60^\\circ,\\angle ACB=40^\\circ$，$P,Q$ 分别在边 $BC,CA$ 上，并且 $AP,BQ$ 分别是 $\\angle BAC,\\angle ABC$ 的角平分线，求证：$BQ+AQ=AB+BP$。",
+      "level1_hint": "以两条角平分线交点为中介，凑出 $BP$ 对应的线段。",
+      "level2_hint": "设 $S=AP\\cap BQ$，先证 $BS=BP$；将 $B$ 关于 $AP$ 反射到 $AC$ 上后再找一个等腰三角形。",
+      "level3_solution": "设 $S=AP\\cap BQ$。$\\angle B=80^\\circ$，故 $\\angle PBS=40^\\circ$，且在 $\\triangle ABP$ 中 $\\angle BPA=70^\\circ$，所以 $\\triangle BPS$ 的 $P,S$ 两底角均为 $70^\\circ$，从而 $BS=BP$。将 $B$ 关于 $AP$ 反射为 $T$，则 $T$ 在射线 $AC$ 上，$AT=AB$，$\\angle ATS=\\angle ABS=40^\\circ$。在 $\\triangle ABQ$ 中，$\\angle ABQ=40^\\circ,\\angle AQB=80^\\circ$，所以 $AQ<AB=AT$；又 $AB<AC$，即 $A,Q,T,C$ 依次排列。于是 $\\angle QTS=40^\\circ$，$\\angle SQT=\\angle BQC=100^\\circ$，得到 $\\angle QST=40^\\circ$，故 $QS=QT$。现在 $BQ+AQ=BS+SQ+AQ=BP+QT+AQ=BP+AB$。",
+      "answer": "$BQ+AQ=AB+BP$。",
+      "source_ref": "讲义 · 拓展 7 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol3/lec05/h15.webp",
+      "related_ids": [
+        "w04",
+        "w09",
+        "w10"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 8 · 用角平分线比例和平方差补长",
+      "tier": "L3",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：如图，$ABCD$ 是正方形，$\\angle FAD=\\angle FAE$。求证：$BE+DF=AE$。",
+      "level1_hint": "过 $E$ 作 $AB$ 的平行线，和 $AD$ 相交。",
+      "level2_hint": "用 $AF$ 在新三角形内的角平分线比例求截距，再使用勾股定理。",
+      "level3_solution": "依图 $E\\in BC,F\\in CD$。过 $E$ 作 $EK\\perp AD$，垂足为 $K$，设 $AF\\cap EK=T$，记正方形边长 $s$、$BE=u$。当 $u>0$，有 $AK=u,EK=s$。$AT$ 平分 $\\angle EAK$，故 $ET/TK=AE/u$，得到 $TK=su/(AE+u)$。相似三角形 $AKT$ 与 $ADF$ 给 $DF=s\\,TK/u=s^2/(AE+u)$。因 $AE^2-u^2=s^2$，所以 $DF=AE-u=AE-BE$。若 $E=B$，则 $AF$ 为正方形的对角线 $AC$，此时 $DF=CD=AE$、$BE=0$，结论也成立。",
+      "answer": "$BE+DF=AE$。",
+      "source_ref": "讲义 · 拓展 8 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol3/lec05/h16.webp",
+      "related_ids": [
+        "w05",
+        "w06",
+        "w14"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第 1 题 · 角平分线分段与平行截线",
+      "tier": "L1",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AD\\perp BC$ 于 $D$，$\\angle BCA$ 的角平分线交 $AD$ 于 $F$、交 $AB$ 于 $E$，$FG$ 平行于 $BC$ 交 $AB$ 于 $G$。$AE=4,AB=14$，则 $BG=$____。",
+      "level1_hint": "把第 4 题拓展中的高度关系换到角 $C$。",
+      "level2_hint": "角平分线比例给 $AE/EB=AC/BC$，又 $AC^2=CD\\cdot BC$。",
+      "level3_solution": "设 $AD=h,AC=b,BC=c,CD=d$。在 $\\triangle ACD$ 中，$CF$ 平分 $\\angle ACD$，所以 $DF=h\\,d/(b+d)$。由斜边上的高给 $b^2=dc$，得 $DF/h=b/(b+c)$。在 $\\triangle ABC$ 中，$AE/EB=b/c$，即 $AE/AB=b/(b+c)$。$FG\\parallel BC$ 使 $BG/BA=DF/DA$，因此 $BG=AE=4$。",
+      "answer": "$4$。",
+      "source_ref": "练习册 · 复习巩固第 1 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol3/lec05/w01.webp",
+      "related_ids": [
+        "h12",
+        "h09",
+        "h10"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第 2 题 · 等腰直角三角形中垂距与角平分线",
+      "tier": "L1",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "从面积或相似得到比例",
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，在 $\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AB=AC$，$BE$ 平分 $\\angle ABC$，$CE\\perp BE$。求证：$CE=\\dfrac12BD$。",
+      "level1_hint": "先从等腰直角三角形求 $\\angle CBE$ 的大小。",
+      "level2_hint": "依图 $D=BE\\cap AC$。分别在直角三角形 $BCE$ 和 $\\triangle BCD$ 中把两条所需长度写成 $BC$ 的倍数。",
+      "level3_solution": "依图定义 $D=BE\\cap AC$。记 $\\theta=22.5^\\circ$，则 $\\angle CBE=\\angle CBD=\\theta$，$\\angle BCD=45^\\circ$。由 $CE\\perp BE$，有 $CE=BC\\sin\\theta$。在 $\\triangle BCD$ 中，$\\angle BDC=112.5^\\circ$，其正弦等于 $\\cos\\theta$。由正弦定理 $BD=BC\\sin45^\\circ/\\cos\\theta$。代入 $2\\sin\\theta\\cos\\theta=\\sin45^\\circ$，得 $CE=BD/2$。\n编校说明：原题文字未单列 $D$ 的定义；原图中 $D$ 为 $BE$ 与 $AC$ 的交点。",
+      "answer": "$CE=\\frac12BD$。",
+      "source_ref": "练习册 · 复习巩固第 2 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol3/lec05/w02.webp",
+      "related_ids": [
+        "h04",
+        "h11",
+        "h09"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第 3 题 · 内角平分线反射得半周长差",
+      "tier": "L1",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "在 $\\triangle ABC$ 中，$MB,NC$ 分别是三角形的内角 $\\angle ABC,\\angle ACB$ 的角平分线，$AM\\perp BM$、$AN\\perp CN$，垂足分别是 $M,N$。求证：$MN\\parallel BC$，$MN=\\dfrac12(AB+AC-BC)$。",
+      "level1_hint": "确定 $A$ 的两个反射像在 $BC$ 直线上的有向位置。",
+      "level2_hint": "两反射像到 $B$ 的有向坐标为 $AB$ 和 $BC-AC$；比较后用中位线。",
+      "level3_solution": "将 $A$ 关于 $BM,CN$ 分别反射到 $U,V$，则 $U$ 在射线 $BC$ 上、$V$ 在射线 $CB$ 上，且 $BU=AB,CV=AC$。在线 $BC$ 上取从 $B$ 指向 $C$ 的坐标轴，$U,V$ 的坐标是 $AB,BC-AC$。三角不等式 $AB+AC>BC$ 说明 $UV=AB+AC-BC>0$。$M,N$ 为 $AU,AV$ 的中点，故 $MN\\parallel BC$ 且 $MN=UV/2$。",
+      "answer": "$MN\\parallel BC$，$MN=\\frac12(AB+AC-BC)$。",
+      "source_ref": "练习册 · 复习巩固第 3 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol3/lec05/w03.webp",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第 4 题 · 角倍数变成等腰",
+      "tier": "L1",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "沿角平分线反射",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle B=2\\angle C$，$\\angle BAC$ 的平分线 $AD$ 交 $BC$ 于 $D$。求证：$AB+BD=AC$。",
+      "level1_hint": "把 $AB$ 沿 $AD$ 翻到 $AC$ 上，再看剩下的一段。",
+      "level2_hint": "设 $E$ 是 $B$ 的像。比较 $\\triangle DEC$ 在 $E,D,C$ 三处的角。",
+      "level3_solution": "$\\angle B=2\\angle C>\\angle C$，所以 $AC>AB$。将 $B$ 关于 $AD$ 反射为 $E$，则 $E$ 在 $AC$ 内，$AE=AB,DE=DB$。反射给 $\\angle AED=\\angle ABD=\\angle B$，所以 $\\angle DEC=180^\\circ-2\\angle C$。又 $\\angle ECD=\\angle C$，由内角和 $\\angle EDC=\\angle C$，故 $EC=ED=BD$。于是 $AC=AE+EC=AB+BD$。",
+      "answer": "$AB+BD=AC$。",
+      "source_ref": "练习册 · 复习巩固第 4 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol3/lec05/w04.webp",
+      "related_ids": [
+        "h06",
+        "h15",
+        "h04"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第 5 题 · 比例与勾股作平方差",
+      "tier": "L1",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，$\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$BC=AC$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于 $D$。求证：$AB=AC+CD$。",
+      "level1_hint": "由角平分线定理先求出 $CD$。",
+      "level2_hint": "记 $AC=BC=s$，把 $CD$ 写成 $s^2/(AB+s)$，用勾股定理化去分母。",
+      "level3_solution": "设 $AC=BC=s>0$，$AB=t$，勾股定理给 $t^2=2s^2$。角平分线定理给 $BD/DC=t/s$，所以 $CD=s^2/(t+s)$。换成 $s^2=t^2-s^2$，得到 $CD=(t^2-s^2)/(t+s)=t-s$，即 $AB=AC+CD$。",
+      "answer": "$AB=AC+CD$。",
+      "source_ref": "练习册 · 复习巩固第 5 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol3/lec05/w05.webp",
+      "related_ids": [
+        "h10",
+        "h16",
+        "h09"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第 6 题 · 正方形内角平分线反推所截分点",
+      "tier": "L1",
+      "model_tags": [
+        "从面积或相似得到比例",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在正方形 $ABCD$ 中，$F$ 是 $CD$ 的中点，$E$ 是 $BC$ 边上的一点，且 $AF$ 平分 $\\angle DAE$。求证：$AE=EC+CD$。",
+      "level1_hint": "先应用讲义正方形截长模型 $BE+DF=AE$。",
+      "level2_hint": "记 $CD=s,BE=u$。$DF=s/2$，在 $\\triangle ABE$ 中平方后求 $u$。",
+      "level3_solution": "设正方形边长 $s$，$BE=u$。按讲义拓展 8 的正方形角平分线关系，$AE=BE+DF=u+s/2$。在直角三角形 $ABE$ 中也有 $AE^2=s^2+u^2$。所以 $(u+s/2)^2=s^2+u^2$，整理得 $u=3s/4$。因此 $EC=s-u=s/4$，而 $AE=5s/4=s+EC=CD+EC$。",
+      "answer": "$AE=EC+CD$。",
+      "source_ref": "练习册 · 复习巩固第 6 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol3/lec05/w06.webp",
+      "related_ids": [
+        "h10",
+        "h16",
+        "h09"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固第 7 题 · 两对互补高度推出中点连线平行",
+      "tier": "L1",
+      "model_tags": [
+        "反射后构造三角形中位线",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，分别作斜边 $BC$ 的高 $AD$，两角 $\\angle B,\\angle C$ 的平分线 $BE,CF$，$BE$ 与 $AD$ 交于点 $G,CF$ 与 $AD$ 交于点 $H,GE,FH$ 的中点分别是 $M,N$。求证：$MN\\parallel BC$。",
+      "level1_hint": "把 $BC$ 看成水平参考线，写出两中点的高度。",
+      "level2_hint": "沿用讲义中 $AF=OD$ 的高度关系，分别以 $B$、$C$ 作角平分线得到两组高度和。",
+      "level3_solution": "把 $BC$ 置于水平位置，记 $AD=h$。对角平分线 $BE$，按照讲义拓展 4 的结论，$G$ 的高度等于 $A$ 比 $E$ 高的距离，故两点的高度和为 $h$。对角平分线 $CF$，交换 $B,C$ 同理得到 $F,H$ 的高度和也为 $h$。线段中点高度等于端点高度的平均，所以 $M,N$ 都在高 $h/2$ 的直线上。$E,F$ 在高 $AD$ 的不同侧，$M,N$ 也在不同侧，故 $MN\\parallel BC$。",
+      "answer": "$MN\\parallel BC$。",
+      "source_ref": "练习册 · 复习巩固第 7 题 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol3/lec05/w07.webp",
+      "related_ids": [
+        "h12",
+        "h05",
+        "h13"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "补充练习第 1 题 · 平行关系使周长拼成底边",
+      "tier": "L3",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$BD,CD$ 分别平分 $\\angle ABC$ 和 $\\angle ACB$，$ED\\parallel AB$，$FD\\parallel AC$。如果 $BC=6$，求 $\\triangle DEF$ 的周长。",
+      "level1_hint": "从平行和角平分线找 $BDE$、$CDF$ 两个等腰三角形。",
+      "level2_hint": "试把 $DE,DF$ 分别替换成 $BC$ 上的两段。",
+      "level3_solution": "由 $ED\\parallel AB$，有 $\\angle BDE=\\angle ABD$；而 $BD$ 平分 $\\angle ABC$，所以 $\\angle ABD=\\angle DBE$，得 $DE=BE$。由 $FD\\parallel AC$ 同理得 $DF=FC$。按图 $E,F$ 依次在 $BC$ 内，所以周长 $DE+EF+FD=BE+EF+FC=BC=6$。",
+      "answer": "$6$。",
+      "source_ref": "练习册 · 补充练习第 1 题 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol3/lec05/w08.webp",
+      "related_ids": [
+        "h06",
+        "h15",
+        "h04"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习第 2 题 · 翻折使互补角转换为等腰底角",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "沿着等角追出等腰"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，四边形 $ABCD$ 中，$AC$ 平分 $\\angle BAD$，$\\angle B+\\angle D=180^\\circ$。求证：$BC=CD$。",
+      "level1_hint": "将 $B$ 关于 $AC$ 翻折到射线 $AD$ 上。",
+      "level2_hint": "比较翻折点与 $D$ 的先后；两个互补角中恰有一个成为 $\\triangle CDB'$ 的外角。",
+      "level3_solution": "将 $B$ 关于 $AC$ 反射为 $X$，则 $X$ 在射线 $AD$ 上，$CX=CB,\\angle AXC=\\angle ABC$。若 $A,X,D$ 依次排列，则 $\\angle CXD=180^\\circ-\\angle AXC=\\angle CDA=\\angle CDX$。若 $A,D,X$ 依次排列，则 $\\angle CXD=\\angle AXC=180^\\circ-\\angle CDA=\\angle CDX$。两种情况下都得到 $CX=CD$，故 $CB=CD$。若 $X=D$，反射所得 $CB=CX$ 直接给出结论。",
+      "answer": "$BC=CD$。",
+      "source_ref": "练习册 · 补充练习第 2 题 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol3/lec05/w09.webp",
+      "related_ids": [
+        "h04",
+        "h06",
+        "h15"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第 3 题 · 翻折后由垂线得中点",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线",
+        "沿着等角追出等腰"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图所示，点 $P$ 为 $\\angle AOB$ 的平分线上一点，$PC\\perp OA$ 于 $C$，$\\angle OAP+\\angle OBP=180^\\circ$。求证：$OA+OB=2OC$。",
+      "level1_hint": "把 $B$ 翻到射线 $OA$ 上。",
+      "level2_hint": "反射后将互补的两角转换为同一三角形的等底角。",
+      "level3_solution": "设 $B$ 关于 $OP$ 的反射像为 $X$，则 $X$ 在射线 $OA$ 上，$OX=OB$，$\\angle OXP=\\angle OBP$。若 $A,X$ 不重合，在 $\\triangle APX$ 中，位于离 $O$ 较近端的角是题给对应角的补角，较远端的角就是题给对应角。因原两角互补，现两底角相等，所以 $PA=PX$。$PC\\perp AX$，故 $C$ 是 $AX$ 的中点，于是 $2OC=OA+OX=OA+OB$。若 $A=X$，互补的两角相等，均为 $90^\\circ$，故 $C=A$，结论仍成立。",
+      "answer": "$OA+OB=2OC$。",
+      "source_ref": "练习册 · 补充练习第 3 题 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol3/lec05/w10.webp",
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第 4 题 · 定长向量与角倍数确定凸四边形",
+      "tier": "L3",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，在凸四边形 $ABCD$ 中，$AB=BC=CD$，$\\angle A:\\angle B:\\angle C=1:1:2$，求各内角的度数。",
+      "level1_hint": "先用凸性把一个角的取值锁在区间内。",
+      "level2_hint": "令 $\\angle B=x$，取 $BC=1$ 且沿正横轴。用 $AD$ 的方向角 $180^\\circ+2x$ 对 $D-A$ 作垂直投影。",
+      "level3_solution": "令 $\\angle A=\\angle B=x$，则 $\\angle C=2x$、$\\angle D=360^\\circ-4x$。凸性给 $45^\\circ<x<90^\\circ$。按图取 $B=(0,0),C=(1,0)$，则 $A=(\\cos x,\\sin x)$，$D=(1-\\cos 2x,\\sin 2x)$。射线 $AB$ 的方向角是 $180^\\circ+x$；按图在 $A$ 处转过内角 $x$，射线 $AD$ 的方向角为 $180^\\circ+2x$。因此 $D-A$ 与 $(-\\sin 2x,\\cos 2x)$ 的点积为零，展开为 $-\\sin2x+\\sin4x+\\sin x=0$。用 $\\sin4x-\\sin2x=2\\cos3x\\sin x$，且 $\\sin x>0$，得到 $\\cos3x=-1/2$。因 $135^\\circ<3x<270^\\circ$，只有 $3x=240^\\circ$，所以 $x=80^\\circ$，对应四内角为 $80^\\circ,80^\\circ,160^\\circ,40^\\circ$。",
+      "answer": "$\\angle A=80^\\circ,\\angle B=80^\\circ,\\angle C=160^\\circ,\\angle D=40^\\circ$。",
+      "source_ref": "练习册 · 补充练习第 4 题 · 印刷第 51 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol3/lec05/w11.webp",
+      "related_ids": [
+        "h11",
+        "h04",
+        "h06"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "补充练习第 5 题 · 把直角化为等腰三角形的中线",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知 $\\triangle ABC$，$\\angle1=\\angle2$，$AB=2AC$，$AD=BD$。求证：$DC\\perp AC$。",
+      "level1_hint": "沿 $AD$ 翻折 $B$，把 $AB=2AC$ 转成中点。",
+      "level2_hint": "反射像 $X$ 满足 $AX=AB$、$DX=DB$；比较 $C$ 在 $AX$ 上的位置。",
+      "level3_solution": "因 $AD$ 平分 $\\angle BAC$，将 $B$ 关于 $AD$ 反射为 $X$，则 $X$ 在射线 $AC$ 上，且 $AX=2AC,DX=DB$。所以 $C$ 是 $AX$ 的中点；又 $DX=DB=DA$，点 $D$ 在 $AX$ 的垂直平分线上。于是 $DC\\perp AX$，即 $DC\\perp AC$。",
+      "answer": "$DC\\perp AC$。",
+      "source_ref": "练习册 · 补充练习第 5 题 · 印刷第 51 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol3/lec05/w12.webp",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "补充练习第 6 题 · 反射配合三比一分点",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=3AC$，$\\angle A$ 的平分线交 $BC$ 于 $D$，过 $B$ 作 $BE\\perp AD$，垂足为 $E$。求证：$AD=DE$。",
+      "level1_hint": "将 $B$ 翻到 $AC$ 射线上，看看 $E$ 是哪一段的中点。",
+      "level2_hint": "用 $AB:AC=3:1$ 同时确定 $C$ 在反射线段中的位置和 $D$ 在 $BC$ 中的位置。",
+      "level3_solution": "设 $B$ 关于 $AD$ 的像为 $X$，则 $E$ 为 $BX$ 中点，$C$ 在 $AX$ 上且 $AC:CX=1:2$。由角平分线定理 $BD:DC=3:1$。取 $A$ 为向量原点，有 $\\vec C=\\vec X/3$，$\\vec D=(\\vec B+3\\vec C)/4=(\\vec B+\\vec X)/4$，而 $\\vec E=(\\vec B+\\vec X)/2$。故 $\\vec D=\\vec E/2$，即 $D$ 是 $AE$ 中点，从而 $AD=DE$。",
+      "answer": "$AD=DE$。",
+      "source_ref": "练习册 · 补充练习第 6 题 · 印刷第 51 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol3/lec05/w13.webp",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "补充练习第 7 题 · 特殊角与线段和确定底角",
+      "tier": "L3",
+      "model_tags": [
+        "沿着等角追出等腰",
+        "从面积或相似得到比例",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知 $\\angle BAD=\\angle DAC=9^\\circ$，$AD\\perp AE$，且 $AB+AC=BE$，则 $\\angle B=$____。",
+      "level1_hint": "记底角为 $x$，从直角条件得到 $\\angle BAE=99^\\circ$。",
+      "level2_hint": "分别在 $\\triangle ABE,\\triangle ABC$ 中用正弦定理，消去三条边。",
+      "level3_solution": "设 $\\angle B=x$，依图 $B,D,C,E$ 依次共线。$\\angle BAE=99^\\circ$，故 $\\angle BEA=81^\\circ-x$，于是 $0<x<81^\\circ$。在 $\\triangle ABE$ 中，$AB/BE=\\sin(81^\\circ-x)/\\sin99^\\circ$。在 $\\triangle ABC$ 中，$AC/AB=\\sin x/\\sin(18^\\circ+x)$。由 $AB+AC=BE$，两比代回得到\n $\\cos(9^\\circ+x)\\bigl(\\sin(18^\\circ+x)+\\sin x\\bigr)=\\cos9^\\circ\\sin(18^\\circ+x)$。\n 由和差化积，左边变为 $\\sin(18^\\circ+2x)\\cos9^\\circ$。消去 $\\cos9^\\circ$ 后两正弦相等，且 $0<18^\\circ+x<18^\\circ+2x<180^\\circ$，故两角互补。于是 $36^\\circ+3x=180^\\circ$，解得 $x=48^\\circ$。全部运算在允许范围内可逆。",
+      "answer": "$48^\\circ$。",
+      "source_ref": "练习册 · 补充练习第 7 题 · 印刷第 52 页（PDF 第 54 页）",
+      "image_path": "./assets/images/vol3/lec05/w14.webp",
+      "related_ids": [
+        "h06",
+        "h11",
+        "h15"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "补充练习第 8 题 · 两块三角形面积相加",
+      "tier": "L3",
+      "model_tags": [
+        "作垂线比较到边距离",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，$\\triangle ABC$ 中，$AB=AC$，$D$ 为 $BC$ 上任一点，$DF\\perp AB$、$DE\\perp AC$、$CH\\perp AB$。求证：$CH=DF+DE$。",
+      "level1_hint": "连接 $AD$，把大三角形分成两块。",
+      "level2_hint": "分别以 $AB,AC$ 作底，并写出同一个大三角形的面积。",
+      "level3_solution": "连接 $AD$。无论垂足在线段上还是它的延长线上，$DF,DE,CH$ 都是对应底边直线的距离。因 $D$ 在 $BC$ 上，$2S_{ABC}=2S_{ABD}+2S_{ACD}$，即 $AB\\cdot CH=AB\\cdot DF+AC\\cdot DE$。用 $AB=AC>0$ 约去边长，得到 $CH=DF+DE$。$D=B$ 或 $D=C$ 时其中一块面积为零，等式同样成立。",
+      "answer": "$CH=DF+DE$。",
+      "source_ref": "练习册 · 补充练习第 8 题 · 印刷第 52 页（PDF 第 54 页）",
+      "image_path": "./assets/images/vol3/lec05/w15.webp",
+      "related_ids": [
+        "h09",
+        "h01",
+        "h02"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "双内角反射与长度计算",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "在 $\\triangle ABC$ 中，$AB=7,AC=9,BC=12$。$M,N$ 分别是 $A$ 到 $B,C$ 两内角平分线的垂足，求 $MN$。",
+      "level1_hint": "沿两条角平分线分别把 $A$ 翻到 $BC$ 所在直线。",
+      "level2_hint": "以 $B$ 为原点，两个反射像的位置分别为 $AB$ 与 $BC-AC$。",
+      "level3_solution": "将 $A$ 沿两个内角平分线分别翻折到 $U,V$。以 $B$ 为原点、$BC$ 为正方向，$U$ 的位置为 $7$，$V$ 的位置为 $12-9=3$，所以 $UV=4$。$M,N$ 是 $AU,AV$ 的中点，故 $MN=UV/2=2$。",
+      "answer": "$MN=2$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "内心到两腰的等距",
+      "tier": "L2",
+      "model_tags": [
+        "作垂线比较到边距离"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "在三角形 $ABC$ 中，$I$ 是 $B,C$ 内角平分线交点，且 $I$ 到 $BC$ 的距离为 $3$。若 $AB=10$，求 $\\triangle ABI$ 的面积。",
+      "level1_hint": "先把到 $BC$ 的距离转移到 $AB$ 上。",
+      "level2_hint": "用 $AB$ 为底，写出从 $I$ 到 $AB$ 所在直线的高。",
+      "level3_solution": "因为 $I$ 在 $B$ 的内角平分线上，它到 $BA$ 和 $BC$ 所在直线的距离相等，均为 $3$。以 $AB$ 为底，$\\triangle ABI$ 的高为 $3$，面积等于 $\\frac12\\times10\\times3=15$。",
+      "answer": "$15$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h04"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "两条外角平分线的中点线",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "已知三角形三边 $AB=6,AC=7,BC=8$。$M,N$ 是 $A$ 到 $B,C$ 两外角平分线的垂足。求 $MN$。",
+      "level1_hint": "沿外角平分线翻折，像会落在底边的哪一侧？",
+      "level2_hint": "两像的有向位置分别为 $-6$ 和 $8+7$。",
+      "level3_solution": "设 $A$ 的反射像为 $U,V$。$U$ 在过 $B$ 的外侧且 $BU=6$，$V$ 在过 $C$ 的外侧且 $CV=7$，故 $UV=6+8+7=21$。垂足 $M,N$ 是 $AU,AV$ 的中点，故中位线长 $MN=21/2$。",
+      "answer": "$MN=21/2$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "一内一外的中位线",
+      "tier": "L2",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "在 $\\triangle ABC$ 中，$AB=8,AC=6,BC=9$。$M$ 是 $A$ 到 $B$ 外角平分线的垂足，$N$ 是 $A$ 到 $C$ 内角平分线的垂足。求 $MN$。",
+      "level1_hint": "辨认两个反射点，一个在过 $B$ 的外侧，一个在从 $C$ 指向 $B$ 的射线上。",
+      "level2_hint": "用从 $B$ 指向 $C$ 的同一坐标比较二者。",
+      "level3_solution": "以 $B$ 为原点、$BC$ 为正方向。$A$ 沿 $B$ 外角平分线的像在 $-8$ 处，沿 $C$ 内角平分线的像在 $9-6=3$ 处。两像距离为 $11$。过 $A$ 到两个像的线段中点分别是 $M,N$，故 $MN=11/2$。",
+      "answer": "$MN=11/2$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h13",
+        "h14"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "由内外中点线联立反求底边",
+      "tier": "L3",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线",
+        "截长补短处理线段和差"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "在 $\\triangle ABC$ 中，$A$ 到 $B,C$ 两条内角平分线的垂足相距 $2$，到两条外角平分线的垂足相距 $10$。求 $BC$。",
+      "level1_hint": "各写出一个垂足间距与三边的关系。",
+      "level2_hint": "内角时两像距离是 $AB+AC-BC$，外角时是 $AB+AC+BC$。",
+      "level3_solution": "记 $s=BC$、$p=AB+AC$。两内角像距离是 $p-s>0$，故中点线长度为 $(p-s)/2=2$。两外角像距离为 $p+s$，中点线长度为 $(p+s)/2=10$。两等式相减给 $s=8$；同时 $p=12>s$ 与三角不等式相容，例如两腰各长 $6$ 可达到。",
+      "answer": "$BC=8$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h03",
+        "h06"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "以垂足距离刻画三角形周长差",
+      "tier": "L4",
+      "model_tags": [
+        "沿角平分线反射",
+        "反射后构造三角形中位线",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "取 $\\triangle ABC$ 中 $BC=s$，$AB+AC=p$。把 $A$ 到两条 $B$ 角平分线（内、外）所在直线的垂足和到两条 $C$ 角平分线（内、外）所在直线的垂足两两配成四对，每对包含一个 $B$ 垂足与一个 $C$ 垂足。（1）求最长一对距离与最短一对距离之差。（2）说明它在什么条件下等于 $s$。",
+      "level1_hint": "先写四种反射像的有向位置。",
+      "level2_hint": "令 $a=AB,b=AC$，混合两种的长度含 $s\\pm(a-b)$；要判断它们是否落在两个同类长度之间。",
+      "level3_solution": "（1）设 $a=AB,b=AC$，则 $p=a+b$。以 $B$ 为原点、向 $C$ 为正，$B$ 的内、外角反射像位于 $a,-a$，$C$ 的分别位于 $s-b,s+b$。所有垂足都是从 $A$ 到对应像的线段中点，四对距离因此为 $(p-s)/2,(p+s)/2,(s+b-a)/2,(s+a-b)/2$，三角不等式保证这些量为正。异类两项严格小于 $(p+s)/2$；若只看同类，较小的是 $(p-s)/2$，但异类可能更短。比较得真正的最短距离为 $\\min(p-s,s-|a-b|)/2$。故当 $p-s\\le s-|a-b|$，即 $\\max(a,b)\\le s$ 时，题中差是 $s$；反之差是 $\\max(a,b)$。因此最长与最短的差为 $\\max(a,b,s)$。例如 $a=5,b=3,s=4$，差为 $5$。\n（2）由此当且仅当 $a,b\\le s$ 时，差为 $s$，等边三角形满足等号条件。",
+      "answer": "（1）差为 $\\max(AB,AC,BC)$；（2）当且仅当 $BC$ 是最长边之一时，差等于 $s$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "w13",
+        "h05",
+        "h13"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "内部点三边垂距的加权恒等式",
+      "tier": "L4",
+      "model_tags": [
+        "作垂线比较到边距离",
+        "从面积或相似得到比例"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "在任意三角形 $ABC$ 内，点 $P$ 到三边 $BC,CA,AB$ 的距离分别为 $x,y,z$。（1）证明 $BC\\cdot x+CA\\cdot y+AB\\cdot z$ 为定值。（2）证明若 $AB=AC$，则当 $P$ 沿一条平行于 $BC$ 的内部线段移动时，$y+z$ 保持不变。",
+      "level1_hint": "将大三角形分成三个以 $P$ 为公共顶点的小三角形。",
+      "level2_hint": "第（2）问用 $y,z$ 的相同边长系数合并，再判断 $x$ 会不会变化。",
+      "level3_solution": "（1）因为 $P$ 在三角形内部，三个小三角形 $PBC,PCA,PAB$ 的面积恰好相加为 $S_{ABC}$。分别用三条边作底，得到 $BC\\cdot x+CA\\cdot y+AB\\cdot z=2S_{ABC}$，与 $P$ 无关。\n（2）若 $AB=AC=L>0$，上式给 $y+z=(2S_{ABC}-BC\\cdot x)/L$。沿平行于 $BC$ 的固定线段移动时，到直线 $BC$ 的垂距 $x$ 不变，因此和 $y+z$ 不变。",
+      "answer": "（1）定值为 $2S_{ABC}$；（2）$y+z=(2S_{ABC}-BC\\cdot x)/AB$，在所给线段上恒定。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h09",
+        "w02",
+        "w15"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "沿角平分线反射",
+      "when": "要把角的一边或某条线段移到另一边时。",
+      "content": "让角平分线成为反射轴。轴上点固定，对应角、长度不变，原点与像的连线被轴垂直平分。比较角时先辨内外位置。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h13",
+        "h14",
+        "h15",
+        "w03",
+        "w04",
+        "w09",
+        "w10",
+        "w12",
+        "w13",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "作垂线比较到边距离",
+      "when": "题目已给角平分线，或要反过来证明一条射线平分角时。",
+      "content": "从角内点向两边所在直线作垂线，用直角三角形全等或面积求出距离关系。反用判定时，要先辨认点在所求角的内部。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h04",
+        "h07",
+        "h09",
+        "w02",
+        "w15",
+        "v02",
+        "c02"
+      ]
+    },
+    {
+      "title": "截长补短处理线段和差",
+      "when": "目标有 $a+b=c$、$a-b=c$ 或倍数关系时。",
+      "content": "在较长线段上截取较短段，或把一条线段延长，再把剩下的长度用全等、等腰或相似关系辨认出来。核对点的顺序。",
+      "question_ids": [
+        "h03",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h15",
+        "h16",
+        "w04",
+        "w05",
+        "w06",
+        "w08",
+        "w14",
+        "e13"
+      ]
+    },
+    {
+      "title": "反射后构造三角形中位线",
+      "when": "垂足和边上中点同时出现时。",
+      "content": "把垂足认作原点与反射像连线的中点。另找一个中点或用坐标比较两个中点的高度，推出平行或半长关系。",
+      "question_ids": [
+        "h05",
+        "h12",
+        "h13",
+        "h14",
+        "w01",
+        "w03",
+        "w07",
+        "w10",
+        "w12",
+        "w13",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "沿着等角追出等腰",
+      "when": "出现角倍数、特殊角或角和为平角时。",
+      "content": "先标三角形的角与外角，再用反射把同一角移到目标三角形；两角相等即可推出对应两边相等。必要时用正弦关系辅助。",
+      "question_ids": [
+        "h04",
+        "h06",
+        "h11",
+        "h15",
+        "w02",
+        "w04",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w14"
+      ]
+    },
+    {
+      "title": "从面积或相似得到比例",
+      "when": "角平分线交到对边、出现面积相加或已知部分线段时。",
+      "content": "用等距比较两个三角形面积，或用同高、相似和正弦定理建立线段比。拿到比例后按内分、外分分别还原实际长度。",
+      "question_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h16",
+        "w01",
+        "w02",
+        "w05",
+        "w06",
+        "w07",
+        "w11",
+        "w13",
+        "w14",
+        "w15",
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}
