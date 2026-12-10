@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 409" role="img" aria-labelledby="title desc">
+  <title id="title">两条直线以及三角形 MON</title>
+  <desc id="desc">蓝线经过原点和负二、负四，红线经过一、五和八、负二。交点 M 为二、四；红线与横轴交于 N(6,0)。浅蓝三角形以 ON 为底。</desc>
+  <rect width="425" height="409" fill="#fff"/>
+  <g font-family="system-ui,sans-serif">
+  <path d="M36 391L36 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M66 391L66 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M96 391L96 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M156 391L156 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M186 391L186 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M216 391L216 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M246 391L246 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M276 391L276 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M306 391L306 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M336 391L336 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M366 391L366 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M396 391L396 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 391L396 391" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 361L396 361" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 331L396 331" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 301L396 301" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 271L396 271" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 211L396 211" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 181L396 181" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 151L396 151" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 121L396 121" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 91L396 91" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 61L396 61" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M36 31L396 31" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M126 241L186 121L306 241Z" fill="#e7f3fc" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  <path d="M36 241L396 241" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M126 391L126 31" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M388 237L396 241L388 245 M122 39L126 31L130 39" fill="none" stroke="#233448" stroke-width="1.35"/>
+  <text x="404" y="245" text-anchor="start" fill="#233448" font-size="12">x</text>
+  <text x="134" y="26" text-anchor="start" fill="#233448" font-size="12">y</text>
+  <text x="66" y="256" text-anchor="middle" fill="#233448" font-size="10">-2</text>
+  <text x="96" y="256" text-anchor="middle" fill="#233448" font-size="10">-1</text>
+  <text x="156" y="256" text-anchor="middle" fill="#233448" font-size="10">1</text>
+  <text x="216" y="256" text-anchor="middle" fill="#233448" font-size="10">3</text>
+  <text x="246" y="256" text-anchor="middle" fill="#233448" font-size="10">4</text>
+  <text x="276" y="256" text-anchor="middle" fill="#233448" font-size="10">5</text>
+  <text x="336" y="256" text-anchor="middle" fill="#233448" font-size="10">7</text>
+  <text x="366" y="256" text-anchor="middle" fill="#233448" font-size="10">8</text>
+  <text x="118" y="364" text-anchor="end" fill="#233448" font-size="10">-4</text>
+  <text x="118" y="334" text-anchor="end" fill="#233448" font-size="10">-3</text>
+  <text x="118" y="304" text-anchor="end" fill="#233448" font-size="10">-2</text>
+  <text x="118" y="274" text-anchor="end" fill="#233448" font-size="10">-1</text>
+  <text x="118" y="214" text-anchor="end" fill="#233448" font-size="10">1</text>
+  <text x="118" y="184" text-anchor="end" fill="#233448" font-size="10">2</text>
+  <text x="118" y="154" text-anchor="end" fill="#233448" font-size="10">3</text>
+  <text x="118" y="94" text-anchor="end" fill="#233448" font-size="10">5</text>
+  <text x="118" y="64" text-anchor="end" fill="#233448" font-size="10">6</text>
+  <path d="M51 391L231 31" fill="none" stroke="#17649b" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M96 31L396 331" fill="none" stroke="#a24a27" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M186 241L186 121" fill="none" stroke="#17649b" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <circle cx="66" cy="361" r="3.1" fill="#17649b"/>
+  <text x="63" y="379" text-anchor="start" fill="#17649b" font-size="12">(-2, -4)</text>
+  <circle cx="156" cy="91" r="3.1" fill="#a24a27"/>
+  <text x="137" y="82" text-anchor="start" fill="#a24a27" font-size="12">(1, 5)</text>
+  <circle cx="366" cy="301" r="3.1" fill="#a24a27"/>
+  <text x="365" y="320" text-anchor="start" fill="#a24a27" font-size="12">(8, -2)</text>
+  <circle cx="126" cy="241" r="3.1" fill="#233448"/>
+  <text x="114" y="256" text-anchor="start" fill="#233448" font-size="12">O</text>
+  <circle cx="186" cy="121" r="3.1" fill="#233448"/>
+  <text x="193" y="123" text-anchor="start" fill="#233448" font-size="12">M(2, 4)</text>
+  <circle cx="306" cy="241" r="3.1" fill="#a24a27"/>
+  <text x="286" y="260" text-anchor="start" fill="#a24a27" font-size="12">N(6, 0)</text>
+  <text x="224" y="57" text-anchor="start" fill="#17649b" font-size="12">y₁ = 2x</text>
+  <text x="284" y="205" text-anchor="start" fill="#a24a27" font-size="12">y₂ = −x + 6</text>
+  </g>
+</svg>

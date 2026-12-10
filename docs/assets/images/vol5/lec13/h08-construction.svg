@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 690" role="img" aria-labelledby="title desc">
+  <title id="title">例 8 的两项作图</title>
+  <desc id="desc">第一面板中，竖线 x 等于负一和斜线 y 等于负二 x 加二交在负一、四。第二面板中，满足 x 大于等于负二、y 大于等于零、y 小于等于负二 x 加二的区域涂浅蓝色，三个边界均为实线。</desc>
+  <rect width="350" height="690" fill="#fff"/>
+  <g font-family="system-ui,sans-serif">
+  <text x="20" y="22" fill="#233448" font-size="15" font-weight="600">（1）画两条直线，读出交点</text>
+  <path d="M58 309L58 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M96 309L96 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M134 309L134 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M210 309L210 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M248 309L248 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M286 309L286 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 309L286 309" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 233L286 233" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 195L286 195" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 157L286 157" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 119L286 119" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 81L286 81" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 43L286 43" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 271L286 271" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M172 309L172 43" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M278 267L286 271L278 275 M168 51L172 43L176 51" fill="none" stroke="#233448" stroke-width="1.35"/>
+  <text x="294" y="275" text-anchor="start" fill="#233448" font-size="12">x</text>
+  <text x="180" y="38" text-anchor="start" fill="#233448" font-size="12">y</text>
+  <text x="96" y="286" text-anchor="middle" fill="#233448" font-size="10">-2</text>
+  <text x="210" y="286" text-anchor="middle" fill="#233448" font-size="10">1</text>
+  <text x="248" y="286" text-anchor="middle" fill="#233448" font-size="10">2</text>
+  <text x="164" y="236" text-anchor="end" fill="#233448" font-size="10">1</text>
+  <text x="164" y="198" text-anchor="end" fill="#233448" font-size="10">2</text>
+  <text x="164" y="160" text-anchor="end" fill="#233448" font-size="10">3</text>
+  <text x="164" y="84" text-anchor="end" fill="#233448" font-size="10">5</text>
+  <path d="M134 309L134 43" fill="none" stroke="#17649b" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M96 43L229 309" fill="none" stroke="#a24a27" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M134 119L172 119" fill="none" stroke="#8fa2b0" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <circle cx="134" cy="119" r="3.1" fill="#233448"/>
+  <text x="50" y="111" text-anchor="start" fill="#233448" font-size="12">P(−1, 4)</text>
+  <circle cx="172" cy="195" r="3.1" fill="#233448"/>
+  <circle cx="210" cy="271" r="3.1" fill="#233448"/>
+  <text x="134" y="293.1" text-anchor="middle" fill="#17649b" font-size="12">−1</text>
+  <text x="180" y="123" text-anchor="start" fill="#233448" font-size="12">4</text>
+  <text x="140" y="60" text-anchor="start" fill="#17649b" font-size="12">x = −1</text>
+  <text x="180" y="189" text-anchor="start" fill="#a24a27" font-size="12">y = −2x + 2</text>
+  <text x="20" y="350" fill="#233448" font-size="15" font-weight="600">（2）取三个半平面的公共区域</text>
+  <path d="M58 674L58 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M96 674L96 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M134 674L134 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M210 674L210 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M248 674L248 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M286 674L286 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 674L286 674" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 598L286 598" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 560L286 560" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 522L286 522" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 484L286 484" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 446L286 446" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 408L286 408" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M58 370L286 370" fill="none" stroke="#dae5ed" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M96 636L96 408L210 636Z" fill="#d8ebfa" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  <path d="M58 636L286 636" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M172 674L172 370" fill="none" stroke="#233448" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M278 632L286 636L278 640 M168 378L172 370L176 378" fill="none" stroke="#233448" stroke-width="1.35"/>
+  <text x="294" y="640" text-anchor="start" fill="#233448" font-size="12">x</text>
+  <text x="180" y="365" text-anchor="start" fill="#233448" font-size="12">y</text>
+  <text x="134" y="651" text-anchor="middle" fill="#233448" font-size="10">-1</text>
+  <text x="248" y="651" text-anchor="middle" fill="#233448" font-size="10">2</text>
+  <text x="164" y="601" text-anchor="end" fill="#233448" font-size="10">1</text>
+  <text x="164" y="563" text-anchor="end" fill="#233448" font-size="10">2</text>
+  <text x="164" y="525" text-anchor="end" fill="#233448" font-size="10">3</text>
+  <text x="164" y="487" text-anchor="end" fill="#233448" font-size="10">4</text>
+  <text x="164" y="449" text-anchor="end" fill="#233448" font-size="10">5</text>
+  <path d="M96 674L96 370" fill="none" stroke="#17649b" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M77 370L229 674" fill="none" stroke="#a24a27" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M96 636L96 408L210 636Z" fill="none" stroke="#17649b" stroke-width="2.35" stroke-linejoin="round"/>
+  <circle cx="96" cy="636" r="3.1" fill="#17649b"/>
+  <text x="77" y="657" text-anchor="start" fill="#17649b" font-size="12">(−2, 0)</text>
+  <circle cx="96" cy="408" r="3.1" fill="#17649b"/>
+  <text x="77" y="399" text-anchor="start" fill="#17649b" font-size="12">(−2, 6)</text>
+  <circle cx="210" cy="636" r="3.1" fill="#17649b"/>
+  <text x="208" y="657" text-anchor="start" fill="#17649b" font-size="12">(1, 0)</text>
+  <text x="90" y="523" text-anchor="end" fill="#17649b" font-size="12">x = −2</text>
+  <text x="180" y="553" text-anchor="start" fill="#a24a27" font-size="12">y = −2x + 2</text>
+  <text x="251" y="628" text-anchor="start" fill="#233448" font-size="12">y = 0</text>
+  </g>
+</svg>

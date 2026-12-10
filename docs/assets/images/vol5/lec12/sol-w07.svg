@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="323" viewBox="0 0 666 323">
+<defs><marker id="arrow" viewBox="0 0 6 8" refX="5" refY="4" markerWidth="6" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L6 4L0 8Z" fill="#263451"/></marker></defs>
+<rect width="666" height="323" fill="white"/>
+<polyline points="41,295 41,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="41" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">-2</text>
+<polyline points="85,295 85,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">-1</text>
+<polyline points="129,295 129,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173,295 173,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="173" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">1</text>
+<polyline points="217,295 217,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="217" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">2</text>
+<polyline points="261,295 261,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="261" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">3</text>
+<polyline points="305,295 305,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">4</text>
+<polyline points="349,295 349,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="349" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">5</text>
+<polyline points="393,295 393,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="393" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">6</text>
+<polyline points="437,295 437,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">7</text>
+<polyline points="481,295 481,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="481" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">8</text>
+<polyline points="525,295 525,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">9</text>
+<polyline points="569,295 569,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="569" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">10</text>
+<polyline points="613,295 613,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="613" y="270.8" text-anchor="middle" fill="#263451" font-family="system-ui,sans-serif" font-size="17">11</text>
+<polyline points="41,295 613,295" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="300.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">-1</text>
+<polyline points="41,251 613,251" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,207 613,207" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="212.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">1</text>
+<polyline points="41,163 613,163" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="168.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">2</text>
+<polyline points="41,119 613,119" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="124.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">3</text>
+<polyline points="41,75 613,75" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="80.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">4</text>
+<polyline points="41,31 613,31" fill="none" stroke="#e4eef8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121.96" y="36.28" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">5</text>
+<polyline points="41,251 621.8,251" fill="none" stroke="#263451" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="129,295 129,22.2" fill="none" stroke="#263451" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="628.84" y="253.64" text-anchor="start" fill="#263451" font-family="system-ui,sans-serif" font-size="17">x</text>
+<text x="136.48" y="23.08" text-anchor="start" fill="#263451" font-family="system-ui,sans-serif" font-size="17">y</text>
+<text x="121.96" y="270.8" text-anchor="end" fill="#263451" font-family="system-ui,sans-serif" font-size="17">0</text>
+<polyline points="41,119 305,251 613,97" fill="none" stroke="#205ed6" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305" cy="251" r="4" fill="#205ed6"/>
+<text x="309" y="236" text-anchor="middle" fill="#205ed6" font-family="system-ui,sans-serif" font-size="17">(4, 0)</text>
+<circle cx="129" cy="163" r="4" fill="#205ed6"/>
+<text x="140" y="151" text-anchor="start" fill="#205ed6" font-family="system-ui,sans-serif" font-size="17">(0, 2)</text>
+<circle cx="481" cy="163" r="4" fill="#205ed6"/>
+<text x="492" y="153" text-anchor="start" fill="#205ed6" font-family="system-ui,sans-serif" font-size="17">(8, 2)</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 313" role="img" aria-labelledby="title desc">
+  <title id="title">角平分线上的反射作图</title>
+  <desc id="desc">B 和 C 的对称点分别是 B′(3,5) 和 C′(5,-2)。</desc>
+  <rect width="292" height="313" fill="white"/>
+
+  <path d="M26 289L26 55 M26 289L260 289 M52 289L52 55 M26 263L260 263 M78 289L78 55 M26 237L260 237 M104 289L104 55 M26 211L260 211 M130 289L130 55 M26 185L260 185 M156 289L156 55 M26 159L260 159 M182 289L182 55 M26 133L260 133 M208 289L208 55 M26 107L260 107 M234 289L234 55 M26 81L260 81 M260 289L260 55 M26 55L260 55" fill="none" stroke="#d4e1e8"/>
+  <path d="M16.9 211L274.3 211 M104 294.2L104 38.1" stroke="#263645" stroke-width="1.5"/>
+  <path d="M269 207l6 4-6 4 M100 45l4-7 4 7" fill="#263645"/>
+  <path d="M26 289L260 55" stroke="#64788c" stroke-width="1.4"/>
+  <path d="M234 133L182 81 M52 81L234 263" fill="none" stroke="#087bb7" stroke-width="1.35" stroke-dasharray="4 3"/>
+  <g fill="#263645" font-family="sans-serif" font-size="11">
+    <text x="26" y="227" text-anchor="middle">-3</text><text x="97" y="293" text-anchor="end">-3</text><text x="52" y="227" text-anchor="middle">-2</text><text x="97" y="267" text-anchor="end">-2</text><text x="78" y="227" text-anchor="middle">-1</text><text x="97" y="241" text-anchor="end">-1</text><text x="130" y="227" text-anchor="middle">1</text><text x="97" y="189" text-anchor="end">1</text><text x="156" y="227" text-anchor="middle">2</text><text x="97" y="163" text-anchor="end">2</text><text x="182" y="227" text-anchor="middle">3</text><text x="97" y="137" text-anchor="end">3</text><text x="208" y="227" text-anchor="middle">4</text><text x="97" y="111" text-anchor="end">4</text><text x="234" y="227" text-anchor="middle">5</text><text x="97" y="85" text-anchor="end">5</text><text x="260" y="227" text-anchor="middle">6</text><text x="97" y="59" text-anchor="end">6</text><text x="279" y="204">x</text><text x="113" y="39">y</text><text x="93" y="224">O</text>
+    <circle cx="156" cy="211" r="3.3" fill="#263645"/><text x="162" y="203" fill="#263645" font-weight="600">A</text><circle cx="104" cy="159" r="3.3" fill="#263645"/><text x="110" y="151" fill="#263645" font-weight="600">A′</text><circle cx="234" cy="133" r="3.3" fill="#263645"/><text x="240" y="125" fill="#263645" font-weight="600">B</text><circle cx="182" cy="81" r="3.3" fill="#087bb7"/><text x="188" y="73" fill="#087bb7" font-weight="600">B′</text><circle cx="52" cy="81" r="3.3" fill="#263645"/><text x="58" y="73" fill="#263645" font-weight="600">C</text><circle cx="234" cy="263" r="3.3" fill="#087bb7"/><text x="240" y="255" fill="#087bb7" font-weight="600">C′</text>
+  </g>
+</svg>
