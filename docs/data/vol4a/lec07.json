@@ -1,0 +1,1797 @@
+{
+  "id": "lec07",
+  "title": "中点的妙用",
+  "handout_summary": [
+    {
+      "title": "中位线与中点向量",
+      "content": "先在共享顶点的两个三角形中找中位线；涉及多个中点时，用端点坐标的平均写出向量，把公共点消去。"
+    },
+    {
+      "title": "直角、斜边中线与圆",
+      "content": "以斜边为直径作圆，斜边中点到圆上各点等距。用弦中点连圆心垂直于弦，再在相应的直角三角形中求长度或角。"
+    },
+    {
+      "title": "固定长度与运动位置",
+      "content": "用中点写出固定长度，先用三角不等式给界，再写出取等所需的方向，并验证该方向符合原题的边、射线或角约束。"
+    },
+    {
+      "title": "中点四边形与重心",
+      "content": "中点四边形的两组邻边分别是两条原对角线的一半；多条线共点常来自共同的顶点平均。先确认所用线段方向非零。"
+    },
+    {
+      "title": "旋转、等边与有向角",
+      "content": "先在坐标图中标清旋转正负，旋转保持长度并可以对向量和分配。平行和垂直结论需区分角、补角和同侧构型。"
+    },
+    {
+      "title": "垂距、投影与角平分线",
+      "content": "同一侧各点的有向距离可直接取平均；不同侧需要保留符号。角平分线上的点到两边等距，必要时补作垂线。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "book": "handout",
+      "id": "map01",
+      "title": "知识互联网",
+      "kind": "map",
+      "blocks": [
+        {
+          "page": 85,
+          "text": "第 7 讲　中点的妙用\n知识互联网：三角形、梯形中位线；直角三角形斜边中线；中点辅助线综合；中点四边形。"
+        },
+        {
+          "page": 85,
+          "image_path": "./assets/images/vol4a/lec07/map01.webp",
+          "caption": "知识互联网"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "guide01",
+      "title": "三角形中位线",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 86,
+          "text": "思维探究训练 · 知识导航 · 一、三角形中位线\n1. 定义：连接三角形两边中点的线段。\n2. 定理：三角形中位线平行于三角形的第三边且等于第三边的一半。若 $DE$ 为 $\\triangle ABC$ 的中位线，则 $DE\\parallel BC$，且 $DE=\\tfrac12BC$。\n3. 三角形中位线里隐含重要性质：\n① 三角形的三条中位线将原三角形分割成四个全等的三角形。\n② 三角形的三条中位线将原三角形划分出三个面积相等的平行四边形。\n③ 三角形的三条中位线组成一个三角形，其周长为原三角形的周长的一半，其面积为原三角形面积的四分之一。\n原书图：$EF,GE,GF$ 是 $\\triangle ABC$ 的三条中位线，则有：\n① $\\triangle AEG\\cong\\triangle EBF\\cong\\triangle CFG\\cong\\triangle FGE$。\n② $S_{AEFG}=S_{EBFG}=S_{EFCG}$。\n③ $C_{\\triangle EFG}=\\tfrac12 C_{\\triangle ABC},S_{\\triangle EFG}=\\tfrac14 S_{\\triangle ABC}$。"
+        },
+        {
+          "page": 86,
+          "image_path": "./assets/images/vol4a/lec07/guide01.webp",
+          "caption": "三角形中位线"
+        },
+        {
+          "page": 86,
+          "note": "编校说明：三个平行四边形都包含中间三角形，因此彼此有重叠。"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "guide02",
+      "title": "直角三角形斜边中线",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 86,
+          "text": "二、直角三角形斜边中线\n1. 定理：直角三角形斜边上的中线等于斜边的一半。若 $AD$ 为 $\\mathrm{Rt}\\triangle ABC$ 斜边上的中线，则 $AD=\\tfrac12BC$。\n2. 相关结论：如上图，（1）$AD=BD=DC$；（2）$\\triangle ABD,\\triangle ACD$ 为等腰三角形；（3）$\\angle ADB=2\\angle C,\\angle ADC=2\\angle B$。\n3. 相关模型：在由两个直角三角形组成的图中，$M$ 为中点，总有结论：$AM=MD,\\angle AMD=2\\angle ABD$。"
+        },
+        {
+          "page": 86,
+          "image_path": "./assets/images/vol4a/lec07/guide02.webp",
+          "caption": "直角三角形斜边中线"
+        },
+        {
+          "page": 86,
+          "note": "编校说明：最后两图中 $M$ 是公共斜边 $BC$ 的中点。圆心角的二倍关系要取与圆周角所对的同一条弧；图中取的是非反角。"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "guide03",
+      "title": "中点四边形",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 86,
+          "text": "三、中点四边形\n1. 定义：依次连接任意四边形各边中点所得的四边形称为中点四边形。\n2. 相关结论：不管原四边形的形状怎样改变，中点四边形的形状始终是平行四边形。\n图中 $H,E,F,G$ 依次是 $AB,BC,CD,DA$ 的中点。"
+        },
+        {
+          "page": 86,
+          "image_path": "./assets/images/vol4a/lec07/guide03.webp",
+          "caption": "中点四边形"
+        },
+        {
+          "page": 86,
+          "note": "编校说明：若讨论自交四边形，还要排除两条对角线同向或反向平行所造成的退化情况。"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "section87",
+      "title": "板块 三角形、梯形的中位线",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 87,
+          "text": "三角形、梯形的中位线"
+        },
+        {
+          "page": 87,
+          "image_path": "./assets/images/vol4a/lec07/section87.webp",
+          "caption": "板块 三角形、梯形的中位线"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "section89",
+      "title": "板块 直角三角形斜边中线",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 89,
+          "text": "直角三角形斜边中线"
+        },
+        {
+          "page": 89,
+          "image_path": "./assets/images/vol4a/lec07/section89.webp",
+          "caption": "板块 直角三角形斜边中线"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "section90",
+      "title": "板块 中点辅助线综合",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 90,
+          "text": "中点辅助线综合"
+        },
+        {
+          "page": 90,
+          "image_path": "./assets/images/vol4a/lec07/section90.webp",
+          "caption": "板块 中点辅助线综合"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "section91",
+      "title": "板块 中点四边形",
+      "kind": "guide",
+      "blocks": [
+        {
+          "page": 91,
+          "text": "中点四边形"
+        },
+        {
+          "page": 91,
+          "image_path": "./assets/images/vol4a/lec07/section91.webp",
+          "caption": "板块 中点四边形"
+        }
+      ]
+    },
+    {
+      "book": "workbook",
+      "id": "workbook-title",
+      "title": "练习册题扉",
+      "kind": "map",
+      "blocks": [
+        {
+          "page": 63,
+          "text": "第 7 讲　中点的妙用"
+        },
+        {
+          "page": 63,
+          "image_path": "./assets/images/vol4a/lec07/workbook-title.webp",
+          "caption": "练习册题扉"
+        }
+      ]
+    },
+    {
+      "book": "handout",
+      "id": "reading98",
+      "title": "芝诺悖论",
+      "kind": "reading",
+      "blocks": [
+        {
+          "page": 98,
+          "text": "阿基里斯是希腊传说中跑得最快的人。一天他正在散步，忽然发现在他前面 100 米远的地方有一只大乌龟正在慢慢地向前爬。乌龟说：“阿基里斯！谁说你跑得最快？你连我都追不上！”阿基里斯回答说：“胡说！我的速度比你快何止百倍！就算刚好是你的 10 倍，我也马上就可以超过你！”乌龟说：“就照你说的，我们来试一试吧！当你跑到我现在这个地方，我已经向前爬了 10 米。当你再向前跑过 10 米时，我又爬到前面去了。每次你追到我刚刚耽过的地方，我都又向前爬了一段距离。你只能离我越来越近，却永远也追不上我！”阿基里斯说：“哎呀！我明明知道能追上你，可你说的好像也有道理，这是怎么回事呢？”这个有趣的悖论，是公元前 5 世纪古希腊哲学家芝诺提出来的。在 2 000 多年的时间里，它使数学家和哲学家伤透了脑筋。先看下面的图。\n原图从左到右标出 $A,B,C,D,E,F$，点间距离逐步缩短。\n阿基里斯在 $A$ 点时，乌龟在 $B$ 点；他追到 $B$，它爬到 $C$；他追到 $C$，它爬到 $D$，……我们看到，阿基里斯离乌龟越来越近，也就是，$AB$，$BC$，$CD$，……这些线段越来越短，每个都只有前一个的 $\\tfrac1{10}$，但是每一个线段的长度都不会是 0，这就是说，当阿基里斯按上面的过程去追乌龟时，在任何有限次之内他都追不上乌龟。那么，阿基里斯真的追不上乌龟了吗？当然不是。所以会产生上述困难，是因为忽视了一个十分重要的因素：由于那些线段越来越短，阿基里斯跑完那些线段所用的时间也越来越短，下一次只相当于上一次的 $\\tfrac1{10}$。芝诺悖论的关键是使用了两种不同的时间测度。原来，我们用来测量时间的任何一种“钟”都是依靠一种周期性的过程作标准的。如太阳每天的东升西落，月亮的圆缺变化，一年四季的推移，钟摆的运动等等。人们正是利用它们循环或重复的次数作为时间的测量标准的。芝诺悖论中除了普通的钟以外，还有另一种很特别的“钟”，就是用阿基里斯每次到达上次乌龟到达的位置作为一个循环。\n用这种重复性过程测得的时间称为“芝诺时”。例如，当阿基里斯在第 $n$ 次到达乌龟在第 $n$ 次的起始点时，芝诺时记为 $n$，这样，在芝诺时为有限的时刻，阿基里斯总是落在乌龟后面。但是在我们的钟表上，假如阿基里斯跑完 $AB$（即 100 米）用了 1 分钟，那么他跑完 $BC$ 只要 6 秒钟，跑完 $CD$ 只需 0.6 秒，实际上，他只需要 $\\tfrac{11}9$ 分钟就可以追上乌龟了。\n因此，芝诺悖论的产生原因，是在于“芝诺时”不可能度量阿基里斯追上乌龟后的现象。在芝诺时达到无限后，正常计时仍可以进行，只不过芝诺的“钟”已经无法度量它了。这个悖论实际上是反映时空并不是无限可分的，运动也不是连续的。"
+        },
+        {
+          "page": 98,
+          "image_path": "./assets/images/vol4a/lec07/reading98.webp",
+          "caption": "芝诺悖论"
+        },
+        {
+          "page": 98,
+          "note": "编校说明：原书印作 $\\tfrac{11}9$ 分钟。若速度分别为 $100$ 和 $10$ 米每分，追及时间为 $100/(100-10)=\\tfrac{10}9$ 分钟，也等于 $1+\\tfrac1{10}+\\tfrac1{100}+\\cdots$ 的和。不等长的无穷多个时间段可以有有限总长，连续运动模型也能解释追及。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "87–92",
+        "count": 11,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "93–97",
+        "count": 9,
+        "question_ids": [
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17",
+          "h18",
+          "h19",
+          "h20"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "64–66",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "67–68",
+        "count": 6,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 85,
+        "last_page": 99,
+        "pages": [
+          {
+            "page": 85,
+            "kinds": [
+              "知识互联网",
+              "题扉"
+            ],
+            "description": "本讲题扉与四个板块的知识互联网。",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 86,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "三张知识导航表逐项登记，含公式与图形。",
+            "question_ids": [],
+            "content_ids": [
+              "guide01",
+              "guide02",
+              "guide03"
+            ]
+          },
+          {
+            "page": 87,
+            "kinds": [
+              "板块标题",
+              "例题"
+            ],
+            "description": "原书本页为板块标题。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "section87"
+            ]
+          },
+          {
+            "page": 88,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书本页为例题。",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "板块标题",
+              "例题"
+            ],
+            "description": "原书本页为板块标题。",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": [
+              "section89"
+            ]
+          },
+          {
+            "page": 90,
+            "kinds": [
+              "板块标题",
+              "例题"
+            ],
+            "description": "原书本页为板块标题。",
+            "question_ids": [
+              "h06",
+              "h07",
+              "h08"
+            ],
+            "content_ids": [
+              "section90"
+            ]
+          },
+          {
+            "page": 91,
+            "kinds": [
+              "板块标题",
+              "例题"
+            ],
+            "description": "原书本页为板块标题。",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": [
+              "section91"
+            ]
+          },
+          {
+            "page": 92,
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书本页为例题。",
+            "question_ids": [
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 93,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为思维拓展。",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 94,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为思维拓展。",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 95,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为思维拓展。",
+            "question_ids": [
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 96,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为思维拓展。",
+            "question_ids": [
+              "h18",
+              "h19"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 97,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为思维拓展。",
+            "question_ids": [
+              "h20"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 98,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "芝诺悖论，含分段追赶数轴图。",
+            "question_ids": [],
+            "content_ids": [
+              "reading98"
+            ]
+          },
+          {
+            "page": 99,
+            "kinds": [
+              "笔记页"
+            ],
+            "description": "原书「学习笔记」留白页，无例题、习题或阅读正文。编校说明：本页页脚误沿用「面积问题和面积方法」。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 63,
+        "last_page": 68,
+        "pages": [
+          {
+            "page": 63,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第 7 讲练习册题扉。",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为复习巩固。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为复习巩固。",
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为复习巩固。",
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为补充练习。",
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 68,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为补充练习。",
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "多次取中点的系数",
+      "motivation": "层层取中点时，往往只剩最外两点的差。",
+      "derivation": "以点的位置向量计算，取两个点的中点等于求平均。把每个构造展开再相减，同一顶点若系数相等便完全消去。在三角形中，两条中线的交点由三个顶点的系数 $1/3$ 给出，与中点的系数 $1/2$ 不同。",
+      "example": "若 $U$ 是 $AB$ 的中点，$V$ 是 $BC$ 的中点，则 $\\overrightarrow{UV}=(C-A)/2$，中间点 $B$ 的系数相消。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "圆上中点与切线距离",
+      "motivation": "多个直角的斜边相同时，可以在同一个圆内比较长度。",
+      "derivation": "直径 $AB$ 的中点 $O$ 到圆上各点的距离等于半径 $AB/2$。弦 $UV$ 的中点 $K$ 满足 $OK\\perp UV$，因此 $OK=\\sqrt{(AB/2)^2-(UV/2)^2}$。圆外一点到两个切点的两条切线等长，来自共斜边、等半径的两个直角三角形。",
+      "example": "若直径为 10，弦长为 8，则弦中点距圆心 $\\sqrt{5^2-4^2}=3$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 等长线段与中点弦",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图 1，在四边形 $ABCD$ 中，$AB=CD$，$E,F$ 分别是 $BC,AD$ 的中点，连结 $EF$ 并延长，分别与 $BA,CD$ 的延长线交于点 $M,N$，则 $\\angle BME=\\angle CNE$（不需证明）。\n（温馨提示：在图 1 中，连结 $BD$，取 $BD$ 的中点 $H$，连结 $HE,HF$，根据三角形中位线定理，可证得 $HE=HF$，从而 $\\angle HFE=\\angle HEF$，再利用平行线的性质，可证得 $\\angle BME=\\angle CNE$。）\n（1）问题一：如图 2，在四边形 $ADBC$ 中，$AB$ 与 $CD$ 相交于点 $O$，$AB=CD$，$E,F$ 分别是 $BC,AD$ 的中点，连结 $EF$，分别交 $DC,AB$ 于点 $M,N$，判断 $\\triangle OMN$ 的形状，请直接写出结论。\n（2）问题二：如图 3，在 $\\triangle ABC$ 中，$AC>AB$，$D$ 点在 $AC$ 上，$AB=CD$，$E,F$ 分别是 $BC,AD$ 的中点，连结 $EF$ 并延长，与 $BA$ 的延长线交于点 $G$。若 $\\angle EFC=60^\\circ$，连结 $GD$，判断 $\\triangle AGD$ 的形状并证明。",
+      "level1_hint": "用中点公式把 $\\overrightarrow{FE}$ 写为两条等长线段向量之和。",
+      "level2_hint": "图 2 中从 $O$ 到 $M,N$ 的单位向量的差平行 $EF$；图 3 中 $EF$ 与 $\\angle BAC$ 的内平分线平行。",
+      "answer": "（1）等腰三角形，$OM=ON$。\n（2）直角三角形，$\\angle AGD=90^\\circ$。",
+      "level3_solution": "（1）设 $\\mathbf u,\\mathbf v$ 分别是从 $A$ 指向 $B$、从 $D$ 指向 $C$ 的单位向量，$AB=CD=\\ell$。取中点的差给出 $2\\overrightarrow{FE}=\\overrightarrow{AB}+\\overrightarrow{DC}=\\ell(\\mathbf u+\\mathbf v)$。按图 2，$\\overrightarrow{ON}=ON\\cdot\\mathbf u$，$\\overrightarrow{OM}=-OM\\cdot\\mathbf v$。因为 $MN\\parallel EF$，比较两不平行的单位向量的系数，必有 $OM=ON$。\n（2）在图 3 中同样取 $\\mathbf u,\\mathbf v$ 为 $AB,AC$ 方向的单位向量，$\\overrightarrow{FE}$ 平行且同向于 $\\mathbf u+\\mathbf v$。所以 $\\angle BAC=2\\angle EFC=120^\\circ$。$GA$ 与 $AB$ 同向，$GF$ 与 $FE$ 同向，故 $\\angle AGF=60^\\circ$，又 $\\angle GAF=180^\\circ-120^\\circ=60^\\circ$。于是 $\\triangle AGF$ 是等边三角形，$GF=AF=DF$。$F$ 是 $AD$ 中点，故 $G$ 位于以 $AD$ 为直径的圆上，$\\angle AGD=90^\\circ$。",
+      "source_ref": "讲义 · 例题 · 例 1 · 印刷第 83 页（PDF 第 87 页）",
+      "image_path": "./assets/images/vol4a/lec07/h01.webp",
+      "related_ids": [
+        "v01",
+        "w02",
+        "w08"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 一条平行的等腰截线",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图，已知在 $\\triangle ABC$ 中，$D,G$ 分别为 $AB,AC$ 上的点，且 $BD=CG$，$M,N$ 分别是 $BG,CD$ 的中点。过 $MN$ 的直线交 $AB$ 于点 $P$，交 $AC$ 于点 $Q$，求证：$AP=AQ$。",
+      "level1_hint": "先把 $2\\overrightarrow{MN}$ 化成 $\\overrightarrow{GC}+\\overrightarrow{BD}$。",
+      "level2_hint": "在 $AB,AC$ 的同向射线上取到 $A$ 等距的两点，比较连线方向。",
+      "answer": "$AP=AQ$。",
+      "level3_solution": "设 $\\mathbf u,\\mathbf v$ 为沿 $AB,AC$ 的单位向量，且 $BD=CG=s$。由中点公式，$2\\overrightarrow{MN}=(C+D)-(B+G)=s(\\mathbf v-\\mathbf u)$，这里以点名表示位置向量。若 $s=0$ 则 $M=N$，题设的直线无从定义，所以本题 $s>0$。写 $\\overrightarrow{AP}=p\\mathbf u,\\overrightarrow{AQ}=q\\mathbf v$（延长线用有符号系数），则 $q\\mathbf v-p\\mathbf u$ 平行于 $\\mathbf v-\\mathbf u$。由于 $\\mathbf u,\\mathbf v$ 不平行，两个系数必须有 $p=q$，从而 $AP=|p|=|q|=AQ$。",
+      "source_ref": "讲义 · 例题 · 例 2 · 印刷第 84 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol4a/lec07/h02.webp",
+      "related_ids": [
+        "v01",
+        "w02",
+        "w08"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 三个中点共线反推等长",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量"
+      ],
+      "stem": "如图，在 $\\triangle ABC$ 中，$D$ 是 $\\triangle ABC$ 内一点，延长 $BA$ 至 $E$，延长 $DC$ 至 $F$，使得 $AE=CF$。$G,H,M$ 分别为 $BD,AC,EF$ 的中点，如果 $G,H,M$ 三点共线，求证：$AB=CD$。",
+      "level1_hint": "分别用两条延长线的方向表示 $\\overrightarrow{GH}$ 和 $\\overrightarrow{HM}$。",
+      "level2_hint": "沿两条延长线的方向不平行，可以逐项比较同方向的系数。",
+      "answer": "$AB=CD$。",
+      "level3_solution": "设 $\\mathbf u$ 是 $B$ 指向 $A$ 的单位向量，$\\mathbf v$ 是 $D$ 指向 $C$ 的单位向量。由中点公式，\n$2\\overrightarrow{GH}=AB\\cdot\\mathbf u+CD\\cdot\\mathbf v$，$2\\overrightarrow{HM}=AE(\\mathbf u+\\mathbf v)$。由于 $D$ 在三角形内部，$DC$ 不可能平行于 $BA$：过 $C$ 的平行线只接触三角形的顶点 $C$。因此两个单位向量线性无关。$AE>0$，由两向量平行，比较两分量的比例得 $AB=CD$。",
+      "source_ref": "讲义 · 例题 · 例 3 · 印刷第 84 页（PDF 第 88 页）",
+      "image_path": "./assets/images/vol4a/lec07/h03.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 二倍角与垂足中点",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "已知在 $\\triangle ABC$ 中，$\\angle B=2\\angle C$，$M$ 是 $BC$ 中点，$AD\\perp BC$ 于 $D$。求证：$DM=\\tfrac12AB$。",
+      "level1_hint": "把 $BC$ 当作水平坐标轴，垂足可以落到 $B$ 的外侧。",
+      "level2_hint": "有向横坐标 $x_D=AB\\cos 2\\angle C$。从 $C$ 看高 $AD$，可把 $BC$ 写成它与另一段的和。",
+      "answer": "$DM=\\tfrac12AB$。",
+      "level3_solution": "设 $\\angle C=\\theta$，$AB=s$，则 $0<\\theta<60^\\circ$。以 $B$ 为原点，$BC$ 方向为轴向，垂足横坐标 $x_D=s\\cos2\\theta$，而 $AD=s\\sin2\\theta$。因为 $\\angle C=\\theta$ 为锐角，$C$ 在 $D$ 的右侧；在直角三角形 $ACD$ 中，$x_C=x_D+AD\\cot\\theta$。放入 $\\sin2\\theta=2\\sin\\theta\\cos\\theta$，得到 $x_C=s(\\cos2\\theta+2\\cos^2\\theta)=s(1+2\\cos2\\theta)$，故 $x_M-x_D=x_C/2-x_D=s/2>0$。坐标允许 $x_D$ 为负，所以 $\\angle B$ 为直角或钝角时也成立。",
+      "source_ref": "讲义 · 例题 · 例 4 · 印刷第 85 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol4a/lec07/h04.webp",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 等腰梯形中的等边三角形",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "旋转、等边与有向角",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，等腰梯形 $ABCD$ 中，$CD\\parallel AB$，对角线 $AC,BD$ 交于 $O$，$\\angle ACD=60^\\circ$，点 $S,P,Q$ 分别是 $OD,OA,BC$ 的中点，求证：$\\triangle PQS$ 是等边三角形。",
+      "level1_hint": "等腰梯形的对称轴经过两条对角线的交点。找两个等长的斜向单位向量。",
+      "level2_hint": "$\\triangle OCD$ 的两个底角都是 $60^\\circ$。把 $P,Q,S$ 写成 $O$ 出发的向量。",
+      "answer": "$\\triangle PQS$ 是等边三角形。",
+      "level3_solution": "等腰梯形关于两底的垂直平分线对称，故 $O$ 在对称轴上，$OC=OD=c>0, OA=OB=a>0$。且 $\\angle OCD=60^\\circ$，所以 $\\triangle OCD$ 等边。以 $O$ 作原点，取 $OC,OD$ 的单位方向 $\\mathbf u,\\mathbf v$，有 $\\mathbf u\\cdot\\mathbf v=1/2$。此时 $P=-a\\mathbf u/2,S=c\\mathbf v/2,Q=(c\\mathbf u-a\\mathbf v)/2$。三条边向量的两倍可分别写成 $a\\mathbf u+c\\mathbf v$、$(a+c)\\mathbf u-a\\mathbf v$、$c\\mathbf u-(a+c)\\mathbf v$。逐一用内积平方，都得到 $a^2+ac+c^2>0$。故三边相等且长度非零。",
+      "source_ref": "讲义 · 例题 · 例 5 · 印刷第 85 页（PDF 第 89 页）",
+      "image_path": "./assets/images/vol4a/lec07/h05.webp",
+      "related_ids": [
+        "w13",
+        "e23",
+        "v01"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 等角投影与中点等距",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "如图，在五边形 $ABCDE$ 中，$\\angle ABC=\\angle AED=90^\\circ$，$\\angle BAC=\\angle EAD$，$F$ 为 $CD$ 的中点，求证：$BF=EF$。",
+      "level1_hint": "设相等的锐角为 $\\theta$，把 $B,E$ 看成 $C,D$ 的垂足。",
+      "level2_hint": "从 $A$ 出发的单位射线中，$AB$ 与 $AE$ 关于 $\\angle CAD$ 的内平分线成镜像，$AC$ 与 $AD$ 也是。",
+      "answer": "$BF=EF$。",
+      "level3_solution": "令 $A$ 为原点，$AC=c,AD=d$，沿 $AC,AD,AB,AE$ 的单位方向依次记为 $\\mathbf u,\\mathbf v,\\mathbf p,\\mathbf q$。设两个相等角为 $\\theta$。由两个直角，$B=c\\cos\\theta\\,\\mathbf p,E=d\\cos\\theta\\,\\mathbf q$，且 $F=(c\\mathbf u+d\\mathbf v)/2$。按图中射线次序，$\\angle DAB=\\angle CAE$，故 $\\mathbf v\\cdot\\mathbf p=\\mathbf u\\cdot\\mathbf q$，另外 $\\mathbf u\\cdot\\mathbf p=\\mathbf v\\cdot\\mathbf q=\\cos\\theta$。于是 $2F\\cdot(B-E)=(c^2-d^2)\\cos^2\\theta=|B|^2-|E|^2$，展开 $|F-B|^2-|F-E|^2$ 即为零。",
+      "source_ref": "讲义 · 例题 · 例 6 · 印刷第 86 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol4a/lec07/h06.webp",
+      "related_ids": [
+        "e13",
+        "e23",
+        "v01"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 等边旋转与线段四等分",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "向 $\\triangle ABC$ 外构造等边三角形 $ABD$ 和 $ACE$，$P$ 是 $AD$ 的中点，$N$ 是 $CE$ 的中点，$BM=3MC$，求证：$PN=2MN$。",
+      "level1_hint": "把中点 $P,N$ 与分点 $M$ 分别写成顶点的线性组合。",
+      "level2_hint": "将 $A$ 置于复平面原点，用乘以 $\\omega=e^{i\\pi/3}$ 表示旋转 $60^\\circ$。",
+      "answer": "$PN=2MN$。",
+      "level3_solution": "把 $A$ 置于原点，设 $B=b,C=c$，选方向使 $A,B,C$ 逆时针排列。记 $\\omega=\\tfrac12+i\\tfrac{\\sqrt3}2$。向外作等边三角形给出 $D=\\bar\\omega b,E=\\omega c$（用复数代表点），于是 $P=\\bar\\omega b/2,N=(1+\\omega)c/2$。依图 $M$ 在 $BC$ 上，由 $BM=3MC$ 得 $M=(b+3c)/4$，所以 $M-N=[b+(1-2\\omega)c]/4$。利用 $\\bar\\omega(1-2\\omega)=-(1+\\omega)$，可得 $P-N=2\\bar\\omega(M-N)$。乘以 $\\bar\\omega$ 保持长度，故取长度即 $PN=2MN$。",
+      "source_ref": "讲义 · 例题 · 例 7 · 印刷第 86 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol4a/lec07/h07.webp",
+      "related_ids": [
+        "v01",
+        "w02",
+        "w08"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 圆弦与垂心的长度",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，在平行四边形 $ABCD$ 中，$AE\\perp BC$ 于 $E$，$AF\\perp CD$ 于 $F$。$\\triangle AEF$ 的两条高相交于 $M$，$AC=26,EF=24$，求 $AM$ 的长。",
+      "level1_hint": "两个垂足都在以 $AC$ 为直径的圆上。",
+      "level2_hint": "比较 $M$ 与 $A$ 的向量差和弦 $EF$ 中点到圆心的向量。",
+      "answer": "$10$。",
+      "level3_solution": "设 $O$ 为 $AC$ 的中点，$T$ 为 $EF$ 的中点。由 $\\angle AEC=\\angle AFC=90^\\circ$，$E,F$ 在以 $O$ 为圆心、半径 $13$ 的同一个圆上，$OT\\perp EF$。因此 $OT=\\sqrt{13^2-12^2}=5$。以 $A$ 为原点，设 $C,E,F$ 的位置向量为 $\\mathbf c,\\mathbf e,\\mathbf f$。取 $\\mathbf m=\\mathbf e+\\mathbf f-\\mathbf c$，则 $\\mathbf m-\\mathbf e=\\mathbf f-\\mathbf c$ 垂直 $AF$，$\\mathbf m-\\mathbf f=\\mathbf e-\\mathbf c$ 垂直 $AE$。由两条高唯一相交，$\\mathbf m$ 就是 $M$ 的向量。又 $\\mathbf m=2\\overrightarrow{OT}$，故 $AM=2OT=10$。",
+      "source_ref": "讲义 · 例题 · 例 8 · 印刷第 86 页（PDF 第 90 页）",
+      "image_path": "./assets/images/vol4a/lec07/h08.webp",
+      "related_ids": [
+        "e23",
+        "v02",
+        "w04"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 等边构形的中点菱形",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点四边形与重心",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图，在四边形 $ABCD$ 中，$E$ 为 $AB$ 上一点，$\\triangle ADE$ 和 $\\triangle ECB$ 都是等边三角形。$AB,BC,CD,DA$ 的中点分别为 $P,Q,M,N$，试判断四边形 $PQMN$ 为怎样的四边形，并证明你的结论。",
+      "level1_hint": "中点四边形的两种邻边长度是原对角线长度的一半。",
+      "level2_hint": "在复平面把 $A,E,B$ 放在实轴，验证有向线段 $DB$ 旋转 $60^\\circ$ 变成 $AC$。",
+      "answer": "$PQMN$ 是菱形（两个角为 $60^\\circ$，另两个角为 $120^\\circ$）。",
+      "level3_solution": "取 $A=0,E=e,B=b$，其中 $0<e<b$；按图中两等边三角形位于 $AB$ 同一侧，取 $\\omega=\\tfrac12+i\\tfrac{\\sqrt3}2$。于是 $D=\\omega e,C=e+\\omega(b-e)$。由于 $\\omega^2=\\omega-1$，$\\omega(B-D)=\\omega b-\\omega^2e=C-A$。所以 $AC=BD$，且两对角线方向的夹角为 $60^\\circ$ 或其补角。由中位线定理，$\\overrightarrow{PQ}=\\overrightarrow{NM}=\\tfrac12\\overrightarrow{AC}$，$\\overrightarrow{QM}=\\overrightarrow{PN}=\\tfrac12\\overrightarrow{BD}$。夹角非零，四边形 $PQMN$ 为平行四边形，且邻边相等，故是菱形。",
+      "source_ref": "讲义 · 例题 · 例 9 · 印刷第 87 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol4a/lec07/h09.webp",
+      "related_ids": [
+        "h20",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 三条中点连线的共同中点",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量"
+      ],
+      "stem": "已知四边形 $ABCD$，$E,F,G,H$ 分别是 $AB,BC,CD,DA$ 的中点，$M$ 和 $N$ 分别是对角线 $AC$ 和 $BD$ 的中点，求证 $EG,FH,MN$ 三条直线经过同一个点。\n编校说明：若 $M=N$，直线 $MN$ 无法由两个不同点确定。此时 $M$ 就是两条有效连线的公共中点。",
+      "level1_hint": "分别用四个顶点的位置向量写 $EG,FH,MN$ 的中点。",
+      "level2_hint": "每一对线段的端点一起恰好用到四个顶点各一次。",
+      "answer": "三条非退化连线共过四顶点的位置均值点。",
+      "level3_solution": "以任意点为原点，用小写字母表示各点的位置向量。$EG$ 的中点向量为 $[(a+b)/2+(c+d)/2]/2=(a+b+c+d)/4$；同样 $FH$ 的中点用 $(b+c)$ 和 $(d+a)$ 得到同一结果，$MN$ 的中点用 $(a+c)$ 和 $(b+d)$ 也得到同一结果。因此三条连线（两端点相异时）都过该点。如果某对端点重合，该重合点正是公共中点；例如 $M=N$ 时仍可断定 $EG,FH$ 过点 $M$。",
+      "source_ref": "讲义 · 例题 · 例 10 · 印刷第 87 页（PDF 第 91 页）",
+      "image_path": "./assets/images/vol4a/lec07/h10.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "例 11 · 两次取中点与重心四边形",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量"
+      ],
+      "stem": "（1）如图，五边形 $ABCDE$ 中，$F,G,H,I$ 分别为 $AB,BC,CD,DE$ 中点，联结 $FH,GI$，$M,N$ 分别为 $FH,GI$ 中点。已知 $AE=a$，求线段 $MN$ 长。\n（2）如图，在四边形 $ABCD$ 中，$K,L,M,N$ 分别是边 $AB,BC,CD,DA$ 的中点。$AL$ 与 $CK$ 相交于点 $P$，$AM$ 与 $CN$ 相交于点 $Q$。现已知 $APCQ$ 为平行四边形。\n编校说明：原书第（2）问到“现已知 $APCQ$ 为平行四边形”即止，缺少明确设问。现补充可从条件推出的结论：$ABCD$ 是什么四边形？$S_{APCQ}:S_{ABCD}$ 是多少？",
+      "level1_hint": "（1）写出两次平均并相减。（2）$P,Q$ 是分别落在对角线 $AC$ 两侧的三角形重心。",
+      "level2_hint": "（1）公共的三个顶点会约去。（2）比较 $P+Q$ 和 $A+C$ 的位置向量。",
+      "answer": "（1）$MN=\\tfrac14a$。\n（2）按编校补问，$ABCD$ 为平行四边形，面积比为 $1:3$。",
+      "level3_solution": "（1）以小写字母表示各顶点的位置向量，$M,N$ 的向量分别为 $(a+b+c+d)/4$ 和 $(b+c+d+e)/4$。所以 $\\overrightarrow{MN}=\\tfrac14\\overrightarrow{AE}$，取长度得 $MN=AE/4$。\n（2）三角形 $ABC$、$ACD$ 中，$P,Q$ 分别是两条中线的交点。设大写点的向量记号省略箭头，则 $P=(A+B+C)/3,Q=(A+C+D)/3$。由于 $APCQ$ 为平行四边形，对角线 $PQ,AC$ 中点相同，即 $P+Q=A+C$。代入得 $B+D=A+C$，表示 $ABCD$ 的两对角线互相平分，故是平行四边形。重心 $P$ 到 $AC$ 的距离是 $B$ 到 $AC$ 的距离的 $1/3$，$Q,D$ 同理。同底 $AC$ 的两侧面积分别缩为原来的 $1/3$，相加得面积比 $1:3$。",
+      "source_ref": "讲义 · 例题 · 例 11 · 印刷第 88 页（PDF 第 92 页）",
+      "image_path": "./assets/images/vol4a/lec07/h11.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 1 · 平移中的中点不变量",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "固定长度与运动位置"
+      ],
+      "stem": "如图，边长为 1 的正方形 $EFGH$ 在边长为 3 的正方形 $ABCD$ 所在的平面上移动，始终保持 $EF\\parallel AB$，线段 $CF$ 的中点为 $M$，$DH$ 的中点为 $N$，求线段 $MN$ 的长？\n编校说明：按原图定向平移，答案唯一。若只规定两条边平行而允许另取反向初始摆放，长度还可能有另一值。",
+      "level1_hint": "把两正方形的边放在水平、竖直方向。",
+      "level2_hint": "使用 $2\\overrightarrow{MN}=\\overrightarrow{CD}+\\overrightarrow{FH}$。小正方形的平移在向量差中消失。",
+      "answer": "按图摆放为 $\\tfrac{\\sqrt{17}}2$；若允许 $FH$ 的竖直分量反向，则还可为 $\\tfrac{\\sqrt5}2$。",
+      "level3_solution": "取向右、向上为坐标正向，按原图有 $\\overrightarrow{CD}=(0,-3)$、$\\overrightarrow{FH}=(1,-1)$。由两条线段的中点公式，$2\\overrightarrow{MN}=(D+H)-(C+F)=\\overrightarrow{CD}+\\overrightarrow{FH}=(1,-4)$。故 $MN=\\sqrt{17}/2$，与平移量无关。若允许另外摆放，小正方形两组边仍须水平、竖直，$FH$ 的横向和竖向分量只能分别为 $\\pm1$。分量为 $-1$（向下）时长度仍为 $\\sqrt{17}/2$，竖向为 $+1$ 时长度为 $\\sqrt5/2$；后者可把图示小正方形转 $180^\\circ$ 得到。连续移动中只要边一直平行，这两类之间不能切换。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 1 · 印刷第 89 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol4a/lec07/h12.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 2 · 中点连线的三角不等式取等",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心"
+      ],
+      "stem": "联结凸四边形一组对边中点的线段等于另一组对边和的一半，问：这个凸四边形是什么四边形？证明你的结论。",
+      "level1_hint": "把中点连线向量写为另一组对边向量的和的一半。",
+      "level2_hint": "三角不等式等号须两向量同向。另一组边有可能也平行吗？",
+      "answer": "另一组对边平行。若仅这一组对边平行，是梯形；若两组都平行，是平行四边形。",
+      "level3_solution": "设凸四边形为 $ABCD$，取 $AB,CD$ 中点 $E,F$。有 $2\\overrightarrow{EF}=\\overrightarrow{AD}+\\overrightarrow{BC}$，因此 $2EF\\le AD+BC$。题设取等，两条非零向量必同向，故 $AD\\parallel BC$。若 $AB$ 与 $CD$ 也平行，则为平行四边形，否则按恰有一组对边平行的定义是梯形。反过来，对凸四边形如果 $AD\\parallel BC$，这两条由 $A\\to D,B\\to C$ 的向量同向，立即满足给定长度，因此两类都可取到。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 2 · 印刷第 89 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol4a/lec07/h13.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 3 · 角平分线中点到斜边等距",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，已知 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$。$AB$ 边上的高 $CH$ 与 $\\triangle ABC$ 的两条内角平分线 $AM,BN$ 分别交于 $P,Q$ 两点，$PM,QN$ 的中点分别为 $E,F$，求证：$EF\\parallel AB$。",
+      "level1_hint": "比较 $E,F$ 到 $AB$ 的距离。先把 $M,N$ 的垂距换成 $CM,CN$。",
+      "level2_hint": "将 $HP+CM$ 提取公因子 $\\tan(\\angle A/2)$，再利用 $AH=AC^2/AB$。",
+      "answer": "$EF\\parallel AB$。",
+      "level3_solution": "记 $a=BC,b=AC,c=AB$，$\\alpha=\\angle A,\\beta=\\angle B$。角平分线给出 $M$ 到 $AB$ 的距离为 $CM$，$N$ 到 $AB$ 的距离为 $CN$。由直角三角形有 $HP=AH\\tan(\\alpha/2),CM=b\\tan(\\alpha/2)$；同理 $HQ=BH\\tan(\\beta/2),CN=a\\tan(\\beta/2)$。射影定理给 $AH=b^2/c,BH=a^2/c$，半角公式给 $\\tan(\\alpha/2)=a/(c+b),\\tan(\\beta/2)=b/(c+a)$。因此 $HP+CM=HQ+CN=ab/c$。\n$P,M,Q,N$ 都在直线 $AB$ 的同一侧，故其中点 $E,F$ 到 $AB$ 的距离同为 $ab/(2c)$。两条内角平分线交于内心 $I$，若 $E=F=I$，则 $d(I,AB)=ab/(2c)$。而内切圆半径 $d(I,AB)=ab/(a+b+c)$，因 $a+b>c$，此半径严格小于 $ab/(2c)$。故两个点不同，连线平行于 $AB$。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 3 · 印刷第 90 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol4a/lec07/h14.webp",
+      "related_ids": [
+        "e13",
+        "e23",
+        "v06"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 4 · 同一直线上的两组对称投影",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，$BD,CE$ 是锐角 $\\triangle ABC$ 的两条高，过顶点 $B,C$ 分别作 $ED$ 的垂线 $BF,CG$，垂足分别为点 $F,G$，求证：$EF=DG$。",
+      "level1_hint": "$D,E$ 到 $B,C$ 张相同的直角，找它们的共同圆心。",
+      "level2_hint": "把 $BC$ 的中点投影到 $ED$，也得到线段 $FG$ 的中点。",
+      "answer": "$EF=DG$。",
+      "level3_solution": "$\\angle BDC=\\angle BEC=90^\\circ$，故 $B,C,D,E$ 共圆，圆心 $O$ 是 $BC$ 的中点。设垂足 $L$ 为 $O$ 到直线 $ED$ 的正投影。因为 $ED$ 是圆的弦，垂径定理给 $LE=LD$。又沿 $ED$ 方向的坐标在正投影时保持不变，$O$ 的横坐标是 $B,C$ 的平均，因此 $L$ 也是 $F,G$ 的中点。绕 $L$ 作中心对称，$E$ 与 $D$ 对换，$F$ 与 $G$ 对换，故 $EF=DG$。如果 $ED$ 经过 $O$，同一论证仍成立。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 4 · 印刷第 90 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol4a/lec07/h15.webp",
+      "related_ids": [
+        "e23",
+        "h18",
+        "e13"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 5 · 直角边滑动时的最远点",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "固定长度与运动位置",
+        "直角、斜边中线与圆",
+        "旋转、等边与有向角"
+      ],
+      "stem": "$\\angle MON=90^\\circ$，$\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AB=4,AC=3$，$AB$ 在 $\\angle MON$ 上滑动，求 $OC$ 的最大值。",
+      "level1_hint": "设 $AB$ 的中点为 $K$，$OK$ 与 $KC$ 都是固定长度。",
+      "level2_hint": "最大值要求 $O,K,C$ 顺次共线。设 $A=(0,a),B=(b,0)$ 来检查图示分支可达到等号。",
+      "answer": "$2+\\sqrt{13}$。",
+      "level3_solution": "设 $K$ 是 $AB$ 中点。由 $\\angle AOB=90^\\circ$，有 $OK=AB/2=2$；由 $AK\\perp AC$，有 $KC=\\sqrt{2^2+3^2}=\\sqrt{13}$。故 $OC\\le OK+KC=2+\\sqrt{13}$。验证取等：取 $ON$ 为横轴、$OM$ 为纵轴，$A=(0,a),B=(b,0)$，其中 $a,b>0,a^2+b^2=16$。按图示外侧取 $C=A+\\tfrac34(a,b)$，$K=(b/2,a/2)$。使 $OK$ 与 $KC$ 共线的条件由两向量行列式为零给出 $3a^2-4ab-3b^2=0$。取正比 $a/b=(2+\\sqrt{13})/3$ 并按 $a^2+b^2=16$ 定比例，得到两个射线上都存在的点；$KC$ 的纵向分量 $a/2+3b/4>0$，所以两向量同向，取到上界。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 5 · 印刷第 91 页（PDF 第 95 页）",
+      "image_path": "./assets/images/vol4a/lec07/h16.webp",
+      "related_ids": [
+        "w11",
+        "v05",
+        "w06"
+      ]
+    },
+    {
+      "id": "h17",
+      "title": "拓展 6 · 两等边三角形的中点旋转",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转、等边与有向角",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，等边 $\\triangle AOB$ 和 $\\triangle COD$ 共顶点 $O$，$M,N,P$ 分别是 $OA,OD,BC$ 的中点，求证：$\\triangle MNP$ 是等边三角形。\n编校说明：图中 $OA$ 转向 $OB$ 与 $OD$ 转向 $OC$ 的方向相反，以下按此构型证明。若 $A=D$，三个中点重合。",
+      "level1_hint": "先在图中确定绕 $O$ 的两次旋转方向。",
+      "level2_hint": "用旋转复数 $\\omega$ 和 $\\bar\\omega$，再比较 $P-M$ 与 $N-M$。",
+      "answer": "按图示非退化构型，$\\triangle MNP$ 是等边三角形。",
+      "level3_solution": "以 $O$ 为复平面原点，取 $OA$ 向 $OB$ 的旋转为正方向，记 $\\omega=\\tfrac12+i\\tfrac{\\sqrt3}2$。设 $A=a,D=d$。由两个等边三角形与图示次序，$B=\\omega a,C=\\bar\\omega d$。于是 $M=a/2,N=d/2,P=(\\omega a+\\bar\\omega d)/2$。由于 $\\omega-1=-\\bar\\omega$，有 $P-M=\\bar\\omega(d-a)/2=\\bar\\omega(N-M)$。若 $A\\ne D$，这是将 $MN$ 绕 $M$ 旋转 $-60^\\circ$ 得到 $MP$，所以三角形等边。若 $A=D$，此式给出 $M=N=P$，只得到退化构型。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 6 · 印刷第 91 页（PDF 第 95 页）",
+      "image_path": "./assets/images/vol4a/lec07/h17.webp",
+      "related_ids": [
+        "v01",
+        "w02",
+        "w08"
+      ]
+    },
+    {
+      "id": "h18",
+      "title": "拓展 7 · 直角垂足的两条切线",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，$D$ 为 $\\triangle ABC$ 中线 $AM$ 的中点，过 $M$ 作 $AB,AC$ 边的垂线，垂足分别为 $P,Q$。过 $P,Q$ 分别作 $DP,DQ$ 的垂线交于点 $N$。\n（1）求证：$PN=QN$。 （2）求证：$MN\\perp BC$。",
+      "level1_hint": "（1）圆心 $D$ 到两个垂足等距。（2）把 $M$ 放在 $x$ 轴的原点，直接找纵轴上同时满足两条垂线方程的点。",
+      "level2_hint": "（2）写 $A=(x,y),B=(-b,0),C=(b,0)$，先由投影求垂足 $P$，并以 $b\\mapsto -b$ 获得 $Q$。",
+      "answer": "（1）$PN=QN$。\n（2）$MN\\perp BC$。",
+      "level3_solution": "（1）因 $\\angle APM=\\angle AQM=90^\\circ$，两垂足在以 $AM$ 为直径的圆上，故 $DP=DQ$。两个直角三角形 $DPN,DQN$ 的斜边 $DN$ 公共，且一条直角边相等，因此全等，得 $PN=QN$。\n（2）以 $M$ 为原点，$BC$ 为横轴，设 $A=(x,y),B=(-b,0),C=(b,0)$，其中 $b>0,y\\ne0$。作 $U=(0,t)$，由投影，$P=B+[b(x+b)/((x+b)^2+y^2)](x+b,y)$。将 $D=(x/2,y/2)$ 与此式代入 $\\overrightarrow{PD}\\cdot\\overrightarrow{PU}$，通分得到 $y[(x^2+y^2-b^2)t+b^2y]/[2((x+b)^2+y^2)]$。$Q$ 的式子用 $-b$ 代替 $b$，分子不变。若 $x^2+y^2=b^2$，则 $\\angle BAC=90^\\circ$，$PQ$ 为圆直径，两条切线平行，题设的 $N$ 不存在。其余情形取 $t=-b^2y/(x^2+y^2-b^2)\\ne0$，两个内积都为零。题设两垂线交于 $N$，故 $N=U$，在纵轴上，$MN\\perp BC$。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 7 · 印刷第 92 页（PDF 第 96 页）",
+      "image_path": "./assets/images/vol4a/lec07/h18.webp",
+      "related_ids": [
+        "e23",
+        "h15",
+        "e13"
+      ]
+    },
+    {
+      "id": "h19",
+      "title": "拓展 8 · 嵌套中点决定平分点",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心"
+      ],
+      "stem": "如图，设线段 $AB$ 的中点为 $M$，从 $AB$ 上另一点 $C$ 向直线 $AB$ 的一侧引线段 $CD$，令 $CD$ 的中点为 $N$，$BD$ 的中点为 $P$，$MN$ 的中点为 $Q$。求证：直线 $PQ$ 平分线段 $AC$。",
+      "level1_hint": "取 $AC$ 的中点 $R$，只需验证 $R,P,Q$ 共线。",
+      "level2_hint": "把 $P,R$ 两个中点的平均和 $M,N$ 两个中点的平均进行比较。",
+      "answer": "$PQ$ 经过 $AC$ 的中点。",
+      "level3_solution": "令 $R$ 为 $AC$ 中点，以大写点名代替位置向量。$P=(B+D)/2,R=(A+C)/2$，所以 $PR$ 中点的向量是 $(A+B+C+D)/4$。另一方面，$Q$ 是 $MN$ 中点，而 $M=(A+B)/2,N=(C+D)/2$，故 $Q$ 的向量也是 $(A+B+C+D)/4$。因此 $Q$ 实际上是 $PR$ 的中点。因为 $D$ 不在直线 $AB$ 上，$P$ 不可能与 $R$ 重合，所以 $PQ$ 是经过 $R$ 的直线。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 8 · 印刷第 92 页（PDF 第 96 页）",
+      "image_path": "./assets/images/vol4a/lec07/h19.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "h20",
+      "title": "拓展 9 · 三个正方形的中心连线",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角",
+        "中点四边形与重心"
+      ],
+      "stem": "如图，正方形 $APQR$、正方形 $PBTV$、正方形 $TCRS$ 共顶点 $P,T,R$，其中心分别为 $O_1,O_2,O_3$，设 $BC,CA,AB$ 的中点分别为 $X,Y,Z$，则 $O_1X,O_2Y,O_3Z$ 三线共点。\n编校说明：图中三中心标作 $Q_1,Q_2,Q_3$，对应题干的 $O_1,O_2,O_3$。按图，三个正方形中心是 $\\triangle PRT$ 三边的中点，$A,B,C$ 分居对应边的外侧。",
+      "level1_hint": "先证明 $A+B+C=P+R+T$（按位置向量相加）。",
+      "level2_hint": "取 $\\triangle PRT$ 的重心为原点，写三条直线的法向量，比较它们与右端常数的和。",
+      "answer": "按图示外侧构型，$O_1X,O_2Y,O_3Z$ 三线共点。",
+      "level3_solution": "令 $J$ 表示逆时针旋转 $90^\\circ$，用小写字母表示点的位置向量，沿 $P,R,T$ 依图顺时针排列。由正方形，$a=(p+r+J(r-p))/2$，$c=(r+t+J(t-r))/2$，$b=(t+p+J(p-t))/2$。相加得 $a+b+c=p+r+t$，所以 $2\\overrightarrow{O_1X}=t-a$，其余两条分别为 $r-b,p-c$。取重心为原点，此时 $p+r+t=0$，从而 $o_1=-t/2,o_2=-r/2,o_3=-p/2$。旋转各方向可取法向量 $n_1=3Jt+r-p,n_2=3Jr+p-t,n_3=3Jp+t-r$。有 $n_1+n_2+n_3=0$，且 $\\sum n_j\\cdot o_j=0$，因为 $Jt\\cdot t=0$ 等，剩余混合内积成对抵消。\n还需保证头两条直线确实相交。平移、旋转并按 $PR$ 缩放成 $P=(0,0),R=(1,0),T=(u,v)$，图示顺时针给出 $v<0$。此时两法向量分别为 $(1-2v,2u-1),(-u+v,2-u-v)$，行列式为 $2(u-\\tfrac12)^2+2(v-1)^2-\\tfrac12>0$。故头两条方程 $n_j\\cdot x=n_j\\cdot o_j$ 有唯一交点。平移恢复重心原点后，由两组和都为零，交点也满足第三条方程，且 $n_3=-n_1-n_2\\ne0$，故三线共点。",
+      "source_ref": "讲义 · 思维拓展 · 拓展 9 · 印刷第 93 页（PDF 第 97 页）",
+      "image_path": "./assets/images/vol4a/lec07/h20.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 对边中点连线的长度界",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心"
+      ],
+      "stem": "已知如图所示，在四边形 $ABCD$ 中，$E,F$ 分别为 $AB,CD$ 的中点，求证：$EF<\\tfrac12(AC+BD)$。",
+      "level1_hint": "另取 $BC$ 的中点。",
+      "level2_hint": "将从 $E$ 到 $F$ 的折线分成两条三角形的中位线。",
+      "answer": "$EF<\\tfrac12(AC+BD)$。",
+      "level3_solution": "取 $BC$ 的中点 $G$。由三角形中位线定理，$EG=AC/2$ 且 $EG\\parallel AC$，$GF=BD/2$ 且 $GF\\parallel BD$。如图两条对角线相交且不共线，$E,G,F$ 三点不共线。因此三角不等式严格成立，$EF<EG+GF=(AC+BD)/2$。",
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol4a/lec07/w01.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 中点弦平行于角平分线",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图，已知 $AD$ 为 $\\triangle ABC$ 的角平分线，$AB<AC$，在 $AC$ 上截取 $CE=AB$，$M,N$ 分别为边 $BC,AE$ 的中点，求证：$MN\\parallel AD$。",
+      "level1_hint": "把 $M$ 看成 $B,C$ 的平均，$N$ 看成 $A,E$ 的平均。",
+      "level2_hint": "$2\\overrightarrow{NM}=\\overrightarrow{AB}+\\overrightarrow{EC}$，两段同长。",
+      "answer": "$MN\\parallel AD$。",
+      "level3_solution": "设 $\\mathbf u,\\mathbf v$ 为 $AB,AC$ 的单位方向，$AB=CE=s$。由于 $E$ 在 $AC$ 上，$\\overrightarrow{EC}=s\\mathbf v$。所以 $2\\overrightarrow{NM}=(B+C)-(A+E)=s(\\mathbf u+\\mathbf v)$，这里点名表示位置向量。两个单位向量之和沿 $\\angle BAC$ 的内角平分方向且非零，故 $MN\\parallel AD$（若两条线重合，方向仍相同；此处 $N$ 位于 $AC$ 上且 $N\\ne A$，两线不重合）。",
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol4a/lec07/w02.webp",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 角的一半与斜边上的中点",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "如图 1，在 $\\triangle ABC$ 中，$AC=7,BC=4$，$D$ 为 $AB$ 的中点，$E$ 为边 $AC$ 上一点，且 $\\angle AED=90^\\circ+\\tfrac12\\angle C$。求 $CE$ 的长。",
+      "level1_hint": "在直线 $AC$ 上从 $C$ 开始标横坐标。",
+      "level2_hint": "$D$ 的横、纵坐标分别含 $2\\cos\\angle C,2\\sin\\angle C$，用 $\\sin t\\tan(t/2)=1-\\cos t$ 化简。",
+      "answer": "$CE=\\tfrac{11}2$。",
+      "level3_solution": "设 $C=(0,0),A=(7,0)$，把三角形放在横轴上方，$\\gamma=\\angle C\\in(0,180^\\circ)$。则 $B=(4\\cos\\gamma,4\\sin\\gamma)$，$D=(7/2+2\\cos\\gamma,2\\sin\\gamma)$。写 $E=(x,0)$。题设角为钝角，所以 $D_x-x=-D_y\\tan(\\gamma/2)$。由 $\\sin\\gamma\\tan(\\gamma/2)=1-\\cos\\gamma$，得 $x=7/2+2\\cos\\gamma+2(1-\\cos\\gamma)=11/2$。这个数确实介于 $0$ 与 $7$ 之间，且代回得到所给钝角，故 $CE=11/2$。",
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 62 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol4a/lec07/w03.webp",
+      "related_ids": [
+        "e13",
+        "e23",
+        "h06"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 角度和两条对角线的中点",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "直角、斜边中线与圆"
+      ],
+      "stem": "如图，在直角梯形 $ABCD$ 中，$\\angle BCD=90^\\circ,AD\\parallel BC$，$M,N$ 分别为 $BD,AC$ 的中点，$AB=4,AD=2,\\angle ABC=60^\\circ$。则（1）$CD$ 的长为 ______；（2）$MN$ 的长为 ______。",
+      "level1_hint": "从 $A$ 作 $BC$ 的垂线，求高与两底的差。",
+      "level2_hint": "对角线两中点的距离是两底差的一半，或者直接用中点横坐标相减。",
+      "answer": "（1）$2\\sqrt3$。\n（2）$1$。",
+      "level3_solution": "（1）设 $X$ 是 $A$ 在 $BC$ 上的垂足，由图 $X$ 在 $B,C$ 间。$AXCD$ 为矩形，故 $CD=AX=AB\\sin 60^\\circ=2\\sqrt3$。\n（2）$BX=AB\\cos60^\\circ=2$，$XC=AD=2$，所以 $BC-AD=2$。以 $B$ 为原点、$BC$ 为横轴，此时 $B,C,A,D$ 的横坐标分别为 $0,4,2,4$。$M,N$ 同高，横坐标分别为 $2,3$，故 $MN=1$。",
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 63 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol4a/lec07/w04.webp",
+      "related_ids": [
+        "e23",
+        "h05",
+        "h08"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 两端垂距取平均",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "在 $\\triangle ABC$ 中，$BD,CE$ 是角平分线，$P$ 是 $DE$ 的中点，$PF\\perp BC,PG\\perp AC,PH\\perp AB$，求证：$PF=PG+PH$。",
+      "level1_hint": "先在 $D$、$E$ 分别检验到三条边所在直线的距离关系。",
+      "level2_hint": "每一条边作基准，使用同侧中点垂距等于两个端点垂距的平均。",
+      "answer": "$PF=PG+PH$。",
+      "level3_solution": "记 $d_{\\ell}(X)$ 为点 $X$ 到直线 $\\ell$ 的距离。$D$ 在 $B$ 的角平分线上，而 $D$ 又在直线 $AC$ 上，故 $d_{BC}(D)=d_{AB}(D)=d_{AB}(D)+d_{AC}(D)$。同理 $E$ 在 $C$ 的角平分线上且在 $AB$ 上，故 $d_{BC}(E)=d_{AB}(E)+d_{AC}(E)$。$D,E$ 都在原三角形内或边上，对每一条边均位于同一个闭半平面，故中点的垂距等于端点垂距的平均。将这两条等式相加后除以 2，即得 $PF=PG+PH$。",
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 63 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol4a/lec07/w05.webp",
+      "related_ids": [
+        "e13",
+        "e23",
+        "h06"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 垂直平分线经过定点",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转、等边与有向角",
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "如图 1，在 $\\triangle ABC$ 内取一点 $P$，使 $\\angle PBA=\\angle PCA$，作 $PD\\perp AB$ 于点 $D$，$PE\\perp AC$ 于点 $E$。求证：$DE$ 的垂直平分线必经过 $BC$ 的中点 $M$。",
+      "level1_hint": "把 $P$ 设为原点，两条投影分别对应相反方向的等角旋转。",
+      "level2_hint": "比较 $\\overrightarrow{MD}$ 与 $\\overrightarrow{EM}$，它们相差一个单位复数因子。",
+      "answer": "$MD=ME$，故 $M$ 在 $DE$ 的垂直平分线上。",
+      "level3_solution": "以 $P$ 为复平面原点，设 $B=b,C=c$，相等的角为 $\\theta$。$P$ 位于三角形内部，可选择坐标方向使 $BP$ 转向 $BA$ 为 $+\\theta$，此时 $CP$ 转向 $CA$ 为 $-\\theta$。垂足满足 $D=(1-\\cos\\theta e^{i\\theta})b,E=(1-\\cos\\theta e^{-i\\theta})c$。令 $\\beta=1-2\\cos\\theta e^{i\\theta}=-e^{2i\\theta}$，有 $|\\beta|=1$。由 $M=(b+c)/2$ 得 $D-M=(\\beta b-c)/2$，$E-M=(\\bar\\beta c-b)/2$，故 $D-M=-\\beta(E-M)$。两边取长度得 $MD=ME$。由于 $P$ 在三角形内部，两垂足不会同为 $A$，所以垂直平分线存在。",
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 64 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol4a/lec07/w06.webp",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "习题 7 · 中点四边形的迭代面积",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量"
+      ],
+      "stem": "如图，$ABCD$ 是面积为 $S$ 的任意四边形，顺次联结 $ABCD$ 各边中点得到四边形 $A_1B_1C_1D_1$，再顺次联结各边中点得到四边形 $A_2B_2C_2D_2$，重复同样的方法直到得到四边形 $A_nB_nC_nD_n$，则四边形 $A_nB_nC_nD_n$ 的面积为 ______。",
+      "level1_hint": "先研究从原四边形到它的中点四边形，面积缩小到多少。",
+      "level2_hint": "中点四边形的两邻边向量各为一条对角线向量的一半。",
+      "answer": "$\\tfrac S{2^n}$。",
+      "level3_solution": "任取一个简单四边形，设两条有向对角线为 $\\mathbf a=\\overrightarrow{AC}$ 和 $\\mathbf b=\\overrightarrow{BD}$。对四边形按边顺序套用坐标面积式，有 $S=|\\det(\\mathbf a,\\mathbf b)|/2$，这也包含凹四边形。中点四边形的两条邻边向量为 $\\mathbf a/2,\\mathbf b/2$，其面积为 $|\\det(\\mathbf a,\\mathbf b)|/4=S/2$。重复取中点，每次面积都乘 $1/2$，故第 $n$ 次为 $S/2^n$。",
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 64 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol4a/lec07/w07.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "练习 1 · 由两条中位线得到等边周长",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图，在四边形 $ABCD$ 中，$AD=BC=12,\\angle DAB=70^\\circ,\\angle CBA=50^\\circ$。若点 $E,M,N$ 分别是 $AB,AC,BD$ 中点，求 $\\triangle EMN$ 的周长。",
+      "level1_hint": "找出 $EM,EN$ 各是哪个三角形的中位线。",
+      "level2_hint": "两条中位线分别沿 $BC,AD$，按原图它们的方向角相差 $60^\\circ$。",
+      "answer": "$18$。",
+      "level3_solution": "由 $E,M$ 分别为 $AB,AC$ 中点，$\\overrightarrow{EM}=\\overrightarrow{BC}/2$；由 $E,N$ 分别为 $AB,BD$ 中点，$\\overrightarrow{EN}=\\overrightarrow{AD}/2$。故 $EM=EN=6$。以 $AB$ 的方向为 $0^\\circ$，按图 $AD$ 的方向角为 $70^\\circ$，$BC$ 的方向角为 $180^\\circ-50^\\circ=130^\\circ$。所以 $\\angle MEN=60^\\circ$，等腰三角形 $EMN$ 是等边三角形，周长 $3\\times6=18$。",
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 65 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol4a/lec07/w08.webp",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "练习 2 · 内点折线的中点周长",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心",
+        "直角、斜边中线与圆"
+      ],
+      "stem": "如图，$D$ 是 $\\triangle ABC$ 内一点，$BD\\perp CD,AD=6,BD=4,CD=3$。$E,F,G,H$ 分别是 $AB,AC,CD,BD$ 的中点，求四边形 $EFGH$ 的周长。",
+      "level1_hint": "在 $\\triangle BDC$ 中先用勾股定理求 $BC$。",
+      "level2_hint": "$EF,GH$ 各为 $BC$ 的一半，$FG,HE$ 各为 $AD$ 的一半。",
+      "answer": "$11$。",
+      "level3_solution": "由 $BD\\perp CD$，$BC=\\sqrt{BD^2+CD^2}=\\sqrt{4^2+3^2}=5$。在 $\\triangle ABC$ 和 $\\triangle DBC$ 中分别用中位线定理，得 $EF=GH=BC/2=5/2$。在 $\\triangle ACD$ 和 $\\triangle ABD$ 中再用中位线定理，得 $FG=HE=AD/2=3$。因此周长为 $5/2+3+5/2+3=11$。",
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 65 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol4a/lec07/w09.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "练习 3 · 垂足与斜边中点的再次平分",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AD\\perp BC$，$E,F,G$ 分别是 $AB,AC,BC$ 的中点，$M$ 是 $DG$ 的中点，求证：$ME=MF$。",
+      "level1_hint": "$EF\\parallel BC$。尝试找到 $EF$ 中点在 $BC$ 上的投影。",
+      "level2_hint": "以垂足 $D$ 为原点，表示 $E,F$ 的横坐标和 $M$ 的横坐标。",
+      "answer": "$ME=MF$。",
+      "level3_solution": "以 $BC$ 为横轴、$D$ 为坐标原点，设 $A=(0,a),B=(-b,0),C=(c,0)$，其中 $a,b,c>0$，因为直角三角形斜边上的垂足在斜边内部。于是 $E=(-b/2,a/2),F=(c/2,a/2),G=((c-b)/2,0)$，$M=((c-b)/4,0)$。$EF$ 水平，其中点也有横坐标 $(c-b)/4$，所以 $M$ 在 $EF$ 的垂直平分线上，$ME=MF$。等腰时 $D=G=M$，同样成立。",
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 65 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol4a/lec07/w10.webp",
+      "related_ids": [
+        "e13",
+        "e23",
+        "h06"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "练习 4 · 等边三角形滑动的最大距",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "固定长度与运动位置",
+        "直角、斜边中线与圆",
+        "旋转、等边与有向角"
+      ],
+      "stem": "如图，$\\angle MON=90^\\circ$，正 $\\triangle ABC$ 的边长为 4，点 $A,B$ 分别在 $OM,ON$ 上滑动，求 $OC$ 的最大值。",
+      "level1_hint": "令 $K$ 为 $AB$ 的中点。",
+      "level2_hint": "$OK=2,CK=2\\sqrt3$。验证图示构型何时 $O,K,C$ 顺次共线。",
+      "answer": "$2+2\\sqrt3$。",
+      "level3_solution": "取 $K$ 为 $AB$ 的中点。由 $\\angle AOB=90^\\circ$，$OK=2$；因 $\\triangle ABC$ 等边，$CK=\\sqrt{4^2-2^2}=2\\sqrt3$。故 $OC\\le 2+2\\sqrt3$。取 $OA=OB=2\\sqrt2$，则 $AB=4$ 且 $OK$ 垂直平分 $AB$。按图取位于 $AB$ 的与 $O$ 相对的一侧的顶点 $C$，于是 $O,K,C$ 依次共线，该位置达到等号。",
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 66 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec07/w11.webp",
+      "related_ids": [
+        "h16",
+        "h05",
+        "v05"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "练习 5 · 交叉构型的四边中点",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量"
+      ],
+      "stem": "已知如图，$E,F,G,H$ 分别是 $AB,BC,CD,DA$ 的中点，求证：四边形 $EFGH$ 是平行四边形。",
+      "level1_hint": "原轮廓自交，也能分别在 $\\triangle ABC$ 和 $\\triangle CDA$ 中使用中位线。",
+      "level2_hint": "写出 $\\overrightarrow{EF}=\\overrightarrow{HG}$，再对第二组对边作同样的比较。",
+      "answer": "在图示的非退化构型中，$EFGH$ 是平行四边形。",
+      "level3_solution": "以小写字母为各点的位置向量。由中点公式，$\\overrightarrow{EF}=(c-a)/2=\\overrightarrow{HG}$，$\\overrightarrow{FG}=(d-b)/2=\\overrightarrow{EH}$。这两组等向量的方向由 $AC$ 和 $BD$ 给出，图示 $AC,BD$ 不平行，于是 $EFGH$ 非退化，且两对边分别平行，因此是平行四边形。如果改变图示构型使 $AC,BD$ 平行，只会得到一条直线上的退化中点图形。",
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 66 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec07/w12.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "练习 6 · 直径上的垂足与三十度构形",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "（1）如下左图，$\\triangle ABC$ 中，$BC=26$，$BD\\perp AC$ 于 $D$，$CE\\perp AB$ 于 $E$，$F,G$ 分别为 $BC,DE$ 的中点。若 $ED=10$，求 $FG$ 的长。\n（2）如下右图，四边形 $ABCD$ 中，$\\angle ADC=90^\\circ$，取 $AC$ 中点 $O$，$BC$ 中点 $E$，连接 $OD,OE,DE$，$\\angle CAD=\\angle CAB=30^\\circ$，求 $\\angle DOE$。",
+      "level1_hint": "（1）用 $BC$ 作直径找圆。（2）$OD=OA$，而 $OE\\parallel AB$。",
+      "level2_hint": "（1）算半径和半弦。（2）使用 $\\angle AOD$ 的补角，再加上另一侧的 $30^\\circ$。",
+      "answer": "（1）$12$。\n（2）$90^\\circ$。",
+      "level3_solution": "（1）因 $\\angle BDC=\\angle BEC=90^\\circ$，$D,E$ 在以 $BC$ 为直径的圆上。$F$ 是圆心，半径 $13$；$G$ 为弦 $DE$ 的中点，故 $FG\\perp DE$。所以 $FG=\\sqrt{13^2-5^2}=12$。\n（2）在直角三角形 $ADC$ 中，斜边中点给 $OD=OA$。由 $\\angle DAO=30^\\circ$，得 $\\angle AOD=180^\\circ-2\\times30^\\circ=120^\\circ$，故 $OD$ 与从 $O$ 指向 $C$ 的射线夹 $60^\\circ$。又 $\\overrightarrow{OE}=\\tfrac12\\overrightarrow{AB}$。按原图，$AB$、$AD$ 分居 $AC$ 两侧；若同侧，由两角同为 $30^\\circ$ 会使 $A,B,D$ 共线，四边形退化。因此 $OE$ 与 $OC$ 在另一侧夹 $30^\\circ$，相加得 $\\angle DOE=90^\\circ$。",
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 66 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec07/w13.webp",
+      "related_ids": [
+        "h05",
+        "e23",
+        "h01"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "等长射线上的平行截线",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "在 $\\triangle ABC$ 的边 $AB,AC$ 上取 $D,G$，满足 $BD=CG=3$。$M,N$ 分别为 $BG,CD$ 的中点。设 $\\angle BAC=60^\\circ$，求 $MN$。",
+      "level1_hint": "将中点之差转为两个射线上的定长向量相减。",
+      "level2_hint": "两条单位向量夹角 $60^\\circ$，它们之差的长度是多少？",
+      "answer": "$\\tfrac32$。",
+      "level3_solution": "设 $\\mathbf u,\\mathbf v$ 分别是 $AB,AC$ 的单位方向。由 $M,N$ 的中点定义，$2\\overrightarrow{MN}=\\overrightarrow{BD}+\\overrightarrow{GC}=3(\\mathbf v-\\mathbf u)$。因为 $\\angle BAC=60^\\circ$，$|\\mathbf v-\\mathbf u|^2=1+1-2\\cos60^\\circ=1$。故 $MN=3/2$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "两等长中位线与周长",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "中位线与中点向量",
+        "直角、斜边中线与圆"
+      ],
+      "stem": "在凸四边形 $ABCD$ 中，$AD=BC=10$，且 $AD$ 与 $BC$ 的有向线段夹角为 $90^\\circ$。$E,M,N$ 分别是 $AB,AC,BD$ 的中点。求 $\\triangle EMN$ 的周长。",
+      "level1_hint": "分别对 $\\triangle ABC$ 和 $\\triangle BAD$ 使用中位线定理。",
+      "level2_hint": "$EM=EN=5$，且它们垂直。",
+      "answer": "$10+5\\sqrt2$。",
+      "level3_solution": "由中位线定理，$\\overrightarrow{EM}=\\overrightarrow{BC}/2$，$\\overrightarrow{EN}=\\overrightarrow{AD}/2$。因此 $EM=EN=5$，并且两条射线垂直，$\\triangle EMN$ 为等腰直角三角形。用勾股定理得 $MN=\\sqrt{5^2+5^2}=5\\sqrt2$，周长为 $10+5\\sqrt2$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "e23",
+        "h05",
+        "h08"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "同一圆的两条不同弦",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "圆 $O$ 的直径为 34，弦 $DE$ 的长度为 16，弦 $UV$ 的长度为 30。$M,N$ 分别为这两条弦的中点。求 $OM+ON$。",
+      "level1_hint": "半径长度为 17。",
+      "level2_hint": "画两条从圆心经过弦中点的垂线，分别求高。",
+      "answer": "$23$。",
+      "level3_solution": "圆心到非直径弦的连线垂直平分这条弦，所以 $OM\\perp DE,ON\\perp UV$。弦的一半分别为 $8,15$，半径为 $17$。在 $\\triangle OMD$ 和 $\\triangle ONU$ 中应用勾股定理，得 $OM=\\sqrt{17^2-8^2}=15,ON=\\sqrt{17^2-15^2}=8$，因此 $OM+ON=23$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "v04",
+      "title": "由对角线求中点四边形",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量"
+      ],
+      "stem": "凸四边形的两条对角线互相垂直，长分别为 10 和 24。顺次连接四边中点，判断新四边形的形状并求面积。",
+      "level1_hint": "新四边形两组邻边的方向与两条原对角线相同。",
+      "level2_hint": "其邻边长度分别为 5、12，夹角是直角。",
+      "answer": "矩形，面积为 $60$。",
+      "level3_solution": "连接任一对相邻边的中点，所得线段是相关三角形的一条中位线。对四个中点依次应用，所得四边形的两组对边分别平行于原来的两条对角线且长度分别为 $10/2=5$ 和 $24/2=12$，所以是平行四边形。两组邻边垂直，因而它是矩形，面积是 $5\\times12=60$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "v05",
+      "title": "滑动等边三角形的另一组尺度",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "固定长度与运动位置",
+        "直角、斜边中线与圆"
+      ],
+      "stem": "平面直角坐标系中，点 $A,B$ 分别在正纵轴、正横轴上，$AB=10$。在 $AB$ 背向原点的一侧作等边 $\\triangle ABC$。求 $OC$ 的最大值与达到最大值时的 $OA,OB$。",
+      "level1_hint": "设 $K$ 是 $AB$ 中点，比较 $OC$ 和 $OK+KC$。",
+      "level2_hint": "等边三角形中 $CK\\perp AB$；取等时 $OK$ 也垂直 $AB$，这决定了 $A,B$ 的位置。",
+      "answer": "最大值为 $5+5\\sqrt3$，此时 $OA=OB=5\\sqrt2$。",
+      "level3_solution": "由斜边中点性质，$OK=AB/2=5$。等边三角形的高 $CK=5\\sqrt3$，因此 $OC\\le5+5\\sqrt3$。取等要求 $O,K,C$ 顺次共线，而 $CK$ 是 $AB$ 的垂直平分线的一部分，故此时 $OA=OB$。结合 $OA^2+OB^2=100$ 得二者为 $5\\sqrt2$，为正轴上的有效位置。取题设背离 $O$ 一侧的 $C$，三点恰按要求排列，确实达到上界。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h16",
+        "w11",
+        "e21"
+      ]
+    },
+    {
+      "id": "v06",
+      "title": "中点垂距的总和",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "点 $X,Y$ 在直线 $\\ell$ 的同侧，垂距分别为 3、7。$M$ 是 $XY$ 的中点，$N$ 是 $MY$ 的中点。分别求 $M,N$ 到 $\\ell$ 的垂距。",
+      "level1_hint": "每次取中点时，对垂距取一次平均。",
+      "level2_hint": "同侧的前提使有向垂距都可以取正号。",
+      "answer": "$M$ 的垂距为 $5$，$N$ 的垂距为 $6$。",
+      "level3_solution": "把直线 $\\ell$ 作为横轴，令 $X,Y$ 所处的半平面为纵坐标正侧，则题给距离就是纵坐标。$M$ 的纵坐标为 $(3+7)/2=5$，$N$ 的纵坐标为 $(5+7)/2=6$。所得两点仍在轴上方，所以它们到 $\\ell$ 的距离分别等于这两个正的纵坐标。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "e13",
+        "e23",
+        "h06"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "两次平均留下外侧点",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心"
+      ],
+      "stem": "线段 $AB,BC,CD,DE$ 的中点依次为 $F,G,H,I$。$M,N$ 分别为 $FH,GI$ 中点。若 $AE=28$，求 $MN$。",
+      "level1_hint": "把每个中点写成其两端的平均。",
+      "level2_hint": "$M,N$ 各使用四个点，共同的三个点相同。",
+      "answer": "$7$。",
+      "level3_solution": "用大写字母代表各点的位置向量。$M=(A+B+C+D)/4$，$N=(B+C+D+E)/4$，相减得到 $N-M=(E-A)/4$，故 $MN=AE/4=7$。该计算不要求四条线段的方向相同。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h10",
+        "h11",
+        "h13"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "中线交点四边形的面积",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心"
+      ],
+      "stem": "平行四边形 $ABCD$ 的面积为 84。$P,Q$ 分别是 $\\triangle ABC$ 和 $\\triangle ACD$ 的重心。求四边形 $APCQ$ 的面积。",
+      "level1_hint": "对角线 $AC$ 是两个重心小三角形的共同底边。",
+      "level2_hint": "重心到这条底边的距离是对面顶点到该边距离的三分之一。",
+      "answer": "$28$。",
+      "level3_solution": "因 $P$ 位于 $B$ 到 $AC$ 中点的中线上，且重心把中线从顶点起按 $2:1$ 分开，所以 $P$ 到 $AC$ 的距离为 $B$ 到 $AC$ 距离的三分之一；同样 $Q$ 到 $AC$ 的距离为 $D$ 所对应垂距的三分之一。$P,Q$ 分居 $AC$ 两侧。分别比较、再相加两组三角形面积，得到 $S_{APCQ}=S_{ABCD}/3=28$。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h10",
+        "h11",
+        "h13"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "重心连线的长度与平行条件",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中位线与中点向量",
+        "中点四边形与重心",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "凸四边形 $ABCD$ 中，$P,Q$ 分别是 $\\triangle ABC$ 与 $\\triangle ACD$ 的重心。已知 $BD=15$，求 $PQ$，并说明 $PQ\\parallel AC$ 能否成立。",
+      "level1_hint": "从两个重心的平均式相减。用凸四边形的对角线相交判断平行。",
+      "level2_hint": "比较得 $3\\overrightarrow{PQ}=\\overrightarrow{BD}$。",
+      "answer": "$PQ=5$，$PQ\\parallel AC$ 不能成立。",
+      "level3_solution": "位置向量给出 $P=(A+B+C)/3,Q=(A+C+D)/3$，因此 $Q-P=(D-B)/3$。所以 $PQ=BD/3=5$，且 $PQ\\parallel BD$（若在同一直线上指方向相同）。如果再有 $PQ\\parallel AC$，则 $AC$ 与 $BD$ 方向相同；但凸四边形的两条对角线在内部相交且不共线，不能平行。故要求不可能满足。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01",
+      "related_ids": [
+        "h06",
+        "h10",
+        "h11"
+      ]
+    },
+    {
+      "id": "e21",
+      "title": "弦中点的垂直距离",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "在圆 $O$ 中，半径为 10，弦 $AB$ 长为 12，$D$ 为 $AB$ 的中点。求 $OD$。",
+      "level1_hint": "连接 $OA$ 和 $OD$。",
+      "level2_hint": "$OD\\perp AB$，用直角三角形 $ODA$。",
+      "answer": "$8$。",
+      "level3_solution": "$O$ 到弦端点 $A,B$ 等距，所以 $O$ 在 $AB$ 的垂直平分线上，且 $AD=6$。由勾股定理，$OD=\\sqrt{OA^2-AD^2}=\\sqrt{100-36}=8$。这里用的是半弦长度，因为圆心与弦中点的连线垂直于弦。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h04",
+        "h15",
+        "h18"
+      ]
+    },
+    {
+      "id": "e22",
+      "title": "圆外切点与半径",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线"
+      ],
+      "stem": "点 $T$ 到圆心 $O$ 的距离为 25，圆的半径为 7。过 $T$ 作两条切线，与圆相切于 $P,Q$。求 $TP,TQ$，并说明有几个不同切点。",
+      "level1_hint": "切点处的半径垂直切线。",
+      "level2_hint": "切点也是以 $OT$ 为直径的圆与原圆的交点。",
+      "answer": "$TP=TQ=24$，有两个不同切点。",
+      "level3_solution": "$T$ 在圆外，若 $P$ 是切点，则 $OP\\perp TP$，所以 $TP=\\sqrt{25^2-7^2}=24$，$TQ$ 同理。以 $OT$ 为直径的圆圆心在 $OT$ 中点，半径为 $25/2$；两圆的圆心距也是 $25/2$，严格介于两圆半径差 $11/2$ 与和 $39/2$ 之间，故有两个交点。每个交点处半径与连到 $T$ 的线段垂直，正是两个不同切点。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h04",
+        "h15",
+        "h18"
+      ]
+    },
+    {
+      "id": "e23",
+      "title": "两切点的连线到圆心",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角、斜边中线与圆",
+        "垂距、投影与角平分线",
+        "中位线与中点向量"
+      ],
+      "stem": "半径为 6 的圆 $O$ 外有一点 $T$，$OT=10$。$TP,TQ$ 与圆分别相切于 $P,Q$，$K$ 是 $PQ$ 的中点。求 $OK$ 和 $PQ$。",
+      "level1_hint": "切线等长，$OT$ 通过 $PQ$ 的中点。",
+      "level2_hint": "直角三角形 $OPT$ 中，从 $P$ 向斜边作高，垂足即 $K$。",
+      "answer": "$OK=\\tfrac{18}5$，$PQ=\\tfrac{48}5$。",
+      "level3_solution": "半径 $OP=OQ$，又因公共斜边 $OT$ 与等半径，直角三角形 $OPT,OQT$ 全等，故 $TP=TQ$。于是 $O,T$ 均在 $PQ$ 的垂直平分线上，$K$ 是 $P$ 在 $OT$ 上的投影。在 $\\triangle OPT$ 中，$TP=\\sqrt{10^2-6^2}=8$。射影定理给 $OK=OP^2/OT=36/10=18/5$，用两组底高算面积得 $PK=OP\\cdot TP/OT=48/10=24/5$，于是 $PQ=2PK=48/5$。",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02",
+      "related_ids": [
+        "h15",
+        "h18",
+        "h04"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "直角射线滑动的一般极值",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "固定长度与运动位置",
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "设 $a,d$ 为任意正数。点 $A,B$ 分别在正纵轴、正横轴上，$AB=2a$。把 $\\overrightarrow{AB}$ 逆时针旋转 $90^\\circ$ 得到一个方向，在 $A$ 沿该方向取点 $C$，使 $AC=d$。求 $OC$ 的最大值，并证明取到该值的位置唯一。",
+      "level1_hint": "取斜边中点 $K$。两个固定长度给出上界，但取等要额外满足方向约束。",
+      "level2_hint": "设 $A=(0,u),B=(v,0)$。把 $OK$ 与 $KC$ 的行列式写为关于 $u/v$ 的二次式，只保留正根。",
+      "answer": "最大值为 $a+\\sqrt{a^2+d^2}$，唯一取等位置满足 $OA/OB=(a+\\sqrt{a^2+d^2})/d$。",
+      "level3_solution": "设 $K$ 为 $AB$ 的中点，由 $\\angle AOB=90^\\circ$ 得 $OK=a$，由 $AK\\perp AC$ 得 $KC=\\sqrt{a^2+d^2}$，所以 $OC\\le a+\\sqrt{a^2+d^2}$。取 $A=(0,u),B=(v,0)$，其中 $u,v>0$ 且 $u^2+v^2=4a^2$。按题意 $C=A+\\tfrac d{2a}(u,v)$，故 $\\overrightarrow{OK}=(v/2,u/2)$，$\\overrightarrow{KC}=(-v/2+du/(2a),u/2+dv/(2a))$。\n二者行列式为零恰当且仅当 $d(u^2-v^2)=2auv$。关于 $u/v$ 的二次方程只有一个正根，即 $(a+\\sqrt{a^2+d^2})/d$。这个正比例和 $u^2+v^2=4a^2$ 确定唯一的正 $u,v$。该位置 $KC$ 的纵分量为正，因此与 $OK$ 同向，恰好取等。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "连续两次中点变换",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "中点四边形与重心",
+        "中位线与中点向量",
+        "旋转、等边与有向角"
+      ],
+      "stem": "任取一个非退化凸四边形 $ABCD$。第一轮取四边中点组成 $EFGH$，第二轮依次取 $EF,FG,GH,HE$ 的中点组成 $IJKL$。设 $U,V,W,X$ 依次为 $B,C,D,A$。判断 $IJKL$ 是否总能由 $UVWX$ 作同一比例的缩放得到，并求面积之比。若 $ABCD$ 本身是平行四边形，给出缩放中心与比例。",
+      "level1_hint": "把 $I$ 写为相邻三个顶点的加权平均。",
+      "level2_hint": "再取一轮会得到与各顶点的邻点有关的系数。尝试先对矩形画图，检查题述的同位顺序能否成立。",
+      "answer": "一般不能作这种缩放。$IJKL$ 始终是平行四边形，面积为 $ABCD$ 的 $1/4$；当 $ABCD$ 是平行四边形时，以其对角线交点为中心、按比例 $1/2$ 缩放 $UVWX$ 得到 $IJKL$。",
+      "level3_solution": "第一轮的 $EFGH$ 是平行四边形，第二轮的 $IJKL$ 也一定是平行四边形。若 $ABCD$ 是恰有一组对边平行的梯形，平移和同一比例缩放保持平行关系，所以永远不可能把 $UVWX$ 变为 $IJKL$，所求的变换在一般情形并不存在。两轮各把面积乘 $1/2$，故 $S_{IJKL}:S_{ABCD}=1:4$。\n即使 $ABCD$ 已为平行四边形，题给的对应一般也不成立。写 $A$ 为原点，$B=\\mathbf u,D=\\mathbf v,C=\\mathbf u+\\mathbf v$。则 $I=(3\\mathbf u+\\mathbf v)/4,J=(3\\mathbf u+3\\mathbf v)/4,K=(\\mathbf u+3\\mathbf v)/4,L=(\\mathbf u+\\mathbf v)/4$。它们依次对应 $B,C,D,A$，因为两组对应边分别沿 $\\mathbf v,-\\mathbf u,-\\mathbf v,\\mathbf u$。在这一特例中，缩放中心是 $(\\mathbf u+\\mathbf v)/2$，比例 $1/2$，代入可逐一得到上述四点。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h20",
+        "e11",
+        "e12"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "中位线与中点向量",
+      "when": "出现多个中点，或连接中点后要比较长短与方向时。",
+      "content": "先在共享顶点的两个三角形中找中位线；涉及多个中点时，用端点坐标的平均写出向量，把公共点消去。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h11",
+        "h12",
+        "h13",
+        "h14",
+        "h15",
+        "h17",
+        "h18",
+        "h19",
+        "h20",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "w12",
+        "w13",
+        "v01",
+        "v02",
+        "v04",
+        "v06",
+        "e11",
+        "e12",
+        "e13",
+        "e23",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "直角、斜边中线与圆",
+      "when": "直角的两边交于动点，或有多个点向同一线段张直角时。",
+      "content": "以斜边为直径作圆，斜边中点到圆上各点等距。用弦中点连圆心垂直于弦，再在相应的直角三角形中求长度或角。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h08",
+        "h15",
+        "h16",
+        "h18",
+        "w04",
+        "w06",
+        "w09",
+        "w11",
+        "w13",
+        "v02",
+        "v03",
+        "v05",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "固定长度与运动位置",
+      "when": "图形滑动、平移，问长度不变量或能达到的极值时。",
+      "content": "用中点写出固定长度，先用三角不等式给界，再写出取等所需的方向，并验证该方向符合原题的边、射线或角约束。",
+      "question_ids": [
+        "h12",
+        "h16",
+        "w11",
+        "v05",
+        "c01"
+      ]
+    },
+    {
+      "title": "中点四边形与重心",
+      "when": "四边中点、多条中点连线或重心同时出现时。",
+      "content": "中点四边形的两组邻边分别是两条原对角线的一半；多条线共点常来自共同的顶点平均。先确认所用线段方向非零。",
+      "question_ids": [
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "h19",
+        "h20",
+        "w01",
+        "w07",
+        "w09",
+        "w12",
+        "v04",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "旋转、等边与有向角",
+      "when": "等边三角形、正方形或成对相等的有向角出现时。",
+      "content": "先在坐标图中标清旋转正负，旋转保持长度并可以对向量和分配。平行和垂直结论需区分角、补角和同侧构型。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h05",
+        "h06",
+        "h07",
+        "h09",
+        "h16",
+        "h17",
+        "h20",
+        "w02",
+        "w06",
+        "w08",
+        "w11",
+        "w13",
+        "v01",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "垂距、投影与角平分线",
+      "when": "中点到直线的距离、垂足或角平分线组成等式时。",
+      "content": "同一侧各点的有向距离可直接取平均；不同侧需要保留符号。角平分线上的点到两边等距，必要时补作垂线。",
+      "question_ids": [
+        "h04",
+        "h06",
+        "h14",
+        "h15",
+        "h18",
+        "w03",
+        "w05",
+        "w06",
+        "w10",
+        "v03",
+        "v06",
+        "e13",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ]
+}

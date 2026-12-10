@@ -358,21 +358,24 @@
           "number": 5,
           "chapter": "四边形篇章",
           "title": "矩形、菱形",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4a/lec05.json"
         },
         {
           "id": "lec06",
           "number": 6,
           "chapter": "四边形篇章",
           "title": "正方形",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4a/lec06.json"
         },
         {
           "id": "lec07",
           "number": 7,
           "chapter": "四边形篇章",
           "title": "中点的妙用",
-          "status": "coming_soon"
+          "status": "ready",
+          "data_path": "./data/vol4a/lec07.json"
         }
       ]
     }

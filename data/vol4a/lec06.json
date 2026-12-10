@@ -1,0 +1,1579 @@
+{
+  "id": "lec06",
+  "title": "正方形",
+  "handout_summary": [
+    {
+      "title": "用等边、直角和对角线判定正方形",
+      "content": "先把已有结构证实，再瞄准缺失的性质。矩形补邻边相等或对角线垂直，菱形补一个直角或等对角线。"
+    },
+    {
+      "title": "九十度旋转与外作正方形",
+      "content": "写出旋转方向，配对对应向量。九十度使横纵分量互换并改变一个符号，知道正负才可确定对应点。"
+    },
+    {
+      "title": "用等腰、平角和半角追角",
+      "content": "用等边、等腰条件先标角。斜率法求角须结合象限、锐钝与边界；有两种方向时用点序筛选。"
+    },
+    {
+      "title": "折叠、拼合和重叠面积",
+      "content": "保留折叠和剪拼前后的边对应。把重叠区域写成若干三角形或大图形减缺口；不要只凭示意图比例确定面积。"
+    },
+    {
+      "title": "用正交分量建立坐标关系",
+      "content": "沿方便的边或平行线取直角坐标，用点积判垂直、用距离平方判等长。垂足或交点可能落在延长线上。"
+    },
+    {
+      "title": "沿折痕或对角线反射",
+      "content": "确定对称轴、固定点和像；有向射线的方向角关于轴对称，线段长度、角度与垂直关系不变。"
+    },
+    {
+      "title": "从局部数量关系推到整体",
+      "content": "先找每一步的面积倍率、距离倍率或拼块条件，再计算有限和；对所得最值给出实际可行的构造。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 55,
+              "image_path": "./assets/images/vol4a/lec06/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 55,
+              "text": "第 6 讲 · 正方形"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 71,
+          "image_path": "./assets/images/vol4a/lec06/map01.webp",
+          "caption": "讲义第 06 讲讲次题扉与知识互联网"
+        },
+        {
+          "page": 71,
+          "text": "第 6 讲 · 正方形\n正方形分为正方形的性质与判定、弦图及相关模型。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　正方形的性质与判定",
+      "blocks": [
+        {
+          "page": 72,
+          "text": "思维探究训练。板块一　正方形的性质与判定。原书在此标题后直接进入经典例题。"
+        },
+        {
+          "page": 72,
+          "image_path": "./assets/images/vol4a/lec06/heading01.webp",
+          "caption": "原书板块一标题"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　弦图及相关模型",
+      "blocks": [
+        {
+          "page": 76,
+          "text": "板块二　弦图及相关模型。原书在此标题后接续经典例题。"
+        },
+        {
+          "page": 76,
+          "image_path": "./assets/images/vol4a/lec06/heading02.webp",
+          "caption": "原书板块二标题"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "寻找三角形中的正方形",
+      "blocks": [
+        {
+          "page": 83,
+          "text": "亲爱的同学们，你能在这个正三角形的网格中，构造出一个顶点正好在格点上的正方形么？如果可以，请作出这个正方形；如果不可以，请给出证明。"
+        },
+        {
+          "page": 83,
+          "image_path": "./assets/images/vol4a/lec06/h18.webp",
+          "caption": "原书等边三角形网格与探索题"
+        },
+        {
+          "page": 83,
+          "text": "原图为等间距水平格行，相邻两行左右错开半格。相邻格点又由两组斜线相连，组成边长相同的正三角形网格。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "72–78",
+        "count": 11,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "79–82",
+        "count": 6,
+        "question_ids": [
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "趣味阅读活动",
+        "pages": "83",
+        "count": 1,
+        "question_ids": [
+          "h18"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "56–58",
+        "count": 8,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "59–62",
+        "count": 8,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 71,
+        "last_page": 84,
+        "pages": [
+          {
+            "page": 71,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 72,
+            "kinds": [
+              "板块一　正方形的性质与判定",
+              "例题"
+            ],
+            "description": "板块一　正方形的性质与判定；例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 73,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 74,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "板块二　弦图及相关模型",
+              "例题"
+            ],
+            "description": "板块二　弦图及相关模型；例题",
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 78,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 79,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 80,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 81,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 82,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 83,
+            "kinds": [
+              "趣味阅读",
+              "阅读活动"
+            ],
+            "description": "《寻找三角形中的正方形》完整题干、等边三角形网格与课堂探索活动。",
+            "question_ids": [
+              "h18"
+            ],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 84,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "本讲学习笔记留白页，无正文和题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 55,
+        "last_page": 62,
+        "pages": [
+          {
+            "page": 55,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w09",
+              "w10",
+              "w11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w16"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "旋转向量与中点轨迹",
+      "motivation": "外作正方形常含两条九十度旋转。不先求每个坐标，也能写出中点的位移。",
+      "derivation": "令 $R$ 表示逆时针旋转 $90^\\circ$。对向量 $u=(x,y)$，有 $Ru=(-y,x)$。设 $X,Y$ 满足 $\\overrightarrow{AX}=-Ru,\\overrightarrow{AY}=Rv$，$P$ 是 $XY$ 的中点，则 $\\overrightarrow{AP}=R(v-u)/2$。若 $u=\\overrightarrow{AB},v=\\overrightarrow{AC}$，差 $v-u=\\overrightarrow{BC}$，所以 $P$ 比 $A$ 多一个垂直于 $BC$ 且不随 $A$ 改变的位移。",
+      "example": "设 $B=(0,0),C=(8,0),A=(2,3)$。按式取 $X,Y$，则 $\\overrightarrow{AP}=R(8,0)/2=(0,4)$。因此 $P=(2,7)$，从 $A$ 到 $P$ 的距离是 $4$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 外作等边角与旋转重叠",
+      "tier": "L1",
+      "model_tags": [
+        "用等腰、平角和半角追角",
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如下左图，在正方形 $ABCD$ 外侧作等边三角形 $ADE$，则 $\\angle AEB$ 的度数为____。\n（2）如下中图，以正方形 $ABCD$ 的一边向正方形外作等边三角形 $ABE$，$BD$ 与 $EC$ 交于 $F$，则 $\\angle AFD$ 等于（　　）。A. $60^\\circ$　B. $50^\\circ$　C. $45^\\circ$　D. $40^\\circ$。\n（3）如下右图，边长为 $1$ 的两个正方形互相重合，按住其中一个不动，将另一个绕顶点 $A$ 顺时针旋转 $45^\\circ$，则这两个正方形重叠部分的面积是____。",
+      "level1_hint": "从正方形边长与外作等边三角形的边长相等开始；重叠部分可看成一个大三角形切去小角。",
+      "level2_hint": "第（2）问取 $C=(0,0),B=(1,0)$，由 $CE$ 的斜率和 $x+y=1$ 求 $F$。",
+      "level3_solution": "（1）$AB=AD=AE$，且图中 $\\angle BAE=90^\\circ+60^\\circ=150^\\circ$。所以在等腰 $\\triangle ABE$ 中，$\\angle AEB=(180^\\circ-150^\\circ)/2=15^\\circ$。\n（2）设 $C=(0,0),B=(1,0),A=(1,1),D=(0,1)$，故 $E=(1+\\sqrt3/2,1/2)$。记 $k=2-\\sqrt3=\\tan15^\\circ$，则 $CE$ 为 $y=kx$，$BD$ 为 $x+y=1$，交于 $F=(1/(1+k),k/(1+k))$。$AF$ 与水平向左的射线 $AD$ 所夹角的正切为 $1/k=\\tan75^\\circ$，故 $\\angle DAF=75^\\circ$。又 $\\angle ADF=45^\\circ$，所以 $\\angle AFD=180^\\circ-75^\\circ-45^\\circ=60^\\circ$，选 A。\n（3）取 $A=(0,0),B=(1,0),D=(0,1)$。旋转后 $C'=(\\sqrt2,0)$、$D'=(1/\\sqrt2,1/\\sqrt2)$，与原正方形的重合区在 $\\triangle AD'C'$ 中。把 $D'C'$ 写为 $y=\\sqrt2-x$，知它与 $x=1$ 交于 $E=(1,\\sqrt2-1)$。$\\triangle AD'C'$ 的面积为 $1/2$，且其中超过 $x=1$ 的小直角三角形 $BEC'$ 的两直角边都是 $\\sqrt2-1$，其余部分都在原正方形内。故所求面积为 $\\frac12-\\frac12(\\sqrt2-1)^2=\\sqrt2-1$。",
+      "answer": "（1）$15^\\circ$；（2）A，$60^\\circ$；（3）$\\sqrt2-1$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 68 页（PDF 第 72 页）",
+      "image_path": "./assets/images/vol4a/lec06/h01.webp",
+      "related_ids": [
+        "w16",
+        "v01",
+        "e13"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 直角分量、角度倍数与距离之比",
+      "tier": "L1",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图，已知在正方形 $ABCD$ 中，$E$ 是 $AD$ 的中点，$BF=AD+FD$。求证：$\\angle ABE=\\frac12\\angle CBF$。\n（2）如图，正方形 $ABCD$ 中，$E$ 为 $AD$ 中点，$F$ 为 $CD$ 中点，$BE$ 与 $AF$ 交于 $G$。求证：$CG=BC$。\n（3）如图，已知正方形 $ABCD$ 的对角线 $BD$ 上有一点 $F$，边 $AB$ 上有一点 $E$，使得 $CF\\perp FE$，求 $\\dfrac{AE}{DF}$ 的值。",
+      "level1_hint": "三问都可沿正方形两邻边取直角坐标轴。",
+      "level2_hint": "第（1）问将 $BF=AD+FD$ 平方；第（2）问用两直线相交；第（3）问用点积为零。",
+      "level3_solution": "（1）设边长 $s>0$，依图 $F$ 在 $AD$ 上，并记 $AF=x$。由 $BF=AD+FD$ 得 $\\sqrt{s^2+x^2}=2s-x$，平方后得 $x=3s/4$。又 $AE=s/2$，故 $\\tan\\angle ABE=1/2$，$\\tan\\angle CBF=s/x=4/3$。而 $\\tan(2\\angle ABE)=(2\\cdot\\frac12)/(1-(\\frac12)^2)=4/3$。二倍角仍是锐角，所以 $\\angle CBF=2\\angle ABE$。\n（2）令 $B=(0,0),A=(0,s),C=(s,0)$，则 $E=(s/2,s),F=(s,s/2)$。直线 $BE$ 为 $y=2x$，$AF$ 为 $y=s-x/2$，交点为 $G=(2s/5,4s/5)$。因此 $CG=\\sqrt{(3s/5)^2+(4s/5)^2}=s=BC$。\n（3）取 $A=(0,0),B=(s,0),C=(s,s),D=(0,s)$，记 $F=(t,s-t),E=(e,0)$。$FC,FE$ 的点积为 $(s-t)(e-t)+t(t-s)=(s-t)(e-2t)$，由垂直得为零。图中 $0<t<s$，故 $e=2t$，而 $DF=t\\sqrt2$，所求为 $\\sqrt2$。\n编校说明：第（3）问按图为 $BD$ 内点。若 $F=D$，则分母 $DF=0$；若 $F=B$，$CF\\perp FE$ 对 $E$ 在 $AB$ 上且 $E\\ne B$ 均成立，此时比值随 $E$ 改变。",
+      "answer": "（1）$\\angle ABE=\\frac12\\angle CBF$；（2）$CG=BC$；（3）图示内点时为 $\\sqrt2$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 69 页（PDF 第 73 页）",
+      "image_path": "./assets/images/vol4a/lec06/h02.webp",
+      "related_ids": [
+        "w05",
+        "w16",
+        "w02"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 等腰外角构造矩形再判正方形",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、直角和对角线判定正方形",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：如图，在 $\\triangle ABC$ 中，$AB=AC,AD\\perp BC$，垂足为点 $D$，$AN$ 是 $\\triangle ABC$ 外角 $\\angle CAM$ 的平分线，$CE\\perp AN$，垂足为点 $E$。\n（1）求证：四边形 $ADCE$ 为矩形；\n（2）当 $\\triangle ABC$ 满足什么条件时，四边形 $ADCE$ 是一个正方形？并给出证明。",
+      "level1_hint": "在等腰三角形里，高也是内角平分线。",
+      "level2_hint": "同一个顶点的内外角平分线互相垂直；矩形成为正方形还需要哪两边相等？",
+      "level3_solution": "（1）$AB=AC$，故底边上的高 $AD$ 平分 $\\angle BAC$。相邻内、外角互补，故二者平分线垂直，即 $AD\\perp AN$。因 $AD\\perp BC$ 且 $CE\\perp AN$，有 $AE\\parallel DC,AD\\parallel CE$；四边形 $ADCE$ 是有直角的平行四边形，所以为矩形。\n（2）矩形 $ADCE$ 为正方形当且仅当 $AD=DC$。这等价于直角三角形 $ADC$ 的两个锐角都为 $45^\\circ$，也即 $\\angle DAC=45^\\circ$。$AD$ 平分 $\\angle BAC$，故条件是 $\\angle BAC=90^\\circ$。反过来若顶角为直角，$\\triangle ADC$ 为等腰直角三角形，矩形的邻边等长，故为正方形。",
+      "answer": "（1）$ADCE$ 为矩形；（2）当且仅当 $\\angle BAC=90^\\circ$ 时为正方形。",
+      "source_ref": "讲义 · 例 3 · 印刷第 70 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol4a/lec06/h03.webp",
+      "related_ids": [
+        "w04",
+        "w11",
+        "w01"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 四分之一旋转与重新拼合",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用等边、直角和对角线判定正方形",
+        "折叠、拼合和重叠面积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图 1，在正方形 $ABCD$ 中，$E,F,G,H$ 分别为边 $AB,BC,CD,DA$ 上的点，$HA=EB=FC=GD$，连接 $EG,FH$，交点为 $O$。\n（1）如图 2，连接 $EF,FG,GH,HE$，试判断四边形 $EFGH$ 的形状，并证明你的结论。\n（2）将正方形 $ABCD$ 沿线段 $EG,HF$ 剪开，再把得到的四个四边形按图 3 的方式拼接成一个四边形。若正方形 $ABCD$ 的边长为 $3\\mathrm{cm}$，$HA=EB=FC=GD=1\\mathrm{cm}$，则图 3 中阴影部分的面积为____ $\\mathrm{cm}^2$。",
+      "level1_hint": "绕原正方形中心转四分之一圈，观察四个分点如何对应。",
+      "level2_hint": "剪拼后原切口交点成为新方框的四个角；新外框边长可由原来的两条半切口相加得到。",
+      "level3_solution": "（1）绕原正方形的中心，取使 $A,B,C,D$ 循环对应的 $90^\\circ$ 旋转。由于四段 $HA,EB,FC,GD$ 相等，这一旋转也依次将 $E,F,G,H$ 循环对应。所以四边均等长，且相邻边彼此可由 $90^\\circ$ 转向，故 $EFGH$ 为正方形。其中心是原正方形的中心，即 $O$。\n（2）取 $A=(0,0),B=(3,0),C=(3,3),D=(0,3)$。则 $E=(2,0),G=(1,3)$，故 $EG=\\sqrt{1^2+3^2}=\\sqrt{10}$。同时 $EG,FH$ 等长、垂直且互相平分，所以每块剪下的四边形在 $O$ 处都有两条互相垂直且长 $\\sqrt{10}/2$ 的切边。依图 3 将四块的 $O$ 角摆到外框四角，外框每条边由两条这样的半切边组成，边长为 $\\sqrt{10}$。外框面积为 $10$，四块无重叠且总面积仍为原来的 $9$，所以中心阴影面积为 $1\\mathrm{cm}^2$。",
+      "answer": "（1）$EFGH$ 是正方形；（2）$1$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 70 页（PDF 第 74 页）",
+      "image_path": "./assets/images/vol4a/lec06/h04.webp",
+      "related_ids": [
+        "v01",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 两个分点绕中心对应",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "在正方形 $ABCD$ 的边 $BC$ 上任取一点 $M$，过 $C$ 作 $CQ\\perp DM$ 于 $Q$，且延长交 $AB$ 于 $N$。设正方形对角线的交点为 $O$，连结 $OM,ON$，求证：$OM\\perp ON$。",
+      "level1_hint": "先用直角条件找出 $N$ 在 $AB$ 上的有向高度。",
+      "level2_hint": "令 $B=(0,0),C=(s,0),M=(t,0)$，则与 $DM$ 垂直且横分量为 $-s$ 的向量可写成 $(-s,s-t)$。",
+      "level3_solution": "设 $B=(0,0),C=(s,0),D=(s,s),A=(0,s)$，$M=(t,0)$，$0\\le t\\le s$。$\\overrightarrow{DM}=(t-s,-s)$，与它垂直的从 $C$ 指向直线 $AB$ 的向量为 $(-s,s-t)$，因为点积为零。因此 $N=(0,s-t)$。$O=(s/2,s/2)$，所以 $\\overrightarrow{OM}=(t-s/2,-s/2)$，$\\overrightarrow{ON}=(-s/2,s/2-t)$。两向量等长且相差 $90^\\circ$ 的旋转，故 $OM\\perp ON$。当垂足 $Q=C$ 时，仍用过 $C$ 的那条垂线确定 $N$。",
+      "answer": "$OM\\perp ON$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 71 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol4a/lec06/h05.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 面积比例转为方向夹角",
+      "tier": "L2",
+      "model_tags": [
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，正方形 $ABCD$ 被两条与边平行的线段 $EF,GH$ 分割成四个矩形，$P$ 是 $EF$ 与 $GH$ 的交点。若矩形 $PFCH$ 的面积恰好是矩形 $AEPG$ 面积的 $2$ 倍，试确定 $\\angle HAF$ 的大小，并证明你的结论。",
+      "level1_hint": "设两个切分点到 $A$ 的横、纵距离为 $u,v$。",
+      "level2_hint": "写出面积关系 $(s-u)(s-v)=2uv$，比较 $AH,AF$ 的点积与行列式。",
+      "level3_solution": "取 $A$ 为原点，横轴沿 $AD$、纵轴沿 $AB$，设边长 $s$，$P=(u,v)$，则 $F=(u,s),H=(s,v)$，且 $0<u,v<s$。题设 $(s-u)(s-v)=2uv$ 化成 $s^2-uv=s(u+v)$。两向量 $(s,v),(u,s)$ 的行列式为 $s^2-uv$，点积为 $s(u+v)>0$。夹角为锐角，其正切等于行列式绝对值除以点积，即为 $1$。所以 $\\angle HAF=45^\\circ$。",
+      "answer": "$45^\\circ$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 71 页（PDF 第 75 页）",
+      "image_path": "./assets/images/vol4a/lec06/h06.webp",
+      "related_ids": [
+        "w13",
+        "v01",
+        "e13"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 平行线间距作正交投影",
+      "tier": "L2",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，四边形 $ABCD$ 是正方形，直线 $l_1,l_2,l_3$ 分别通过 $A,B,C$ 三点，且 $l_1\\parallel l_2\\parallel l_3$，若 $l_1$ 与 $l_2$ 的距离为 $5$，$l_2$ 与 $l_3$ 的距离为 $7$，则正方形 $ABCD$ 的面积为____。",
+      "level1_hint": "将三条平行线放成水平线，读出边向量的竖直分量。",
+      "level2_hint": "邻边互相垂直且等长，所以一条边的横分量绝对值等于另一条边的竖分量绝对值。",
+      "level3_solution": "把 $l_1,l_2,l_3$ 视为水平线，则 $AB,BC$ 的竖直投影长度依次为 $5,7$。由于正方形相邻边向量互相垂直且等长，两者可以由 $90^\\circ$ 旋转互相转化。因此 $AB$ 的水平投影长度为 $7$，其竖直投影长度为 $5$。勾股定理给 $AB^2=7^2+5^2=74$，这正是正方形的面积。",
+      "answer": "$74$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 72 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol4a/lec06/h07.webp",
+      "related_ids": [
+        "v01",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 等高同底与对称切分",
+      "tier": "L2",
+      "model_tags": [
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系",
+        "沿折痕或对角线反射"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，$l_1,l_2,l_3,l_4$ 是同一平面内的四条平行直线，且每相邻的两条平行直线间的距离为 $h$，正方形 $ABCD$ 的四个顶点分别在这四条直线上，且正方形 $ABCD$ 的面积是 $25$。\n（1）连结 $EF$，证明 $\\triangle ABE,\\triangle FBE,\\triangle EDF,\\triangle CDF$ 的面积相等。\n（2）求 $h$ 的值。",
+      "level1_hint": "第（1）问用 $BE,DF$ 作底；第（2）问比较相邻边的法向投影。",
+      "level2_hint": "正方形绕中心转半周时两对平行线和图中对应交点互相交换。",
+      "level3_solution": "（1）依图 $E=AD\\cap l_2,F=BC\\cap l_3$，且 $A,B,D,C$ 依次位于 $l_1,l_2,l_3,l_4$。以 $BE$ 为底，$A,F$ 的高都为 $h$，所以 $S_{ABE}=S_{FBE}$；以 $DF$ 为底，$E,C$ 的高都为 $h$，所以 $S_{EDF}=S_{CDF}$。绕正方形中心转 $180^\\circ$，$A,C$ 互换、$B,D$ 互换，$l_2$ 映为 $l_3$，故 $E,F$ 互换，得到 $BE=DF$。底和高一致，四个面积相等。\n（2）$AB,BC$ 的竖直投影长度分别为 $h,2h$。因二者等长且垂直，$AB$ 的水平投影长度为 $2h$，故 $AB^2=h^2+(2h)^2=5h^2=25$。由于间距为正，$h=\\sqrt5$。",
+      "answer": "（1）四个三角形的面积相等；（2）$h=\\sqrt5$。",
+      "source_ref": "讲义 · 例 8 · 印刷第 72 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol4a/lec06/h08.webp",
+      "related_ids": [
+        "w13",
+        "v01",
+        "e13"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 互补夹角保持面积",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，以 $\\triangle ABC$ 的 $AC,AB$ 为一边，分别向三角形的外侧作正方形 $ACFG$ 和正方形 $ABDE$，连结 $EG$。求证：$S_{\\triangle ABC}=S_{\\triangle AEG}$。",
+      "level1_hint": "比较 $AB,AC$ 与外作正方形的 $AE,AG$。",
+      "level2_hint": "两条边向相反方向各转 $90^\\circ$ 后，夹角的正弦绝对值保持不变。",
+      "level3_solution": "$AE=AB,AG=AC$，因为它们分别是同一个正方形的边。设 $\\angle BAC=\\theta$，两正方形均向三角形外侧，故从 $AB$ 到 $AE$ 和从 $AC$ 到 $AG$ 的旋转方向相反，各为 $90^\\circ$。因此两夹角互补，$\\sin\\angle EAG=\\sin(180^\\circ-\\theta)=\\sin\\theta$。两三角形以两边及夹角正弦计算面积，得到 $S_{AEG}=AE\\cdot AG\\sin\\theta/2=AB\\cdot AC\\sin\\theta/2=S_{ABC}$。",
+      "answer": "$S_{\\triangle ABC}=S_{\\triangle AEG}$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 73 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol4a/lec06/h09.webp",
+      "related_ids": [
+        "v01",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 外两方形的中点离顶点半底长",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，向 $\\triangle ABC$ 的外侧作正方形 $ABDE$、正方形 $ACFG$。过 $A$ 作 $AH\\perp BC$ 于 $H$，$AH$ 与 $EG$ 交于 $P$。求证：$BC=2AP$。",
+      "level1_hint": "把 $E,G$ 表示成从 $A$ 出发、两条三角形边各旋转四分之一圈的像。",
+      "level2_hint": "若 $R$ 表示逆时针转 $90^\\circ$，外作方形给 $\\overrightarrow{AE}=-R\\overrightarrow{AB}$、$\\overrightarrow{AG}=R\\overrightarrow{AC}$（按图定向）。",
+      "level3_solution": "按图取 $A$ 为向量原点，并用 $R$ 表示逆时针旋转 $90^\\circ$。有 $\\overrightarrow{AE}=-R\\overrightarrow{AB}$、$\\overrightarrow{AG}=R\\overrightarrow{AC}$。若 $X$ 为 $EG$ 的中点，则 $\\overrightarrow{AX}=(\\overrightarrow{AE}+\\overrightarrow{AG})/2=R(\\overrightarrow{AC}-\\overrightarrow{AB})/2=R\\overrightarrow{BC}/2$。它垂直于 $BC$ 且长度为 $BC/2$，所以 $X$ 在 $AH$ 直线上。题设 $P$ 为该直线与 $EG$ 的交点，故 $P=X$ 且 $BC=2AP$。",
+      "answer": "$BC=2AP$。",
+      "source_ref": "讲义 · 例 10 · 印刷第 73 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol4a/lec06/h10.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "例 11 · 沿腰外转得到相等横移",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）已知：如图 1，$\\triangle ABC$ 中，分别以 $AB,AC$ 为一边向 $\\triangle ABC$ 外作正方形 $ABGE$ 和 $ACHF$。直线 $AN\\perp BC$ 于 $N$，$EP\\perp AN$ 于 $P$，$FQ\\perp AN$ 于 $Q$。判断线段 $EP,FQ$ 的数量关系，并证明。\n（2）如图 2，梯形 $ABCD$ 中，$AD\\parallel BC$。分别以两腰 $AB,CD$ 为一边向梯形 $ABCD$ 外作正方形 $ABGE$ 和 $DCHF$。线段 $AD$ 的垂直平分线交线段 $AD$ 于点 $M$、交 $BC$ 于点 $N$，若 $EP\\perp MN$ 于 $P$，$FQ\\perp MN$ 于 $Q$，（1）中结论还成立吗？请说明理由。",
+      "level1_hint": "将 $BC$ 水平放置，所求垂距是与竖线的横坐标差。",
+      "level2_hint": "外作两方形按相反方向转 $90^\\circ$，两腰从同一条上边到底边的竖直位移相等。",
+      "level3_solution": "（1）设 $BC$ 水平，$A$ 横坐标为 $a$，高为 $h$。按图，从 $A$ 到 $B$ 的向量顺时针转 $90^\\circ$ 得 $AE$，横分量为 $-h$；从 $A$ 到 $C$ 的向量逆时针转 $90^\\circ$ 得 $AF$，横分量为 $h$。因此 $E,F$ 的横坐标为 $a-h,a+h$。$AN$ 是横坐标 $a$ 的竖线，两垂距均为 $h$，所以 $EP=FQ$。\n（2）设 $A,D$ 的横坐标为 $a,d$，共同高度 $h$。同理 $E,F$ 的横坐标为 $a-h,d+h$。$MN$ 是横坐标 $(a+d)/2$ 的竖线，两边的距离都为 $h+(d-a)/2$（按图 $a<d$），故第（1）问的 $EP=FQ$ 仍成立。",
+      "answer": "（1）$EP=FQ$；（2）仍成立。",
+      "source_ref": "讲义 · 例 11 · 印刷第 74 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol4a/lec06/h11.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "拓展 1 · 求斜线交点后验等腰",
+      "tier": "L3",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，正方形 $ABCD$ 中，在 $AD$ 的延长线上取点 $E,F$，使 $DE=AD,DF=BD$。连接 $BF$ 分别交 $CD,CE$ 于 $H,G$。求证：$\\triangle GHD$ 是等腰三角形。",
+      "level1_hint": "将正方形边长归一为 $1$，用 $H,G$ 的两对交线建立方程。",
+      "level2_hint": "要证 $GD=GH$，只需检查 $G$ 是否在竖直线段 $DH$ 的垂直平分线上。",
+      "level3_solution": "不妨设边长为 $1$，取 $B=(0,0),A=(0,1),C=(1,0),D=(1,1)$。有 $E=(2,1),F=(1+\\sqrt2,1)$，故 $BF$ 为 $y=(\\sqrt2-1)x$。它与 $x=1$ 交于 $H=(1,\\sqrt2-1)$，与 $CE$ 的方程 $y=x-1$ 相交，解得 $G=(1+\\sqrt2/2,\\sqrt2/2)$。而 $DH$ 的垂直平分线为 $y=(1+\\sqrt2-1)/2=\\sqrt2/2$，恰好通过 $G$，所以 $GD=GH$，$\\triangle GHD$ 等腰。",
+      "answer": "$GD=GH$，故 $\\triangle GHD$ 为等腰三角形。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 75 页（PDF 第 79 页）",
+      "image_path": "./assets/images/vol4a/lec06/h12.webp",
+      "related_ids": [
+        "w05",
+        "w16",
+        "w02"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 2 · 外角、投影与四十五度切线",
+      "tier": "L3",
+      "model_tags": [
+        "沿折痕或对角线反射",
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图，在正方形 $ABCD$ 中，$\\triangle PBC,\\triangle QCD$ 是两个等边三角形，$PB$ 与 $DQ$ 交于 $M$，$BP$ 与 $CQ$ 交 $E$，$CP$ 与 $DQ$ 交于 $F$。求证：$PM=QM$。\n（2）已知：如图，正方形 $ABCD$ 中 $E$ 为 $AB$ 上任一点，联结 $DE$，过点 $E$ 作 $DE$ 的垂线与 $\\angle ABC$ 的外角平分线交于点 $F$。求证：$DE=FE$。\n（3）$O$ 是正方形 $ABCD$ 的中心，$Q$ 是 $CD$ 上任意一点（与 $C,D$ 不重合），$DP\\perp AQ$，$DP$ 交 $BC$ 于 $P$，联结 $OP,OQ$，判断 $OP$ 和 $OQ$ 的关系。\n（4）如图，正方形 $ABCD$ 中，点 $E,F,G,H$ 分别在边 $AB,BC,CD,DA$ 上，若 $EG$ 与 $FH$ 的夹角为 $45^\\circ$，已知正方形 $ABCD$ 的边长为 $1$，$FH$ 的长为 $\\sqrt5/2$，试求 $EG$ 的长度。",
+      "level1_hint": "第（1）问找能互换两座等边三角形的对角线。本题跨两页，后三问分别检查边界和旋转方向。",
+      "level2_hint": "第（2）问判断外角平分线的方向；第（3）问看 $OQ$ 的 $90^\\circ$ 旋转；第（4）问先求 $FH$ 的水平分量。",
+      "level3_solution": "（1）沿正方形对角线 $AC$ 反射时，$C$ 固定，$B,D$ 互换，图中同在正方形内侧的两个等边三角形互换，所以 $P,Q$ 互换。直线 $PB,DQ$ 也互换，因此其交点 $M$ 不变，给 $PM=QM$。\n（2）取 $A=(0,0),B=(s,0),D=(0,s),E=(t,0)$，$0\\le t<s$。与 $DE=(t,-s)$ 垂直的方向为 $(s,t)$，所以 $F=(t+s\\lambda,t\\lambda)$。按图外角平分线的方程为 $y=x-s$，从而 $t\\lambda=t+s\\lambda-s$。因 $s-t>0$，得 $\\lambda=1$，所以 $EF=|(s,t)|=|(t,-s)|=DE$。当 $t=s$ 时，两线重合，交点 $F$ 不唯一；原结论须理解为 $E\\ne B$。\n（3）设 $D=(0,0),A=(0,s),C=(s,0),B=(s,s),Q=(t,0)$，其中 $0<t<s$。$AQ$ 的方向为 $(t,-s)$，所以 $DP$ 沿 $(s,t)$，与 $BC$ 相交于 $P=(s,t)$。中心 $O=(s/2,s/2)$，向量 $OQ=(t-s/2,-s/2)$ 转 $90^\\circ$ 成为 $OP=(s/2,t-s/2)$。因此 $OP=OQ$ 且 $OP\\perp OQ$。\n（4）$FH$ 跨越两条水平对边，竖直投影长 $1$，勾股得横投影为 $\\sqrt{5/4-1}=1/2$，故坡度绝对值为 $2$。与之夹 $45^\\circ$ 的两种直线斜率绝对值，由正切和、差公式得 $|(2+1)/(1-2)|=3$ 或 $|(2-1)/(1+2)|=1/3$。$EG$ 跨越两条竖直对边，水平投影为 $1$，竖直投影至多为 $1$，故斜率绝对值只能为 $1/3$。于是 $EG=\\sqrt{1+1/9}=\\sqrt{10}/3$。",
+      "answer": "（1）$PM=QM$；（2）$E\\ne B$ 时 $DE=FE$；（3）$OP=OQ$ 且 $OP\\perp OQ$；（4）$\\sqrt{10}/3$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 75、76 页（PDF 第 79、80 页）",
+      "image_path": "./assets/images/vol4a/lec06/h13.webp",
+      "related_ids": [
+        "w16",
+        "w01",
+        "w07"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 3 · 外作三个正方形构成中线三角形",
+      "tier": "L3",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，以 $\\triangle ABC$ 的边 $AB,AC,BC$ 为一边，分别向三角形的外侧作正方形 $ABDE$、正方形 $ACGF$、正方形 $BCMN$。\n（1）以 $EF,DN,GM$ 为边能否构成三角形？为什么？\n（2）若能，试探究以 $EF,DN,GM$ 为边构成的三角形的面积与 $\\triangle ABC$ 的面积关系。",
+      "level1_hint": "把三个外作正方形的外顶点写成原顶点加一段旋转向量。",
+      "level2_hint": "三条向量旋转回去后是原三角形的中线向量的倍数；看看其中两条相加能得到哪一条。",
+      "level3_solution": "（1）以 $A$ 为向量原点，记 $B,C$ 的位置向量为 $b,c$，用 $R$ 表示逆时针转 $90^\\circ$。按图，$E=-Rb,F=Rc,D=b-Rb,G=c+Rc,N=b-R(c-b),M=c-R(c-b)$。相减得 $\\overrightarrow{EF}=R(b+c)$，$\\overrightarrow{DN}=R(2b-c)$，$\\overrightarrow{GM}=R(b-2c)$。后两条相加为第一条，且 $\\det(2b-c,b-2c)=-3\\det(b,c)\\ne0$，故不共线。首尾相接可用这三条长度构成非退化三角形。\n（2）该三角形面积为 $\\big|\\det(\\overrightarrow{DN},\\overrightarrow{GM})\\big|/2$。旋转保持行列式，前式为 $3|\\det(b,c)|/2=3S_{\\triangle ABC}$，故其面积是原三角形的三倍。",
+      "answer": "（1）能；（2）所构三角形的面积是 $S_{\\triangle ABC}$ 的 $3$ 倍。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 77 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol4a/lec06/h14.webp",
+      "related_ids": [
+        "v01",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 4 · 横向底差旋转成固定高度",
+      "tier": "L3",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "已知：在直角梯形 $ABCD$ 中，$AD\\parallel BC,AB\\perp BC,AD=2,BC=3$，设 $\\angle BCD=\\alpha$。以 $D$ 为旋转中心，将腰 $DC$ 逆时针旋转 $90^\\circ$ 至 $DE$，连结 $AE,CE$。\n（1）当 $\\alpha=45^\\circ$ 时，求 $\\triangle EAD$ 的面积；\n（2）当 $\\alpha=30^\\circ$ 时，求 $\\triangle EAD$ 的面积；\n（3）当 $0^\\circ<\\alpha<90^\\circ$，猜想 $\\triangle EAD$ 的面积与 $\\alpha$ 大小有何关系？若有关，写出 $\\triangle EAD$ 的面积 $S$ 与 $\\alpha$ 的关系式；若无关，请证明结论。",
+      "level1_hint": "比较 $DC$ 旋转前后横、纵分量，找出固定的那一个。",
+      "level2_hint": "把 $BC$ 放在水平轴上。$DC$ 的水平分量是两底之差，与腰斜率无关。",
+      "level3_solution": "（1）按图取 $B=(0,0),C=(3,0),A=(0,h),D=(2,h)$。当 $\\alpha=45^\\circ$，有 $h=1$，$\\overrightarrow{DC}=(1,-1)$，转 $90^\\circ$ 得 $\\overrightarrow{DE}=(1,1)$。点 $E$ 到 $AD$ 直线的距离为 $1$，故面积为 $2\\cdot1/2=1$。\n（2）当 $\\alpha=30^\\circ$，有 $h=\\tan30^\\circ=1/\\sqrt3$，$\\overrightarrow{DC}=(1,-1/\\sqrt3)$，转后为 $(1/\\sqrt3,1)$。高仍是 $1$，面积仍为 $1$。\n（3）任取 $h>0$，$\\overrightarrow{DC}=(1,-h)$ 转后为 $(h,1)$。第二分量恒为 $1$，所以 $E$ 到水平直线 $AD$ 的距离为 $1$，$S_{EAD}=2\\cdot1/2=1$。因此面积与 $\\alpha$ 无关。",
+      "answer": "（1）$1$；（2）$1$；（3）与角度无关，恒为 $1$。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 77 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol4a/lec06/h15.webp",
+      "related_ids": [
+        "v01",
+        "e13",
+        "w02"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 5 · 方向投影平方和恒定",
+      "tier": "L3",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "正方形边长等于 $1$，通过它的中心引一条直线，求正方形的四个顶点到这条直线的距离平方和的取值范围。",
+      "level1_hint": "以中心作原点，将直线的法方向写成单位向量。",
+      "level2_hint": "四个顶点的坐标来自两组相反向量，展开平方时交叉项消去。",
+      "level3_solution": "取正方形中心为原点，以两边的方向为坐标轴，顶点为 $(\\pm1/2,\\pm1/2)$，两符号独立。设过中心的直线的单位法向量为 $(u,v)$，其中 $u^2+v^2=1$。任一顶点的距离平方等于 $(ux+vy)^2$。四项相加时，$2uvxy$ 对等量正负组合抵消，且四个 $x^2$、四个 $y^2$ 各自加为 $1$。所以所求恒为 $u^2+v^2=1$，任何方向都达到。",
+      "answer": "取值集合是 $\\{1\\}$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 78 页（PDF 第 82 页）",
+      "image_path": "./assets/images/vol4a/lec06/h16.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h17",
+      "title": "拓展 6 · 由两个外顶点平均得到固定垂距",
+      "tier": "L3",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图所示，分别以 $\\triangle ABC$ 的边 $AC,BC$ 为一边，在 $\\triangle ABC$ 外作正方形 $ACDE$ 和 $CBFG$，点 $P$ 是 $EF$ 的中点。求证：点 $P$ 到边 $AB$ 的距离是 $AB$ 的一半。",
+      "level1_hint": "把 $AB$ 放在横轴上，垂直距离只取决于 $P$ 的高度。",
+      "level2_hint": "外方形向量的九十度旋转，会把 $C$ 沿 $AB$ 方向的两个有向分量交换到高度。",
+      "level3_solution": "令 $A=(0,0),B=(s,0),C=(t,h)$，取 $h>0$（另一侧可整体反射）。以 $AC$ 向三角形外作正方形给 $\\overrightarrow{AE}=(-h,t)$，以 $CB$ 向外作则给 $\\overrightarrow{BF}=(h,s-t)$；两式都由相应边向量逆时针转 $90^\\circ$ 得到。因此 $E=(-h,t)$、$F=(s+h,s-t)$，它们的中点为 $P=(s/2,s/2)$。垂足 $(s/2,0)$ 正好在线段 $AB$ 上，故垂距为 $s/2=AB/2$。",
+      "answer": "点 $P$ 到直线 $AB$ 的距离为 $AB/2$。",
+      "source_ref": "讲义 · 拓展 6 · 印刷第 78 页（PDF 第 82 页）",
+      "image_path": "./assets/images/vol4a/lec06/h17.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h18",
+      "title": "趣味阅读活动 · 等边网格不能容纳四个格点正方形",
+      "tier": "L3",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "用等边、直角和对角线判定正方形",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "亲爱的同学们，你能在这个正三角形的网格中，构造出一个顶点正好在格点上的正方形么？如果可以，请作出这个正方形；如果不可以，请给出证明。",
+      "level1_hint": "沿水平格线取横轴，写出两个格点之间可能的横、纵位移。",
+      "level2_hint": "若某边两个端点都在格点上，它绕顶点转 $90^\\circ$ 后得到的邻边也必须是格点位移。",
+      "level3_solution": "取小正三角形边长为 $1$。每个格点可写成 $i(1,0)+j(1/2,\\sqrt3/2)$，$i,j$ 均为整数，所以两格点间的向量形如 $(m/2,n\\sqrt3/2)$（$m,n$ 为整数）。若它是正方形的一边，则与之垂直等长的一条邻边也必须是格点间向量。将其逆时针转 $90^\\circ$ 得 $(-n\\sqrt3/2,m/2)$，若它仍有格点位移的形式，则 $-n\\sqrt3$ 必为整数，且 $m/\\sqrt3$ 也必须为整数。由 $\\sqrt3$ 无理得 $n=m=0$。顺时针转只改变符号，结论同样。因此只可能是零边长，不能构成正方形。",
+      "answer": "不能。任何非零格点位移旋转 $90^\\circ$ 后都不是格点位移。",
+      "source_ref": "讲义 · 趣味阅读活动 · 印刷第 79 页（PDF 第 83 页）",
+      "image_path": "./assets/images/vol4a/lec06/h18.webp",
+      "related_ids": [
+        "w02",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第 1 题 · 对角线反射后角度相加",
+      "tier": "L1",
+      "model_tags": [
+        "沿折痕或对角线反射",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知 $E,F$ 分别是正方形 $ABCD$ 的边 $BC,CD$ 上的点，$AE,AF$ 分别与对角线 $BD$ 相交于 $M,N$，若 $\\angle EAF=50^\\circ$，则 $\\angle CME+\\angle CNF=$____。",
+      "level1_hint": "沿 $BD$ 反射时，$A$ 变成 $C$。",
+      "level2_hint": "令 $AE,AF$ 与 $AB$ 的夹角为 $\\alpha,\\beta$。从 $M,N$ 指向 $C$ 的射线方向都可由反射求出。",
+      "level3_solution": "以 $AB$ 向右、$AD$ 向上取方向角。记 $AE,AF$ 的方向为 $\\alpha,\\beta$，则 $0\\le\\alpha\\le45^\\circ\\le\\beta\\le90^\\circ$，且 $\\beta-\\alpha=50^\\circ$。关于 $BD$ 反射使 $A$ 成为 $C$，$M,N$ 固定。由反射的方向角关系，$MC,NC$ 的方向角分别为 $90^\\circ-\\alpha,90^\\circ-\\beta$，而 $ME,NF$ 的方向角为 $\\alpha,\\beta$。依图点序得到 $\\angle CME=90^\\circ-2\\alpha$、$\\angle CNF=2\\beta-90^\\circ$。相加为 $2(\\beta-\\alpha)=100^\\circ$。",
+      "answer": "$100^\\circ$。",
+      "source_ref": "练习册 · 复习巩固第 1 题 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol4a/lec06/w01.webp",
+      "related_ids": [
+        "h13",
+        "h08",
+        "h01"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第 2 题 · 对角线上的等量分量交换",
+      "tier": "L1",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，$P$ 为正方形 $ABCD$ 对角线上一点，$PE\\perp BC$ 于 $E$，$PF\\perp CD$ 于 $F$。求证：$AP=EF$。",
+      "level1_hint": "按图 $P$ 在 $BD$，其纵、横坐标相同。",
+      "level2_hint": "写出 $\\overrightarrow{AP}$ 与 $\\overrightarrow{EF}$ 的坐标，比较勾股表达式。",
+      "level3_solution": "取 $B=(0,0),C=(s,0),A=(0,s),D=(s,s)$。按图 $P=(t,t)$，$E=(t,0),F=(s,t)$。因此 $AP^2=t^2+(s-t)^2$，而 $EF^2=(s-t)^2+t^2$，两线段等长。\n编校说明：原书未写明是哪条对角线，依图取 $BD$。若取另一条对角线 $AC$，例如 $P$ 从 $A$ 沿 $AC$ 走其四分之一，则 $AP=AC/4$、$EF=3AC/4$，原结论不一定成立。",
+      "answer": "按图 $P$ 在 $BD$ 上时，$AP=EF$。",
+      "source_ref": "练习册 · 复习巩固第 2 题 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol4a/lec06/w02.webp",
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第 3 题 · 圆与两个边界交点的分支",
+      "tier": "L1",
+      "model_tags": [
+        "从局部数量关系推到整体",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "若正方形 $ABCD$ 的边长为 $4$，$E$ 为 $BC$ 边上一点，$BE=3$，$M$ 为线段 $AE$ 上一点，射线 $BM$ 交正方形的一边于点 $F$，且 $BF=AE$，则 $BM$ 的长为____。",
+      "level1_hint": "以 $B$ 为圆心作半径 $AE$ 的圆，它可能碰到正方形的几条边？",
+      "level2_hint": "取 $B=(0,0)$，$A=(0,4),E=(3,0)$，$F$ 在 $x=4$ 或 $y=4$。",
+      "level3_solution": "设 $A=(0,4),B=(0,0),C=(4,0),D=(4,4),E=(3,0)$。有 $AE=5$，所以 $F$ 在圆 $x^2+y^2=25$ 与方框的交点上。靠近 $B$ 的两边均长 $4$，只有 $F=(3,4)$ 或 $(4,3)$。直线 $AE$ 为 $x/3+y/4=1$，设 $M=tF$。第一种给 $2t=1$，所以 $BM=5/2$；第二种给 $(4/3+3/4)t=1$，所以 $BM=12/5$。两交点都在线段 $AE$ 内并且 $0<t<1$。\n编校说明：原题只设一个空，但没有指定 $F$ 所在边，故有两解。",
+      "answer": "$5/2$ 或 $12/5$。",
+      "source_ref": "练习册 · 复习巩固第 3 题 · 印刷第 54 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol4a/lec06/w03.webp",
+      "related_ids": [
+        "v02",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第 4 题 · 等边顶点确定两条对角线性质",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、直角和对角线判定正方形",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知平行四边形 $ABCD$ 中，对角线 $AC,BD$ 相交于点 $O$，$E$ 是 $BD$ 延长线上的点，且 $\\triangle ACE$ 是等边三角形。\n（1）求证：四边形 $ABCD$ 是菱形。\n（2）若 $\\angle AED=2\\angle EAD$，求证：四边形 $ABCD$ 是正方形。",
+      "level1_hint": "等边三角形的顶点 $E$ 到 $A,C$ 的距离相等。",
+      "level2_hint": "第（2）问从 $EO$ 是 $\\triangle ACE$ 的高与角平分线得到 $\\angle AED=30^\\circ$。",
+      "level3_solution": "（1）平行四边形的对角线互相平分，所以 $O$ 为 $AC$ 的中点。又 $EA=EC$，故 $EO$ 垂直平分 $AC$。$E,O$ 同在 $BD$ 所在直线上，故 $BD\\perp AC$，所以 $ABCD$ 为菱形。\n（2）依图 $B,O,D,E$ 依次共线。在等边 $\\triangle ACE$ 中，$EO$ 平分 $\\angle AEC$，故 $\\angle AED=30^\\circ$，由题设得 $\\angle EAD=15^\\circ$。依图 $AD$ 在 $AE,AC$ 之间，故 $\\angle DAO=60^\\circ-15^\\circ=45^\\circ$。直角三角形 $AOD$ 因而等腰，$AO=OD$。两条对角线互相平分且等长，平行四边形也是矩形，结合已证的菱形条件，四边形为正方形。",
+      "answer": "（1）$ABCD$ 是菱形；（2）在新增角度条件下是正方形。",
+      "source_ref": "练习册 · 复习巩固第 4 题 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol4a/lec06/w04.webp",
+      "related_ids": [
+        "h03",
+        "h04",
+        "h18"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第 5 题 · 平方后得到二倍角",
+      "tier": "L1",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "在正方形 $ABCD$ 中，$E$ 为 $BC$ 的中点，$F$ 为 $CD$ 上的点，且 $AF=BC+CF$。求证：$\\angle BAF=2\\angle BAE$。",
+      "level1_hint": "用正方形边长及 $CF$ 表示 $AF$，两边平方。",
+      "level2_hint": "若 $CF=t$、正方形边长为 $s$，则 $AF^2=s^2+(s-t)^2$。",
+      "level3_solution": "设 $s=AB$、$t=CF$，依图 $DF=s-t$。因为 $AF=s+t$，勾股给 $s^2+(s-t)^2=(s+t)^2$，解得 $t=s/4$，故 $DF=3s/4$。沿 $AB$ 的方向看，$AF$ 的正切为 $s/DF=4/3$。又 $E$ 是 $BC$ 中点，$\\tan\\angle BAE=1/2$。其二倍角的正切为 $2(1/2)/(1-1/4)=4/3$。二者均为锐角，故 $\\angle BAF=2\\angle BAE$。",
+      "answer": "$\\angle BAF=2\\angle BAE$。",
+      "source_ref": "练习册 · 复习巩固第 5 题 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol4a/lec06/w05.webp",
+      "related_ids": [
+        "h02",
+        "h06",
+        "h12"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第 6 题 · 一对垂直等长边的投影",
+      "tier": "L1",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如左下图，直线 $l$ 过正方形 $ABCD$ 的顶点 $A$，点 $B,D$ 到直线 $l$ 的距离分别是 $3$ 和 $4$，则正方形的边长为____。",
+      "level1_hint": "将 $l$ 作为横轴，把所给距离转成垂直投影。",
+      "level2_hint": "相邻两边等长垂直，$AB$ 的水平投影长度等于 $AD$ 的垂直投影长度。",
+      "level3_solution": "以过 $A$ 的 $l$ 为横轴。由到轴的距离知 $AB,AD$ 的垂直分量绝对值分别为 $3,4$。正方形邻边等长垂直，故一个向量可由另一个旋转 $90^\\circ$ 得到，因而 $AB$ 的水平分量绝对值是 $4$。由勾股，边长为 $\\sqrt{3^2+4^2}=5$。",
+      "answer": "$5$。",
+      "source_ref": "练习册 · 复习巩固第 6 题 · 印刷第 55 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol4a/lec06/w06.webp",
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固第 7 题 · 四条平行线与正方形的相邻投影",
+      "tier": "L1",
+      "model_tags": [
+        "沿折痕或对角线反射",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，正方形 $ABCD$ 的边长为 $5$，直线 $l_1\\parallel l_2\\parallel l_3\\parallel l_4$，且直线 $l_2$ 和直线 $l_3$ 之间的距离为 $1$，如果正方形 $ABCD$ 的四个顶点分别在这四条直线上，\n（1）证明：$\\triangle AED\\cong\\triangle CFB$；\n（2）求直线 $l_1$ 与 $l_2$ 之间的距离 $h$。",
+      "level1_hint": "先用正方形中心对称配对四条平行线。",
+      "level2_hint": "相邻边 $AD,AB$ 的竖直投影长度是 $h,h+1$。",
+      "level3_solution": "（1）关于正方形中心转 $180^\\circ$，$A$ 映到 $C$，$D$ 映到 $B$，于是 $l_2$ 映到 $l_3$，边 $AB$ 映到 $CD$。图示 $E=AB\\cap l_2,F=CD\\cap l_3$，所以 $E$ 映到 $F$，有 $\\triangle AED\\cong\\triangle CFB$。\n（2）将平行线放水平，$AD$ 的竖直投影长为 $h$，$AB$ 的竖直投影长为 $h+1$。两边垂直且等长，故 $AD$ 的水平投影长为 $h+1$，从而 $h^2+(h+1)^2=25$。整理得 $(h-3)(h+4)=0$，因距离为正，$h=3$。",
+      "answer": "（1）$\\triangle AED\\cong\\triangle CFB$；（2）$h=3$。",
+      "source_ref": "练习册 · 复习巩固第 7 题 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol4a/lec06/w07.webp",
+      "related_ids": [
+        "h08",
+        "h13",
+        "h02"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固第 8 题 · 梯形外作正方形后的中点",
+      "tier": "L1",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图所示，梯形 $ABCD$ 中，$AD\\parallel BC$，分别以两腰 $AB,CD$ 为边向两边作正方形 $ABGE$ 和正方形 $DCHF$，连接 $EF$，设线段 $EF$ 的中点为 $M$。求证：$MA=MD$。",
+      "level1_hint": "只要求 $M$ 的横坐标，不必先求整个点。",
+      "level2_hint": "两条腰旋转生成的外顶点相对于上底两端的横坐标，各向外移动同一个梯形高。",
+      "level3_solution": "让两底水平，$A,D$ 的横坐标分别为 $a,d$，高度均为 $h$。按图把 $AB$ 顺时针转 $90^\\circ$ 得 $AE$，把 $DC$ 逆时针转 $90^\\circ$ 得 $DF$，所以 $E,F$ 的横坐标分别为 $a-h,d+h$。其中点的横坐标是 $(a+d)/2$，恰好落在水平线段 $AD$ 的垂直平分线上。故 $MA=MD$。",
+      "answer": "$MA=MD$。",
+      "source_ref": "练习册 · 复习巩固第 8 题 · 印刷第 56 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol4a/lec06/w08.webp",
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "补充练习第 1 题 · 比较正方形拼板的系数与特例",
+      "tier": "L3",
+      "model_tags": [
+        "折叠、拼合和重叠面积",
+        "从局部数量关系推到整体"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "有 $3$ 张边长为 $a$ 的正方形纸片，$4$ 张边分别为 $a,b$（$b>a$）的矩形纸片，$5$ 张边长为 $b$ 的正方形纸片，从其中取出若干张纸片，每种纸片至少取一张，把取出的这些纸片拼成一个正方形（按原纸进行无空隙、无重叠拼接），则拼成的正方形的边长最长可以为（　　）。A. $a+b$　B. $2a+b$　C. $3a+b$　D. $a+2b$。",
+      "level1_hint": "把每条大正方形边拆成一段 $a$、两段 $b$，画成三乘三的分块。",
+      "level2_hint": "面积系数可处理一般字母模型；若 $a,b$ 有特殊倍数关系，还需检验是否存在另一种拼法。",
+      "level3_solution": "按字母分块的通用读法，把两条相邻边都分成 $a,b,b$，横竖分割所得是 $1$ 张 $a^2$、$4$ 张 $ab$、$4$ 张 $b^2$，符合数量且每类都用到，故 $a+2b$ 总能拼成。若要求用一般比例成立的字母恒等式，边长 $2a+b$ 需要 $4$ 张 $a^2$，$3a+b$ 需要 $9$ 张 $a^2$ 及 $6$ 张 $ab$，超出供给；$a+b$ 比 $a+2b$ 短，因此通用读法选 D。\n编校说明：按原题只要求 $b>a$，特定比例下可以有更大的拼法。例如 $a=2,b=3$，将 $9\\times9$ 分成左边宽 $6$、右边宽 $3$ 两条。右条放三块 $3\\times3$；左条以高度 $2,2,2,3$ 分为四层，第一层放三个 $2\\times2$，第二、三层各放两个 $3\\times2$，末层放两个 $3\\times3$。恰用 $3,4,5$ 张，边长 $9=3a+b$ 大于 $a+2b=8$。且已用尽总面积 $81$，所以该比例下选 C 并达到真正最大值。又如 $a=1,b=10$，总可用面积为 $543$，大正方形边长为整数且至多 $23$。若边长为 $22$ 或 $23$，面积个位分别为 $4$ 或 $9$，而用掉的 $1\\times1$ 小方片最多 $3$ 张、其它片面积都能被 $10$ 整除，两种面积均不可达，故此时最大边长为 $21=a+2b$。原题未限制比例，答案依比例而异。",
+      "answer": "通用字母分块选 D，$a+2b$。若仅按 $b>a$ 的字面条件，答案不唯一，例如 $a=2,b=3$ 时选 C。",
+      "source_ref": "练习册 · 补充练习第 1 题 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol4a/lec06/w09.webp",
+      "related_ids": [
+        "h01",
+        "h04",
+        "h06"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第 2 题 · 逐层缩半的行走距离",
+      "tier": "L3",
+      "model_tags": [
+        "从局部数量关系推到整体",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，是由两个正方形组成的长方形花坛 $ABCD$，小明从点 $A$ 沿着花坛间小路走到长边中点 $O$，再从中点 $O$ 走到正方形 $OCDF$ 的中心 $O_1$，再从中心 $O_1$ 走到正方形 $O_1GFH$ 的中心 $O_2$，又从中心 $O_2$ 走到正方形 $O_2IHJ$ 的中心 $O_3$，再从 $O_3$ 走到正方形 $O_3KJP$ 的中心 $O_4$，一共走了 $31\\sqrt2\\mathrm m$，则长方形花坛 $ABCD$ 的周长是（　　）。A. $36\\mathrm m$　B. $48\\mathrm m$　C. $60\\mathrm m$　D. $96\\mathrm m$。",
+      "level1_hint": "每次都是从当层正方形的一个顶点走到中心。",
+      "level2_hint": "设外层方块边长为 $s$，比较图中第一个距离与后续四个距离的公比。",
+      "level3_solution": "设两个大正方形各边长 $s$。$AO$ 是大正方形的对角线，长 $s\\sqrt2$。从 $O$ 到 $O_1$ 是从一个顶点到中心，长 $s\\sqrt2/2$。随后每个正方形边长是前一个的一半，因此 $O_1O_2,O_2O_3,O_3O_4$ 依次为 $s\\sqrt2/4,s\\sqrt2/8,s\\sqrt2/16$。总路程为 $s\\sqrt2(1+1/2+1/4+1/8+1/16)=31s\\sqrt2/16$，所以 $s=16\\mathrm m$。矩形边长 $2s,s$，周长 $6s=96\\mathrm m$，选 D。",
+      "answer": "D，$96\\mathrm m$。",
+      "source_ref": "练习册 · 补充练习第 2 题 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol4a/lec06/w10.webp",
+      "related_ids": [
+        "v02",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第 3 题 · 边长固定的内接等边三角形",
+      "tier": "L3",
+      "model_tags": [
+        "用等边、直角和对角线判定正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "在正方形 $ABCD$ 中，$E,F$ 两点分别是 $BC,CD$ 边上的点，若 $\\triangle AEF$ 是边长为 $\\sqrt2$ 的等边三角形，则正方形 $ABCD$ 的边长是（　　）。A. $\\dfrac{\\sqrt3+1}{2}$　B. $\\dfrac{\\sqrt2+\\sqrt3}{2}$　C. $2$　D. $\\dfrac{\\sqrt3-1}{2}$。",
+      "level1_hint": "两个从 $A$ 出发的等长向量各有一个分量等于正方形边长。",
+      "level2_hint": "先由 $AE=AF$ 得 $BE=DF$，再用 $EF=\\sqrt2$ 还原另一段。",
+      "level3_solution": "设正方形边长为 $s$，取 $A=(0,s),B=(0,0),C=(s,0),D=(s,s)$，记 $E=(t,0),F=(s,y)$。由 $AE^2=AF^2$ 有 $t^2+s^2=s^2+(s-y)^2$，且 $t,s-y\\ge0$，故 $s-y=t$。于是 $EF=\\sqrt2(s-t)$，由 $EF=\\sqrt2$ 得 $s-t=1$。再由 $AE^2=2$ 得 $s^2+(s-1)^2=2$。二次方程的两根为 $(1\\pm\\sqrt3)/2$，负根舍去。正根使 $t=s-1>0$，满足边内条件，故选 A。",
+      "answer": "A，$(\\sqrt3+1)/2$。",
+      "source_ref": "练习册 · 补充练习第 3 题 · 印刷第 57 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol4a/lec06/w11.webp",
+      "related_ids": [
+        "h18",
+        "h03",
+        "h04"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "补充练习第 4 题 · 延长四边后面积逐层乘五",
+      "tier": "L3",
+      "model_tags": [
+        "从局部数量关系推到整体",
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图 1，已知小正方形 $ABCD$ 的面积为 $1$，把它的各边延长一倍得到新正方形 $A_1B_1C_1D_1$；把正方形 $A_1B_1C_1D_1$ 边长按原法延长一倍得到新正方形 $A_2B_2C_2D_2$（如图 2）；以此下去……，则正方形 $A_4B_4C_4D_4$ 的面积为____。",
+      "level1_hint": "新边由原正方形边长的两个垂直分量决定。",
+      "level2_hint": "原边长为 $s$ 时，新边的分量长度是 $2s,s$。每次面积乘多少？",
+      "level3_solution": "按图取 $A=(0,0),B=(s,0),C=(s,s),D=(0,s)$。延长后 $A_1=(0,-s),B_1=(2s,0),C_1=(s,2s),D_1=(-s,s)$。新边向量依序为 $(2s,s),(-s,2s),(-2s,-s),(s,-2s)$，相邻转 $90^\\circ$，故新图确为正方形，边长平方为 $5s^2$。该规律与缩放、转动无关，四次迭代后面积 $1\\cdot5^4=625$。",
+      "answer": "$625$。",
+      "source_ref": "练习册 · 补充练习第 4 题 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol4a/lec06/w12.webp",
+      "related_ids": [
+        "v02",
+        "h05",
+        "h07"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "补充练习第 5 题 · 两次翻折的面积及位置分类",
+      "tier": "L3",
+      "model_tags": [
+        "沿折痕或对角线反射",
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "正方形 $ABCD$ 的边长为 $4$，点 $P$ 是 $BC$ 边上的动点，点 $E$ 在 $AB$ 边上，且 $\\angle EPB=60^\\circ$，沿 $PE$ 翻折 $\\triangle EBP$ 得到 $\\triangle EB'P$。$F$ 是 $CD$ 边上一点，沿 $PF$ 翻折 $\\triangle FCP$ 得到 $\\triangle FC'P$，使点 $C'$ 落在射线 $PB'$ 上。\n（1）如图，当 $BP=1$ 时，四边形 $EB'FC'$ 的面积为____；\n（2）若 $BP=m$，则四边形 $EB'FC'$ 的面积为____（要求：用含 $m$ 的代数式表示，并写出 $m$ 的取值范围）。",
+      "level1_hint": "两次反射都将原底边的射线送到同一条射线上，先求两条折痕的角度。",
+      "level2_hint": "沿公共射线 $PB'$ 取底边 $B'C'$；两垂距分别等于第一、第二次翻折前的哪两条边？",
+      "level3_solution": "（1）当 $BP=1$，因 $\\angle EPB=60^\\circ$，故 $BE=\\sqrt3$。射线 $PB$ 关于 $PE$ 的像 $PB'$ 与正向 $PC$ 夹 $60^\\circ$，所以把 $PC$ 送到同一射线的折痕 $PF$ 与 $PC$ 夹 $30^\\circ$。因此 $CF=3\\tan30^\\circ=\\sqrt3$。翻折的直角给 $EB'\\perp PB'$、$FC'\\perp PB'$，且 $E,F$ 分别在公共射线直线的两侧。$PB'=PB=1,PC'=PC=3$，所以 $B'C'=2$。以 $B'C'$ 为公共底，两三角形面积和为 $2(\\sqrt3+\\sqrt3)/2=2\\sqrt3$。\n（2）一般地 $BE=\\sqrt3m$，$CF=(4-m)/\\sqrt3$，$B'C'=|(4-m)-m|=|4-2m|$。说明两顶点仍在直线两侧：取过 $P$ 且沿射线 $PB'$ 的单位方向 $u=(1/2,\\sqrt3/2)$，从 $P$ 到 $E,F$ 的法向投影分别为 $\\sqrt3m$ 和 $-(4-m)/\\sqrt3$，一正一负。因此面积为\n$\\frac12|4-2m|\\bigl(\\sqrt3m+(4-m)/\\sqrt3\\bigr)=\\frac{2|4-m^2|}{\\sqrt3}$。\n由 $E$ 在边上，须 $0<m\\le4/\\sqrt3$，此时 $F$ 也在边内。$m=2$ 时 $B'=C'$，不成四边形，故须排除。\n编校说明：原图画的是 $B'$ 先于 $C'$，即 $0<m<2$，这时面积为 $2(4-m^2)/\\sqrt3$。原文仅要求 $C'$ 落在射线上，并未排除反向点序，所以还保留 $2<m\\le4/\\sqrt3$。",
+      "answer": "（1）$2\\sqrt3$；（2）$2|4-m^2|/\\sqrt3$，其中 $0<m\\le4/\\sqrt3$ 且 $m\\ne2$。",
+      "source_ref": "练习册 · 补充练习第 5 题 · 印刷第 58 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol4a/lec06/w13.webp",
+      "related_ids": [
+        "h08",
+        "h13",
+        "h06"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "补充练习第 6 题 · 拼图中同一条边的两次对应",
+      "tier": "L3",
+      "model_tags": [
+        "折叠、拼合和重叠面积",
+        "从局部数量关系推到整体"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "图 2 中的这四块纸板形成一个“链条”，当它们向左边合拢时，就能成为一个等边三角形（如图 1）；当它们向右合拢时，就能成为一个正方形（如图 3）。如果 $a=2.2,b=2.1$，那么 $c$ 的长为____。",
+      "level1_hint": "先认出黑色小三角形的最长边在图 1 与图 3 中的位置。",
+      "level2_hint": "图 3 中 $a,b$ 首尾相接，正好拼成黑块的最长边；再找图 1 中用两条 $c$ 拼成的边。",
+      "level3_solution": "图 3 中，纸片 1、3 上分别标为 $a,b$ 的短边左右相接，共同贴着黑色三角形在正方形内的斜边，故这条黑边长 $a+b$。图 1 中，这同一条黑边与 $a,b$ 并列构成等边三角形的上边，故大三角形的边长为 $2(a+b)$。再看图 3：纸片 2 标为 $c$ 的边贴着纸片 1 的长边，两条等长。转成图 1 时，这两条边首尾相接，组成等边三角形从上方右端到下方顶点的整条边，故边长也是 $2c$。所以 $c=a+b=2.2+2.1=4.3$。",
+      "answer": "$4.3$。",
+      "source_ref": "练习册 · 补充练习第 6 题 · 印刷第 59 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4a/lec06/w14.webp",
+      "related_ids": [
+        "h01",
+        "h04",
+        "h06"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "补充练习第 7 题 · 中点交线产生三四五直角三角形",
+      "tier": "L3",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "从局部数量关系推到整体"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，在正方形 $ABCD$ 中，$AB=5\\mathrm{cm}$，$E$ 是 $AB$ 的中点，$F$ 是 $BC$ 的中点，$CE$ 与 $DF$ 交于 $M$，连接 $AM$，求线段 $AM$ 的长。",
+      "level1_hint": "取 $B$ 为坐标原点，从两个边中点写出直线斜率。",
+      "level2_hint": "分别写 $CE$ 和 $DF$ 的一次方程，解出 $M$ 后用勾股。",
+      "level3_solution": "取 $B=(0,0),A=(0,5),C=(5,0),D=(5,5)$，则 $E=(0,5/2),F=(5/2,0)$。直线 $CE$ 的方程为 $y=5/2-x/2$，直线 $DF$ 为 $y=2x-5$。联立得 $x=3,y=1$，所以 $AM=\\sqrt{(3-0)^2+(1-5)^2}=5\\mathrm{cm}$。",
+      "answer": "$5\\mathrm{cm}$。",
+      "source_ref": "练习册 · 补充练习第 7 题 · 印刷第 59 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4a/lec06/w15.webp",
+      "related_ids": [
+        "h02",
+        "h05",
+        "h06"
+      ]
+    },
+    {
+      "id": "w16",
+      "title": "补充练习第 8 题 · 外角平分线上的折线平移恒等式",
+      "tier": "L3",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "用等腰、平角和半角追角",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "数学课上，张老师出示了问题：如图 1，四边形 $ABCD$ 是正方形，点 $E$ 是边 $BC$ 的中点，$\\angle AEF=90^\\circ$，且 $EF$ 交正方形外角 $\\angle DCG$ 的角平分线 $CF$ 于点 $F$，求证：$AE=EF$。经过思考，小明展示了一种正确的解题思路：取 $AB$ 的中点 $M$，连接 $ME$，则 $AM=EC$，易证 $\\triangle AME\\cong\\triangle ECF$，所以 $AE=EF$。在此基础上，同学们作了进一步的研究：\n（1）小颖提出：如图 2，如果把“点 $E$ 是边 $BC$ 的中点”改为“点 $E$ 是边 $BC$ 上（除 $B,C$ 外）的任意一点”，其它条件不变，那么结论“$AE=EF$”仍然成立。你认为小颖的观点正确吗？如果正确，写出证明过程；如果不正确，请说明理由。\n（2）小华提出：如图 3，点 $E$ 是 $BC$ 的延长线上（除 $C$ 点外）的任意一点，其它条件不变，结论“$AE=EF$”仍然成立。你认为小华的观点正确吗？如果正确，写出证明过程；如果不正确，请说明理由。",
+      "level1_hint": "先写出角平分线和垂线的方程，再判断点 $E$ 的范围是否改变交点的计算。",
+      "level2_hint": "以 $BC$ 为横轴，$AB$ 为纵轴，设 $E=(t,0)$。$EF$ 沿 $(s,t)$，而 $CF$ 所在直线是 $y=x-s$。",
+      "level3_solution": "（1）正确。取 $B=(0,0),C=(s,0),A=(0,s)$，$E=(t,0)$ 且 $0<t<s$。图中 $CG$ 向右，外角 $\\angle DCG$ 为直角，故 $CF$ 所在直线为 $y=x-s$。因 $AE$ 方向是 $(t,-s)$，与它垂直的直线过 $E$ 可写为 $F=(t+s\\lambda,t\\lambda)$。代入 $y=x-s$ 得 $(t-s)\\lambda=t-s$；因 $t\\ne s$，故 $\\lambda=1$。因此 $F=(t+s,t)$，且 $t>0$ 确保在角平分线射线上。于是 $EF=\\sqrt{s^2+t^2}=AE$。原题的 $t=s/2$ 也在此证明范围内。\n（2）正确。按图 3 取 $E$ 在过 $C$ 的延长线上，故 $t>s$，仍可除以 $t-s$，得到同一个 $F=(t+s,t)$，于是 $AE=EF$。若 $E=C$，两线重合，$F$ 无法由交点唯一确定，这正是题中排除的边界。",
+      "answer": "（1）小颖正确，$AE=EF$；（2）小华正确，$AE=EF$。",
+      "source_ref": "练习册 · 补充练习第 8 题 · 印刷第 60 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol4a/lec06/w16.webp",
+      "related_ids": [
+        "h13",
+        "h02",
+        "h05"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "正交边在平行线间的投影",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系",
+        "折叠、拼合和重叠面积"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "正方形三个相邻顶点 $A,B,C$ 分别在三条平行直线上。$A$ 到过 $B$ 的直线距离为 $4$，$C$ 到过 $B$ 的直线距离为 $6$。求正方形面积。",
+      "level1_hint": "视平行线为水平，找相邻边的垂直投影。",
+      "level2_hint": "垂直等长向量的横、纵投影长度互换，点在线哪一侧不改变平方。",
+      "level3_solution": "两相邻边 $AB,BC$ 的竖直分量绝对值分别为 $4,6$。因正方形邻边等长垂直，$AB$ 的横分量绝对值为 $6$。于是正方形的面积为 $AB^2=4^2+6^2=52$。即使两个顶点在同一侧，分量的符号变化也不影响面积。",
+      "answer": "$52$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h07",
+        "h14",
+        "h15"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "任意一层的新正方形面积",
+      "tier": "L2",
+      "model_tags": [
+        "从局部数量关系推到整体",
+        "九十度旋转与外作正方形"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "按照讲义把正方形各边循序外延一倍的方式，每次连接四个外延端点。初始正方形边长 $2$，连续三次后面积是多少？",
+      "level1_hint": "先求一次操作后面积的倍率。",
+      "level2_hint": "新边由原边长的两倍和一倍构成两个直角分量。",
+      "level3_solution": "若旧边长为 $s$，沿旧坐标方向观察，新边的两个垂直分量为 $2s,s$，故新边平方为 $5s^2$。每次面积都乘 $5$。初始面积为 $4$，三次后为 $4\\cdot 5^3=500$。",
+      "answer": "$500$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "w12",
+        "w03",
+        "w09"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "读取外作点中点的恒定竖移",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "给定 $B=(0,0),C=(6,0),A=(1,2)$。令 $\\overrightarrow{AX}$ 为 $\\overrightarrow{AB}$ 顺时针转 $90^\\circ$ 的结果，$\\overrightarrow{AY}$ 为 $\\overrightarrow{AC}$ 逆时针转 $90^\\circ$ 的结果。求 $XY$ 的中点 $P$。",
+      "level1_hint": "从 $A$ 到 $P$ 的向量是两条旋转向量的平均。",
+      "level2_hint": "先合并旋转算子，内部变成 $\\overrightarrow{BC}$。",
+      "level3_solution": "令 $R$ 是逆时针旋转 $90^\\circ$。于是 $\\overrightarrow{AP}=(-R\\overrightarrow{AB}+R\\overrightarrow{AC})/2=R\\overrightarrow{BC}/2$。由于 $\\overrightarrow{BC}=(6,0)$，故 $\\overrightarrow{AP}=(0,3)$，所以 $P=(1,2)+(0,3)=(1,5)$。",
+      "answer": "$P=(1,5)$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "平行上底对称点的反推",
+      "tier": "L2",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "梯形的上底长度为 $4$，高为 $3$。分别向两腰外作正方形，记两座正方形从上底的端点向外伸出的邻点为 $E,F$。若 $l$ 是上底的垂直平分线，求 $E,F$ 各到 $l$ 的距离。",
+      "level1_hint": "两座外方形从上底端点延伸时，其横移长度都等于梯形的高。",
+      "level2_hint": "上底端点到 $l$ 各距 $2$，再加向外的平移分量。",
+      "level3_solution": "将上底放水平，垂直平分线 $l$ 为竖线。外作方形使从上底端点到 $E,F$ 的向量各与一腰垂直等长，所以横向分量绝对值为腰的竖向投影，即高 $3$，且二者分别朝外。原两端点距 $l$ 各 $2$，因此两新点到 $l$ 都是 $2+3=5$。",
+      "answer": "两者都为 $5$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h07",
+        "h10"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "固定旋转差向量下的面积判断",
+      "tier": "L3",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "设 $B=(0,0),C=(8,0)$，点 $A$ 在直线 $BC$ 上方且距它为 $5$。令 $AX$ 是 $AB$ 顺时针转 $90^\\circ$ 的向量，$AY$ 是 $AC$ 逆时针转 $90^\\circ$ 的向量，$P$ 为 $XY$ 的中点。求 $\\triangle BCP$ 的面积，并说明它是否随 $A$ 水平移动而变。",
+      "level1_hint": "只需要求出 $P$ 到横轴的高度。",
+      "level2_hint": "先用 $\\overrightarrow{AP}=R\\overrightarrow{BC}/2$。向上位移四个单位。",
+      "level3_solution": "取 $A=(t,5)$。因 $P$ 是两条相反方向旋转得到的端点的中点，$\\overrightarrow{AP}=R(\\overrightarrow{AC}-\\overrightarrow{AB})/2=R(8,0)/2=(0,4)$。所以 $P=(t,9)$，到水平边 $BC$ 的垂距恒为 $9$。面积为 $8\\cdot9/2=36$，与任意横坐标 $t$ 无关。",
+      "answer": "面积恒为 $36$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h07",
+        "h14",
+        "h15"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "所有正方形和矩形的方向平方和",
+      "tier": "L4",
+      "model_tags": [
+        "用正交分量建立坐标关系",
+        "九十度旋转与外作正方形",
+        "用等边、直角和对角线判定正方形"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "设矩形的边长为 $a,b>0$。过中心取任一直线 $l$，记四顶点到 $l$ 的距离平方和为 $T$。（1）求 $T$ 的取值范围。（2）证明 $T$ 不随 $l$ 的方向改变当且仅当该矩形是正方形。",
+      "level1_hint": "把中心取为原点，令直线的单位法向量为 $(u,v)$。",
+      "level2_hint": "先将四个投影的平方相加，最后用 $u^2+v^2=1$。",
+      "level3_solution": "（1）四个顶点为 $(\\pm a/2,\\pm b/2)$，设 $l$ 的单位法向量为 $(u,v)$。每个顶点的距离平方为 $(xu+yv)^2$，四项相加时交叉项抵消，得 $T=a^2u^2+b^2v^2$。由 $u^2+v^2=1$，这是两个平方的加权平均。权重 $u^2$ 能遍历 $[0,1]$，所以取值为整个闭区间 $[\\min(a^2,b^2),\\max(a^2,b^2)]$，端点由平行于两组边的直线取得。\n（2）若 $a=b$，区间缩为一点；若方向怎么选都相同，则比较法向量 $(1,0)$ 和 $(0,1)$ 得 $a^2=b^2$。因 $a,b>0$，所以 $a=b$，矩形为正方形。",
+      "answer": "（1）$[\\min(a^2,b^2),\\max(a^2,b^2)]$；（2）当且仅当 $a=b$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h18",
+        "h05",
+        "h07"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "任意三角形三条中线可组成新三角形",
+      "tier": "L4",
+      "model_tags": [
+        "九十度旋转与外作正方形",
+        "折叠、拼合和重叠面积",
+        "用正交分量建立坐标关系"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "在非退化三角形 $ABC$ 中，三条中线长为 $m_a,m_b,m_c$。（1）证明可以用这三个长度作一个非退化三角形。（2）求新三角形与原三角形的面积之比。",
+      "level1_hint": "用从各顶点指向对边中点的向量表示三条中线。",
+      "level2_hint": "这三个向量首尾相接能否闭合？要证明不共线，并计算两个相邻向量的行列式。",
+      "level3_solution": "（1）取 $A$ 为原点，$b,c$ 分别为 $B,C$ 的位置向量。三个中线向量为 $(b+c)/2,(c-2b)/2,(b-2c)/2$。三者相加为零，可以依次首尾相接成为闭合三角形。后两者的行列式为 $3\\det(b,c)/4$，由原三角形非退化知它非零，所以新三角形也非退化。\n（2）新三角形面积为上述行列式绝对值的一半，即 $3|\\det(b,c)|/8$。原三角形面积为 $|\\det(b,c)|/2$，所以面积比为 $3:4$。",
+      "answer": "（1）可以；（2）新三角形与原三角形的面积比为 $3:4$。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h07",
+        "h14",
+        "h15"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "用等边、直角和对角线判定正方形",
+      "when": "图形已有矩形、菱形或平行四边形结构时。",
+      "content": "先把已有结构证实，再瞄准缺失的性质。矩形补邻边相等或对角线垂直，菱形补一个直角或等对角线。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h18",
+        "w04",
+        "w11",
+        "c01"
+      ]
+    },
+    {
+      "title": "九十度旋转与外作正方形",
+      "when": "图中有两条相邻边、从同一角外作正方形或两组对称点时。",
+      "content": "写出旋转方向，配对对应向量。九十度使横纵分量互换并改变一个符号，知道正负才可确定对应点。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h05",
+        "h07",
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "h14",
+        "h15",
+        "h16",
+        "h17",
+        "h18",
+        "w02",
+        "w06",
+        "w08",
+        "w12",
+        "w16",
+        "v01",
+        "v02",
+        "e11",
+        "e12",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "用等腰、平角和半角追角",
+      "when": "含等边三角形、角度倍数或特殊斜率时。",
+      "content": "用等边、等腰条件先标角。斜率法求角须结合象限、锐钝与边界；有两种方向时用点序筛选。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h06",
+        "h12",
+        "h13",
+        "w01",
+        "w04",
+        "w05",
+        "w16"
+      ]
+    },
+    {
+      "title": "折叠、拼合和重叠面积",
+      "when": "图中有剪拼或面积不变量时。",
+      "content": "保留折叠和剪拼前后的边对应。把重叠区域写成若干三角形或大图形减缺口；不要只凭示意图比例确定面积。",
+      "question_ids": [
+        "h01",
+        "h04",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h14",
+        "h15",
+        "w09",
+        "w13",
+        "w14",
+        "v01",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "用正交分量建立坐标关系",
+      "when": "平行线、垂足、中点或平方长度出现时。",
+      "content": "沿方便的边或平行线取直角坐标，用点积判垂直、用距离平方判等长。垂足或交点可能落在延长线上。",
+      "question_ids": [
+        "h02",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h11",
+        "h12",
+        "h13",
+        "h14",
+        "h15",
+        "h16",
+        "h17",
+        "h18",
+        "w02",
+        "w03",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w15",
+        "w16",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "沿折痕或对角线反射",
+      "when": "相同的线段或角从同一条对角线两侧出现时。",
+      "content": "确定对称轴、固定点和像；有向射线的方向角关于轴对称，线段长度、角度与垂直关系不变。",
+      "question_ids": [
+        "h08",
+        "h13",
+        "w01",
+        "w07",
+        "w13"
+      ]
+    },
+    {
+      "title": "从局部数量关系推到整体",
+      "when": "连续套合正方形、逐层延长或按边分块时。",
+      "content": "先找每一步的面积倍率、距离倍率或拼块条件，再计算有限和；对所得最值给出实际可行的构造。",
+      "question_ids": [
+        "w03",
+        "w09",
+        "w10",
+        "w12",
+        "w14",
+        "w15",
+        "v02"
+      ]
+    }
+  ]
+}

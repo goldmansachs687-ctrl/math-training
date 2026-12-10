@@ -1,0 +1,1502 @@
+{
+  "id": "lec05",
+  "title": "矩形、菱形",
+  "handout_summary": [
+    {
+      "title": "用直角或等长对角线判定矩形",
+      "content": "先确认对角线能互相平分，或两组对边分别平行；然后用一个直角或对角线相等把平行四边形认作矩形。"
+    },
+    {
+      "title": "用等边、角平分和垂直对角线判定菱形",
+      "content": "把角平分与平行结合，构造等腰三角形；或从对角线交点得到直角小三角形。先确认平行四边形条件。"
+    },
+    {
+      "title": "分解对角线与直角三角形",
+      "content": "利用矩形对角线等长、菱形两对角线垂直且互相平分，标出需要的一半后使用勾股、角度或面积。"
+    },
+    {
+      "title": "用面积分割寻找不变量",
+      "content": "把大图形拆成若干三角形，以固定边或对角线为底。比较小三角形的面积和，并检查底与高的方向。"
+    },
+    {
+      "title": "翻折与中心对称",
+      "content": "标明固定点和互换点。折叠是轴对称，平行四边形的交点给中心对称；用相等的对应角、长度和共线次序核对。"
+    },
+    {
+      "title": "用坐标比较方向或距离平方",
+      "content": "选边作坐标轴，写出点和向量。等距可比较平方，垂直可用点积，角度可由两分量的比值确定。"
+    },
+    {
+      "title": "追踪补角与等腰三角形",
+      "content": "把底角、相等角、直角拆到所求角的两侧。若方向可能在两侧，先列候选再按线段和点的位置筛选。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-overview",
+      "book": "workbook",
+      "title": "练习册原版导览",
+      "sections": [
+        {
+          "id": "workbook-title",
+          "title": "练习册题扉",
+          "blocks": [
+            {
+              "page": 48,
+              "image_path": "./assets/images/vol4a/lec05/workbook-title.webp",
+              "caption": "练习册题扉"
+            },
+            {
+              "page": 48,
+              "text": "第 5 讲 · 矩形和菱形"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 59,
+          "image_path": "./assets/images/vol4a/lec05/map01.webp",
+          "caption": "讲义第 05 讲讲次题扉与知识互联网"
+        },
+        {
+          "page": 59,
+          "text": "第 5 讲 · 矩形和菱形\n矩形和菱形分为矩形的性质和判定、菱形的性质和判定。"
+        }
+      ]
+    },
+    {
+      "id": "guide01",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　矩形的性质与判定",
+      "blocks": [
+        {
+          "page": 60,
+          "text": "思维探究训练\n知识导航\n一、定义\n有一个角是直角的平行四边形是矩形。\n二、性质\n矩形除具有平行四边形的一切性质外，还具有如下性质：性质 1：矩形的四个内角都相等，且为 $90^\\circ$。性质 2：矩形的两条对角线相等。性质 3：矩形是轴对称图形，对称轴是一组对边中点的连线所在的直线。另外，由矩形的性质可以得出：直角三角形斜边上的中线等于斜边的一半。\n三、判定\n（1）有一个角是直角的平行四边形是矩形；\n（2）对角线相等的平行四边形是矩形；\n（3）有三个角是 $90^\\circ$ 的四边形是矩形。\n* 另外，存在一点到两对对顶点的距离的平方和相等的平行四边形是矩形。"
+        },
+        {
+          "page": 60,
+          "image_path": "./assets/images/vol4a/lec05/guide01.webp",
+          "caption": "原书矩形定义、性质和判定"
+        },
+        {
+          "page": 60,
+          "note": "编校说明：末项指 $PA^2+PC^2=PB^2+PD^2$。一般矩形两条对边中点连线都是对称轴，正方形还具有两条对角线对称轴。"
+        }
+      ]
+    },
+    {
+      "id": "guide02",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　菱形的性质与判定",
+      "blocks": [
+        {
+          "page": 64,
+          "text": "思维探究训练\n知识导航\n一、定义\n有一组邻边相等的平行四边形是菱形。\n二、性质\n菱形除具有平行四边形的一切性质外，还具有下述性质：\n性质 1：菱形的四条边相等。\n性质 2：菱形的对角线互相垂直平分。\n性质 3：菱形的对角线平分一组对角。\n性质 4：菱形是轴对称图形，对称轴是两条对角线所在直线。\n另外，菱形的面积除了可以用平行四边形面积的求法外，还可以用对角线乘积的一半来计算。\n三、判定\n（1）有一组邻边相等的平行四边形是菱形。\n（2）两条对角线互相垂直的平行四边形是菱形。\n（3）四条边相等的四边形是菱形。"
+        },
+        {
+          "page": 64,
+          "image_path": "./assets/images/vol4a/lec05/guide02.webp",
+          "caption": "原书菱形定义、性质和判定"
+        },
+        {
+          "page": 64,
+          "note": "编校说明：此处原书再次印为“板块一”，保留原编号。每条对角线平分它经过的一组对角；正方形还有两条对边中点连线对称轴。"
+        }
+      ]
+    },
+    {
+      "id": "reading01",
+      "book": "handout",
+      "kind": "reading",
+      "title": "宽屏幕为何是 16∶9",
+      "blocks": [
+        {
+          "page": 69,
+          "text": "现代，人们每天最常看到的都是屏幕，各式各样的屏幕，计算机屏幕、手机屏幕、捷运站的数字广告屏幕等等。如今主流的屏幕比例是 $16:9$。根据数据显示，人类眼睛向上与向下的视角各是 60 度与 75 度，水平向外的视角则高达 95 度。因此屏幕才进化成符合视觉的宽屏幕设计。此外，重要的信息大多在同个水平面，比起上下左右等比例加大，增加左右宽度，更能有效率地提升单位面积的信息量。\n不过，关于宽屏幕的由来，还有另一种比较偏阴谋论的说法。所谓的屏幕尺寸是指屏幕的对角线长度。要计算 $4:3$ 的 21 寸屏幕面积，可以假设三边边长各是 $4x,3x$，刚好是学校课本里最受欢迎的 $(3,4,5)$ 直角三角形，对角线即是 $5x=21$ 寸，$x=4.2$ 寸，可求得面积 $12x^2=211.7$ 平方英寸。用一样的方式可以求得 $16:9$ 的 21 寸屏幕面积是 188.4 平方英寸。同样标示 21 寸的屏幕，却因为换了个比例，顿时少了 $11\\%$ 的面积！\n从 $4:3$ 变成 $16:9$ 究竟是视觉考虑还是成本考虑，亦或两者皆是，两者皆非，我们无法从中得知。但可以确定的是，如今 $4:3$ 已经消失，$16:9$ 的宽屏幕尺寸即将一统江湖。\n宽屏幕很合理，但如果各种“比例”有知觉，他们一定忿忿不平，毕竟在比例的国度里，有更多知名的前辈，好比希腊建筑最爱的 1.618 黄金比例，伊斯兰建筑最常用的 2.414 白银比例。\n这一切，都要从屏幕比例的大战说起。1930 年初，好莱坞拍摄电影时采用了伟大发明家爱迪生团队所制定的 $4:3$ 比例，我们并不知道他当初为何使用这个比例，或许是技术上，或许是爱迪生的数学课本里也有很多 $(3,4,5)$ 正三角形，让他爱上这个比例。\n$4:3$ 比例问世后，不管是家里的电视，或电影院的大屏幕都采用这个比例。然而，电影院的老板发现他们必须提供一些特别的体验，才能让观众付钱进戏院。他们将脑筋动到宽屏幕上，推出各式各样的宽屏幕比例，带给观众不同于电视的视觉飨宴，其中最成功的比例是 $2.35:1$。于是，很长一段时间这 $4:3$ 与 $2.35:1$ 并存，各自有各自的一片发展空间。\n直到我们的生活中又多了计算机，电视里多了专门拨放电影的有线电影台，问题开始浮出水面。如果各位跟我差不多年纪，应该会有印象，小时候转到影片台，偶尔会看到那种让你以为屏幕坏掉，上下两大片黑色，只有中间小小一块有画面，那就是用 $4:3$ 电视看 $2.35:1$ 比例电影的下场。\n这时，$16:9$ 的屏幕跃上了屏幕比例的舞台，因为它能最有效率地显示 $4:3$ 与 $2.35:1$ 这两种不同比例的影片。用数学术语来说就是：$16:9$ 是能包含等面积的 $4:3$ 与 $2.35:1$ 的两个长方形下，最小长方形的长宽比。\n原本是 $4:3$ 与 $2.35:1$ 的屏幕比例战争，最后却不是由其中一方获胜，而是一开始默默无名的 $16:9$ 统一了屏幕比例。这则故事告诉我们，成功的关键，有时不在于谁最优秀、谁先发制人，而在于谁最懂得兼容并蓄，让每个人都有发挥的机会，就能把握住时机，趁势而起。"
+        },
+        {
+          "page": 69,
+          "image_path": "./assets/images/vol4a/lec05/reading01.webp",
+          "caption": "原书讲读《宽屏幕为何是 16∶9》"
+        },
+        {
+          "page": 69,
+          "note": "编校说明：原书后段的“$(3,4,5)$ 正三角形”应为直角三角形；“三边边长各是 $4x,3x$”指屏幕的长、宽两边。两等面积矩形均横放，以包络的最大宽、最大高组成最小矩形时，长宽比精确值为 $\\sqrt{(4/3)\\cdot2.35}$，约为 $1.770$；$16/9\\approx1.778$ 是接近的设计比例。原书市场与历史表述按刊印原文保留。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "60–66",
+        "count": 12,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10",
+          "h11",
+          "h12"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "67–68",
+        "count": 5,
+        "question_ids": [
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "49–51",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "52–54",
+        "count": 6,
+        "question_ids": [
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 59,
+        "last_page": 70,
+        "pages": [
+          {
+            "page": 59,
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ]
+          },
+          {
+            "page": 60,
+            "kinds": [
+              "板块一　矩形的性质与判定",
+              "例题"
+            ],
+            "description": "板块一　矩形的性质与判定；例题",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide01"
+            ]
+          },
+          {
+            "page": 61,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "板块一　菱形的性质与判定",
+              "例题"
+            ],
+            "description": "板块一　菱形的性质与判定；例题",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": [
+              "guide02"
+            ]
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例题",
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h13",
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 68,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展",
+            "question_ids": [
+              "h15",
+              "h16",
+              "h17"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 69,
+            "kinds": [
+              "宽屏幕为何是 16∶9"
+            ],
+            "description": "宽屏幕为何是 16∶9",
+            "question_ids": [],
+            "content_ids": [
+              "reading01"
+            ]
+          },
+          {
+            "page": 70,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "本讲学习笔记留白页，无正文与题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 48,
+        "last_page": 54,
+        "pages": [
+          {
+            "page": 48,
+            "kinds": [
+              "练习册题扉"
+            ],
+            "description": "练习册题扉",
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ]
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w10",
+              "w11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 53,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w12",
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 54,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "平行四边形的四顶点平方和",
+      "motivation": "讲义例 5 与拓展 4 把矩形的判定变成一个与点的位置无关的式子。",
+      "derivation": "平行四边形的中心为 $O$，任意点为 $P$。将一对对顶点写成 $O+u,O-u$，有 $PA^2+PC^2=2PO^2+2|u|^2=2PO^2+AC^2/2$；对另一对同理。作差得 $PA^2+PC^2-PB^2-PD^2=(AC^2-BD^2)/2$。点 $P$ 在图形外也成立。若边向量为 $v,w$，差还可写成 $2v\\cdot w$，从而零差恰等价于有一个直角。",
+      "example": "例如 $A=(0,0),B=(3,0),D=(1,2),C=(4,2)$。$AC^2=20,BD^2=8$，任取 $P$，该差恒为 $6$。以中心 $O=(2,1)$ 代入可直接得 $5+5-2-2=6$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 等长对角线与小三角形",
+      "tier": "L1",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "分解对角线与直角三角形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图，矩形 $ABCD$ 的两条对角线交于点 $O$，$\\angle AOB=60^\\circ,AB=2$，则矩形的对角线 $AC$ 的长是（　　）。A. $2$　B. $4$　C. $2\\sqrt3$　D. $4\\sqrt3$。\n（2）矩形 $ABCD$ 的对角线 $AC,BD$ 交于 $O$，如果 $\\triangle ABC$ 的周长比 $\\triangle AOB$ 的周长大 $10\\mathrm{cm}$，则边 $AD$ 的长是____。\n（3）如图，矩形 $ABCD$ 中对角线 $AC,BD$ 交于 $O$，$AE\\perp BD$ 于 $E$，$\\angle DAE:\\angle BAE=3:1$，则 $\\angle EAC=$____。",
+      "level1_hint": "矩形两条对角线各有一半落在以交点为顶点的小三角形内。",
+      "level2_hint": "前三个小问分别用等边、周长相减和互余角。先将同一长边所在的平行方向对齐。",
+      "level3_solution": "（1）矩形对角线相等且互相平分，故 $OA=OB$。$\\angle AOB=60^\\circ$，所以 $\\triangle AOB$ 等边，$OA=AB=2$，得 $AC=2OA=4$，选 B。\n（2）$AO+BO=AC$，所以周长之差为 $(AB+BC+AC)-(AB+AO+BO)=BC$，而 $AD=BC$。故填 $10\\mathrm{cm}$。\n（3）$\\angle BAD=90^\\circ$，由比值得 $\\angle DAE=67.5^\\circ,\\angle BAE=22.5^\\circ$。又 $AE\\perp BD$ 且 $AD\\parallel BC$，所以 $BD$ 与 $BC$ 的锐角为 $22.5^\\circ$。两条对角线与平行边的锐角相等，故 $\\angle DAC=22.5^\\circ$，$\\angle EAC=67.5^\\circ-22.5^\\circ=45^\\circ$。",
+      "answer": "（1）B，$4$；（2）$10\\mathrm{cm}$；（3）$45^\\circ$。",
+      "source_ref": "讲义 · 例 1 · 印刷第 56 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol4a/lec05/h01.webp",
+      "related_ids": [
+        "w01",
+        "w03",
+        "v01"
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 垂直平分线换边与对角线角度",
+      "tier": "L1",
+      "model_tags": [
+        "翻折与中心对称",
+        "追踪补角与等腰三角形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）如图所示，矩形 $ABCD$ 的周长为 $20\\mathrm{cm}$，两条对角线相交于点 $O$，过点 $O$ 作 $AC$ 的垂线 $EF$，分别交 $AD,BC$ 于 $E,F$，连结 $CE$，则 $\\triangle CDE$ 的周长为（　　）。A. $5\\mathrm{cm}$　B. $8\\mathrm{cm}$　C. $9\\mathrm{cm}$　D. $10\\mathrm{cm}$。\n（2）如图，矩形 $ABCD$ 的对角线交于点 $O$，$AE$ 平分 $\\angle BAD$ 交 $BC$ 于 $E$，$\\angle CAE=15^\\circ$，则 $\\angle BOE=$____。",
+      "level1_hint": "第（1）问将 $CE$ 换成同边上的线段，第（2）问可按 $AB=1$ 建坐标。",
+      "level2_hint": "第（2）问 $AE$ 与水平方向夹 $45^\\circ$，因此 $AC$ 与水平方向夹 $30^\\circ$，用 $O$ 的中点坐标求两条射线方向。",
+      "level3_solution": "（1）$O$ 是 $AC$ 中点，$EF\\perp AC$，故 $EA=EC$。由图 $E\\in AD$，$\\triangle CDE$ 的周长为 $CD+DE+EA=CD+AD=20/2=10\\mathrm{cm}$，选 D。\n（2）$AE$ 交 $BC$，并与 $AD$ 夹 $45^\\circ$，故 $AC$ 的斜角不超过 $45^\\circ$。由 $\\angle CAE=15^\\circ$ 得 $\\angle DAC=30^\\circ$。取 $B=(0,0),A=(0,1)$，则 $E=(1,0),C=(\\sqrt3,0),O=(\\sqrt3/2,1/2)$。向下的竖直射线与 $OB$ 夹 $60^\\circ$，与 $OE$ 夹 $15^\\circ$，因为横向和向下分量之比为 $2-\\sqrt3=\\tan15^\\circ$。两射线分居向下竖线两侧，所以 $\\angle BOE=60^\\circ+15^\\circ=75^\\circ$。",
+      "answer": "（1）D，$10\\mathrm{cm}$；（2）$75^\\circ$。",
+      "source_ref": "讲义 · 例 2 · 印刷第 57 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4a/lec05/h02.webp",
+      "related_ids": [
+        "w03",
+        "w06",
+        "w08"
+      ]
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 中点中心对称构造矩形",
+      "tier": "L2",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "翻折与中心对称"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 边上的一点，$E$ 是 $AD$ 的中点，过 $A$ 点作 $BC$ 的平行线交 $CE$ 的延长线于点 $F$，且 $AF=BD$，连结 $BF$。（1）求证：$BD=CD$。（2）如果 $AB=AC$，试判断四边形 $AFBD$ 的形状，并证明你的结论。",
+      "level1_hint": "以 $E$ 为中心把 $A$ 转到 $D$，观察相应的平行线如何对应。",
+      "level2_hint": "绕 $E$ 转半周，过 $A$ 的平行线变为 $BC$，$CE$ 所在直线不变，因此可知道 $F$ 的像。",
+      "level3_solution": "（1）关于 $E$ 中心对称，$A$ 的像是 $D$，过 $A$ 且平行于 $BC$ 的直线的像是过 $D$ 的直线 $BC$。直线 $CE$ 经过对称中心，对称后仍为原线。因此两条直线的交点 $F$ 对应 $BC\\cap CE=C$，得 $AF=DC$。这与已知 $AF=BD$ 合用，得 $BD=CD$。\n（2）因 $AF\\parallel BD$ 且 $AF=BD$，四边形 $AFBD$ 是平行四边形。又 $AB=AC$，$D$ 是 $BC$ 中点，故等腰三角形的中线 $AD$ 垂直于 $BC$，也就垂直于 $AF$。它有一个直角，因而是矩形。\n编校说明：原书本题配图沿用了上一题的矩形图，与文字所述 $\\triangle ABC$、$F$ 等点不符。原图保留，解析按文字中的点和交线关系作证。",
+      "answer": "（1）$BD=CD$；（2）$AFBD$ 是矩形。",
+      "source_ref": "讲义 · 例 3 · 印刷第 57 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol4a/lec05/h03.webp",
+      "related_ids": [
+        "w02",
+        "w03",
+        "w01"
+      ]
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 同底分割求两个垂距之和",
+      "tier": "L2",
+      "model_tags": [
+        "用面积分割寻找不变量",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在矩形 $ABCD$ 中，对角线 $AC$ 与 $BD$ 相交于点 $O$，点 $P$ 在 $AD$ 上，$PM\\perp AC$ 于 $M$，$PN\\perp BD$ 于点 $N$。若 $AB=6,BC=8$，则 $PM+PN=$____。",
+      "level1_hint": "连接 $OP$，考虑上面的三角形被分为哪两块。",
+      "level2_hint": "$AO=DO=5$。分别用它们为底写出小三角形面积，再相加。",
+      "level3_solution": "勾股定理给 $AC=BD=10$，于是 $AO=DO=5$。连接 $OP$，$P$ 在线段 $AD$ 上，所以 $S_{AOP}+S_{DOP}=S_{AOD}$。把 $AO,DO$ 分别作底，有 $S_{AOP}+S_{DOP}=5(PM+PN)/2$。矩形中心 $O$ 到 $AD$ 的距离为 $AB/2=3$，故 $S_{AOD}=8\\cdot3/2=12$。因此 $PM+PN=24/5$。",
+      "answer": "$24/5$。",
+      "source_ref": "讲义 · 例 4 · 印刷第 58 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol4a/lec05/h04.webp",
+      "related_ids": [
+        "w06",
+        "w08",
+        "w11"
+      ]
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 面积对半与四顶点距离平衡",
+      "tier": "L2",
+      "model_tags": [
+        "用面积分割寻找不变量",
+        "用坐标比较方向或距离平方",
+        "用直角或等长对角线判定矩形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "矩形 $ABCD$ 内有一点 $P$。求证：（1）$S_{\\triangle APD}+S_{\\triangle BPC}=S_{\\triangle APB}+S_{\\triangle CPD}=\\frac12 S_{ABCD}$；（2）$PA^2+PC^2=PB^2+PD^2$。",
+      "level1_hint": "将矩形的一对邻边作两条坐标方向。",
+      "level2_hint": "第（1）问看向两条平行边的垂距之和；第（2）问用勾股将距离平方写成横、纵两项。",
+      "level3_solution": "（1）令 $A=(0,h),B=(0,0),C=(w,0),D=(w,h),P=(x,y)$。以 $AD,BC$ 为底，两垂距为 $h-y,y$，故相应面积和为 $w(h-y+y)/2=wh/2$。以 $AB,CD$ 为底，两垂距为 $x,w-x$，面积和也为 $h(x+w-x)/2=wh/2$。\n（2）按两坐标方向用勾股，$PA^2=x^2+(h-y)^2$，$PC^2=(w-x)^2+y^2$；$PB^2=x^2+y^2$，$PD^2=(w-x)^2+(h-y)^2$。相加后两组都出现同样的四项，故 $PA^2+PC^2=PB^2+PD^2$。",
+      "answer": "（1）两对三角形的面积和均为 $S_{ABCD}/2$；（2）$PA^2+PC^2=PB^2+PD^2$。",
+      "source_ref": "讲义 · 例 5 · 印刷第 58 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol4a/lec05/h05.webp",
+      "related_ids": [
+        "w07",
+        "w10",
+        "e11"
+      ]
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 正交位移的分量互换",
+      "tier": "L2",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，自矩形 $ABCD$ 的顶点 $C$，作 $CE\\perp BD$ 于 $E$，延长 $EC$ 至 $F$，使 $CF=BD$，联结 $AF$。求证：$\\angle DAF=\\angle BAF$。",
+      "level1_hint": "将 $BD$ 顺时针转 $90^\\circ$ 后与 $CF$ 比较。",
+      "level2_hint": "令 $BC=w,AB=h$，把 $B$ 放在原点，从 $C$ 到 $F$ 的横、纵改变量是 $(h,-w)$。",
+      "level3_solution": "取 $B=(0,0),C=(w,0),A=(0,h),D=(w,h)$，其中 $w,h>0$。$BD$ 的向量为 $(w,h)$，顺时针转 $90^\\circ$ 是 $(h,-w)$。$CF\\perp BD$ 且 $CF=BD$；因 $F$ 在 $EC$ 过 $C$ 延长的一侧，方向朝右下，故 $\\overrightarrow{CF}=(h,-w)$。得到 $F=(w+h,-w)$，所以 $\\overrightarrow{AF}=(w+h,-w-h)$。横、纵分量绝对值相等，故 $AF$ 与 $AD,AB$ 均夹 $45^\\circ$，两角相等。",
+      "answer": "$\\angle DAF=\\angle BAF=45^\\circ$。",
+      "source_ref": "讲义 · 例 6 · 印刷第 59 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol4a/lec05/h06.webp",
+      "related_ids": [
+        "w04",
+        "w09",
+        "e13"
+      ]
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 无缝折叠还原斜边和高",
+      "tier": "L2",
+      "model_tags": [
+        "翻折与中心对称",
+        "分解对角线与直角三角形",
+        "用面积分割寻找不变量"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "将矩形 $ABCD$ 的四个角向内折起，恰好拼成一个既无缝隙又无重叠的四边形 $EFGH$。若 $EH=3,EF=4$，则 $\\dfrac{AD}{AB}=$____。",
+      "level1_hint": "从折叠图读出同一顶点的两个像，找出长方形边长和三角形高的对应。",
+      "level2_hint": "从 $E$ 处的折叠前后角度推出 $\\angle HEF=90^\\circ$，然后利用 $M$ 是从 $E$ 向 $HF$ 的垂足。",
+      "level3_solution": "按图，将 $A,B$ 分别沿 $EH,EF$ 折到同一点 $M$，将 $D,C$ 沿 $GH,GF$ 折到同一点 $N$。折叠保持角度，故 $\\angle HEM=\\angle HEA,\\angle MEF=\\angle BEF$。因无缝隙及重叠，$\\angle HEF=\\angle HEM+\\angle MEF$；折前 $EA,EB$ 反向，故 $2\\angle HEF=180^\\circ$。因此 $\\triangle EHF$ 为直角三角形，$HF=5$。$HM,MF$ 共线，且折起的直角给 $EM\\perp HF$。由同一三角形两种面积算法，$EM=EH\\cdot EF/HF=12/5$。又 $AE=BE=EM$，故 $AB=24/5$。折叠还给 $AH=HM,DH=HN,CF=FN,BF=FM$。因为 $M,N$ 都在线段 $HF$ 上，$AH+BF=HM+MF=HF$，$DH+CF=HN+NF=HF$。两式相加得 $AD+BC=2HF$，而 $AD=BC$，因此 $AD=HF=5$。故 $AD/AB=25/24$。",
+      "answer": "$25/24$。",
+      "source_ref": "讲义 · 例 7 · 印刷第 59 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol4a/lec05/h07.webp",
+      "related_ids": [
+        "w06",
+        "w08",
+        "w11"
+      ]
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 菱形直角小三角形与判定",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "分解对角线与直角三角形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）在菱形 $ABCD$ 中，$AC=6,BD=8$，则菱形的边长为（　　）。A. $5$　B. $10$　C. $6$　D. $8$。\n（2）菱形周长为 $52\\mathrm{cm}$，一条对角线长为 $10\\mathrm{cm}$，则其面积为____。\n（3）已知菱形的一个内角为 $60^\\circ$，一条对角线的长为 $2\\sqrt3$，则另一条对角线的长为____。\n（4）下列给出的条件，能判定一个四边形为菱形的是（　　）。A. 有一组对边平行且相等，有一个角是直角。B. 有一组对边平行，另一组对边相等，两条对角线互相垂直。C. 两组对边分别相等，且有一组相邻的角相等。D. 一组对边相等，一组相邻的边相等，一组对角相等。",
+      "level1_hint": "边长是由两条半对角线组成的直角三角形斜边。",
+      "level2_hint": "第（3）问长短对角线要分开；第（4）问先找三个等长边，再看对角相等时三角形能否非全等。",
+      "level3_solution": "（1）两对角线互相垂直平分，菱形边长为 $\\sqrt{3^2+4^2}=5$，选 A。\n（2）边长 $52/4=13$，一条半对角线长 $5$。由勾股另一条半对角线为 $\\sqrt{13^2-5^2}=12$，面积为 $10\\cdot24/2=120\\mathrm{cm}^2$。\n（3）记边长 $s$。内角为 $60^\\circ$ 的相邻两边与其对角线形成等边三角形，短对角线长 $s$；由勾股，长对角线长 $s\\sqrt3$。若已知长对角线为 $2\\sqrt3$，另一条为 $2$；若已知短对角线为 $2\\sqrt3$，另一条为 $6$。两种菱形都可构造。\n（4）A、C 可以是非正方形的矩形。B 可取等腰梯形，上、下底长 $2,4$、高 $3$，两斜对角线斜率为 $1,-1$，但不是菱形。D 的边条件可重新编号为 $AB=BC=CD$，按非退化凸四边形考虑。若 $\\angle B=\\angle D$，比较 $\\triangle ABC$ 和 $\\triangle ADC$：公共边 $AC$、对应边 $BC=DC$ 及相等的 $B,D$ 角，由正弦定理 $\\sin\\angle BAC=\\sin\\angle CAD$。两角若互补会使 $BA,AD$ 共线，非退化四边形排除此情形，因此两角相等，两三角形全等，$AD=AB$。若 $\\angle A=\\angle C$，改用对角线 $BD$ 比较 $\\triangle BCD$ 与 $\\triangle BAD$，同样由 $BC=BA$ 和对角相等，得 $\\angle BDC=\\angle BDA$，其互补情形会使 $C,D,A$ 共线。故 $AD=CD$，四边等长。选 D。\n编校说明：第（3）问未指定对角线的长短，须保留两解。",
+      "answer": "（1）A，$5$；（2）$120\\mathrm{cm}^2$；（3）$2$ 或 $6$；（4）D。",
+      "source_ref": "讲义 · 例 8 · 印刷第 60 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol4a/lec05/h08.webp",
+      "related_ids": [
+        "w14",
+        "w08",
+        "w09"
+      ]
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 等边结构反求菱形角",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "（1）菱形 $ABCD$ 中，$E,F$ 分别是 $BC,CD$ 的中点，且 $AE\\perp BC,AF\\perp CD$，那么 $\\angle EAF$ 等于____。\n（2）如图，四边形 $ABCD$ 是菱形，$\\triangle AEF$ 是等边三角形，点 $E,F$ 分别在边 $BC,CD$ 上，且 $AB=AE$，则 $\\angle B$ 等于____度。",
+      "level1_hint": "第（1）问把垂直中线翻译成等距；第（2）问两侧都能找到等腰三角形。",
+      "level2_hint": "第（2）问令 $\\angle B=\\beta$，将 $\\angle BAD$ 拆成 $\\angle BAE+60^\\circ+\\angle FAD$。",
+      "level3_solution": "（1）因 $E$ 是 $BC$ 中点且 $AE\\perp BC$，有 $AB=AC$；菱形 $AB=BC$，故 $\\triangle ABC$ 等边，$\\angle B=60^\\circ$、$\\angle C=120^\\circ$。两垂足在边内，四边形 $AECF$ 的 $E,F$ 角均为 $90^\\circ$，所以 $\\angle EAF=360^\\circ-90^\\circ-90^\\circ-120^\\circ=60^\\circ$。\n（2）设 $\\angle B=\\beta$，则菱形 $\\angle D=\\beta$。$AB=AE$ 给 $\\angle BAE=180^\\circ-2\\beta$；又 $AD=AB=AE=AF$，同理 $\\angle FAD=180^\\circ-2\\beta$。因 $\\angle EAF=60^\\circ$，按图 $180^\\circ-\\beta=\\angle BAD=420^\\circ-4\\beta$，故 $\\beta=80^\\circ$。",
+      "answer": "（1）$60^\\circ$；（2）$80$。",
+      "source_ref": "讲义 · 例 9 · 印刷第 61 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol4a/lec05/h09.webp",
+      "related_ids": [
+        "w09",
+        "w14",
+        "w08"
+      ]
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 分两种射线方向核对边内解",
+      "tier": "L2",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "追踪补角与等腰三角形",
+        "用等边、角平分和垂直对角线判定菱形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，菱形 $ABCD$ 中 $AB=3,DF=1,\\angle DAB=60^\\circ,\\angle EFG=15^\\circ,FG\\perp BC$，则 $AE=$（　　）。A. $1+\\sqrt2$　B. $\\sqrt6$　C. $2\\sqrt3-1$　D. $1+\\sqrt3$。",
+      "level1_hint": "以 $AB$ 为坐标轴，把 $F$ 放在角为 $60^\\circ$ 的射线上。",
+      "level2_hint": "依图 $E$ 在线段 $AB$ 上。$FG$ 向右下与水平夹 $30^\\circ$，$FE$ 可能有两条方向，检查哪个落在线段上。",
+      "level3_solution": "取 $A=(0,0),B=(3,0)$。图中 $F$ 在 $AD$ 上，$AF=3-1=2$，故 $F=(1,\\sqrt3)$。$BC\\parallel AD$，从 $F$ 朝 $G$ 的垂线向右下，方向角是 $-30^\\circ$。因 $\\angle EFG=15^\\circ$，$FE$ 的方向角为 $-45^\\circ$ 或 $-15^\\circ$。第一种让 $E$ 的横坐标为 $1+\\sqrt3$，在 $[0,3]$ 内；第二种横坐标为 $1+\\sqrt3\\cot15^\\circ=4+2\\sqrt3>3$，不在 $AB$ 上。故 $AE=1+\\sqrt3$，选 D。",
+      "answer": "D，$1+\\sqrt3$。",
+      "source_ref": "讲义 · 例 10 · 印刷第 61 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol4a/lec05/h10.webp",
+      "related_ids": [
+        "w09",
+        "w04",
+        "e13"
+      ]
+    },
+    {
+      "id": "h11",
+      "title": "例 11 · 平行边与内心形成菱形",
+      "tier": "L2",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle CAB,\\angle ABC$ 的平分线交于点 $D$，$DE\\parallel AC$ 交 $BC$ 于点 $E$，$DF\\parallel BC$ 交 $AC$ 于点 $F$。求证：四边形 $DECF$ 为菱形。",
+      "level1_hint": "先找出两组对边平行，再利用第三个角的平分线。",
+      "level2_hint": "$D$ 是三角形内心，因此 $CD$ 平分 $\\angle ECF$，等角可转移至 $\\triangle DEC$。",
+      "level3_solution": "因 $DE\\parallel CF,DF\\parallel EC$，四边形 $DECF$ 是平行四边形。$D$ 是 $\\angle A,\\angle B$ 的内角平分线交点，所以它到三边等距，且在 $\\angle C$ 内，故 $CD$ 也平分 $\\angle ECF$。于是 $\\angle ECD=\\angle DCF=\\angle CDE$，最后一个等号来自 $DE\\parallel CF$。因此 $\\triangle DEC$ 中 $DE=EC$。平行四边形有一组邻边相等，故为菱形。",
+      "answer": "$DECF$ 为菱形。",
+      "source_ref": "讲义 · 例 11 · 印刷第 62 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol4a/lec05/h11.webp",
+      "related_ids": [
+        "w09",
+        "w14",
+        "w08"
+      ]
+    },
+    {
+      "id": "h12",
+      "title": "例 12 · 等宽重叠区域的面积",
+      "tier": "L2",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "用面积分割寻找不变量",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，两段宽度一样的直尺重合在一起，则重叠部分的四边形 $ABCD$ 是____。若直尺的宽度为 $1$，$\\angle ABC=60^\\circ$，则四边形 $ABCD$ 的面积为____。",
+      "level1_hint": "两段直尺各提供一组平行边，其宽度是间距。",
+      "level2_hint": "第一空用同一面积分别除以两个高；第二空把宽 $1$ 当作边的正弦投影。",
+      "level3_solution": "每段直尺的两条长边平行，因此交叠区 $ABCD$ 是平行四边形。以两邻边分别作底时，对应的高都是直尺宽度 $1$（一般任意相等的正宽度也同理）。同一面积除以相同高，得到两邻边相等，故第一空是菱形。设边长 $s$，以 $BC$ 作底，对应高 $s\\sin60^\\circ=1$，故 $s=2/\\sqrt3$。面积为 $s\\cdot1=2\\sqrt3/3$，填第二空。",
+      "answer": "第一空：菱形。第二空：$2\\sqrt3/3$。",
+      "source_ref": "讲义 · 例 12 · 印刷第 62 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol4a/lec05/h12.webp",
+      "related_ids": [
+        "w08",
+        "v02",
+        "w10"
+      ]
+    },
+    {
+      "id": "h13",
+      "title": "拓展 1 · 共用斜边中点比较对角线",
+      "tier": "L3",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，在平行四边形 $ABCD$ 中，以 $AC$ 为斜边作 $\\mathrm{Rt}\\triangle AMC$，又 $\\angle BMD$ 为直角。求证：四边形 $ABCD$ 是矩形。",
+      "level1_hint": "找两座直角三角形的斜边中点，观察这个点是否相同。",
+      "level2_hint": "记对角线交点为 $O$，把两条斜边都用同一中线 $MO$ 的长度表示。",
+      "level3_solution": "设 $AC,BD$ 交于 $O$。平行四边形的两条对角线互相平分，故 $O$ 同时是 $AC,BD$ 的中点。在直角三角形 $AMC$ 中，由斜边中线性质 $MO=AC/2$。因 $\\angle BMD$ 为直角，在直角三角形 $BMD$ 中同理有 $MO=BD/2$。因此 $AC=BD$，而对角线相等的平行四边形是矩形。",
+      "answer": "$ABCD$ 是矩形。",
+      "source_ref": "讲义 · 拓展 1 · 印刷第 63 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol4a/lec05/h13.webp",
+      "related_ids": [
+        "w01",
+        "v01",
+        "w02"
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 2 · 正交的两个分量构成固定点",
+      "tier": "L3",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "分解对角线与直角三角形",
+        "翻折与中心对称"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，设 $P$ 为等腰直角三角形 $ACB$ 斜边 $AB$ 上任意一点，$PE\\perp AC$ 于点 $E$，$PF\\perp BC$ 于点 $F$，$PG\\perp EF$ 于 $G$ 点，延长 $GP$ 并在其延长线上取一点 $D$，使得 $PD=PC$。求证：$BC\\perp BD$，且 $BC=BD$。",
+      "level1_hint": "把以 $C$ 为公共顶点的两条直角边作为坐标轴。",
+      "level2_hint": "记 $P=(p,q)$，$E,F$ 分别是 $(p,0),(0,q)$。计算与 $EF$ 垂直且长为 $PC$ 的向量。",
+      "level3_solution": "以 $C=(0,0)$，取 $A=(s,0),B=(0,s)$，其中 $s>0$。由 $P$ 在线段 $AB$ 的内部，设 $P=(p,q)$，$p,q>0$，$p+q=s$。此时 $E=(p,0),F=(0,q)$，直线 $EF$ 的方程为 $qx+py=pq$。在 $P$ 处左边等于 $2pq>pq$，故从 $G$ 经 $P$ 向外的法向量沿 $(q,p)$，其长度 $\\sqrt{p^2+q^2}=PC$。于是 $\\overrightarrow{PD}=(q,p)$，所以 $D=(p+q,p+q)=(s,s)$。点 $B$ 到 $D$ 为水平线段，而 $BC$ 为竖直线段，长度同为 $s$。\n编校说明：原文说“任意一点”。端点导致 $P=G$，射线 $GP$ 不能确定，构造需取 $AB$ 内部，或把 $D$ 视为内点构造的极限。",
+      "answer": "$BC\\perp BD$，且 $BC=BD$。",
+      "source_ref": "讲义 · 拓展 2 · 印刷第 63 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol4a/lec05/h14.webp",
+      "related_ids": [
+        "w15",
+        "w05",
+        "e13"
+      ]
+    },
+    {
+      "id": "h15",
+      "title": "拓展 3 · 用中线与一次折叠确定等边顶点",
+      "tier": "L3",
+      "model_tags": [
+        "翻折与中心对称",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如何用一张长方形纸片折叠出一个等边三角形？要求折叠次数不超过三次。",
+      "level1_hint": "选短边作等边三角形的底边，先获得它的垂直平分线。",
+      "level2_hint": "再固定底边一个端点，把另一个端点折到垂直平分线上。",
+      "level3_solution": "将矩形短边 $AB$ 摆在下方，记 $AB=a$，纸张高度至少为 $a$。第一次把两条平行长边对齐对折后展平，得到经过 $AB$ 中点的垂直平分线 $l$。第二次折叠固定 $A$，把 $B$ 折到 $l$ 上纸内的点 $P$；操作时移动过 $A$ 的折线，直到折过去的角 $B$ 落在 $l$ 上。因为折叠固定 $A$，要求的点是 $l$ 与圆心 $A$、半径 $a$ 的圆在纸内的交点。它到 $AB$ 的距离为 $\\sqrt{a^2-(a/2)^2}=\\sqrt3a/2<a$，因此确实能在纸内找到。由折叠有 $AP=AB$，由垂直平分线有 $BP=AP$，故 $\\triangle ABP$ 等边。用翻折后的边辨认 $AP$，如需再留折线，可第三次沿 $BP$ 折出该边。",
+      "answer": "可以。先折短边的垂直平分线，再固定底边一端，将另一端折到该线，三个点组成等边三角形。",
+      "source_ref": "讲义 · 拓展 3 · 印刷第 64 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec05/h15.webp",
+      "related_ids": [
+        "w03",
+        "w02",
+        "w06"
+      ]
+    },
+    {
+      "id": "h16",
+      "title": "拓展 4 · 平行四边形距离式的逆判定",
+      "tier": "L3",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "用坐标比较方向或距离平方"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "求证：若平行四边形 $ABCD$ 内存在一点 $P$，满足 $PA^2+PC^2=PB^2+PD^2$，则 $ABCD$ 为矩形。",
+      "level1_hint": "取对角线交点作原点，成对使用相反的向量。",
+      "level2_hint": "将 $A,C$ 与 $B,D$ 各自成对计算平方和，展开时交叉项会抵消。",
+      "level3_solution": "以对角线交点 $O$ 为向量原点，设 $A,C$ 的位置向量分别为 $u,-u$，$B,D$ 的分别为 $v,-v$，并记 $P$ 的为 $p$。则 $PA^2+PC^2=|p-u|^2+|p+u|^2=2|p|^2+2|u|^2$；同理 $PB^2+PD^2=2|p|^2+2|v|^2$。由已知相等得 $|u|=|v|$，即 $AC=2|u|=2|v|=BD$。对角线相等的平行四边形是矩形。",
+      "answer": "$ABCD$ 为矩形。",
+      "source_ref": "讲义 · 拓展 4 · 印刷第 64 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec05/h16.webp",
+      "related_ids": [
+        "e11",
+        "e12",
+        "w01"
+      ]
+    },
+    {
+      "id": "h17",
+      "title": "拓展 5 · 用等边与半对角线求花坛面积",
+      "tier": "L3",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "分解对角线与直角三角形",
+        "用面积分割寻找不变量"
+      ],
+      "origin_tag": "讲义原题",
+      "stem": "如图，菱形花坛 $ABCD$ 的周长为 $20\\mathrm m$，$\\angle ABC=60^\\circ$，沿着菱形的对角线修建了两条小路 $AC$ 和 $BD$，求两条小路的长和花坛的面积。",
+      "level1_hint": "先由周长求出四条等长的边。",
+      "level2_hint": "$\\triangle ABC$ 中两等边的夹角为 $60^\\circ$，先求出 $AC$，再用对角线交点组成直角三角形。",
+      "level3_solution": "菱形边长为 $20/4=5\\mathrm m$，且 $AB=BC$、夹角为 $60^\\circ$，所以 $\\triangle ABC$ 是等边三角形，$AC=5\\mathrm m$。设对角线交点为 $O$，则 $AO=5/2$，且 $\\angle AOB=90^\\circ$。故 $BO=\\sqrt{5^2-(5/2)^2}=5\\sqrt3/2$，$BD=2BO=5\\sqrt3\\mathrm m$。花坛的面积为 $AC\\cdot BD/2=25\\sqrt3/2\\mathrm{m}^2$。",
+      "answer": "$AC=5\\mathrm m$，$BD=5\\sqrt3\\mathrm m$，面积 $25\\sqrt3/2\\mathrm{m}^2$。",
+      "source_ref": "讲义 · 拓展 5 · 印刷第 64 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol4a/lec05/h17.webp",
+      "related_ids": [
+        "w08",
+        "v02",
+        "w10"
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固第 1 题 · 斜边勾股与相等对角线判定",
+      "tier": "L1",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）已知矩形 $ABCD$ 中，两条对角线的交点为 $O$，若 $OA=5,AB=6$，则 $BC=$____。\n（2）四边形 $ABCD$ 的对角线 $AC,BD$ 相交于点 $O$，能判定它是矩形的是（　　）。A. $AO=CO,BO=DO$。B. $AB=BC,AO=CO$。C. $AO=CO,BO=DO,AC\\perp BD$。D. $AO=CO=BO=DO$。",
+      "level1_hint": "先检查对角线是否互相平分，哪些条件还保证它们相等？",
+      "level2_hint": "第（1）问用 $AC=2OA$，第（2）问依选项先判平行四边形。",
+      "level3_solution": "（1）矩形的对角线互相平分，$AC=2OA=10$。在直角三角形 $ABC$ 中，$BC=\\sqrt{10^2-6^2}=8$。\n（2）D 同时给出两对角线互相平分且 $AC=BD$，因此四边形是矩形。A 只有互相平分，可能是斜的平行四边形。B 允许非矩形的菱形；C 只够判定菱形，也允许非矩形的菱形。",
+      "answer": "（1）$8$；（2）D。",
+      "source_ref": "练习册 · 复习巩固第 1 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol4a/lec05/w01.webp",
+      "related_ids": [
+        "h01",
+        "h13",
+        "v01"
+      ]
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固第 2 题 · 等腰交角判矩形与反射等垂距",
+      "tier": "L1",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "翻折与中心对称"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，平行四边形 $ABCD$ 中，$AC$ 与 $BD$ 交于 $O$ 点，$\\angle OAB=\\angle OBA$。\n（1）求证：四边形 $ABCD$ 为矩形。\n（2）作 $BE\\perp AC$ 于 $E$，$CF\\perp BD$ 于 $F$，求证：$BE=CF$。",
+      "level1_hint": "第一步将两相等角转成两相等边。",
+      "level2_hint": "矩形关于水平坐标的中线作翻折时，对角线和两端点分别怎样互换？",
+      "level3_solution": "（1）在 $\\triangle OAB$ 中，因 $\\angle OAB=\\angle OBA$，所以 $OA=OB$。平行四边形的对角线平分，$AC=2OA=2OB=BD$，故 $ABCD$ 是矩形。\n（2）以 $AD,BC$ 的中点连线作对称轴，矩形反射时 $A,D$ 互换、$B,C$ 互换，直线 $AC$ 映成直线 $DB$。所以从 $B$ 向 $AC$ 的垂足 $E$ 映到从 $C$ 向 $DB$ 的垂足 $F$，距离不变，$BE=CF$。",
+      "answer": "（1）$ABCD$ 为矩形；（2）$BE=CF$。",
+      "source_ref": "练习册 · 复习巩固第 2 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol4a/lec05/w02.webp",
+      "related_ids": [
+        "h03",
+        "h01",
+        "h05"
+      ]
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固第 3 题 · 共享对称轴的等长底边",
+      "tier": "L1",
+      "model_tags": [
+        "翻折与中心对称",
+        "用直角或等长对角线判定矩形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，已知 $AB=AC,AD=AE,DE=BC$，且 $\\angle BAD=\\angle CAE$，求证：四边形 $BCED$ 是矩形。",
+      "level1_hint": "设 $A$ 的两腰 $AB,AC$ 的夹角平分线为对称轴。",
+      "level2_hint": "反射将 $B,C$ 互换。用 $\\angle BAD=\\angle CAE$ 判断它是否也将 $D,E$ 互换。",
+      "level3_solution": "取 $\\angle BAC$ 的平分线作为对称轴。因 $AB=AC$，$B,C$ 关于该轴对称；按图 $AD,AE$ 分处两侧，且在 $AB,AC$ 外侧扩出相等角，所以 $AD,AE$ 也关于轴对称，再由 $AD=AE$ 知 $D,E$ 对称。因此 $BC,DE$ 由同一条轴垂直平分，二者平行且长度相等。它们的端点到轴的距离相同，故 $BD,CE$ 均与轴平行，四个相邻夹角均为直角，$BCED$ 是矩形。",
+      "answer": "$BCED$ 是矩形。",
+      "source_ref": "练习册 · 复习巩固第 3 题 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol4a/lec05/w03.webp",
+      "related_ids": [
+        "h02",
+        "h03",
+        "h15"
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固第 4 题 · 互相垂直等长向量的分量",
+      "tier": "L1",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知：如图，在矩形 $ABCD$ 中，$E,F$ 分别是边 $BC,AB$ 上的点，且 $EF=ED,EF\\perp ED$。求证：$AE$ 平分 $\\angle BAD$。",
+      "level1_hint": "以 $A$ 为原点，将 $AD$ 向右、$AB$ 向上。",
+      "level2_hint": "从 $E$ 到 $D$ 的向量顺时针转 $90^\\circ$，得到从 $E$ 到 $F$ 的向量。",
+      "level3_solution": "设 $A=(0,0),B=(0,h),D=(w,0),E=(e,h),F=(0,f)$，按图 $E$ 在 $BC$ 内。$\\overrightarrow{ED}=(w-e,-h)$，$\\overrightarrow{EF}=(-e,f-h)$。二者等长且垂直，后者是前者顺时针 $90^\\circ$ 的旋转，即 $(-h,-(w-e))$。比较横分量得 $e=h$，因此 $\\overrightarrow{AE}=(h,h)$，与正横轴 $AD$、正纵轴 $AB$ 各夹 $45^\\circ$，故平分 $\\angle BAD$。",
+      "answer": "$AE$ 平分 $\\angle BAD$。",
+      "source_ref": "练习册 · 复习巩固第 4 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol4a/lec05/w04.webp",
+      "related_ids": [
+        "h06",
+        "h10",
+        "e13"
+      ]
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固第 5 题 · 中点两边垂直等长",
+      "tier": "L1",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC,\\angle A=90^\\circ$，点 $D$ 为 $BC$ 上一点，$DF\\perp AB$ 于 $F$，$DE\\perp AC$ 于 $E$，$M$ 为 $BC$ 的中点。试判断 $\\triangle MEF$ 的形状，并证明你的结论。",
+      "level1_hint": "选两条直角边作坐标轴，利用 $M$ 是斜边中点。",
+      "level2_hint": "向量 $\\overrightarrow{MF}$、$\\overrightarrow{ME}$ 的分量绝对值彼此交换，检查符号和点积。",
+      "level3_solution": "设 $A=(0,0),B=(s,0),C=(0,s)$，$s>0$，$D=(t,s-t)$，其中 $0\\le t\\le s$。则 $F=(t,0),E=(0,s-t)$，而 $M=(s/2,s/2)$。从 $M$ 出发，$\\overrightarrow{MF}=(t-s/2,-s/2)$，$\\overrightarrow{ME}=(-s/2,s/2-t)$。两向量的长度平方均为 $(t-s/2)^2+s^2/4>0$，点积为零。因此 $ME=MF$，且 $ME\\perp MF$。",
+      "answer": "$\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。",
+      "source_ref": "练习册 · 复习巩固第 5 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol4a/lec05/w05.webp",
+      "related_ids": [
+        "h14",
+        "e13",
+        "h05"
+      ]
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固第 6 题 · 对角线翻折后用同底面积",
+      "tier": "L1",
+      "model_tags": [
+        "翻折与中心对称",
+        "用面积分割寻找不变量",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，将矩形纸片 $ABCD$ 沿对角线 $AC$ 折叠，使点 $B$ 落到点 $B'$ 的位置，$AB'$ 与 $CD$ 交于点 $E$。\n（1）试找出一个与 $\\triangle AED$ 全等的三角形，并加以证明。\n（2）若 $AB=8,DE=3$，$P$ 为线段 $AC$ 上的任意一点，$PG\\perp AE$ 于 $G$，$PH\\perp EC$ 于 $H$，试求 $PG+PH$ 的值，并说明理由。",
+      "level1_hint": "翻折后找同时有直角、对顶角和相等直角边的三角形。",
+      "level2_hint": "第（2）问先求 $AE=EC$，然后分割 $\\triangle AEC$。",
+      "level3_solution": "（1）折叠后 $CB'=CB=AD$，且 $AB'\\perp CB'$，所以 $\\angle EB'C=\\angle EDA=90^\\circ$。$AB'\\cap CD=E$，故 $\\angle B'EC=\\angle AED$ 为对顶角。两角及对应边相等，由 AAS 得 $\\triangle AED\\cong\\triangle CEB'$。\n（2）由全等 $AE=CE=CD-DE=8-3=5$。在直角三角形 $ADE$ 中，$AD=\\sqrt{5^2-3^2}=4$，它是 $\\triangle AEC$ 以 $EC$ 为底的高。点 $P$ 在 $AC$ 上，故 $S_{AEP}+S_{PEC}=S_{AEC}$。乘 $2$ 得 $AE\\cdot PG+EC\\cdot PH=EC\\cdot AD$，代入可得 $PG+PH=4$。$P$ 在端点时其中一项为零，式子仍成立。",
+      "answer": "（1）$\\triangle AED\\cong\\triangle CEB'$；（2）$PG+PH=4$。",
+      "source_ref": "练习册 · 复习巩固第 6 题 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol4a/lec05/w06.webp",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h14"
+      ]
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固第 7 题 · 成对垂距给矩形面积上界",
+      "tier": "L1",
+      "model_tags": [
+        "用面积分割寻找不变量",
+        "用坐标比较方向或距离平方"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "矩形内有一点 $P$ 到各边的距离分别为 $1,3,5,7$，则该矩形的最大面积为____。",
+      "level1_hint": "到两条对边的垂距和是该组对边的间距。",
+      "level2_hint": "两组距离和的总和固定为 $16$，观察两者怎样分配使乘积最大。",
+      "level3_solution": "设两组对边的间距为 $w,h$。因 $P$ 在矩形内，有 $w+h=1+3+5+7=16$。于是 $wh=64-(w-h)^2/4\\le64$。取两组对边的距离分别为 $(1,7),(3,5)$，宽、高都为 $8$。在边长为 $8$ 的正方形中取距左边 $1$、距下边 $3$ 的点可实现这四个垂距，故最大面积为 $64$。",
+      "answer": "$64$。",
+      "source_ref": "练习册 · 复习巩固第 7 题 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol4a/lec05/w07.webp",
+      "related_ids": [
+        "h05",
+        "h04",
+        "h07"
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固第 8 题 · 菱形的周长、短对角线及折剪面积",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "分解对角线与直角三角形",
+        "用面积分割寻找不变量",
+        "翻折与中心对称"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）在菱形 $ABCD$ 中，$AB=5,\\angle BCD=120^\\circ$，则对角线 $AC$ 等于（　　）。A. $20$　B. $15$　C. $10$　D. $5$。\n（2）如图所示，在菱形 $ABCD$ 中，对角线 $AC,BD$ 相交于点 $O$，$H$ 为 $AD$ 边中点，菱形 $ABCD$ 的周长为 $24$，则 $OH$ 的长等于____。\n（3）菱形的一个内角为 $60^\\circ$，周长为 $8\\mathrm{cm}$，则菱形的面积为____ $\\mathrm{cm}^2$。\n（4）如图，将一个长为 $10\\mathrm{cm}$、宽为 $8\\mathrm{cm}$ 的矩形纸片对折两次后，沿所得矩形两邻边中点的连线（虚线）剪下，再打开，得到的菱形的面积为（　　）。A. $10\\mathrm{cm}^2$　B. $20\\mathrm{cm}^2$　C. $40\\mathrm{cm}^2$　D. $80\\mathrm{cm}^2$。",
+      "level1_hint": "四问分别看等边、斜边中线、边乘高和折痕中心。",
+      "level2_hint": "第（4）问先算折叠后一个直角小三角形的面积，再乘展开后的层数。",
+      "level3_solution": "（1）相邻角互补，$\\angle ABC=60^\\circ$，且 $AB=BC$，$\\triangle ABC$ 为等边三角形，故 $AC=AB=5$，选 D。\n（2）菱形边长为 $24/4=6$，对角线互相垂直，所以 $\\triangle AOD$ 为直角三角形。$H$ 是斜边 $AD$ 中点，故 $OH=AD/2=3$。\n（3）边长 $8/4=2\\mathrm{cm}$，以一边为底，从相邻边得高 $2\\sin60^\\circ=\\sqrt3\\mathrm{cm}$，面积 $2\\sqrt3\\mathrm{cm}^2$。\n（4）依图按两条垂直中线对折，折后小矩形长、宽为 $5,4\\mathrm{cm}$。剪下含折痕交点的角，所得直角三角形两直角边为 $5/2,4/2\\mathrm{cm}$，面积 $2.5\\mathrm{cm}^2$。沿两折痕展开为四个这样的三角形，它们组成菱形，总面积 $4\\times2.5=10\\mathrm{cm}^2$，选 A。",
+      "answer": "（1）D，$5$；（2）$3$；（3）$2\\sqrt3$；（4）A，$10\\mathrm{cm}^2$。",
+      "source_ref": "练习册 · 复习巩固第 8 题 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol4a/lec05/w08.webp",
+      "related_ids": [
+        "h12",
+        "h17",
+        "v02"
+      ]
+    },
+    {
+      "id": "w09",
+      "title": "复习巩固第 9 题 · 相邻菱形和垂足角度",
+      "tier": "L1",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "追踪补角与等腰三角形",
+        "用坐标比较方向或距离平方"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）如下左图，一活动菱形衣架中，菱形的边长为 $16\\mathrm{cm}$，若墙上钉子间的距离 $AB=BC=16\\mathrm{cm}$，则 $\\angle1=$____度。\n（2）如下右图，在菱形 $ABCD$ 中，$\\angle A=110^\\circ$，$E,F$ 分别是边 $AB$ 和 $BC$ 的中点，$EP\\perp CD$ 于点 $P$，则 $\\angle FPC=$（　　）。A. $35^\\circ$　B. $45^\\circ$　C. $50^\\circ$　D. $55^\\circ$。",
+      "level1_hint": "第（1）问找两钉子附近的等边三角形；第（2）问让一条侧边竖直。",
+      "level2_hint": "第（2）问用半角式将 $\\sin70^\\circ/(1-\\cos70^\\circ)$ 化简。",
+      "level3_solution": "（1）记前两个菱形的相接点为 $X$，则 $AX=BX=AB=16\\mathrm{cm}$，所以 $\\triangle ABX$ 等边。第一菱形顶点 $A$ 处的两条边，分别和 $XA,XB$ 所在直线平行且按图同为开口向下，故其夹角是 $60^\\circ$。菱形的邻角互补，左侧 $\\angle1=120^\\circ$。\n（2）记菱形边长 $s$，取 $B=(0,0),A=(0,s)$。$\\angle B=70^\\circ$，所以 $C=(s\\sin70^\\circ,s\\cos70^\\circ)$。$E=(0,s/2)$，因 $CD$ 竖直，$P=(s\\sin70^\\circ,s/2)$，而 $F=(s\\sin70^\\circ/2,s\\cos70^\\circ/2)$。$PC$ 竖直向下，$PF$ 向左下，故夹角正切为 $\\sin70^\\circ/(1-\\cos70^\\circ)=\\cot35^\\circ=\\tan55^\\circ$，所以 $\\angle FPC=55^\\circ$，选 D。",
+      "answer": "（1）$120$；（2）D，$55^\\circ$。",
+      "source_ref": "练习册 · 复习巩固第 9 题 · 印刷第 49 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol4a/lec05/w09.webp",
+      "related_ids": [
+        "h10",
+        "h08",
+        "h09"
+      ]
+    },
+    {
+      "id": "w10",
+      "title": "补充练习第 1 题 · 用条件与反例逐条判定",
+      "tier": "L3",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "用等边、角平分和垂直对角线判定菱形",
+        "用面积分割寻找不变量"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "有以下 5 个命题：\n（1）两组邻角互补的四边形是平行四边形；\n（2）有一条对角线平分一个内角的平行四边形是菱形；\n（3）一边上的两个角相等的梯形是等腰梯形；\n（4）对角线相等的四边形是矩形；\n（5）菱形的面积等于两条对角线的乘积。\n其中，正确的命题有（　　）。A. $1$ 个　B. $2$ 个　C. $3$ 个　D. $4$ 个。",
+      "level1_hint": "判定性质常常漏了前置条件，试用梯形和非正方形举反例。",
+      "level2_hint": "第（2）条将角平分线与一组平行边结合，得到等腰；其余需区分原命题与正确的改写。",
+      "level3_solution": "（1）假。非等腰直角梯形取一组对边平行而另一组不平行，沿两腰各得到一组邻角互补，却不是平行四边形。\n（2）真。以 $ABCD$ 为平行四边形、$AC$ 平分 $\\angle BAD$ 为例，$AD\\parallel BC$ 给 $\\angle DAC=\\angle BCA$，从而 $\\angle BAC=\\angle BCA$，即 $AB=BC$，所以是菱形。\n（3）假。非等腰直角梯形的直角腰上，两端角都是 $90^\\circ$，仍不是等腰梯形。\n（4）假。非矩形的等腰梯形，两条对角线相等。\n（5）假。菱形对角线垂直且互相平分，四个直角三角形面积相加给对角线乘积的一半。\n因此只有（2）正确，选 A。\n编校说明：（1）没有要求两组邻角有一个共同的角。若增补这一要求，才可同时推出两组对边平行。（3）若限定为同一条底边上的角，则命题成立。",
+      "answer": "（1）假；（2）真；（3）假；（4）假；（5）假。共 $1$ 个，选 A。",
+      "source_ref": "练习册 · 补充练习第 1 题 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol4a/lec05/w10.webp",
+      "related_ids": [
+        "h05",
+        "h12",
+        "h17"
+      ]
+    },
+    {
+      "id": "w11",
+      "title": "补充练习第 2 题 · 折角角度和内外矩形面积",
+      "tier": "L3",
+      "model_tags": [
+        "翻折与中心对称",
+        "用面积分割寻找不变量",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "（1）如图，四边形 $ABCD$ 是一张矩形纸片，$AD=2AB$，若沿过点 $D$ 的折痕 $DE$ 将 $A$ 角翻折，使点 $A$ 落在 $BC$ 上的 $A_1$ 处，则 $\\angle EA_1B=$____度。\n（2）如图，四边形 $ABCD$ 为矩形，$H,F$ 分别为 $AD,BC$ 边的中点，四边形 $EFGH$ 为矩形，$E,G$ 分别在 $AB,CD$ 边上，则图中四个直角三角形面积之和与矩形 $EFGH$ 的面积之比为____。",
+      "level1_hint": "第一问需要反射后不变的直角，第二问可用内矩形的两条对角线计算面积。",
+      "level2_hint": "第（1）问由 $DA_1=DA$ 得 $DA_1$ 与竖直方向夹 $30^\\circ$；第（2）问取 $HF$ 为公共底。",
+      "level3_solution": "（1）因为折痕过 $D$，所以 $DA_1=DA=2AB$。从 $D$ 到直线 $BC$ 的水平距离是 $AB$，所以 $DA_1$ 与竖直向上的射线在 $A_1$ 处夹 $30^\\circ$。反射保角给 $\\angle DA_1E=\\angle DAE=90^\\circ$，而竖直向下是 $A_1B$ 的方向，依图 $\\angle EA_1B=180^\\circ-30^\\circ-90^\\circ=60^\\circ$。\n（2）设 $AB=h,AD=w$，则 $HF=h$ 且 $HF\\parallel AB$。用 $HF$ 为公共底，把 $EFGH$ 拆为 $\\triangle EHF$ 和 $\\triangle GHF$。$E,G$ 位于外矩形两条竖边，它们到 $HF$ 的垂距和是 $w$，故 $S_{EFGH}=hw/2$。剩余四个三角形面积之和也是 $hw-hw/2=hw/2$，所以所求为 $1:1$。",
+      "answer": "（1）$60$；（2）$1:1$。",
+      "source_ref": "练习册 · 补充练习第 2 题 · 印刷第 50 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol4a/lec05/w11.webp",
+      "related_ids": [
+        "h07",
+        "h02",
+        "h14"
+      ]
+    },
+    {
+      "id": "w12",
+      "title": "补充练习第 3 题 · 补一个条件构造菱形",
+      "tier": "L3",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "翻折与中心对称"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，平行四边形 $ABCD$ 中，对角线 $AC,BD$ 相交于点 $O$，直线 $EF$ 经过点 $O$ 并交 $AD$ 于点 $E$、交 $BC$ 于点 $F$，连结 $AF,CE$，请你写出一个条件，使得四边形 $AFCE$ 为菱形，并证明。",
+      "level1_hint": "先说明 $O$ 能同时平分 $AC$ 和 $EF$。",
+      "level2_hint": "平行四边形已成立时，哪种对角线关系可保证菱形？",
+      "level3_solution": "可增添条件 $EF\\perp AC$。本来平行四边形的中心 $O$ 使 $A,C$ 对称，同时把直线 $AD$ 映到 $CB$，而过 $O$ 的直线 $EF$ 保持不变。所以 $E,F$ 对称，$O$ 是 $EF$ 中点。四边形 $AFCE$ 两条对角线互相平分，是平行四边形；所补垂直条件又使两对角线垂直，因此它是菱形。",
+      "answer": "例如补充 $EF\\perp AC$。",
+      "source_ref": "练习册 · 补充练习第 3 题 · 印刷第 51 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol4a/lec05/w12.webp",
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10"
+      ]
+    },
+    {
+      "id": "w13",
+      "title": "补充练习第 4 题 · 中线延长成垂直平分线",
+      "tier": "L3",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=AC$，$D$ 是 $BC$ 的中点，连结 $AD$，在 $AD$ 的延长线上取一点 $E$，连结 $BE,CE$。当 $AE$ 与 $AD$ 满足什么数量关系时，四边形 $ABEC$ 是菱形？并说明理由。",
+      "level1_hint": "菱形的两条对角线既垂直又互相平分。",
+      "level2_hint": "已有 $D$ 平分 $BC$、$AD\\perp BC$，缺失的是 $D$ 平分 $AE$。",
+      "level3_solution": "等腰三角形 $ABC$ 中，由 $AB=AC$，中线 $AD$ 垂直于 $BC$。若 $AE=2AD$，因 $E$ 在延长线上有 $DE=AD$，故两条对角线 $AE,BC$ 在 $D$ 垂直且互相平分，四边形 $ABEC$ 必为菱形。反过来若 $ABEC$ 为菱形，它的对角线 $AE,BC$ 必互相平分，所以 $AD=DE$，即 $AE=2AD$。",
+      "answer": "当且仅当 $AE=2AD$。",
+      "source_ref": "练习册 · 补充练习第 4 题 · 印刷第 51 页（PDF 第 53 页）",
+      "image_path": "./assets/images/vol4a/lec05/w13.webp",
+      "related_ids": [
+        "h08",
+        "h12",
+        "h17"
+      ]
+    },
+    {
+      "id": "w14",
+      "title": "补充练习第 5 题 · 角平分线判菱形再判三角形直角",
+      "tier": "L3",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "追踪补角与等腰三角形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "如图，四边形 $ABCD$ 中，$AB\\parallel CD$，$AC$ 平分 $\\angle BAD$，$CE\\parallel AD$ 交 $AB$ 于 $E$。\n（1）求证：四边形 $AECD$ 是菱形。\n（2）若点 $E$ 是 $AB$ 的中点，试判断 $\\triangle ABC$ 的形状，并说明理由。",
+      "level1_hint": "第一问先看两组平行线，第二问观察 $CE$ 与 $AB/2$ 的关系。",
+      "level2_hint": "由 $\\angle EAC=\\angle ACD$ 得等腰；若 $EA=EC=EB$，$E$ 是哪一个圆的圆心？",
+      "level3_solution": "（1）$AE\\parallel CD,EC\\parallel AD$，所以 $AECD$ 是平行四边形。又因 $AC$ 平分 $\\angle EAD$，$\\angle EAC=\\angle CAD=\\angle ACE$（末项由 $CE\\parallel AD$），于是 $AE=EC$，所以 $AECD$ 为菱形。\n（2）$E$ 为 $AB$ 中点，结合第（1）问有 $EA=EB=EC$，因此以 $E$ 为圆心、$EA$ 为半径的圆经过 $A,B,C$，且 $AB$ 是直径。所对圆周角 $\\angle ACB=90^\\circ$，$\\triangle ABC$ 为直角三角形。",
+      "answer": "（1）$AECD$ 是菱形；（2）$\\triangle ABC$ 为以 $C$ 为直角顶点的直角三角形。",
+      "source_ref": "练习册 · 补充练习第 5 题 · 印刷第 52 页（PDF 第 54 页）",
+      "image_path": "./assets/images/vol4a/lec05/w14.webp",
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10"
+      ]
+    },
+    {
+      "id": "w15",
+      "title": "补充练习第 6 题 · 中心对称与坐标求线段",
+      "tier": "L3",
+      "model_tags": [
+        "翻折与中心对称",
+        "用坐标比较方向或距离平方",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "练习册原题",
+      "stem": "已知四边形 $ABCD$ 是边长为 $2$ 的菱形，$\\angle BAD=60^\\circ$，对角线 $AC$ 与 $BD$ 交于点 $O$，过点 $O$ 的直线 $EF$ 交 $AD$ 于点 $E$、交 $BC$ 于点 $F$。\n（1）求证：$\\triangle AOE\\cong\\triangle COF$；\n（2）若 $\\angle EOD=30^\\circ$，求 $CE$ 的长。",
+      "level1_hint": "对角线交点既是中心对称点，也适合作坐标原点。",
+      "level2_hint": "第（2）问由两条对角线的一半定出 $A,C,D$，再用 $\\angle EOD=30^\\circ$ 写直线 $OE$。",
+      "level3_solution": "（1）菱形是平行四边形，关于 $O$ 中心对称，$A$ 映至 $C$，直线 $AD$ 映至 $CB$，直线 $EF$ 映至自身，因此 $E$ 映至 $F$。中心对称保持角度与长度，故 $\\triangle AOE\\cong\\triangle COF$。\n（2）$\\triangle ABD$ 等边，故 $BD=2,OD=1$。$AC\\perp BD$，由勾股 $AO=\\sqrt{2^2-1^2}=\\sqrt3$。取 $O=(0,0),D=(1,0),A=(0,\\sqrt3),C=(0,-\\sqrt3)$，按图 $OE$ 为 $y=x/\\sqrt3$，$AD$ 为 $y=\\sqrt3(1-x)$。相交得 $E=(3/4,\\sqrt3/4)$。因此 $CE^2=(3/4)^2+(5\\sqrt3/4)^2=21/4$，$CE=\\sqrt{21}/2$。",
+      "answer": "（1）$\\triangle AOE\\cong\\triangle COF$；（2）$\\sqrt{21}/2$。",
+      "source_ref": "练习册 · 补充练习第 6 题 · 印刷第 52 页（PDF 第 54 页）",
+      "image_path": "./assets/images/vol4a/lec05/w15.webp",
+      "related_ids": [
+        "h14",
+        "h02",
+        "h07"
+      ]
+    },
+    {
+      "id": "v01",
+      "title": "矩形边比与对角线",
+      "tier": "L2",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "矩形的邻边长之比为 $3:4$，对角线长为 $25$，求矩形周长。",
+      "level1_hint": "对角线与两邻边组成直角三角形。",
+      "level2_hint": "若两边为 $3k,4k$，以勾股表示斜边。",
+      "level3_solution": "设两边为 $3k,4k$，其中 $k>0$。对角线为 $\\sqrt{9k^2+16k^2}=5k$。由 $5k=25$ 得 $k=5$，故两边是 $15,20$，周长为 $2(15+20)=70$，并有 $15^2+20^2=25^2$。",
+      "answer": "$70$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h01",
+        "h13",
+        "w01"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "菱形的半对角线和面积",
+      "tier": "L2",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "分解对角线与直角三角形",
+        "用面积分割寻找不变量"
+      ],
+      "origin_tag": "AI变式补充",
+      "stem": "一个菱形的边长是 $10$，一条对角线的长是 $12$。求其面积。",
+      "level1_hint": "两条对角线把菱形分成四个直角三角形。",
+      "level2_hint": "边长 $10$ 是斜边，已知一直角边为 $6$。",
+      "level3_solution": "记对角线交点为 $O$。两对角线互相垂直平分，一条半对角线为 $6$，另一条半对角线由勾股得 $\\sqrt{10^2-6^2}=8$。所以另一条对角线全长 $16$，面积为两条对角线乘积的一半 $12\\cdot16/2=96$。",
+      "answer": "$96$。",
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": "",
+      "related_ids": [
+        "h12",
+        "h17",
+        "w08"
+      ]
+    },
+    {
+      "id": "e11",
+      "title": "对角线平方计算常差",
+      "tier": "L2",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "用直角或等长对角线判定矩形"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "平行四边形 $ABCD$ 中，$AC=10,BD=6$。求任意点 $P$ 的 $PA^2+PC^2-PB^2-PD^2$。",
+      "level1_hint": "以对角线交点为原点，先将交叉项消去。",
+      "level2_hint": "平方和之差等于两条对角线平方之差的一半。",
+      "level3_solution": "令 $O$ 为中心。由两对顶点关于 $O$ 成对对称，$PA^2+PC^2=2PO^2+2OA^2$，$PB^2+PD^2=2PO^2+2OB^2$。由于 $OA=5,OB=3$，消去 $2PO^2$ 后该差为 $2(25-9)=32$，对 $P$ 的位置没有限制。",
+      "answer": "$32$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h16",
+        "h06"
+      ]
+    },
+    {
+      "id": "e12",
+      "title": "从一处数据判断矩形",
+      "tier": "L2",
+      "model_tags": [
+        "用直角或等长对角线判定矩形",
+        "用坐标比较方向或距离平方"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "某平行四边形 $ABCD$ 中有一点 $P$ 满足 $PA=3,PB=2,PC=4,PD=\\sqrt{21}$。判定 $ABCD$ 是否为矩形并说明理由。",
+      "level1_hint": "分别算出两对对顶点对应的距离平方和。",
+      "level2_hint": "把两和相减，判断两条对角线的平方是否相同。",
+      "level3_solution": "由数据得 $PA^2+PC^2=9+16=25$，$PB^2+PD^2=4+21=25$。设中心为 $O$，两组平方和分别等于 $2PO^2+AC^2/2$ 和 $2PO^2+BD^2/2$，因此 $AC^2=BD^2$。对角线等长且图形已经是平行四边形，所以为矩形。",
+      "answer": "是矩形。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h16",
+        "h01"
+      ]
+    },
+    {
+      "id": "e13",
+      "title": "用差值读出邻边夹角",
+      "tier": "L3",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "分解对角线与直角三角形",
+        "追踪补角与等腰三角形"
+      ],
+      "origin_tag": "拓展专项练",
+      "stem": "平行四边形 $ABCD$ 中，$AB=5,AD=4$。对一个点 $P$ 有 $PA^2+PC^2-PB^2-PD^2=20$，求 $\\angle BAD$。",
+      "level1_hint": "用 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AD}$ 表示两条对角线。",
+      "level2_hint": "两对角线平方之差的一半，等于两邻边向量点积的两倍。",
+      "level3_solution": "记 $u=\\overrightarrow{AB},v=\\overrightarrow{AD}$，则对角线的向量可取 $u+v,u-v$。因 $ABCD$ 是平行四边形，题中平方和之差为 $(|u+v|^2-|u-v|^2)/2=2u\\cdot v=2\\cdot5\\cdot4\\cos\\angle BAD$。由题设等于 $20$，得余弦为 $1/2$，内角在 $(0,180^\\circ)$ 内，故为 $60^\\circ$。",
+      "answer": "$60^\\circ$。",
+      "extension_id": "ext01",
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "related_ids": [
+        "h06",
+        "h10",
+        "h14"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "平方和等差方程的整平面轨迹",
+      "tier": "L4",
+      "model_tags": [
+        "用坐标比较方向或距离平方",
+        "用直角或等长对角线判定矩形"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "给定非退化平行四边形 $ABCD$ 和实数 $k$。求全平面上满足 $PA^2+PC^2-PB^2-PD^2=k$ 的点 $P$ 的轨迹。",
+      "level1_hint": "以中心为原点，找出式子中是否还剩 $P$ 的坐标。",
+      "level2_hint": "展开两对对顶点的平方和，说明判定是必要且充分的。",
+      "level3_solution": "令 $O$ 为中心，记两半条对角线向量为 $u,v$，$\\vec{OP}=p$。两项成对展开分别为 $2|p|^2+2|u|^2$、$2|p|^2+2|v|^2$，故原方程恒等价于 $k=2(|u|^2-|v|^2)=(AC^2-BD^2)/2$。当这条等式成立，每一个 $P$ 都满足，轨迹是整个平面。若它不成立，任何 $P$ 都不能改变左边，轨迹为空。特别地 $k=0$ 时，轨迹非空恰等价于四边形是矩形。",
+      "answer": "$k=(AC^2-BD^2)/2$ 时为整个平面，其余情形为空集。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h05",
+        "h16",
+        "e11"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "固定周长的菱形面积最值与等号",
+      "tier": "L4",
+      "model_tags": [
+        "用等边、角平分和垂直对角线判定菱形",
+        "用面积分割寻找不变量",
+        "分解对角线与直角三角形"
+      ],
+      "origin_tag": "二试附加挑战",
+      "stem": "一个菱形周长固定为 $4s$（$s>0$）。设其两条对角线分别为 $p,q$。证明面积不超过 $s^2$，并证明等号当且仅当这个菱形也是矩形。",
+      "level1_hint": "两条半对角线和固定边长满足勾股定理。",
+      "level2_hint": "消去 $p^2+q^2$，将 $s^2-pq/2$ 化为一个平方。",
+      "level3_solution": "菱形两条对角线互相垂直平分，边长为 $s$，故 $(p/2)^2+(q/2)^2=s^2$，即 $p^2+q^2=4s^2$。面积 $S=pq/2$，所以 $s^2-S=(p^2+q^2-2pq)/4=(p-q)^2/4\\ge0$。等号当且仅当 $p=q$。菱形本身是平行四边形，对角线相等时是矩形；反之矩形的对角线相等。边长 $s$ 的正方形能达到等号，因此上界可取。",
+      "answer": "面积最大为 $s^2$，等号当且仅当菱形也是矩形。",
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": "",
+      "related_ids": [
+        "h12",
+        "h17",
+        "w08"
+      ]
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "用直角或等长对角线判定矩形",
+      "when": "已有平行四边形或对角线中点条件时。",
+      "content": "先确认对角线能互相平分，或两组对边分别平行；然后用一个直角或对角线相等把平行四边形认作矩形。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h05",
+        "h13",
+        "h16",
+        "w01",
+        "w02",
+        "w03",
+        "w10",
+        "v01",
+        "e11",
+        "e12",
+        "c01"
+      ]
+    },
+    {
+      "title": "用等边、角平分和垂直对角线判定菱形",
+      "when": "平行四边形有邻边相等、对角线垂直，或一条对角线平分内角时。",
+      "content": "把角平分与平行结合，构造等腰三角形；或从对角线交点得到直角小三角形。先确认平行四边形条件。",
+      "question_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h17",
+        "w08",
+        "w09",
+        "w10",
+        "w12",
+        "w13",
+        "w14",
+        "v02",
+        "c02"
+      ]
+    },
+    {
+      "title": "分解对角线与直角三角形",
+      "when": "矩形或菱形出现边长、对角线、投影和垂足时。",
+      "content": "利用矩形对角线等长、菱形两对角线垂直且互相平分，标出需要的一半后使用勾股、角度或面积。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h04",
+        "h07",
+        "h08",
+        "h12",
+        "h13",
+        "h14",
+        "h17",
+        "w01",
+        "w05",
+        "w06",
+        "w08",
+        "w11",
+        "w13",
+        "w14",
+        "w15",
+        "v01",
+        "v02",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "用面积分割寻找不变量",
+      "when": "点在边上或内部移动，同时出现两项垂距或面积时。",
+      "content": "把大图形拆成若干三角形，以固定边或对角线为底。比较小三角形的面积和，并检查底与高的方向。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h07",
+        "h12",
+        "h17",
+        "w06",
+        "w07",
+        "w08",
+        "w10",
+        "w11",
+        "v02",
+        "c02"
+      ]
+    },
+    {
+      "title": "翻折与中心对称",
+      "when": "沿折痕反射、经过图形中心，或要把两个小图形叠合时。",
+      "content": "标明固定点和互换点。折叠是轴对称，平行四边形的交点给中心对称；用相等的对应角、长度和共线次序核对。",
+      "question_ids": [
+        "h02",
+        "h03",
+        "h07",
+        "h14",
+        "h15",
+        "w02",
+        "w03",
+        "w06",
+        "w08",
+        "w11",
+        "w12",
+        "w15"
+      ]
+    },
+    {
+      "title": "用坐标比较方向或距离平方",
+      "when": "直角、平行使一个点或向量只有两个简单分量时。",
+      "content": "选边作坐标轴，写出点和向量。等距可比较平方，垂直可用点积，角度可由两分量的比值确定。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h10",
+        "h14",
+        "h16",
+        "w04",
+        "w05",
+        "w07",
+        "w09",
+        "w15",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "追踪补角与等腰三角形",
+      "when": "出现等边、平行或需要从角度判断边长时。",
+      "content": "把底角、相等角、直角拆到所求角的两侧。若方向可能在两侧，先列候选再按线段和点的位置筛选。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h06",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h15",
+        "w03",
+        "w04",
+        "w09",
+        "w14",
+        "e13"
+      ]
+    }
+  ]
+}
