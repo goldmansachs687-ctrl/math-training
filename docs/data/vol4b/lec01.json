@@ -1,0 +1,1392 @@
+{
+  "id": "lec01",
+  "title": "几何变换之轴对称（一）",
+  "handout_summary": [
+    {
+      "title": "尺规反射与折叠判读",
+      "content": "折痕上的点保持原位。原点与像点连线垂直于折痕，且被折痕平分。多次对折后须按逆序展开，坐标符号、方向和分层孔位都随反射改变。"
+    },
+    {
+      "title": "展开折线与检查取等",
+      "content": "把配对距离写成到像点的距离，通过三角不等式得到下界或反三角不等式得到上界。检查交点须在指定的线段、射线且顺序正确。固定桥段先平移，区间最大值还可由凸性比较端点。"
+    },
+    {
+      "title": "几何不等式与取等条件",
+      "content": "用反射、旋转或等角把长度放到同一条路径上，比较三角不等式的取等。距离差可先平方并利用分母单调性，面积界应同时检查三角函数和涉及边长的不等式。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "chapter04",
+      "book": "handout",
+      "kind": "map",
+      "title": "第十一章 几何变换篇章",
+      "blocks": [
+        {
+          "page": 4,
+          "text": "Geometric Transformations\n第十一章　几何变换篇章\n第08讲　几何变换之轴对称（一）\n第09讲　几何变换之轴对称（二）\n第10讲　几何变换之旋转（一）\n第11讲　几何变换之旋转（二）\n第12讲　几何变换之平移"
+        },
+        {
+          "page": 4,
+          "image_path": "./assets/images/vol4b/lec01/chapter04.webp",
+          "caption": "第十一章 几何变换篇章"
+        }
+      ]
+    },
+    {
+      "id": "map05",
+      "book": "handout",
+      "kind": "map",
+      "title": "几何变换之轴对称（一）",
+      "blocks": [
+        {
+          "page": 5,
+          "text": "几何变换之轴对称（一）\n知识互联网\n轴对称的性质；“将军饮马”问题；利用角平分线和高线构造轴对称。"
+        },
+        {
+          "page": 5,
+          "image_path": "./assets/images/vol4b/lec01/map05.webp",
+          "caption": "几何变换之轴对称（一）"
+        }
+      ]
+    },
+    {
+      "id": "guide06",
+      "book": "handout",
+      "kind": "guide",
+      "title": "全等变换的定义与性质",
+      "blocks": [
+        {
+          "page": 6,
+          "text": "思维探究训练 · 知识导航\n在一个几何变换下，如果变换前后的对应图形始终全等，则称该几何变换是一个全等变换。全等变换只改变图形的相对位置，不改变其形状和大小。全等变换有三种基本类型：平移变换、旋转变换、轴对称变换。旋转角为 $180^\\circ$ 的旋转变换即中心对称变换。平移、旋转和对称（包括中心对称与轴对称）是解决平面几何问题常用的图形变换方法。\n全等变换具有一些共同的性质：对应角相等，对应线段相等。\n表头：变换／定义／性质。\n平移变换：在平面内，将一个图形沿某个方向移动一定的距离，这样的图形变换称为平移变换。对应线段（包括对应点所连成的线段）相等且平行。\n旋转变换：在平面内，将一个图形绕一个定点沿某个方向转动一定的角度，这样的图形变换称为旋转变换。这个定点叫旋转中心，转动的角度叫旋转角。对应点到旋转中心的距离相等；对应点与旋转中心的连线所成的角相等，且都等于旋转角。\n中心对称变换：在平面内，将一个图形绕某个定点旋转，形成的新图形与原图形成中心对称，这样的图形变换称为中心对称变换。这个定点叫做对称中心。对应点的连线都经过对称中心，且被对称中心平分。\n轴对称变换：在平面内，作一个图形关于某条定直线轴对称的图形，这样的图形变换称为轴对称变换。这条定直线叫做对称轴。对应点的连线都被对称轴垂直平分；如果对应线段相交（包括延长后相交），那么交点在对称轴上。"
+        },
+        {
+          "page": 6,
+          "image_path": "./assets/images/vol4b/lec01/guide06.webp",
+          "caption": "全等变换的定义与性质"
+        },
+        {
+          "page": 6,
+          "note": "编校说明：“相等且平行”包括对应线段所在直线重合的情形；交点结论指两条不同且相交的直线。位于旋转中心或对称轴上的不动点不会产生一条具有方向的连线。"
+        }
+      ]
+    },
+    {
+      "id": "reading17",
+      "book": "handout",
+      "kind": "reading",
+      "title": "红包统计学",
+      "blocks": [
+        {
+          "page": 17,
+          "text": "如果你有一台智能手机，如果你在上面装了某个软件，那么你 2015 年的春节很可能是无限的摇一摇，抢一抢中度过的。其中有很多群里流行着一种“红包接力”的玩法，大概的规则是：群里面先由一人发一个红包，然后大家开始抢，其中金额最大的那个人继续发新一轮的红包，之后不断往复循环。\n这时候大家或许就会问了，一直这么玩下去会有什么结果呢？是“闷声赚大钱”了，还是“错过几个亿”了？是最终实现“共同富裕”了，还是变成“寡头垄断”了？要回答这些问题，我们不妨用统计模拟的方法来做一些随机实验，得到的结果或许会让你大跌眼镜呢。\n要进行模拟实验，就需要设定一个红包金额的分配机制。但由于微信红包的算法并没有公开，所以我们只好从观察到的现象出发，“反推”出一个模型，让它尽量符合观察结果。其实这就是科学方法的精髓：我们也许永远不可能知道宇宙的“源代码”，但我们能为宇宙建立一个足够好用的模型。\n一个完善的红包模型应该包括以下几点：\n1、一次可以生成 $n$ 个随机数，且总和为 1，这样每个数乘以红包总金额就是每个人分得的钱；\n2、每个随机数的期望应该均等，即 $n$ 分之一，这是为了保证大家抢红包机会平等；\n3、有一个参数可以用来调节红包的“公平”程度，即金额分配的波动性是大还是小。我们可以用一个参数 来决定它的具体形式。 越大，每人分得的金额比例就越倾向于平均，反之则波动性越大。\n模拟接力游戏，开始！\n有了这个假想的红包分配机制，我们就可以来模拟红包接力的游戏。首先假设我们有一个 50 人的群，每人初始手头上的可用金额为 50 元，根据规则，每次红包的总金额是 20 元，发放给 10 个人，其中抢得最大红包金额的人将发出下一轮的红包。如果某人发完红包后余额变成了负值，就不能再继续抢红包，因为他/她已经发不起下轮红包了，但允许现在其余额为负。在实际情况中，大家可能会根据自己余额的多少来决定是否继续参加，但在此我们忽略了这种可能。\n我们让红包接力 100 次，从最后大家的余额可以看出，有两位朋友不幸破产了，而最后资产最多的有 92.20 元，几乎翻了一倍。一个很明显的事实是，破产的玩家都是因为“中头奖”中得太多了，导致入不敷出。相反，最终收得 92.20 元的这位玩家属于“闷声发大财”。经统计，他获得第一名 0 次，第二名 3 次，第三名 2 次，第四名 2 次，第五名 4 次……。\n当然，概率面前人人平等，没有谁能预知自己抽中红包后会是最大的还是最小的，所以从对称性的角度考虑，个人选择的结果是完全随机的。如果我们将接力次数延长到了 500 次，可以看出，随着接力的进行，贫富差距会随着游戏的进行变得越来越大。这其实很好理解：总是会有人因为拿了太多头奖而破产，这样财富会在越来越少的人中间进行分配，所以相应地贫富差距就拉大了。\n鉴于验证繁琐，红包数据收集不易，而且本身就是个娱乐项目，此处就不再对此较真。欢迎感兴趣的读者进行更深入的验证。\n最后提醒大家的是，红包主要还是在过年的时候图个喜庆，游戏有风险，抢包需谨慎。"
+        },
+        {
+          "page": 17,
+          "image_path": "./assets/images/vol4b/lec01/reading17.webp",
+          "caption": "红包统计学"
+        },
+        {
+          "page": 17,
+          "note": "编校说明：原书此页没有印出第三条的参数符号和随机数分布，也没有公开一次模拟的完整抽样规则。文中的余额是示例模拟结果；它不能推出任何随机分配模型必然出现同样的结果。"
+        }
+      ]
+    },
+    {
+      "id": "cover03",
+      "book": "workbook",
+      "kind": "map",
+      "title": "练习册 · 几何变换之轴对称（一）",
+      "blocks": [
+        {
+          "page": 3,
+          "text": "几何变换之轴对称（一）"
+        },
+        {
+          "page": 3,
+          "image_path": "./assets/images/vol4b/lec01/cover03.webp",
+          "caption": "练习册 · 几何变换之轴对称（一）"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 7–12",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 13–16",
+        "count": 7,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 4–6",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 7–8",
+        "count": 6,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12"
+        ],
+        "tier": "L2"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 3,
+        "last_page": 18,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "篇章分隔"
+            ],
+            "description": "第十一章对页，无文字或例题。"
+          },
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [
+              "chapter04"
+            ],
+            "kinds": [
+              "章首页"
+            ],
+            "description": "章名与篇章目录。"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "map05"
+            ],
+            "kinds": [
+              "讲次封面与知识图"
+            ],
+            "description": "原书第 8 讲封面和知识互联网图。"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "guide06"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "全等变换的定义与性质。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 1、例 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 3、例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 5、例 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 7、例 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 1、拓展 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 3、拓展 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "h13",
+              "h14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 5、拓展 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 16,
+            "question_ids": [
+              "h15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 17,
+            "question_ids": [],
+            "content_ids": [
+              "reading17"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "红包统计学。"
+          },
+          {
+            "page": 18,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 3,
+        "last_page": 8,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [
+              "cover03"
+            ],
+            "kinds": [
+              "讲次封面"
+            ],
+            "description": "原书第 8 讲练习册封面。"
+          },
+          {
+            "page": 4,
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 5,
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 3、习题 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 6,
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 5、习题 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5、练习 6在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "像点的坐标与连续折叠",
+      "motivation": "把折线的垂直与平分关系转成坐标。",
+      "derivation": "先写轴的单位方向，再把轴向分量保留、垂直分量取反。复合反射逐次执行。",
+      "example": "轴为 $y=x$ 时互换两个坐标。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "有限边界与桥段平移",
+      "motivation": "反射后相交还要核对取点的实际范围。",
+      "derivation": "在指定区间内核对像点连线的交点，越界时用距离和的凸性比较邻近端点。桥端相差固定向量时先平移其中一端。",
+      "example": "同侧两点沿直线反射一端后取截点。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "由对称得到不等式",
+      "motivation": "比较高、边长与周长时，先找固定量。",
+      "derivation": "固定平方差后比较分母，固定底与面积时反射给两腰和的下界。等号由位置与角度条件决定。",
+      "example": "同底同高的三角形取等腰时周长最短。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 对称作图与对折打孔",
+      "stem": "（1）尺规作图：把下图补成以虚线 $l$ 为对称轴的轴对称图形，你会得到一只美丽蝴蝶的图案（不用写作法，保留作图痕迹）。\n（2）如图所示，将一张正方形纸片对折两次，然后在上面打 3 个洞，则纸片展开后是（　　）。选项 A、B、C、D 见原图。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "成对的点离对称轴有相同的垂直距离。",
+      "level2_hint": "两次折痕都是原正方形的对角线，展开时按逆序翻回。",
+      "level3_solution": "（1）过各端点和标记点作 $l$ 的垂线，以各交点为圆心、交点到原点的距离为半径，在另一侧截出像点。轴上交点仍在原位。按图连接每对相应的端点，再把触须及其端点镜像补齐。轴上的横线交点不重复画，两侧都已有的一段线只补缺失部分。\n（2）先沿第二条折痕翻出另一组三孔，再把这两组三孔一起沿第一条折痕翻出。折后小三角形的底边来自正方形的一条边，三孔靠这条底边，反射后分别靠另外三条边。因此总共十二孔，每边附近一组三孔，选 D。",
+      "answer": "（1）补作每条已有线段和标记点关于 $l$ 的轴对称像，作图见解析。\n（2）D。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4b/lec01/h01.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4b/lec01/solution-h01.svg",
+          "caption": "蝴蝶对称作图及辅助垂线",
+          "alt": "以轴为垂直平分线补足各端点，再连接成蝴蝶。"
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 长方形折剪菱形",
+      "stem": "如图，把一个长方形的纸片对折两次，然后剪下一个角，为了得到一个钝角为 $120^\\circ$ 的菱形，剪口与折痕所成的角 $\\alpha$ 的度数应为（　　）。A. $15^\\circ$ 或 $30^\\circ$。B. $30^\\circ$ 或 $45^\\circ$。C. $45^\\circ$ 或 $60^\\circ$。D. $30^\\circ$ 或 $60^\\circ$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "切口在相互垂直的两条折痕之间。",
+      "level2_hint": "菱形的两条对角线各平分一对顶角。",
+      "level3_solution": "展开后剪口的像得到四条等长边，两条折痕成为菱形的两条对角线。菱形的相邻角互补，所以一类顶角为 $120^\\circ$，另一类为 $60^\\circ$。剪口与对应折痕所成角是该顶角的一半，两种半角分别为 $60^\\circ$ 与 $30^\\circ$，故选 D。",
+      "answer": "D，$30^\\circ$ 或 $60^\\circ$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4b/lec01/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 等边三角形里的反射",
+      "stem": "在正 $\\triangle ABC$ 内取一点 $D$，使 $DA=DB$，在 $\\triangle ABC$ 外取一点 $E$，使 $\\angle DBE=\\angle DBC$，且 $BE=BA$，求 $\\angle BED$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "哪条射线平分 $\\angle EBC$？",
+      "level2_hint": "利用 $DA=DB$ 把点 $D$ 定位在 $AB$ 的垂直平分线上。",
+      "level3_solution": "由 $BE=BA=BC$ 与 $\\angle DBE=\\angle DBC$，点 $E,C$ 关于 $BD$ 对称，故 $\\angle BED=\\angle BCD$。因为 $DA=DB$ 且 $CA=CB$，不同的点 $C,D$ 均在 $AB$ 的垂直平分线上，所以 $CD\\perp AB$。由图内位置和等边三角形的 $60^\\circ$ 角，$\\angle BCD=90^\\circ-60^\\circ=30^\\circ$。",
+      "answer": "$30^\\circ$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4b/lec01/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 将军饮马九种探索",
+      "stem": "（1）探索 1：如图，在 $l$ 上找一点 $P$，使 $PA+PB$ 最小。\n（2）探索 2：如图，在 $l$ 上找一点 $P$，使 $PA+PB$ 最小。\n（3）探索 3：如图，在 $l$ 上找一点 $P$，使 $|PA-PB|$ 最大。\n（4）探索 4：如图，在 $l$ 上找一点 $P$，使 $|PA-PB|$ 最大。\n（5）探索 5：如图，在 $l$ 上找一点 $P$，使 $|PA-PB|$ 最小。\n（6）探索 6：如图，点 $P$ 在锐角 $\\angle AOB$ 的内部，在 $OB$ 边上求作一点 $D$，在 $OA$ 边上求作一点 $C$，使 $\\triangle PCD$ 的周长最小。\n（7）探索 7：如图，点 $P$ 在锐角 $\\angle AOB$ 的内部，在 $OB$ 边上求作一点 $D$，在 $OA$ 边上求作一点 $C$，使 $PD+CD$ 最小。\n（8）探索 8：如图，点 $C,D$ 在锐角 $\\angle AOB$ 的内部，在 $OB$ 边上求作一点 $F$，在 $OA$ 边上求作一点 $E$，使四边形 $CEFD$ 周长最小。\n（9）探索 9：$A,B$ 与直线 $a$ 的位置关系如图，在直线 $a$ 上找到 $M,N$ 两点，且 $MN=10$，$M$ 在 $N$ 的左边，使四边形 $ABMN$ 的周长最短。\n编校说明：探索 7、8 的图示有内点解。对任意锐角和内部点推广时，交点必须在指定射线上，可能需取公共端点 $O$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "距离和用三角不等式，距离差用反三角不等式或垂直平分线。",
+      "level2_hint": "多次触边应逐边展开，并核对直线与射线的交点顺序；固定长的桥段可以平移消除。",
+      "level3_solution": "（1）图中 $A,B$ 异侧，$PA+PB\\ge AB$。取线段 $AB$ 与 $l$ 的交点，$P$ 在线段上，等号成立。\n（2）图中 $A,B$ 同侧。将 $A$ 关于 $l$ 反射得 $A'$，则 $PA=PA'$。像点 $A'$ 与 $B$ 异侧，$PA'+PB\\ge A'B$，取交点即等号。\n（3）$|PA-PB|\\le AB$。图中直线 $AB$ 与 $l$ 相交且交点在 $AB$ 的延长部分，三点共线且 $P$ 不在 $A,B$ 之间，等号成立。\n（4）将 $A$ 反射到 $A'$ 后，$|PA-PB|=|PA'-PB|\\le A'B$。图中直线 $A'B$ 与 $l$ 相交，且两像在 $l$ 同侧；交点不在两点之间，所以达到上界。\n（5）仍反射 $A$ 得 $A'$。当 $P$ 是 $A'B$ 的垂直平分线与 $l$ 的交点时，$PA=PA'=PB$。图中的 $A'B$ 不垂直于 $l$，交点存在，故最小值为 0。\n（6）令 $P_a,P_b$ 分别为 $P$ 关于 $OA,OB$ 的像。$PC+CD+DP=P_aC+CD+DP_b\\ge P_aP_b$。从 $OP_a$ 扫向 $OP_b$ 经过两边的总角为 $2\\angle AOB<180^\\circ$，线段依次穿过两条正向射线，故两交点取等。\n（7）反射 $P$ 关于 $OB$ 得 $P'$，则 $PD+DC=P'D+DC\\ge P'C$。若 $OA$ 上的垂足 $C$ 不为 $O$，线段 $P'C$ 穿过 $OB$ 的正向部分于 $D$，恰好取等。若垂足落在 $OA$ 的反向延长线上，离 $P'$ 最近的射线点为 $O$，此时取 $C=D=O$。\n（8）展开得到 $CE+EF+FD=C'E+EF+FD'\\ge C'D'$，而 $CD$ 不变。取 $OB$ 的方向角为 0，$OA$ 的方向角为 $\\theta$，两像的方向角分别写作 $\\alpha,-\\beta$。若 $\\alpha+\\beta<180^\\circ$，线段 $C'D'$ 顺次穿过 $OA,OB$，即得等号。若 $\\alpha+\\beta\\ge180^\\circ$，沿 $OC'$ 的单位方向投影前两段，并沿 $OD'$ 的单位方向投影末段，得折线长至少为 $OC'+OD'-OF(\\cos\\alpha+\\cos\\beta)\\ge OC'+OD'$，取 $E=F=O$ 达到。\n（9）将 $A$ 向左平移 10 到 $A_0$，则 $NA=MA_0$。将 $A_0$ 关于 $a$ 反射得 $A_1$，有 $BM+NA=BM+MA_1\\ge BA_1$。因 $A_1,B$ 分处 $a$ 两侧，交点 $M$ 取等。把 $M$ 右移 10 得 $N$，而 $AB$ 和 $MN$ 不随选点改变。",
+      "answer": "（1）$AB$ 与 $l$ 的交点。\n（2）$A$ 的像 $A'$ 与 $B$ 的连线交 $l$。\n（3）直线 $AB$ 与 $l$ 的交点。\n（4）$A$ 的像 $A'$ 与 $B$ 所在直线交 $l$。\n（5）$A'B$ 的垂直平分线交 $l$，其中 $A'$ 是 $A$ 的像。\n（6）把 $P$ 分别关于 $OA,OB$ 反射，取两像连线顺次与 $OA,OB$ 的交点 $C,D$。\n（7）把 $P$ 关于 $OB$ 反射得 $P'$，从 $P'$ 向 $OA$ 作垂线，依次确定 $D,C$。射线上的垂足不存在时取 $C=D=O$。\n（8）把 $C$ 关于 $OA$ 反射得 $C'$，把 $D$ 关于 $OB$ 反射得 $D'$，图示的 $E,F$ 是两像连线与两边的交点。一般情形的端点条件见解析。\n（9）将 $A$ 左移 10 得 $A_0$，再关于 $a$ 反射得 $A_1$。取 $M=A_1B\\cap a$，把 $M$ 右移 10 得 $N$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 8、9、10 页",
+      "image_path": "./assets/images/vol4b/lec01/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 双边折返的最短值",
+      "stem": "如图，$\\angle MON=30^\\circ$，点 $A,B$ 分别在 $OM,ON$ 上，$OA=2,OB=6$，在 $OM,ON$ 上分别找点 $Y,X$，使得 $AX+XY+YB$ 的值最小，求此最小值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "先把两端点分别反射到角外。",
+      "level2_hint": "展开后的两条半径夹角是原角的三倍。",
+      "level3_solution": "把 $A$ 关于 $ON$ 反射得 $A'$，把 $B$ 关于 $OM$ 反射得 $B'$。则 $AX+XY+YB=A'X+XY+YB'\\ge A'B'$。以 $ON$ 为零度，$OA'$ 和 $OB'$ 的方向角分别为 $-30^\\circ$ 和 $60^\\circ$，所在扇区小于平角。故线段 $A'B'$ 依次与射线 $ON,OM$ 相交，选交点可以取等。因为 $OA'\\perp OB'$，$A'B'=\\sqrt{2^2+6^2}=2\\sqrt{10}$。",
+      "answer": "$2\\sqrt{10}$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4b/lec01/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 三边取点的最短周长",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A=45^\\circ,AB=7,AC=4\\sqrt2$，点 $D,E,F$ 分别为 $BC,AB,AC$ 上的动点，求 $\\triangle DEF$ 的最小周长。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "先固定 $D$，把 $D$ 关于另外两边分别反射。",
+      "level2_hint": "两像与 $A$ 形成直角，随后找 $A$ 到 $BC$ 的最短距离。",
+      "level3_solution": "取 $A=(0,0),B=(7,0),C=(4,4)$。固定 $D$，把 $D$ 关于 $AB,AC$ 分别反射得 $D_1,D_2$，$DE+EF+FD\\ge D_1D_2$。两像到 $A$ 的距离均为 $AD$，夹角为 $2\\angle A=90^\\circ$，所以 $D_1D_2=\\sqrt2AD$。$BC$ 所在直线为 $4x+3y=28$，垂足为 $D=(112/25,84/25)$，在 $BC$ 上且 $AD=28/5$。此时两像为 $(112/25,-84/25)$ 和 $(84/25,112/25)$，它们的连线依次与 $AB,AC$ 交于 $(4,0),(7/2,7/2)$，均在对应线段上，折线路径确实达到下界。",
+      "answer": "$\\dfrac{28\\sqrt2}{5}$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4b/lec01/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 同一条高上的长度差",
+      "stem": "已知在 $\\triangle ABC$ 中，$AD\\perp BC$，$D$ 在 $BC$ 上，已知 $\\angle ABC>\\angle ACB$，$P$ 是 $AD$ 上的一点，求证：$AC+BP<AB+PC$。\n编校说明：图示 $P$ 是线段 $AD$ 上异于 $A$ 的点。若 $P=A$，所求严格不等式成为等式。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "可将结论写成 $PC-PB>AC-AB$。",
+      "level2_hint": "用勾股定理写出同一条垂线上两点到 $B,C$ 的平方差。",
+      "level3_solution": "由 $\\angle ABC>\\angle ACB$ 知 $AC>AB$，结合 $AD\\perp BC$ 得 $CD>BD$。对 $AD$ 上任一点 $T$，勾股定理给出 $TC^2-TB^2=CD^2-BD^2$，所以 $TC-TB=(CD^2-BD^2)/(TC+TB)$。若 $P\\ne A$，则 $PD<AD$，$PC+PB<AC+AB$，两式分子相同且为正，故 $PC-PB>AC-AB$，移项即得。$P=A$ 时两边相等。",
+      "answer": "当 $P\\ne A$ 时 $AC+BP<AB+PC$，$P=A$ 时等号成立。",
+      "related_ids": [
+        "v03",
+        "w06"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4b/lec01/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两条高与两条边的和",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$AB>AC$，$BE,CF$ 为 $\\triangle ABC$ 的两条高，求证：$AB+CF>AC+BE$。\n编校说明：若 $\\angle A=90^\\circ$，两边相等。图示为锐角三角形。对 $\\angle A\\ne90^\\circ$，严格不等式成立。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "把两条高都写成边长乘以同一个比例。",
+      "level2_hint": "比较 $BE-CF$ 和 $AB-AC$。",
+      "level3_solution": "记 $s=\\sin\\angle BAC$。$B$ 到 $AC$ 所在直线的距离为 $BE=AB\\,s$，同理 $CF=AC\\,s$，垂足在延长线上也适用。因此 $(AB+CF)-(AC+BE)=(AB-AC)(1-s)$。前一因子为正，后一因子在 $\\angle BAC\\ne90^\\circ$ 时为正，在 $\\angle BAC=90^\\circ$ 时为 0。",
+      "answer": "$\\angle A\\ne90^\\circ$ 时，$AB+CF>AC+BE$；直角时等号成立。",
+      "related_ids": [
+        "v03",
+        "w06"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4b/lec01/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 菱形最短与正方形两端极值",
+      "stem": "（1）如图，菱形 $ABCD$ 的两条对角线分别长 6 和 8，点 $M,N$ 分别是边 $AB,BC$ 的中点，在对角线 $AC$ 上求作一点 $P$，使得 $PM+PN$ 的值最小。\n（2）如图，正方形 $ABCD$ 中，$AB=8$，$M$ 是 $DC$ 上的一点，且 $DM=2$，$N$ 是 $AC$ 上的一动点，求 $DN+MN$ 的最小值与最大值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "都是把同侧的点反射到对角线的另一侧。",
+      "level2_hint": "最小值用反射，最大值可把动点的距离和与两个端点处的线性加权值比较。",
+      "level3_solution": "（1）把 $M$ 关于 $AC$ 反射到 $M'$。$M'$ 是 $AD$ 中点，$M'N$ 的中点是菱形中心 $O$（$M',N$ 关于 $O$ 对称）。故 $PM+PN=PM'+PN\\ge M'N$，等号在 $P=O$ 取得。菱形边长为 $\\sqrt{3^2+4^2}=5$，$OM'=ON=5/2$，所以最小值为 5。\n（2）$D$ 关于 $AC$ 的像是 $B$，因此 $DN+MN=BN+MN\\ge BM=\\sqrt{8^2+6^2}=10$，相交点 $BM\\cap AC$ 取等。若 $N=(1-t)A+tC$ 且 $0\\le t\\le1$，三角不等式给出 $DN+MN\\le(1-t)(DA+MA)+t(DC+MC)$，故最大值在一端取得。两端为 $8+\\sqrt{8^2+2^2}$ 与 $8+6$，前者较大。",
+      "answer": "（1）$P$ 是两条对角线的交点，最小值为 5。\n（2）最小值为 10，最大值为 $8+2\\sqrt{17}$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4b/lec01/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 两次反射与圆弦",
+      "stem": "（1）如图，$\\angle AOB=30^\\circ$，点 $P$ 位于 $\\angle AOB$ 内，$OP=3$，点 $M,N$ 分别是射线 $OA,OB$ 上的动点，求 $\\triangle PMN$ 的最小周长。\n（2）若 $\\angle AOB=60^\\circ$，其它条件不变，$\\triangle PMN$ 的最小周长是多少。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "把同一个点 $P$ 分别沿两边反射。",
+      "level2_hint": "两像的夹角等于原角的两倍，与 $P$ 的具体方向无关。",
+      "level3_solution": "（1）令 $P_a,P_b$ 分别是 $P$ 关于 $OA,OB$ 的像。$PM+MN+NP=P_aM+MN+NP_b\\ge P_aP_b$。因两个像的射线夹角为 $60^\\circ<180^\\circ$，线段 $P_aP_b$ 顺次穿过两条正向边，可以取等。$OP_a=OP_b=3$，两边夹 $60^\\circ$，故弦长为 3。\n（2）同样做两次反射，夹角改为 $120^\\circ<180^\\circ$，线段仍顺次穿过两边，故最小值是长为 $2\\cdot3\\sin60^\\circ=3\\sqrt3$ 的弦。",
+      "answer": "（1）$3$。\n（2）$3\\sqrt3$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4b/lec01/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 等边三角形底边的距离和",
+      "stem": "如图，设正 $\\triangle ABC$ 的边长为 2，$M$ 是 $AB$ 边上的中点，$P$ 是 $BC$ 边上的任意一点，$PA+PM$ 的最大值和最小值分别记为 $s$ 和 $t$，求 $s^2-t^2$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "最大值比较两端，最小值通过反射取到。",
+      "level2_hint": "设 $B=(0,0),C=(2,0)$，分别计算 $CM$ 与 $M$ 到 $A$ 的像的距离。",
+      "level3_solution": "最大值在 $B,C$ 中取得：若 $P=(1-u)B+uC$，其中 $0\\le u\\le1$，则每个距离都不超过对应两端距离的加权平均，故距离和也不超过两端较大值。取 $A=(1,\\sqrt3)$、$M=(1/2,\\sqrt3/2)$，两端的距离和分别为 $3$ 与 $2+\\sqrt3$，故 $s=2+\\sqrt3$。将 $A$ 关于 $BC$ 反射得 $A'=(1,-\\sqrt3)$。线段 $A'M$ 与 $BC$ 有交点，故 $t=A'M=\\sqrt{(1/2)^2+(3\\sqrt3/2)^2}=\\sqrt7$。于是 $s^2-t^2=4\\sqrt3$。",
+      "answer": "$4\\sqrt3$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4b/lec01/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 矩形折叠与中点位置",
+      "stem": "如图，矩形 $ABCD$ 中，$E$ 是 $AB$ 的中点，将 $\\triangle ADE$ 沿 $DE$ 折叠后得到 $\\triangle GDE$，且点 $G$ 在矩形 $ABCD$ 内部，延长 $DG$ 交 $BC$ 于点 $F$，若 $F$ 恰是 $BC$ 的中点，则 $\\dfrac{AB}{AD}$ 的值是______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "折痕 $DE$ 平分 $\\angle ADF$。",
+      "level2_hint": "补作 $DF$ 与水平线以及 $DE$ 与竖直线的夹角，用半角条件。",
+      "level3_solution": "设 $AD=h,AB=w$，取 $D=(0,0),A=(0,h)$，则 $E=(w/2,h),F=(w,h/2)$。记 $\\phi=\\angle ADE$，折叠使 $\\angle ADF=2\\phi$。由于 $DF$ 在矩形内部，$2\\phi$ 为锐角，且 $\\tan\\phi=w/(2h)$、$\\tan2\\phi=2w/h$。代入二倍角公式得 $2w/h=(w/h)/(1-w^2/(4h^2))$。因 $w,h>0$，整理得 $w^2/h^2=2$，故所求比为 $\\sqrt2$。",
+      "answer": "$\\sqrt2$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4b/lec01/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 5 · 直角的两次反射",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 的斜边上取点 $P,Q$，使得 $BP=CQ$，$AC$ 上取点 $R$，$AB$ 上取点 $S$，求证：$QR+RS+SP\\ge BC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "从 $Q$ 到 $P$ 的折线可在两个直角边处展开。",
+      "level2_hint": "让 $M$ 同时表示 $BC$ 与 $PQ$ 的中点。",
+      "level3_solution": "将 $Q$ 关于 $AC$ 反射得 $Q'$，将 $P$ 关于 $AB$ 反射得 $P'$，则折线长为 $Q'R+RS+SP'\\ge Q'P'$。两坐标轴取为 $AB,AC$，原点为 $A$。设 $Q=(u,v),P=(s,t)$，则 $Q'=(-u,v),P'=(s,-t)$，故 $Q'P'=\\sqrt{(s+u)^2+(t+v)^2}$，即 $PQ$ 中点到 $A$ 的距离的两倍。由 $BP=CQ$，$PQ$ 中点就是斜边中点 $M$，而 $AM=BC/2$，结论成立。",
+      "answer": "$QR+RS+SP\\ge BC$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 15 页",
+      "image_path": "./assets/images/vol4b/lec01/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 6 · 同底同面积时的最短周长",
+      "stem": "证明：在底边和面积给定的三角形中，以等腰三角形的周长为最短。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "底边确定，面积确定意味着高确定。",
+      "level2_hint": "把一个底角顶点沿顶点能移动的直线反射。",
+      "level3_solution": "设固定底边为 $BC$，已知面积使对边高固定，顶点 $A$ 在与 $BC$ 平行的一条直线 $l$ 上（另一侧的情形镜像相同）。把 $C$ 关于 $l$ 反射得 $C'$，则 $AB+AC=AB+AC'\\ge BC'$。线段 $BC'$ 与 $l$ 的交点是其中点，其在 $BC$ 上的正射影是 $BC$ 中点，恰好得到 $AB=AC$。底边长度不变，这个顶点给出最短周长。",
+      "answer": "固定底和面积时，当且仅当相应三角形的两腰相等时，周长最短。",
+      "related_ids": [
+        "v03",
+        "w06"
+      ],
+      "source_ref": "讲义 · 思维拓展 6 · PDF 第 15 页",
+      "image_path": "./assets/images/vol4b/lec01/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 7 · 同底同周长时的最大面积",
+      "stem": "证明：在底边和周长一定的三角形中，以等腰三角形的面积为最大。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "固定周长和底边后，两腰长度和也固定。",
+      "level2_hint": "对同一个高，先求两腰和能有多小，再解出高的上界。",
+      "level3_solution": "设底 $BC=b$，两腰和固定为 $s>b$，高为 $h$。沿过顶点且平行 $BC$ 的直线反射 $C$ 得 $C'$，三角不等式给出 $s\\ge BC'=\\sqrt{b^2+4h^2}$，所以 $h\\le\\tfrac12\\sqrt{s^2-b^2}$。当顶点在底边的垂直平分线上并取此高时，两腰和正好是 $s$，达到高的上界。面积等于 $bh/2$，随高增加而增加，因此等腰者面积最大。",
+      "answer": "固定底和周长时，当且仅当相应三角形的两腰相等时，面积最大。",
+      "related_ids": [
+        "v03",
+        "w06"
+      ],
+      "source_ref": "讲义 · 思维拓展 7 · PDF 第 16 页",
+      "image_path": "./assets/images/vol4b/lec01/h15.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 展开菱形小洞",
+      "stem": "如图，将一张正方形纸片经两次对折，并剪出一个菱形小洞后展开铺平，得到的图形是（　　）。选项 A、B、C、D 见原图。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "一个位于折痕外的孔展开一次会变成两个。",
+      "level2_hint": "按图判断折成小方块时哪两条边是折痕，再比较四个孔离中心的位置。",
+      "level3_solution": "两次是沿中央水平线和中央竖直线对折，按图中纸边的翻起方向，最终小方块上邻近剪口的下边和右边分别是两条折痕。展开一次得到关于一条中线对称的两个孔，再展开得到关于另一条中线对称的四孔。四孔靠中心，且长轴方向随反射翻转，符合 D。",
+      "answer": "D。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 4 页",
+      "image_path": "./assets/images/vol4b/lec01/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 一次反射后向射线投影",
+      "stem": "如图，$\\angle AOB=30^\\circ,OC=2$，在 $OA$ 上找一点 $M$，在 $OB$ 上找一点 $N$，使得 $CM+MN$ 最小，求出此最小值。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "先把 $C$ 关于 $OA$ 反射。",
+      "level2_hint": "像点到 $OB$ 的垂足是否位于射线上？",
+      "level3_solution": "将 $C$ 关于 $OA$ 反射到 $C'$，则 $CM+MN=C'M+MN\\ge C'N$。由于 $\\angle BOC'=60^\\circ$，$C'$ 在 $OB$ 所在直线上的垂足 $N$ 满足 $ON=2\\cos60^\\circ=1$，确在线段 $OC$ 上。从 $C'$ 到 $N$ 的垂线段穿过射线 $OA$，取交点为 $M$ 即可取等。最短长为 $C'N=2\\sin60^\\circ=\\sqrt3$。",
+      "answer": "$\\sqrt3$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 4 页",
+      "image_path": "./assets/images/vol4b/lec01/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 等边三角形内外的位置分类",
+      "stem": "$\\triangle ABC$ 是等边三角形，$P$ 为平面内的一个动点，$BP=BA$。若 $0^\\circ<\\angle PBC<180^\\circ$，且 $\\angle PBC$ 平分线上的一点 $D$ 满足 $DB=DA$。\n（1）当 $BP$ 与 $BA$ 重合时（如图 1），$\\angle BPD=$______。\n（2）当 $BP$ 在 $\\angle ABC$ 的内部时（如图 2），求 $\\angle BPD$ 的度数。\n（3）当 $BP$ 在 $\\angle ABC$ 的外部时，请你直接写出 $\\angle BPD$ 的度数，并画出相应的图形。\n编校说明：原题给出的是“平面内”，所以第（3）问须检验 $BC$ 两侧，而且只有角平分射线上存在 $D$ 的位置可取。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "将 $P$ 关于角平分线 $BD$ 反射，得到哪个定点？",
+      "level2_hint": "$D$ 必在过 $C$ 且垂直 $AB$ 的直线上，交点可能位于 $C$ 两侧。",
+      "level3_solution": "（1）$P=A$，而 $DB=DA$，所以 $\\angle BPD=\\angle ABD=30^\\circ$。\n（2）因为 $BP=BC$ 且 $BD$ 平分 $\\angle PBC$，所以 $P,C$ 关于 $BD$ 对称，故 $\\angle BPD=\\angle BCD$。$D,C$ 在 $AB$ 的垂直平分线上，图中 $D$ 和 $A$ 位于 $BC$ 同侧，故 $\\angle BCD=90^\\circ-60^\\circ=30^\\circ$。\n（3）取 $B=(0,0),C=(1,0),A=(1/2,\\sqrt3/2)$，令 $BP$ 的有向方向角为 $\\phi\\in(-180^\\circ,180^\\circ)$。在单位圆上选 $P$，作与 $BC$ 夹有向角 $\\phi/2$ 的射线，交 $AB$ 的垂直平分线于 $D$。射线点 $D$ 到 $B$ 的距离记作 $r$，满足 $2r\\cos(60^\\circ-\\phi/2)=1$。当 $60^\\circ<\\phi<180^\\circ$ 时有交点且 $D$ 位于 $BC$ 上方，仍得 $30^\\circ$。当 $-60^\\circ<\\phi<0$ 时有交点且 $D$ 位于下方，$CD$ 的方向翻转，故为 $150^\\circ$。$\\phi\\le-60^\\circ$ 时没有所需交点。图可分别选 $\\phi=90^\\circ,-30^\\circ$，按上述步骤连接 $BP,BD,DP$。",
+      "answer": "（1）$30^\\circ$。\n（2）$30^\\circ$。\n（3）若 $BP,BA$ 在 $BC$ 同侧，$30^\\circ$。若在异侧且 $0^\\circ<\\angle PBC<60^\\circ$，$150^\\circ$。作图见解析。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 5 页",
+      "image_path": "./assets/images/vol4b/lec01/w03.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4b/lec01/solution-w03.svg",
+          "caption": "点 P 在底边两侧时的外部位置示意",
+          "alt": "从 B 向 BC 的同侧和异侧作不同的 BP、BD，D 同在 AB 的中垂线上。"
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 正方形对角线上的距离差",
+      "stem": "如图，正方形 $ABCD$ 中，$AB=8$，$M$ 是 $DC$ 上的一点，且 $DM=2$，$N$ 是 $AC$ 上的一动点，求 $\\lvert DN-MN\\rvert$ 的最小值与最大值。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "等距点的集合是线段的垂直平分线。",
+      "level2_hint": "差的绝对值至多是 $DM$，检查 $C$。",
+      "level3_solution": "$DM$ 的垂直平分线穿过对角线 $AC$，因为它经过 $DM$ 的中点并平行边 $AD$，因此可在 $AC$ 上取到 $DN=MN$，最小值为 0。反三角不等式给出 $\\lvert DN-MN\\rvert\\le DM=2$。取 $N=C$，则 $DC=8,MC=6$，差是 2，所以最大值为 2。",
+      "answer": "最小值 0，最大值 2。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 5 页",
+      "image_path": "./assets/images/vol4b/lec01/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 最短周长的角度不变量",
+      "stem": "已知 $\\angle MON=40^\\circ$，$P$ 为 $\\angle MON$ 内一点，$A$ 为 $OM$ 上的点，$B$ 为 $ON$ 上的点，问当 $\\triangle PAB$ 的周长取最小值时，$\\angle APB$ 等于多少度？",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "在 $OM,ON$ 外分别标出 $P$ 的像。",
+      "level2_hint": "令最短折线在 $A,B$ 处被两次反射，跟踪线段方向的变化。",
+      "level3_solution": "令 $P_1,P_2$ 分别是 $P$ 关于 $OM,ON$ 的像，最短折线展开为线段 $P_1ABP_2$。两像关于过 $O$ 的一条直线互为镜像，且 $\\angle P_1OP_2=80^\\circ$，这条线段确实依次穿过 $OM,ON$ 的正向射线。设从 $A$ 指向 $B$ 的方向角（相对于 $ON$）为 $\\delta$。从 $P$ 指向 $A$ 的方向为直线方向 $\\delta$ 关于 $OM$ 反射所得的 $80^\\circ-\\delta$，而从 $P$ 指向 $B$ 的方向为 $\\delta+180^\\circ$ 关于 $ON$ 反射所得的 $-\\delta-180^\\circ$。两方向之差模 $360^\\circ$ 为 $260^\\circ$，较小夹角为 $100^\\circ$。",
+      "answer": "$100^\\circ$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 6 页",
+      "image_path": "./assets/images/vol4b/lec01/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 垂直对角线的梯形边长",
+      "stem": "如图所示，在四边形 $ABCD$ 中，$AB\\parallel CD$，$AC\\perp BD$，求证：\n（1）$AD+BC\\ge AB+CD$。\n（2）$AD\\cdot BC\\ge AB\\cdot CD$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "以对角线交点为坐标原点。",
+      "level2_hint": "平行意味着四个截距可写成 $x,kx,z,kz$，和用三角不等式，积用平方比较。",
+      "level3_solution": "（1）以垂直的对角线为坐标轴，设 $A=(-x,0),C=(z,0),B=(0,-kx),D=(0,kz)$，其中 $x,z,k>0$，同一比例 $k$ 来自 $AB\\parallel CD$。将 $(x,kz)$ 与 $(z,kx)$ 首尾相接，三角不等式得 $AD+BC\\ge\\sqrt{(x+z)^2+k^2(x+z)^2}=AB+CD$。\n（2）沿用此坐标，$(AD\\cdot BC)^2-(AB\\cdot CD)^2=(x^2+k^2z^2)(z^2+k^2x^2)-(1+k^2)^2x^2z^2=k^2(x^2-z^2)^2\\ge0$。两积均非负，开方得所求不等式。",
+      "answer": "（1）$AD+BC\\ge AB+CD$。\n（2）$AD\\cdot BC\\ge AB\\cdot CD$。",
+      "related_ids": [
+        "v03",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 6 页",
+      "image_path": "./assets/images/vol4b/lec01/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 1 · 等腰直角三角形的双反射",
+      "stem": "在等腰直角 $\\triangle ABC$ 的 $BC$ 边上找点 $M$、$AC$ 边上找点 $N$，使得折线 $A-M-N-B$ 最短。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "把 $A$ 关于 $BC$ 反射，并把 $B$ 关于 $AC$ 反射。",
+      "level2_hint": "取直角顶点 $A$ 为原点，使用两条直角边作为坐标轴。",
+      "level3_solution": "设 $A=(0,0),B=(a,0),C=(0,a)$。分别把 $A$ 关于 $BC$、$B$ 关于 $AC$ 反射为 $A'=(a,a)$、$B'=(-a,0)$。折线路径至少为 $A'B'$。这条线段与 $BC$ 相交于 $M=(a/3,2a/3)$，与 $AC$ 相交于 $N=(0,a/2)$，顺序正确且都在相应的线段上，因而可达到下界。沿 $BC$ 读出比值 $BM:MC=2:1$。",
+      "answer": "$BM:MC=2:1$，$N$ 是 $AC$ 的中点。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4b/lec01/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 2 · 菱形对角线与中点",
+      "stem": "如图，在菱形 $ABCD$ 中，$AB=4a$，$E$ 在 $BC$ 上，$EC=2a$，$\\angle BAD=120^\\circ$，$P$ 在 $BD$ 上，求 $PE+PC$ 的最小值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "菱形对角线 $BD$ 的反射把 $C$ 送到哪个点？",
+      "level2_hint": "$E$ 是 $BC$ 中点，且 $\\angle ABC=60^\\circ$。",
+      "level3_solution": "因为 $A,C$ 关于 $BD$ 对称，故 $PE+PC=PE+PA\\ge EA$。$A,E$ 位于对角线两侧，且线段 $EA$ 在菱形内，所以交 $BD$ 于 $P$ 时等号成立。由 $BE=2a$ 与 $\\angle ABC=60^\\circ$，$A$ 在 $BC$ 上的投影恰为中点 $E$，从而 $EA=4a\\sin60^\\circ=2\\sqrt3a$。",
+      "answer": "$2\\sqrt3a$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4b/lec01/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 3 · 等边三角形与正方形对角线",
+      "stem": "如图所示，正方形 $ABCD$ 的面积为 12，$\\triangle ABE$ 是等边三角形，点 $E$ 在正方形 $ABCD$ 内，在对角线 $AC$ 上有一点 $P$，使 $PD+PE$ 的和最小，则这个最小值为______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "反射 $D$ 比直接反射 $E$ 更容易。",
+      "level2_hint": "验证 $BE$ 穿过对角线 $AC$，再用等边三角形边长。",
+      "level3_solution": "沿正方形的对角线 $AC$ 反射，$D$ 的像是 $B$，所以 $PD+PE=PB+PE\\ge BE$。$B,E$ 在 $AC$ 两侧：在正方形中心的水平线上，$E$ 到边 $AB$ 的水平距离为边长的 $\\sqrt3/2$ 倍，大于中心至 $AB$ 的距离。故交点 $P=BE\\cap AC$ 确能取到最小值。$BE=AB=\\sqrt{12}=2\\sqrt3$。",
+      "answer": "$2\\sqrt3$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4b/lec01/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 4 · 坐标轴上的最小距离和",
+      "stem": "在平面直角坐标系 $xOy$ 中，$y$ 轴上有一点 $P$，它到点 $A(4,3),B(3,-1)$ 的距离之和最小，则点 $P$ 的坐标是（　　）。A. $(0,0)$。B. $(0,\\frac47)$。C. $(0,\\frac57)$。D. $(0,\\frac45)$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "将 $A$ 关于 $y$ 轴反射。",
+      "level2_hint": "用水平位移的比例计算截点纵坐标。",
+      "level3_solution": "反射 $A$ 得 $A'=(-4,3)$，对 $y$ 轴上的 $P$ 有 $PA+PB=PA'+PB\\ge A'B$。两像点分处轴的两侧，只有线段 $A'B$ 与轴的交点取等。沿线段从 $A'$ 到 $B$，横坐标增量为 7，走过其中 $4/7$ 时到达轴上。同一比例算得纵坐标 $3+\\frac47(-1-3)=\\frac57$。",
+      "answer": "C，$(0,\\frac57)$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4b/lec01/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 5 · 锐角三角形垂足三角形",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A=60^\\circ,\\angle C=75^\\circ,AB=10$，$D,E,F$ 分别在 $AB,BC,CA$ 上，则 $\\triangle DEF$ 的周长最小值为______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "固定 $D$，沿过 $C$ 的两边展开。",
+      "level2_hint": "最短点 $D$ 是高的垂足，另外两点可取另外两条高的垂足。",
+      "level3_solution": "将 $D$ 关于 $CA,CB$ 分别反射为 $D_1,D_2$。展开得周长至少 $D_1D_2=2CD\\sin75^\\circ$。$CD$ 在 $D$ 为 $C$ 到 $AB$ 的垂足时最小。此时再取 $E,F$ 为 $A,B$ 到 $BC,CA$ 的垂足。角 $B=45^\\circ$，三角形锐角，所以三个垂足均在线段上。因 $A,B,E,F$ 及 $B,C,D,F$ 分别共圆，追角得 $\\angle AFE=\\angle CFD=180^\\circ-\\angle B$，故 $FD_1$ 与 $FE$ 为反向射线。同理由 $A,B,E,F$ 及 $A,C,D,E$ 共圆，得 $\\angle BEF=\\angle CED=180^\\circ-\\angle A$，故 $ED_2$ 与 $EF$ 为反向射线。于是 $D_1,F,E,D_2$ 顺次共线，周长达到下界。由正弦定理 $CD=AC\\sin60^\\circ=10\\sin45^\\circ\\sin60^\\circ/\\sin75^\\circ$。代入得 $2CD\\sin75^\\circ=20\\sin45^\\circ\\sin60^\\circ=5\\sqrt6$。",
+      "answer": "$5\\sqrt6$。",
+      "related_ids": [
+        "v02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4b/lec01/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 6 · 有向距离的角平分线",
+      "stem": "如图，已知 $P$ 为锐角 $\\triangle ABC$ 内一点，过 $P$ 分别作 $BC,AC,AB$ 的垂线，垂足分别为 $D,E,F$，$BM$ 为 $\\angle ABC$ 的平分线，$MP$ 的延长线交 $AB$ 于点 $N$。如果 $PD=PE+PF$，求证：$CN$ 是 $\\angle ACB$ 的平分线。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "将到边的距离写成三角形内取正的有向距离。",
+      "level2_hint": "组合三个有向距离，找出从 $M$ 经过 $P$ 的零值直线。",
+      "level3_solution": "记 $d_{XY}(T)$ 为 $T$ 到边 $XY$ 所在直线的有向距离，三角形内部为正。$f=d_{BC}-d_{AC}-d_{AB}$ 是坐标的仿射函数。题设给出 $f(P)=0$。因为 $M$ 在 $AC$ 上且在 $B$ 的角平分线上，$d_{AC}(M)=0$、$d_{BC}(M)=d_{AB}(M)$，故 $f(M)=0$。又 $f(A)>0$、$f(B)<0$，所以其零值直线 $MP$ 与线段 $AB$ 有唯一交点 $N$。在 $N$ 处 $d_{AB}(N)=0$，所以 $N$ 到 $BC,AC$ 的距离相等。$N$ 在角 $ACB$ 内，故 $CN$ 是该角的内角平分线。",
+      "answer": "$CN$ 平分 $\\angle ACB$。",
+      "related_ids": [
+        "v03",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4b/lec01/w12.webp"
+    },
+    {
+      "id": "v01",
+      "title": "竖直镜像与中点",
+      "stem": "点 $A=(3,2)$ 关于直线 $x=1$ 的像为 $A'$。求 $A'$ 的坐标及 $AA'$ 的长。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "竖直折痕保持什么坐标？",
+      "level2_hint": "$AA'$ 中点在 $x=1$ 上。",
+      "level3_solution": "因为镜像点的连线垂直于竖直对称轴，所以像点的纵坐标仍为 2。横坐标由中点条件 $(3+x')/2=1$ 得 $x'=-1$。两点在同一水平线上，线段长即横坐标差的绝对值 4。",
+      "answer": "$A'=(-1,2)$，$AA'=4$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "河岸上两个异高的点",
+      "stem": "$A=(1,3),B=(8,1)$，$P$ 在 $x$ 轴上动。求使 $PA+PB$ 最小的 $P$ 及最小值。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "将高度较大的点先翻到轴的下方。",
+      "level2_hint": "反射后的连线从纵坐标 $-3$ 到 $1$，找它过零的比例。",
+      "level3_solution": "将 $A$ 反射为 $(1,-3)$，与 $B$ 连线。该线段横纵增量分别为 7、4，纵坐标过零时走了 $3/4$，故交点横坐标是 $1+7\\cdot3/4=25/4$。三角不等式在交点取等，最小值为连线长 $\\sqrt{7^2+4^2}=\\sqrt{65}$。",
+      "answer": "$P=(25/4,0)$，最小值为 $\\sqrt{65}$。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "同底同高的周长比较",
+      "stem": "以长为 8 的线段为底，顶点到该底边所在直线的距离为 3。求三角形周长的最小值及取等条件。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "顶点的轨迹是两条平行线。",
+      "level2_hint": "把一个底点关于顶点所在的平行线反射。",
+      "level3_solution": "在底边任一侧，把一个底点关于顶点所在的定高直线反射。另一底点与其像的距离为 $\\sqrt{8^2+6^2}=10$，这给出两腰长度和的下界。两点连线的中点在定高直线和底边中垂线的交点，取该顶点达到下界。因此加上底边得到最小周长 18。",
+      "answer": "最小周长 18，顶点在底边中垂线上取到。",
+      "related_ids": [
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "斜对称轴的像点",
+      "stem": "将 $P=(-2,5)$ 关于 $y=x$ 反射，并求出 $PP'$ 与轴的交点。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "想一想两坐标交换后线段斜率。",
+      "level2_hint": "交点是 $P,P'$ 的中点。",
+      "level3_solution": "交换两个坐标得到 $P'=(5,-2)$，这两点连线的斜率为 $-1$，与斜率 1 的轴垂直。中点 $(3/2,3/2)$ 满足 $y=x$，所以该轴正是 $PP'$ 的垂直平分线，计算验证了镜像和交点。",
+      "answer": "$P'=(5,-2)$，交点 $(3/2,3/2)$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "连续翻过两条坐标轴",
+      "stem": "依次将 $P=(4,-3)$ 关于 $x$ 轴和 $y$ 轴反射。求最终的像，并说明两次合起来的几何变换。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "两次分别改变不同坐标的符号。",
+      "level2_hint": "原点在原点位和最终像点的什么位置？",
+      "level3_solution": "第一次反射只改变纵坐标，得 $(4,3)$。第二次反射只改变横坐标，得 $(-4,3)$。任意点的两个坐标都会变成原来的相反数，原点是原点位和最终像点的中点，所以合成变换是关于原点的中心对称。",
+      "answer": "最终像为 $(-4,3)$，合成变换是绕原点旋转 $180^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "将水平线段反射到斜方向",
+      "stem": "过原点的直线与 $x$ 轴正向成 $30^\\circ$，将 $P=(2,0)$ 关于这条直线反射。求像点坐标。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "fold"
+      ],
+      "level1_hint": "对称轴平分两条半径的夹角。",
+      "level2_hint": "像点在半径 2 的圆上，方向角是 $60^\\circ$。",
+      "level3_solution": "原点在轴上，所以像点到原点的距离仍为 2。原射线方向为 $0^\\circ$，对称轴角度为 $30^\\circ$，故像射线角度为 $60^\\circ$。由正弦和余弦，像点坐标为 $(2\\cos60^\\circ,2\\sin60^\\circ)=(1,\\sqrt3)$。",
+      "answer": "$(1,\\sqrt3)$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "交点落在射线外",
+      "stem": "$P$ 只能在非负 $x$ 轴上，$A=(-2,3),B=(-4,1)$。求 $PA+PB$ 的最小值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "反射后连线在轴上的交点横坐标仍为负。",
+      "level2_hint": "在允许区域内，两段距离都随 $P$ 向右而增大。",
+      "level3_solution": "设 $P=(t,0)$，$t\\ge0$，则 $PA=\\sqrt{(t+2)^2+9}$，$PB=\\sqrt{(t+4)^2+1}$。两个被开方数都严格随 $t$ 增大，取 $t=0$ 时各自最小，故和的最小值为 $\\sqrt{13}+\\sqrt{17}$。",
+      "answer": "在原点取得 $\\sqrt{13}+\\sqrt{17}$。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "有限河岸上的两端检查",
+      "stem": "设 $A=(2,3),B=(8,3)$、$P=(x,0)$ 且 $0\\le x\\le10$，求 $PA+PB$ 的最小值及最大值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "最短用反射，最长比较端点。",
+      "level2_hint": "每个距离都不超过两个端点处相应距离的加权平均。",
+      "level3_solution": "反射 $A$ 为 $(2,-3)$，像点与 $B$ 的连线穿过 $P=(5,0)$，所以最小值为 $\\sqrt{6^2+6^2}$。对于区间内任意 $x$，将 $P$ 表成左右端点的加权平均，三角不等式说明两个距离的和不超过两端的加权平均。端点结果都为 $\\sqrt{13}+\\sqrt{73}$，所以该值就是最大值。",
+      "answer": "最小值 $6\\sqrt2$ 在 $x=5$ 取得。最大值 $\\sqrt{13}+\\sqrt{73}$ 在 $x=0$ 或 $10$ 取得。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "带两单位桥段的闭合路线",
+      "stem": "$A=(9,4),B=(1,2)$，在 $x$ 轴选 $M,N$，$N$ 位于 $M$ 右侧 2 单位处。求 $AB+BM+MN+NA$ 最小值及 $M,N$ 坐标。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "把 $A$ 左移 2 确保 $NA$ 转写成从 $M$ 出发的距离。",
+      "level2_hint": "左移后再反射，交点可由纵坐标从 2 到 $-4$ 的比例读出。",
+      "level3_solution": "先把 $A$ 左移 2 至 $(7,4)$，再反射成 $(7,-4)$，则它到 $M$ 的距离等于 $NA$。其与 $B$ 的连线在离 $B$ 全程 $1/3$ 处交 $x$ 轴，故 $M=(3,0)$，$N$ 右移得到。折线两段的最小和为 $\\sqrt{6^2+6^2}=6\\sqrt2$，再加 $MN=2$ 与 $AB=2\\sqrt{17}$。",
+      "answer": "$M=(3,0),N=(5,0)$，最小值 $2+2\\sqrt{17}+6\\sqrt2$。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "垂线方向上的距离差范围",
+      "stem": "$B=(-2,0),C=(5,0)$，$P=(0,y)$ 且 $0\\le y\\le4$。求 $PC-PB$ 的最大值和最小值。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "先把距离差写成两平方之差除以两距离和。",
+      "level2_hint": "平方差固定，分母随 $y$ 增大而增大。",
+      "level3_solution": "由勾股定理，$PC^2-PB^2=25-4=21$，所以 $PC-PB=21/(PC+PB)$。所给区间内分母严格随 $y$ 增大。故在 $y=0$ 得最大值 $5-2=3$，在 $y=4$ 得最小值 $\\sqrt{41}-\\sqrt{20}$。",
+      "answer": "最大值 3，最小值 $\\sqrt{41}-\\sqrt{20}$。",
+      "related_ids": [
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "两高的差与夹角",
+      "stem": "在 $\\triangle ABC$ 中，$AB=6,AC=4,\\angle A=30^\\circ$。$BE,CF$ 分别是 $B,C$ 到 $AC,AB$ 所在直线的垂线。求 $(AB+CF)-(AC+BE)$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "两个直角三角形的高都可用 $\\sin A$ 写出。",
+      "level2_hint": "先求 $BE,CF$，再代回比较。",
+      "level3_solution": "由从点到边所在直线的距离公式，$BE=AB\\sin30^\\circ=3$，$CF=AC\\sin30^\\circ=2$。于是 $AB+CF=8$，$AC+BE=7$，两者相差 1。这也等于边长差 2 乘以 $1-\\sin30^\\circ=1/2$。",
+      "answer": "$1$。",
+      "related_ids": [
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "固定周长的最大面积",
+      "stem": "三角形一条底边长 6，周长为 16。求面积的最大值与取等时的两腰长度。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "两腰长度和恒为 10。",
+      "level2_hint": "设高为 $h$，利用定高时两腰和最小的结论。",
+      "level3_solution": "顶点的高记为 $h$。反射一个底点过定高直线，得到两腰和至少为 $\\sqrt{6^2+4h^2}$。代入两腰和 10，解得 $h\\le4$。顶点位于底边中垂线上且高为 4 时，两腰恰各长 5，周长满足条件，面积达到 $6\\cdot4/2=12$。",
+      "answer": "最大面积 12，此时两腰各长 5。",
+      "related_ids": [
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "从锐角推广到钝角的最短折返",
+      "stem": "设 $0^\\circ<\\theta=\\angle AOB<180^\\circ$，点 $P$ 在角内且 $OP=r>0$。在射线 $OA,OB$ 上分别取 $M,N$，允许在端点 $O$ 取点。求 $PM+MN+NP$ 的最小值，并按角度分类说明取等。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "沿两边把 $P$ 展开为两个像，检查连接两像的线段是否穿过正向射线。",
+      "level2_hint": "若无法直接拉直，沿像点半径方向投影估计三段长度。",
+      "level3_solution": "取 $OB$ 为方向角 0，令 $OP$ 的方向角为 $\\beta\\in(0,\\theta)$。两个像 $P_a,P_b$ 的方向角为 $\\alpha=2\\theta-\\beta,-\\beta$。若 $2\\theta<180^\\circ$，像点连线顺次穿过两射线，展开取等，距离为 $2r\\sin\\theta$。若 $\\theta\\ge90^\\circ$，把 $P_aM$ 和 $MN$ 分别投影到 $OP_a$ 的单位方向（取向量 $\\overrightarrow{MP_a},\\overrightarrow{NM}$），把 $NP_b$ 投影到 $OP_b$ 的单位方向，下界合为 $2r-ON(\\cos\\alpha+\\cos\\beta)$。由于 $\\cos\\alpha+\\cos\\beta=2\\cos\\theta\\cos(\\theta-\\beta)\\le0$ 在 $\\theta-\\beta\\le90^\\circ$ 时成立；若 $\\theta-\\beta>90^\\circ$，则交换 $OA,OB$ 的角色，交换后夹角补到另一边的距离为 $\\beta$。两部分若同时大于 $90^\\circ$ 将使 $\\theta>180^\\circ$，故总能选一侧得到该下界。最后 $M=N=O$ 给出 $2r$。",
+      "answer": "$\\theta<90^\\circ$ 时，最小值为 $2r\\sin\\theta$，由展开后的两个交点取得。$\\theta\\ge90^\\circ$ 时最小值为 $2r$，在 $M=N=O$ 取得。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "可变桥长的截点与端点",
+      "stem": "设 $A=(7,4),B=(-3,2)$。在 $x$ 轴的 $[0,6]$ 区间内取 $M=(x,0),N=(x+L,0)$，其中 $0\\le L\\le6$ 固定。求路线 $AB+BM+MN+NA$ 的最小值和最佳 $x$，结果按 $L$ 分类。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "path"
+      ],
+      "level1_hint": "平移反射后，先求不受区间限制的最优横坐标。",
+      "level2_hint": "若交点在区间左侧，距离和是凸函数，可用投影证明左端最短。",
+      "level3_solution": "把 $A$ 左移 $L$ 再关于 $x$ 轴反射，得 $A'=(7-L,-4)$，所以待优化的两段是 $BM+MA'$。连线 $BA'$ 与轴的交点横坐标为 $-3+(10-L)/3=(1-L)/3$。在 $L\\le1$ 时此点在 $[0,6-L]$ 内，故直接取等。若 $L>1$，交点为负，令 $f(x)=BM+MA'$。由三角不等式，两距离之和是凸函数，即中点或加权平均处的值不超过相应加权值。由于 0 位于无限制的唯一极小点与任一正横坐标之间，凸性给出 $f(0)\\le f(x)$，且当 $x>0$ 严格。相应最小值由 $M=(0,0)$ 的两距离给出，最后加上 $AB=2\\sqrt{26}$ 与 $MN=L$。",
+      "answer": "$0\\le L\\le1$ 时，$x=(1-L)/3$，最小值为 $2\\sqrt{26}+L+\\sqrt{(10-L)^2+36}$。$1<L\\le6$ 时，$x=0$，最小值为 $2\\sqrt{26}+L+\\sqrt{13}+\\sqrt{(7-L)^2+16}$。",
+      "related_ids": [
+        "h04",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "尺规反射与折叠判读",
+      "when": "出现垂直平分线、角平分线、对折展开或成对点时。",
+      "content": "折痕上的点保持原位。原点与像点连线垂直于折痕，且被折痕平分。多次对折后须按逆序展开，坐标符号、方向和分层孔位都随反射改变。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h12",
+        "w01",
+        "w03",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "展开折线与检查取等",
+      "when": "求和的最小值、差的绝对值或经过指定边的周长时。",
+      "content": "把配对距离写成到像点的距离，通过三角不等式得到下界或反三角不等式得到上界。检查交点须在指定的线段、射线且顺序正确。固定桥段先平移，区间最大值还可由凸性比较端点。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "w02",
+        "w04",
+        "w05",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "几何不等式与取等条件",
+      "when": "比较边长、面积、不同高度，或者推导几何量的极值时。",
+      "content": "用反射、旋转或等角把长度放到同一条路径上，比较三角不等式的取等。距离差可先平方并利用分母单调性，面积界应同时检查三角函数和涉及边长的不等式。",
+      "question_ids": [
+        "h07",
+        "h08",
+        "h14",
+        "h15",
+        "w06",
+        "w12",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ]
+}

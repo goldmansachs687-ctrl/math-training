@@ -1,0 +1,1366 @@
+{
+  "id": "lec02",
+  "title": "几何变换之轴对称（二）",
+  "handout_summary": [
+    {
+      "title": "倍角、外角与等腰构造",
+      "content": "利用题中的角平分线、垂直平分线或高反射，再把 $2t$ 识别为外角，与其中的一个 $t$ 相减，得到另一个 $t$。确认像点顺序后可把等角化为等边。"
+    },
+    {
+      "title": "等腰三角形的局部反射",
+      "content": "先找保持等腰部分不变的轴，把其余点反射。比较原射线、像射线的顺序，挖掘对应角、对应距离，或拼出等边三角形。"
+    },
+    {
+      "title": "特殊角与坐标定量",
+      "content": "先用平行、内角和与反射定位，必要时选择底边作坐标轴。用正弦定理或勾股定理核对角度和面积，涉及平方根、和角公式要检查角的范围。"
+    },
+    {
+      "title": "几何不等式与取等条件",
+      "content": "用反射、旋转或等角把长度放到同一条路径上，比较三角不等式的取等。距离差可先平方并利用分母单调性，面积界应同时检查三角函数和涉及边长的不等式。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "map19",
+      "book": "handout",
+      "kind": "map",
+      "title": "几何变换之轴对称（二）",
+      "blocks": [
+        {
+          "page": 19,
+          "text": "几何变换之轴对称（二）\n知识互联网\n倍角模型；等腰三角形中的轴对称；特殊角度问题。"
+        },
+        {
+          "page": 19,
+          "image_path": "./assets/images/vol4b/lec02/map19.webp",
+          "caption": "几何变换之轴对称（二）"
+        }
+      ]
+    },
+    {
+      "id": "guide20a",
+      "book": "handout",
+      "kind": "guide",
+      "title": "轴对称变换的应用",
+      "blocks": [
+        {
+          "page": 20,
+          "text": "思维探究训练 · 知识导航\n轴对称变换一般应用于处理整个图形是非轴对称图形而其中有部分轴对称图形（相对于整个图形而言，称为轴对称子图形），尤其是这个轴对称子图形的直线型元素（线段、射线、直线）或圆弧形元素（圆弧、圆）至少有两个的平面几何问题。"
+        },
+        {
+          "page": 20,
+          "image_path": "./assets/images/vol4b/lec02/guide20a.webp",
+          "caption": "轴对称变换的应用"
+        }
+      ]
+    },
+    {
+      "id": "guide20b",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一　倍角模型",
+      "blocks": [
+        {
+          "page": 20,
+          "text": "知识导航\n倍角模型与半角模型类似，本质都是转化成等角模型；利用轴对称思想构造出角平分线，进而得到等腰三角形就是解决问题的一种常见方法。"
+        },
+        {
+          "page": 20,
+          "image_path": "./assets/images/vol4b/lec02/guide20b.webp",
+          "caption": "板块一　倍角模型"
+        }
+      ]
+    },
+    {
+      "id": "guide21",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　等腰三角形中的轴对称",
+      "blocks": [
+        {
+          "page": 21,
+          "text": "知识导航\n对于整个图形是轴对称图形的平面几何问题，如果以其对称轴为对称轴作轴对称变换，则整个图形毫无变化，因此对解决问题是没有丝毫帮助的。但如果只是一部分图形是轴对称图形，此时以其对称轴为对称轴作轴对称变换，再找出轴对称图形之外的有关元素的像，则原来的几何图形即发生了变化，从而有可能使问题得到解决。\n等腰三角形问题在平面几何中占有很大的比例，它是一类典型的轴对称图形，因而等腰三角形除了可以考虑用旋转变换处理外，还可以考虑用轴对称变换处理，对称轴即等腰三角形的对称轴。"
+        },
+        {
+          "page": 21,
+          "image_path": "./assets/images/vol4b/lec02/guide21.webp",
+          "caption": "板块二　等腰三角形中的轴对称"
+        }
+      ]
+    },
+    {
+      "id": "guide22",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三　特殊角度问题",
+      "blocks": [
+        {
+          "page": 22,
+          "text": "知识导航\n轴对称变换在平面几何中的应用是非常广泛的。对于 $30^\\circ$ 的特殊角与（曲）线段和的极小值等问题，轴对称变换都大有用武之地。"
+        },
+        {
+          "page": 22,
+          "image_path": "./assets/images/vol4b/lec02/guide22.webp",
+          "caption": "板块三　特殊角度问题"
+        }
+      ]
+    },
+    {
+      "id": "reading27",
+      "book": "handout",
+      "kind": "reading",
+      "title": "冰桶挑战",
+      "blocks": [
+        {
+          "page": 27,
+          "text": "2014 年夏天，在世界十分火的冰桶挑战，是由美国肌萎缩性脊髓侧索硬化症协会（简称 ALS 协会）主持的一项公益募捐活动。它的规则非常简单，被点名的人可以选择将一桶冰水从自己的头顶泼下去，或者向任意一个关注 ALS 患者的协会捐赠善款。冰桶挑战通常要求被点名者在 24 小时之内完成挑战（或者进行捐赠），然后再点三个人接棒。这就像是一种病毒，越多的人完成挑战，就会有更多的人被点名。因此，还要多久才能让整个世界都完成冰桶挑战呢？让我们估算一下。\n冰桶挑战模型：\n在这种模型中，我们会作出下列假设：\n某人完成了第一次冰桶挑战；\n他选择了三个人接棒；\n这三个人又各自选择了三个人接受同一挑战；\n每一批被指定者都在被点名的两天后完成这一挑战（所有人完成的时间一致），没有人是拖延症患者；\n被点名的每个人都是第一次接受冰桶挑战。\n那么全世界的 70 亿人口都完成这一挑战，需要多久呢？也许为此建立一个数学模型并不是什么困难的事儿，如果将完成这一挑战的第一个人设定为 $n$，然后开始循环，那么在一轮循环结束后，完成冰桶挑战的总人数将会是 $4n$，那么 70 亿人完成挑战需要：$1+2\\times(abc(\\log_4 7000000000)+1)=35$，也就是说，不到 35 天全世界的人就可以完成冰桶挑战。事实上，在 35 天之内，完成这一挑战的总人数将远超过全世界的总人口数量。\n事实上，这一种模式中，是存在着一些问题的，但是为了精确模拟冰桶挑战而作的一些微调其实是无关紧要的。不过无论如何，全世界的人最后都会被冰水覆盖的。"
+        },
+        {
+          "page": 27,
+          "image_path": "./assets/images/vol4b/lec02/reading27.webp",
+          "caption": "冰桶挑战"
+        },
+        {
+          "page": 27,
+          "note": "编校说明：原书印作 $abc$，没有定义这一符号。按此页的接力假设，只有新完成者再点名，所以第 $k$ 轮新增 $3^k$ 人，累计为 $(3^{k+1}-1)/2$。第 20 轮累计为 $5{,}230{,}176{,}601$，第 21 轮累计达到 $15{,}690{,}529{,}804$，第一次跨过 70 亿人的门槛。这是在第一次完成后 42 天，若首日记为第 1 天则对应第 43 天；实际活动还会受到重复点名、参与率和完成时间不齐等影响。"
+        }
+      ]
+    },
+    {
+      "id": "cover09",
+      "book": "workbook",
+      "kind": "map",
+      "title": "练习册 · 几何变换之轴对称（二）",
+      "blocks": [
+        {
+          "page": 9,
+          "text": "几何变换之轴对称（二）"
+        },
+        {
+          "page": 9,
+          "image_path": "./assets/images/vol4b/lec02/cover09.webp",
+          "caption": "练习册 · 几何变换之轴对称（二）"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 20–23",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 24–26",
+        "count": 6,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 10–12",
+        "count": 7,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 13–14",
+        "count": 6,
+        "question_ids": [
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13"
+        ],
+        "tier": "L2"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 19,
+        "last_page": 28,
+        "pages": [
+          {
+            "page": 19,
+            "question_ids": [],
+            "content_ids": [
+              "map19"
+            ],
+            "kinds": [
+              "讲次封面与知识图"
+            ],
+            "description": "原书第 9 讲封面和知识互联网图。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [
+              "guide20a",
+              "guide20b"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "轴对称变换的应用。板块一　倍角模型。"
+          },
+          {
+            "page": 21,
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [
+              "guide21"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二　等腰三角形中的轴对称。"
+          },
+          {
+            "page": 22,
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": [
+              "guide22"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块三　特殊角度问题。"
+          },
+          {
+            "page": 23,
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 7、例 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 24,
+            "question_ids": [
+              "h09",
+              "h10",
+              "h11"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 1、拓展 2、拓展 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 25,
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 4、拓展 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 26,
+            "question_ids": [
+              "h14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 27,
+            "question_ids": [],
+            "content_ids": [
+              "reading27"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "冰桶挑战。"
+          },
+          {
+            "page": 28,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 9,
+        "last_page": 14,
+        "pages": [
+          {
+            "page": 9,
+            "question_ids": [],
+            "content_ids": [
+              "cover09"
+            ],
+            "kinds": [
+              "讲次封面"
+            ],
+            "description": "原书第 9 讲练习册封面。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2、习题 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 4、习题 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "w06",
+              "w07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 6、习题 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "w08",
+              "w09",
+              "w10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5、练习 6在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "倍角与面积比",
+      "motivation": "倍角常通过反射变成外角。",
+      "derivation": "通过高、角平分线及像点挑出两个相等角；垂足是对应点的中点，可用相似求面积。",
+      "example": "点关于角平分线的像落在另一边时，像点和原点距角顶点相等。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "等腰反射和折叠",
+      "motivation": "等腰图形的对称轴既保角也保距。",
+      "derivation": "对称轴上点原位不动，翻转后可比较像点相对于底边的方向，折叠也能同时给出线段和角度关系。",
+      "example": "沿等腰三角形的底边中垂线反射，两个底角顶点互换。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "特殊角四边形的分割",
+      "motivation": "把复杂四边形拆为可以计算的小三角形。",
+      "derivation": "通过反射把两个角合成直角或用余角确定边，再用勾股定理检查另一处。面积相加前核对对角线确实位于内部。",
+      "example": "三角形的两条边夹直角时，面积是这两边乘积的一半。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 倍角与高的镜像",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$AD\\perp BC$ 于点 $D$，$\\angle B=2\\angle C$。求证：$AB+BD=CD$。\n编校说明：按图 $D$ 在线段 $BC$ 上。若允许垂足落在延长线上，应改用有向线段或另行分类。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "将 $B$ 关于高 $AD$ 反射。",
+      "level2_hint": "在反射点、$A,C$ 组成的三角形内找一对相等角。",
+      "level3_solution": "设 $\\angle C=t$，则 $\\angle B=2t$，所以 $AC>AB$。由两个直角三角形可知 $CD>BD$。将 $B$ 关于 $AD$ 反射为 $B'$，于是 $B'$ 在 $C,D$ 之间，且 $AB'=AB$。$\\angle AB'D=2t$ 是 $\\triangle AB'C$ 在 $B'$ 的外角，扣掉 $\\angle ACB'=t$ 即得 $\\angle B'AC=t$。所以 $CB'=AB'$，从而 $CD=CB'+B'D=AB+BD$。若 $D=B$，则 $t=45^\\circ$，$AB=CD$ 也成立。",
+      "answer": "$AB+BD=CD$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4b/lec02/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 等腰直角三角形中的十五度",
+      "stem": "等腰直角三角形 $ABC$ 中，$P$ 为内部一点，满足 $PB=PC,AP=AC$。求证：$\\angle BCP=15^\\circ$。\n编校说明：按原图直角顶点为 $C$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "把 $A$ 关于 $BC$ 的垂直平分线反射。",
+      "level2_hint": "由平方关系或等边三角形确定 $P$ 在中垂线上的位置。",
+      "level3_solution": "将 $A$ 关于 $BC$ 的垂直平分线反射得 $A'$，因为 $PB=PC$，点 $P$ 在对称轴上，所以 $PA'=PA=AC$。而 $AA'=BC=AC$，故 $AA'P$ 为等边三角形，且内部点 $P$ 在 $AA'$ 下方。以 $AC=1$ 为单位，$P$ 到水平边 $BC$ 的高为 $1-\\sqrt3/2$，距 $C$ 的水平距离为 $1/2$。因此 $\\tan\\angle BCP=2-\\sqrt3=\\tan15^\\circ$，且该角为锐角，故等于 $15^\\circ$。",
+      "answer": "$\\angle BCP=15^\\circ$。",
+      "related_ids": [
+        "v02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4b/lec02/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 倍角与等边三角形",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle ACB=2\\angle ABC$，$P$ 为三角形内一点，$AP=AC,PB=PC$，求证：$\\angle BAC=3\\angle BAP$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "将 $A$ 关于 $BC$ 的垂直平分线反射。",
+      "level2_hint": "构造 $AA'P$，先在 $\\triangle AA'C$ 证明 $AA'=AC$。",
+      "level3_solution": "设 $\\angle ABC=t$，则 $\\angle ACB=2t$，所以 $AB>AC$，点 $A$ 在 $BC$ 垂直平分线的 $C$ 侧。把 $A$ 关于该线反射为 $A'$，则 $AA'\\parallel BC$，$A'C$ 为 $AB$ 的像。因而 $\\angle CA'A=t$，$\\angle ACA'=2t-t=t$，所以 $AA'=AC$。又 $P$ 在同一垂直平分线上，$PA'=PA=AC=AA'$，所以 $\\triangle AA'P$ 为等边三角形。$P$ 位于 $A$ 高度以下，故 $\\angle BAP=60^\\circ-t$。另一方面 $\\angle BAC=180^\\circ-3t$，两式相配即得结论。",
+      "answer": "$\\angle BAC=3\\angle BAP$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4b/lec02/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 等腰三角形的内点角比较",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$AB=AC$，$AD$ 是 $BC$ 边上的高，点 $P$ 在 $\\triangle ABD$ 内部，求证：$\\angle APB>\\angle APC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "把 $P$ 关于等腰三角形的对称轴反射。",
+      "level2_hint": "比较从 $B$ 看原点与像点的两个角，再比较 $A$ 处的两个角。",
+      "level3_solution": "将 $P$ 关于 $AD$ 反射为 $P'$，则 $\\angle ACP=\\angle ABP'$。$P'$ 比 $P$ 离 $B$ 更偏右而高度不变，故射线 $BP'$ 在 $BP$ 与 $BC$ 之间，$\\angle ABP'>\\angle ABP$。又 $AP$ 位于 $AB$ 与角平分线 $AD$ 之间，所以 $\\angle BAP<\\angle PAC$。比较 $\\triangle APB,\\triangle APC$ 内在 $A$ 及在底端点的两个角之和，前者较小，因而 $\\angle APB>\\angle APC$。",
+      "answer": "$\\angle APB>\\angle APC$。",
+      "related_ids": [
+        "v02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4b/lec02/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 半角关系与相等对边",
+      "stem": "如图，已知 $\\angle ABD=\\angle ACD=60^\\circ$，且 $\\angle ADB=90^\\circ-\\dfrac12\\angle BDC$。求证：$\\triangle ABC$ 是等腰三角形。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "从 $D$ 处画出 $\\angle BDC$ 的内角平分线。",
+      "level2_hint": "图中 $DA$ 与该角平分线垂直，两个 $D$ 角互补。",
+      "level3_solution": "记 $\\angle BDC=2t$。按图从 $DA$ 经 $DB$ 到 $DC$，角度为 $(90^\\circ-t)+2t=90^\\circ+t$，故 $\\angle ADC=90^\\circ+t$。这两个三角形分别在 $B,C$ 处各有 $60^\\circ$，共用 $AD$。用正弦定理得 $AB/AD=\\sin(90^\\circ-t)/\\sin60^\\circ$，$AC/AD=\\sin(90^\\circ+t)/\\sin60^\\circ$。两分子同为 $\\cos t$，所以 $AB=AC$。",
+      "answer": "$AB=AC$，所以 $\\triangle ABC$ 为等腰三角形。",
+      "related_ids": [
+        "v02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 22 页",
+      "image_path": "./assets/images/vol4b/lec02/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 八十度等腰三角形的内点",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC,\\angle BAC=80^\\circ$。$P$ 为 $\\triangle ABC$ 内一点，$\\angle PCB=30^\\circ$，$\\angle CBP=10^\\circ$。求 $\\angle APB$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "以底边为横轴，$A$ 的横坐标是底边中点。",
+      "level2_hint": "要证明从 $P$ 到 $A$ 的方向是 $120^\\circ$，可用正弦和差公式精确化简。",
+      "level3_solution": "取 $B=(0,0),C=(1,0)$，两个底角均为 $50^\\circ$。令 $P=(x,y)$。因 $CP$ 向左上方且与 $CB$ 夹 $30^\\circ$，$x=1-\\sqrt3y$。由 $\\triangle BPC$ 的正弦定理，$BP=\\sin30^\\circ/\\sin140^\\circ$，故 $y=\\sin10^\\circ/(2\\sin40^\\circ)$。而 $A=(1/2,\\cos40^\\circ/(2\\sin40^\\circ))$。记 $A$ 的纵坐标为 $h$，则 $h+2y=\\sqrt3/2$，因为 $\\sqrt3\\sin40^\\circ-\\cos40^\\circ=2\\sin10^\\circ$。所以 $h-y=\\sqrt3(x-1/2)$。又 $h>y$（$\\cos40^\\circ>\\sin10^\\circ$），故 $PA$ 方向角为 $120^\\circ$。$PB$ 方向角为 $190^\\circ$，二者相差 $70^\\circ$。",
+      "answer": "$70^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 22 页",
+      "image_path": "./assets/images/vol4b/lec02/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 把反射图形拼成两个直角三角形",
+      "stem": "如图所示，在四边形 $ABCD$ 中，$AB=30,AD=48,BC=14,CD=40$，$\\angle ABD+\\angle BDC=90^\\circ$，求四边形 $ABCD$ 的面积。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "把 $C$ 关于 $BD$ 的垂直平分线反射，让 $40$ 这条边挪到 $B$。",
+      "level2_hint": "新图中先得到斜边为 $50$ 的直角三角形，再用勾股定理的逆定理。",
+      "level3_solution": "将 $C$ 关于 $BD$ 的垂直平分线反射为 $C'$，于是 $BC'=40,DC'=14$，反射前后的三角形面积相同。$A,C'$ 仍在 $BD$ 两侧，且 $\\angle ABD+\\angle DBC'=90^\\circ$，故 $AC'=\\sqrt{30^2+40^2}=50$。因 $48^2+14^2=50^2$，$\\angle ADC'=90^\\circ$。故 $A,B,C',D$ 同在以 $AC'$ 为直径的圆上，$BD$ 横跨 $AC'$。具体地，若 $B$ 为横坐标 0，$D$ 的横坐标等于 $A$ 与 $C'$ 的横坐标之和（圆心是 $AC'$ 中点），因此两条对角线在内部相交。面积为两个直角三角形面积之和 $\\tfrac12(30\\cdot40+48\\cdot14)=936$。",
+      "answer": "$936$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 23 页",
+      "image_path": "./assets/images/vol4b/lec02/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 中点与一百二十度旋转",
+      "stem": "已知点 $M$ 是四边形 $ABCD$ 的 $BC$ 边的中点，且 $\\angle AMD=120^\\circ$，证明：$AB+\\dfrac12BC+CD\\ge AD$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "围绕 $M$ 旋转 $CD$，保留它的长度。",
+      "level2_hint": "旋转 $120^\\circ$，使 $MD$ 的像在 $MA$ 另一侧仍与 $MA$ 夹 $120^\\circ$。",
+      "level3_solution": "绕 $M$ 把 $C,D$ 朝远离 $MA$ 的方向旋转 $120^\\circ$ 为 $C',D'$，使 $\\angle AMD'=120^\\circ$。由 $MD'=MD$、两夹角相等，得 $AD'=AD$。$MB=MC'=BC/2$，且 $\\angle BMC'=180^\\circ-120^\\circ=60^\\circ$，所以 $\\triangle BMC'$ 等边，$BC'=BC/2$。旋转也给出 $C'D'=CD$，再用折线 $A-B-C'-D'$ 不短于 $AD'$ 就得到结论。",
+      "answer": "$AB+\\dfrac12BC+CD\\ge AD$。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 23 页",
+      "image_path": "./assets/images/vol4b/lec02/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 直角三角形角平分线的面积",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$I$ 是 $\\angle A,\\angle B$ 的平分线 $AD$ 与 $BE$ 的交点。$\\triangle ABI$ 的面积为 12，则四边形 $ABDE$ 的面积等于______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "用内切圆半径写 $\\triangle ABI$ 的面积。",
+      "level2_hint": "设两条直角边长为 $a,b$，角平分线定理给出 $CD,CE$。",
+      "level3_solution": "设 $a=BC,b=CA,c=AB$，内切圆半径为 $r=(a+b-c)/2$。由角平分线定理，$CD=ab/(b+c)$、$CE=ab/(a+c)$。又 $c^2=a^2+b^2$，所以 $CD\\cdot CE=(c-b)(c-a)=ab-c(a+b-c)=ab-2cr$。四边形面积等于 $\\triangle ABC$ 面积减去 $\\triangle CDE$ 面积，即 $(ab-CD\\cdot CE)/2=cr$。而 $\\triangle ABI$ 的面积是 $cr/2=12$，故所求为 24。",
+      "answer": "$24$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 24 页",
+      "image_path": "./assets/images/vol4b/lec02/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 垂足的中点与面积比",
+      "stem": "在 $\\triangle ABC$ 中，$AB=12\\,\\mathrm{cm},AC=9\\,\\mathrm{cm},BC=13\\,\\mathrm{cm}$，自 $A$ 分别作 $\\angle C$ 平分线的垂线，垂足为 $M$；作 $\\angle B$ 平分线的垂线，垂足为 $N$，连接 $MN$，则 $\\dfrac{S_{\\triangle AMN}}{S_{\\triangle ABC}}=$______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "把 $A$ 关于两条角平分线分别反射。",
+      "level2_hint": "$M,N$ 是 $A$ 与像点连线的中点，像点都在 $BC$ 上。",
+      "level3_solution": "将 $A$ 关于 $\\angle C$、$\\angle B$ 的平分线分别反射为 $A_1,A_2$。两个像点都在 $BC$ 上，从 $B$ 量到它们的距离分别为 $13-9=4$、$12$，于是 $A_1A_2=8$。$M,N$ 分别是 $AA_1,AA_2$ 的中点，所以 $S_{\\triangle AMN}=S_{\\triangle AA_1A_2}/4$。后一个三角形与 $ABC$ 对 $BC$ 的高相同，底边比是 $8/13$，故面积比为 $2/13$。",
+      "answer": "$\\dfrac{2}{13}$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 24 页",
+      "image_path": "./assets/images/vol4b/lec02/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 连续相等边与角度确定",
+      "stem": "如图，已知在四边形 $ABCD$ 中，$AD=AB=BC$，$\\angle BAD=70^\\circ$，$\\angle ABC=170^\\circ$，设 $AC,BD$ 相交于点 $O$，则 $\\angle ADC$ 的度数为______。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "先求等腰三角形 $ABD$ 的两个底角。",
+      "level2_hint": "以 $AB=1$ 计算 $BD$，在 $BCD$ 中用两边及其夹角确定角度。",
+      "level3_solution": "以 $AB=AD=BC=1$ 为单位。$\\angle ADB=\\angle ABD=55^\\circ$，所以 $\\angle DBC=170^\\circ-55^\\circ=115^\\circ$。等腰三角形 $ABD$ 对底边作高得 $BD=2\\sin35^\\circ$。另作一三角形，三个角按 $B,D,C$ 依次为 $115^\\circ,30^\\circ,35^\\circ$，取 $BC=1$。正弦定理得其中 $BD=\\sin35^\\circ/\\sin30^\\circ=2\\sin35^\\circ$。该三角形与原 $BCD$ 由两边夹角全等，所以 $\\angle BDC=30^\\circ$。因此 $\\angle ADC=55^\\circ+30^\\circ=85^\\circ$。",
+      "answer": "$85^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 24 页",
+      "image_path": "./assets/images/vol4b/lec02/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 四十五度与高的方程",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle BAC=45^\\circ$，$AD\\perp BC$，$BD=2,CD=3$，求 $AD$。\n编校说明：按图 $D$ 在线段 $BC$ 内。若允许在延长线上，另有一种情形，见解析。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "按图设 $AD=h$，分别写出 $\\angle BAD,\\angle DAC$ 的正切。",
+      "level2_hint": "若 $D$ 在延长线上，使用正切差角公式。",
+      "level3_solution": "按图令 $h=AD>0$，则 $\\tan\\angle BAD=2/h$，$\\tan\\angle DAC=3/h$。两角相加为 $45^\\circ$，所以 $(5/h)/(1-6/h^2)=1$。整理得 $h^2-5h-6=0$，正根为 6，回代角和为 $45^\\circ$。若 $D$ 在延长线上（$B$ 在 $D,C$ 之间），此时顶角是两锐角之差，正切为 $(1/h)/(1+6/h^2)=h/(h^2+6)$。它不能等于 1，因为 $h^2-h+6>0$。故延长线情形无解。",
+      "answer": "$AD=6$，延长线情形无解。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 25 页",
+      "image_path": "./assets/images/vol4b/lec02/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 5 · 三十度与五十度的交点等距",
+      "stem": "在凸四边形 $ABCD$ 中，$\\angle ACB=30^\\circ,\\angle DCA=20^\\circ,\\angle CBD=50^\\circ,\\angle DBA=30^\\circ$，四边形的两条对角线交于 $P$。求证：$PA=PD$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "分别在 $\\triangle ABC,\\triangle BCD,\\triangle BPC$ 使用正弦定理。",
+      "level2_hint": "三角函数化简时，用 $2\\cos40^\\circ\\cos20^\\circ=\\cos60^\\circ+\\cos20^\\circ$。",
+      "level3_solution": "令 $BC=1$。由角和可得 $\\angle ABC=80^\\circ,\\angle BAC=70^\\circ,\\angle BCD=50^\\circ,\\angle BDC=80^\\circ,\\angle BPC=100^\\circ$。用正弦定理得 $AC=\\sin80^\\circ/\\sin70^\\circ$，$BD=\\sin50^\\circ/\\sin80^\\circ$，$CP=\\sin50^\\circ/\\sin100^\\circ=BD$，$BP=\\sin30^\\circ/\\sin100^\\circ$。又 $\\sin^280^\\circ/\\sin70^\\circ=\\cos^210^\\circ/\\cos20^\\circ=2\\cos40^\\circ-1/2$，最后一步用 $2\\cos40^\\circ\\cos20^\\circ=\\cos60^\\circ+\\cos20^\\circ$ 与倍角公式。故 $AC+BP=2BD$，再用 $P$ 在线段 $AC,BD$ 内，得 $PA=AC-CP=BD-BP=PD$。",
+      "answer": "$PA=PD$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 25 页",
+      "image_path": "./assets/images/vol4b/lec02/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 6 · 四边形面积的对边乘积界",
+      "stem": "证明：四边形的面积 $\\le\\dfrac12(ac+bd)$。其中 $a,b,c,d$ 分别为四边形的四边长（$a$ 的对边为 $c$）。等式在什么情况下成立？",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "先把面积写成两条对角线乘积的一半再乘夹角正弦。",
+      "level2_hint": "用托勒密不等式限制对角线乘积，分别检查两步取等。",
+      "level3_solution": "设四点按边界依次为 $A,B,C,D$，两条对角线夹角为 $\\theta$。面积是 $\\tfrac12 AC\\cdot BD\\,\\lvert\\sin\\theta\\rvert$（把各边的有向三角形面积相加即可），从而不超过 $\\tfrac12 AC\\cdot BD$。托勒密不等式给出 $AC\\cdot BD\\le AB\\cdot CD+BC\\cdot AD=ac+bd$：以 $z_A,z_B,z_C,z_D$ 表示四点的复坐标，将 $(z_A-z_C)(z_B-z_D)$ 展开为 $(z_A-z_B)(z_C-z_D)+(z_A-z_D)(z_B-z_C)$，再取模用三角不等式。第一步等号要求对角线垂直。第二步等号要求两个复数项同向，等价于四边形的两对角之和为 $180^\\circ$（比较两个乘积的辐角），即四点按边界顺序共圆。反过来，圆内接且对角线垂直时两步均取等。",
+      "answer": "面积 $\\le\\dfrac12(ac+bd)$，非退化时等号当且仅当四边形圆内接且对角线垂直。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 思维拓展 6 · PDF 第 26 页",
+      "image_path": "./assets/images/vol4b/lec02/h14.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 平分线把二倍角化为等腰",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A=2\\angle B$，$CD$ 是 $\\angle C$ 的平分线，$AC=16,AD=8$，则 $BC=$ ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "把 $A$ 关于 $CD$ 作对称。",
+      "level2_hint": "镜像点落在 $BC$ 边上，写出镜像点处三角形的外角。",
+      "level3_solution": "因 $\\angle A>\\angle B$，故 $BC>AC$。将 $A$ 关于 $CD$ 对称到 $E$，则 $E$ 在射线 $CB$ 上且 $CE=CA=16$，所以 $E$ 在线段 $CB$ 的内部。对称给出 $DE=DA=8$，且 $\\angle CED=\\angle CAD=2\\angle B$。$\\angle CED$ 是 $\\triangle BDE$ 在 $E$ 处的外角，又 $\\angle EBD=\\angle B$，故 $\\angle BDE=\\angle B$，即 $BE=DE=8$。于是 $BC=16+8=24$。",
+      "answer": "$24$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4b/lec02/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 内心与同正弦角",
+      "stem": "$\\triangle ABC$ 中，$\\angle ABC=60^\\circ,\\angle ACB=40^\\circ$，$I$ 是内心。求证：$AB=IC$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "先求 $\\angle BAC$，再把 $AI,CI$ 当作角平分线。",
+      "level2_hint": "在 $\\triangle AIC$ 和 $\\triangle ABC$ 中都以 $AC$ 作比较边。",
+      "level3_solution": "由内角和 $\\angle BAC=80^\\circ$。因 $I$ 是内心，$\\angle IAC=40^\\circ,\\angle ACI=20^\\circ$，所以 $\\angle AIC=120^\\circ$。正弦定理给出 $IC/AC=\\sin40^\\circ/\\sin120^\\circ$；原三角形中 $AB/AC=\\sin40^\\circ/\\sin60^\\circ$。两个分母相等且非零，故 $AB=IC$。",
+      "answer": "$AB=IC$。",
+      "related_ids": [
+        "v03",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4b/lec02/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 从一条边与夹角锁定小三角形",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle BAC=\\angle BCA=44^\\circ$，$M$ 为 $\\triangle ABC$ 内一点，使得 $\\angle MCA=30^\\circ,\\angle MAC=16^\\circ$，求 $\\angle BMC$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "先用 $AC$ 作中介，分别在 $\\triangle ACM$、$\\triangle ACB$ 中比较 $CM,BC$。",
+      "level2_hint": "用 $\\sin92^\\circ=2\\sin46^\\circ\\cos46^\\circ$ 化简，再构造一个同夹角、同两边的小三角形。",
+      "level3_solution": "$\\angle AMC=134^\\circ,\\angle ABC=92^\\circ,\\angle BCM=14^\\circ$。两次正弦定理给 $\\frac{CM}{BC}=\\frac{\\sin16^\\circ\\sin92^\\circ}{\\sin134^\\circ\\sin44^\\circ}=2\\sin16^\\circ$，其中 $\\sin134^\\circ=\\sin46^\\circ$ 且 $\\sin44^\\circ=\\cos46^\\circ$。取一个三个角为 $16^\\circ,14^\\circ,150^\\circ$ 的三角形，令 $150^\\circ$ 所对边等于 $BC$；正弦定理给出 $16^\\circ$ 所对边正是 $2BC\\sin16^\\circ=CM$。这两边所夹的角是 $14^\\circ$，与 $\\angle BCM$ 相等。由边角边全等，$\\angle BMC=150^\\circ$。",
+      "answer": "$150^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4b/lec02/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 等腰底角给出固定的三十度角",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC,60^\\circ<\\angle BAC<120^\\circ$，$P$ 为 $\\triangle ABC$ 内部一点，$PC=AC$，$\\angle PCA=120^\\circ-\\angle BAC$，求 $\\angle CBP$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "根据等腰三角形写 $\\angle BCP$，把 $PC$ 取作长度单位。",
+      "level2_hint": "以 $CB$ 为横轴，$P$ 的高度是 $\\sin(\\tfrac12\\angle BAC-30^\\circ)$。将 $B$ 到 $P$ 的横向差也化成同一个正弦。",
+      "level3_solution": "设 $s=\\tfrac12\\angle BAC$，则 $30^\\circ<s<60^\\circ$，$\\angle ACB=90^\\circ-s$，所以 $\\angle BCP=s-30^\\circ$。以 $AC=PC$ 为长度单位，取 $C=(0,0),B=(2\\sin s,0)$，则 $P=(\\cos(s-30^\\circ),\\sin(s-30^\\circ))$。由角和公式，$2\\sin s=\\cos(s-30^\\circ)+\\sqrt3\\sin(s-30^\\circ)$。所以 $B$ 比 $P$ 向右多 $\\sqrt3\\sin(s-30^\\circ)>0$，而 $P$ 比 $B$ 向上多 $\\sin(s-30^\\circ)>0$。因此 $\\tan\\angle CBP=1/\\sqrt3$ 且该角为锐角，得到 $30^\\circ$。此角小于底角 $90^\\circ-s$，符合内点题设。",
+      "answer": "$30^\\circ$。",
+      "related_ids": [
+        "v02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4b/lec02/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 从凸四边形的两块三角形求面积",
+      "stem": "在凸四边形 $ABCD$ 中，$\\angle ADB=\\angle ABC=105^\\circ,\\angle CBD=75^\\circ$。如果 $AB=CD=15$ 厘米，求四边形 $ABCD$ 的面积。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "连接在图中的 $BD$ 将四边形分开。先求 $\\angle ABD$ 和 $BD$。",
+      "level2_hint": "在第二个三角形中，正弦定理可能给出互补角，要用 $\\angle CBD=75^\\circ$ 排除不合题意的分支。",
+      "level3_solution": "凸四边形中，对角线 $BD$ 位于角 $ABC$ 内，故 $\\angle ABD=105^\\circ-75^\\circ=30^\\circ$，且 $\\angle BAD=45^\\circ$。正弦定理给 $BD=15\\sin45^\\circ/\\sin105^\\circ=15(\\sqrt3-1)$。在 $\\triangle BCD$ 中，$\\sin\\angle BCD=BD\\sin75^\\circ/15=\\sin45^\\circ$。$135^\\circ$ 与 $75^\\circ$ 相加已超过 $180^\\circ$，所以 $\\angle BCD=45^\\circ,\\angle BDC=60^\\circ$。两三角形分居 $BD$ 两侧，面积和为 $\\tfrac{15\\,BD}{2}(\\sin30^\\circ+\\sin60^\\circ)=\\tfrac{225}{2}$。",
+      "answer": "$\\tfrac{225}{2}$ 平方厘米。",
+      "related_ids": [
+        "v03",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4b/lec02/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 反射两端得到固定的中段",
+      "stem": "设 $M$ 是凸四边形 $ABCD$ 的边 $BC$ 的中点，$\\angle AMD=135^\\circ$，求证：$AB+\\tfrac{\\sqrt2}{2}BC+CD\\ge AD$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "分别把 $B,C$ 关于 $MA,MD$ 作对称。",
+      "level2_hint": "用绕 $M$ 的有向方向角计算两镜像之间的夹角，再比较折线与直线。",
+      "level3_solution": "把 $B$ 关于直线 $MA$ 反射到 $B_1$，把 $C$ 关于直线 $MD$ 反射到 $C_1$。于是 $AB_1=AB,DC_1=DC$，且 $MB_1=MC_1=BC/2$。取 $MC$ 方向为 $0^\\circ$，设 $MA,MD$ 的方向角为 $u,v$；$MB$ 方向为 $180^\\circ$，因此 $MB_1,MC_1$ 的方向角分别为 $2u-180^\\circ,2v$。因 $u-v=\\pm135^\\circ$，两方向相差 $90^\\circ$（模 $360^\\circ$），故 $B_1C_1=\\sqrt2\\,BC/2$。折线 $A\\to B_1\\to C_1\\to D$ 的长度不小于 $AD$，即得不等式；若取等，三段必须沿从 $A$ 至 $D$ 的同一直线依次排列。",
+      "answer": "$AB+\\tfrac{\\sqrt2}{2}BC+CD\\ge AD$。",
+      "related_ids": [
+        "h08",
+        "h14"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4b/lec02/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "习题 7 · 等长边反射拼成等边三角形",
+      "stem": "如图所示，在四边形 $ABCD$ 中，$BC=CD,\\angle BCA-\\angle ACD=60^\\circ$，求证：$AD+CD\\ge AB$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "把 $B$ 关于 $AC$ 作镜像。",
+      "level2_hint": "图中 $B$、$D$ 在 $AC$ 两侧，镜像后两个角相减，补出一个等边三角形。",
+      "level3_solution": "把 $B$ 关于直线 $AC$ 反射到 $B_1$。按图中 $B,D$ 分居 $AC$ 两侧，$B_1,D$ 同侧，因此 $\\angle B_1CD=\\angle BCA-\\angle ACD=60^\\circ$。又 $CB_1=CB=CD$，所以 $\\triangle CB_1D$ 为等边三角形，$B_1D=CD$。由反射 $AB_1=AB$，三角不等式得 $AB=AB_1\\le AD+DB_1=AD+CD$。若三点共线，等号对应 $D$ 在线段 $AB_1$ 上。若 $B,D$ 在 $AC$ 同侧，则两个角的差直接等于 $\\angle BCD=60^\\circ$，此时 $\\triangle BCD$ 为等边三角形，使用 $AB\\le AD+DB=AD+CD$ 即得结论。",
+      "answer": "$AD+CD\\ge AB$。",
+      "related_ids": [
+        "h08",
+        "h14"
+      ],
+      "source_ref": "练习册 · 复习巩固 7 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4b/lec02/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 1 · 折出的等腰三角形和外角",
+      "stem": "如图，已知 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，$\\angle C=20^\\circ,AB+BD=AC$，则 $\\angle B$ 的度数是 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "以角平分线 $AD$ 为对称轴折叠 $B$。",
+      "level2_hint": "由给定长度可把余下的 $AC$ 一段与 $BD$ 对应。",
+      "level3_solution": "把 $B$ 关于 $AD$ 对称到 $E$，则 $E$ 在射线 $AC$ 上且 $AE=AB<AC$，$DE=DB$。由 $AB+BD=AC$ 得 $EC=BD=DE$。所以 $\\triangle CDE$ 为等腰三角形，$\\angle ECD=\\angle EDC=20^\\circ$，其顶角 $\\angle CED=140^\\circ$。因此 $\\angle AED=40^\\circ$，由轴对称 $\\angle ABC=\\angle AED=40^\\circ$。",
+      "answer": "$40^\\circ$。",
+      "related_ids": [
+        "v02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4b/lec02/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 2 · 两交点分支与三倍角",
+      "stem": "如图，$\\triangle AOB$ 是等腰三角形，$AO=AB$，$\\triangle A'OB'$ 与 $\\triangle AOB$ 关于直线 $l$ 对称。连接 $BB'$ 和 $AB'$，如果 $\\angle ABB'=2\\angle AB'B$，那么 $\\angle B'AO$ 和 $\\angle B'AB$ 的数量关系是 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "把 $BB'$ 取作单位线段，$O$ 在它的垂直平分线上。",
+      "level2_hint": "设 $\\theta=\\angle AB'B$。由正弦定理和三倍角公式，$AB=1/(1+2\\cos2\\theta)$。再求 $AO$ 的方向。",
+      "level3_solution": "设 $B'=(0,0),B=(1,0)$，$A$ 在横轴上方，$\\theta=\\angle AB'B$。于是 $0<\\theta<60^\\circ$，$\\angle B'AB=180^\\circ-3\\theta$。用正弦定理得 $r=AB=\\sin\\theta/\\sin3\\theta=1/(1+2\\cos2\\theta)$。由 $B$ 点出发的 $BA$ 方向角为 $180^\\circ-2\\theta$，所以 $A$ 的横坐标为 $1-r\\cos2\\theta=\\tfrac12+\\tfrac r2$。$O$ 为轴上的公共点，其横坐标为 $1/2$。又 $AO=r$，故 $\\overrightarrow{AO}=(-r/2,\\pm\\sqrt3\\,r/2)$。$AB'$ 从 $A$ 发出的方向角是 $180^\\circ+\\theta$。按图 $O$ 位于 $A$ 下方，$AO$ 向 $240^\\circ$，于是 $\\angle B'AO=60^\\circ-\\theta=\\angle B'AB/3$。若允许 $O$ 在 $A$ 上方，$AO$ 向 $120^\\circ$，则 $\\angle B'AO=60^\\circ+\\theta=120^\\circ-\\angle B'AB/3$。两支均可由相应点与垂直平分线相交构造。",
+      "answer": "按图 $\\angle B'AB=3\\angle B'AO$。若不限制 $O$ 的图示位置，还有 $\\angle B'AO=120^\\circ-\\tfrac13\\angle B'AB$ 的另一支。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4b/lec02/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 3 · 两次折叠的公共点与折痕",
+      "stem": "如图，四边形 $ABCD$ 中，$AD\\parallel BC,\\angle B=90^\\circ,E$ 为 $AB$ 上一点，分别以 $ED,EC$ 为折痕将两个角（$\\angle A,\\angle B$）向内折起，点 $A,B$ 恰好落在 $CD$ 边的点 $F$ 处。若 $AD=3,BC=5$，则 $EF$ 的值是 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "两条折痕都通过 $E$，所以 $E$ 到折叠前后的顶点等距。",
+      "level2_hint": "$D,C$ 在各自的折痕上，先把 $DF,CF$ 还原到 $AD,BC$。",
+      "level3_solution": "由以 $ED$ 为轴对称，$EA=EF$ 且 $DF=DA=3$；由以 $EC$ 为轴对称，$EB=EF$ 且 $CF=CB=5$。因此 $E$ 是 $AB$ 的中点，而 $CD=3+5=8$。因两底平行且同垂直于 $AB$，$C,D$ 之间沿底的水平坐标差为 $5-3=2$，高度差等于 $AB$。勾股定理给 $AB=\\sqrt{8^2-2^2}=2\\sqrt{15}$。于是 $EF=EA=AB/2=\\sqrt{15}$。",
+      "answer": "$\\sqrt{15}$。",
+      "related_ids": [
+        "v02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4b/lec02/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 4 · 等腰三角形三种等边条件",
+      "stem": "如图，矩形 $ABCD$ 中，$AB=\\sqrt2,AD=2$。点 $E$ 是 $BC$ 边上的一个动点，连接 $AE$，过点 $D$ 作 $DF\\perp AE$ 于点 $F$。当 $\\triangle CDF$ 是等腰三角形时，$BE$ 的长为 ______。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "令 $BE=t$，将 $F$ 写为点 $D$ 到 $AE$ 的正投影。",
+      "level2_hint": "分别列 $DF=CD,CF=CD,DF=CF$ 的方程，并核对 $0\\le t\\le2$。",
+      "level3_solution": "取 $B=(0,0),C=(2,0),A=(0,\\sqrt2),D=(2,\\sqrt2),E=(t,0)$，其中 $0\\le t\\le2$。$AE$ 方向向量为 $(t,-\\sqrt2)$，所以 $F=A+\\frac{2t}{t^2+2}(t,-\\sqrt2)$。由坐标求得 $DF^2=\\frac8{t^2+2}$、$CF^2=\\frac{2t^2-8t+12}{t^2+2}$，且 $CD^2=2$。若 $DF=CD$ 得 $t=\\sqrt2$；若 $CF=CD$ 得 $t=1$；若 $DF=CF$ 则 $t^2-4t+2=0$，只取区间内的根 $2-\\sqrt2$。三个值都在 $(0,2)$ 内，且 $F$ 的横坐标 $2t^2/(t^2+2)<2$，故 $C,D,F$ 不共线。这三种情况穷尽等腰的条件。",
+      "answer": "$2-\\sqrt2$、$1$ 或 $\\sqrt2$。",
+      "related_ids": [
+        "v02",
+        "h02"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4b/lec02/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 5 · 用等腰候选点验证隐藏角度",
+      "stem": "在四边形 $ABCD$ 中，已知 $AB=AC,\\angle ABD=60^\\circ,\\angle ADB=76^\\circ,\\angle BDC=28^\\circ$，求 $\\angle DBC$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "先在 $\\triangle ABD$ 中得到固定的 $AD/AB$，以及 $\\angle BAD$。",
+      "level2_hint": "在给定 $AC=AB$ 的圆上尝试 $\\angle BAC=28^\\circ$ 的候选点，再用正弦定理校验 $\\angle BDC$。",
+      "level3_solution": "$\\angle BAD=44^\\circ$，且 $AD/AB=\\sin60^\\circ/\\sin76^\\circ<1$。在 $AD$ 与 $AB$ 之间取射线 $AC_0$，使 $\\angle BAC_0=28^\\circ$ 且 $AC_0=AB$。构造三个角依次为 $16^\\circ,104^\\circ,60^\\circ$ 的三角形，将 $104^\\circ$ 所对边取为 $AC_0$。其 $60^\\circ$ 所对边与 $AC_0$ 之比为 $\\sin60^\\circ/\\sin104^\\circ=AD/AB$，两边夹角又为 $\\angle DAC_0=16^\\circ$，由边角边全等得 $\\angle ADC_0=104^\\circ$。在 $B$ 点，$\\angle ABC_0=(180^\\circ-28^\\circ)/2=76^\\circ>\\angle ABD$，故 $A,C_0$ 分居 $BD$ 两侧，于是 $\\angle BDC_0=104^\\circ-76^\\circ=28^\\circ$。又 $D$ 在以 $A$ 为圆心、$AB$ 为半径的圆内部，从 $D$ 发出的给定侧射线与这个圆只有一个交点。因此 $C=C_0$，$\\angle DBC=76^\\circ-60^\\circ=16^\\circ$。",
+      "answer": "按图示凸四边形构型为 $16^\\circ$。",
+      "related_ids": [
+        "v03",
+        "h06"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4b/lec02/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 6 · 等腰小三角形与面积等式",
+      "stem": "已知：如图，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，若 $\\angle A=60^\\circ,\\angle B=100^\\circ,\\angle EDC=80^\\circ$ 且 $S_{\\triangle ABC}+2S_{\\triangle CDE}=2\\sqrt3$，求 $AC$ 的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "先用内角和求 $\\angle C$，再判断 $\\triangle CDE$ 的两条等边。",
+      "level2_hint": "令 $AC=t$，写出 $CD/t$。两个面积都用夹角 $20^\\circ$ 计算。",
+      "level3_solution": "$\\angle C=20^\\circ$。因为 $E$ 在 $AC$ 上、$D$ 在 $BC$ 上，$\\angle DCE=20^\\circ$，所以 $\\angle CED=80^\\circ$，得到 $CE=CD$。设 $AC=t>0$，由正弦定理和 $D$ 为中点，$CD=kt$，其中 $k=\\sin60^\\circ/(2\\sin100^\\circ)=\\sqrt3/(4\\cos10^\\circ)$。用三角形两边夹角面积公式，$S_{\\triangle ABC}+2S_{\\triangle CDE}=kt^2(1+k)\\sin20^\\circ$。因 $\\cos10^\\circ-\\sqrt3\\sin10^\\circ=2\\cos70^\\circ=2\\sin20^\\circ$，得 $4\\sin10^\\circ+\\sqrt3\\tan10^\\circ=1$。再用 $\\sin20^\\circ=2\\sin10^\\circ\\cos10^\\circ$ 可得 $k(1+k)\\sin20^\\circ=\\sqrt3/8$。于是 $t^2=16$，只取正根 $t=4$，且 $0<k<1$，所得 $E$ 确在 $AC$ 上。",
+      "answer": "$4$。",
+      "related_ids": [
+        "v03",
+        "h06"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4b/lec02/w13.webp"
+    },
+    {
+      "id": "v01",
+      "title": "由倍角与高反求边长",
+      "stem": "在 $\\triangle ABC$ 中，$D$ 是 $A$ 到线段 $BC$ 的垂足，$\\angle B=2\\angle C$，$BD=2,CD=7$。求 $AB,AD$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "把 $B$ 关于 $AD$ 反射到 $CD$ 内。",
+      "level2_hint": "如果记像点为 $B'$，三角形 $AB'C$ 有两个相等角。",
+      "level3_solution": "将 $B$ 关于 $AD$ 对称到 $B'$，有 $DB'=2$ 且 $CB'=5$。在 $\\triangle AB'C$ 中，由外角 $\\angle AB'D=\\angle B=2\\angle C$，知 $\\angle B'AC=\\angle C$，故 $AB=AB'=CB'=5$。再在直角三角形 $ADB$ 中用勾股定理得 $AD=\\sqrt{25-4}=\\sqrt{21}$。",
+      "answer": "$AB=5,AD=\\sqrt{21}$。",
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "尺缩后不变的十五度",
+      "stem": "等腰直角 $\\triangle ABC$ 的直角在 $C$，$AC=BC=4$。内部点 $P$ 满足 $PB=PC,PA=4$，求 $P$ 到 $BC$ 的距离及 $\\angle BCP$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "作 $A$ 关于 $BC$ 中垂线的像。",
+      "level2_hint": "像点与 $A,P$ 构成边长为 4 的等边三角形。",
+      "level3_solution": "设 $A'$ 为 $A$ 关于 $BC$ 垂直平分线的像。因为 $P$ 在轴上，$PA'=PA=4$，而 $AA'=BC=4$，故三角形 $AA'P$ 等边。其高为 $2\\sqrt3$，向下从高度 4 减去它，得到 $P$ 到 $BC$ 的距离。$P$ 到经过 $C$ 的竖线的距离为 2，故 $\\tan\\angle BCP=(4-2\\sqrt3)/2=\\tan15^\\circ$。",
+      "answer": "距离 $4-2\\sqrt3$，角为 $15^\\circ$。",
+      "related_ids": [
+        "h02",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "四十五度顶角与两段新数据",
+      "stem": "在 $\\triangle ABC$ 中，$D$ 是 $A$ 到线段 $BC$ 内的垂足，$\\angle BAC=45^\\circ,BD=1,CD=2$。求 $AD$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "设高为 $h$，把两个小角的正切分别写出。",
+      "level2_hint": "用正切和公式，并按正根筛选。",
+      "level3_solution": "令 $h=AD>0$。两个小角的正切分别是 $1/h,2/h$，和角为 $45^\\circ$。故 $\\dfrac{3/h}{1-2/h^2}=1$，得到 $h^2-3h-2=0$。只有 $h=(3+\\sqrt{17})/2$ 为正；该根使 $1-2/h^2>0$，两锐角之和小于直角且正切为 1，故确为 $45^\\circ$。",
+      "answer": "$\\dfrac{3+\\sqrt{17}}{2}$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "倍角外角的反射构造",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A=2\\angle B$，$C$ 的角平分线与 $AB$ 交于 $D$，且 $AC=10,AD=4$。求 $BC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "从 $A$ 沿 $CD$ 反射，像点在 $CB$ 上。",
+      "level2_hint": "倍角恰对应以像点作顶点的三角形外角。",
+      "level3_solution": "设 $A'$ 为 $A$ 关于 $CD$ 的像，则 $CA'=AC=10$，$DA'=DA=4$。原三角形中 $\\angle A>\\angle B$，故 $BC>AC$，所以 $A'$ 落在 $BC$ 内。$\\angle CA'D=\\angle A=2\\angle B$ 是三角形 $BA'D$ 的外角，扣去 $\\angle B$ 仍剩一个 $\\angle B$，因而 $BA'=DA'=4$，$BC=14$。",
+      "answer": "$14$。",
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "反射前后的面积缩放",
+      "stem": "在 $\\triangle ABC$ 中，$AB=6,AC=5,BC=9$。过 $A$ 分别向 $B,C$ 的角平分线作垂线，垂足为 $M,N$。求 $S_{\\triangle AMN}:S_{\\triangle ABC}$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "$M,N$ 是 $A$ 与沿两角平分线反射的像点连线的中点。",
+      "level2_hint": "以从 $B$ 量出的距离找到两个像点。",
+      "level3_solution": "把 $A$ 关于 $B,C$ 的角平分线反射为 $A_1,A_2$，二者在 $BC$ 上，距 $B$ 分别为 $6$、$9-5=4$，所以其间距为 2。$M,N$ 分别为 $AA_1,AA_2$ 的中点，故 $AMN$ 面积是 $AA_1A_2$ 面积的 $1/4$。又后者与原三角形同高，底边比为 $2:9$，得到面积比 $1:18$。",
+      "answer": "$1:18$。",
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "双倍底角的长度关系",
+      "stem": "已知 $\\triangle ABC$ 的 $\\angle B=2\\angle C$，且 $A$ 到 $BC$ 的垂足 $D$ 在线段内部。若 $AB=13,AD=12$，求 $BC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "double"
+      ],
+      "level1_hint": "从直角三角形 $ABD$ 先求 $BD$。",
+      "level2_hint": "利用 $CD=AB+BD$，可由反射补出一段等腰边。",
+      "level3_solution": "由勾股定理 $BD=\\sqrt{13^2-12^2}=5$。将 $B$ 沿 $AD$ 反射为 $B'$。因为大角 $B$ 对边较长，所以 $CD>BD$，$B'$ 在 $CD$ 内。像点处的外角 $\\angle AB'D=2\\angle C$，由外角关系得 $\\angle B'AC=\\angle C$，所以 $CB'=AB'=13$。于是 $BC=13+2\\cdot5=23$。",
+      "answer": "$23$。",
+      "related_ids": [
+        "h01",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "沿对称轴观察底角",
+      "stem": "等腰三角形 $ABC$ 中，$AB=AC$，$D$ 为 $BC$ 中点，$P$ 在线段 $AD$ 内部。证明 $\\angle APB=\\angle APC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "等腰三角形的中线也是底边中垂线。",
+      "level2_hint": "反射保持点 $A,P$ 在原位。",
+      "level3_solution": "由 $AB=AC$ 与 $BD=DC$ 知 $AD$ 是 $BC$ 的垂直平分线。关于 $AD$ 作反射时，点 $A,P$ 不动，而 $B,C$ 互换。于是三角形 $APB$ 翻转成三角形 $APC$，对应的两个角 $\\angle APB$ 与 $\\angle APC$ 必相等。",
+      "answer": "$\\angle APB=\\angle APC$。",
+      "related_ids": [
+        "h02",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "反射内点的坐标检验",
+      "stem": "设 $B=(-3,0),C=(3,0),A=(0,5),P=(-1,2)$。比较 $PB,PC$ 与 $\\angle APB,\\angle APC$ 的大小。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "距离可用勾股定理。角度比较可把 $P$ 翻到轴右侧。",
+      "level2_hint": "翻转后 $P'$ 与 $P$ 同高，$BP'$ 更贴近底边。",
+      "level3_solution": "$PB^2=2^2+2^2=8$，$PC^2=4^2+2^2=20$，所以 $PB<PC$。以 $y$ 轴反射 $P$ 得 $P'=(1,2)$，则 $\\angle ACP=\\angle ABP'>\\angle ABP$，因为 $BP'$ 比 $BP$ 更接近水平的 $BC$。同时 $\\angle PAC>\\angle BAP$，因为 $AP$ 在 $AB$ 与对称轴之间。按三角形内角和，两不等式共同给出 $\\angle APB>\\angle APC$。",
+      "answer": "$PB<PC$，$\\angle APB>\\angle APC$。",
+      "related_ids": [
+        "h02",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "两次折叠确定半高",
+      "stem": "直角梯形 $ABCD$ 中，$AD\\parallel BC$，$AB\\perp BC$，$AD=4,BC=9$。$E$ 在 $AB$ 上，沿 $ED,EC$ 分别将 $A,B$ 折到斜边 $CD$ 上的同一点 $F$。求 $EF$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "isosceles"
+      ],
+      "level1_hint": "由折叠得到 $DF=DA$、$CF=CB$。",
+      "level2_hint": "$AE=EF=BE$，所以求出梯形的高便完成。",
+      "level3_solution": "折叠保持原长，因此 $DF=4,CF=9$，斜边 $CD=13$。两底长度之差为 5，勾股定理给出梯形的高 $AB=\\sqrt{13^2-5^2}=12$。此外折叠使 $AE=EF$、$BE=EF$，所以 $E$ 是 $AB$ 的中点，$EF=AB/2=6$。",
+      "answer": "$6$。",
+      "related_ids": [
+        "h02",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "反射后的两组勾股数",
+      "stem": "凸四边形 $ABCD$ 中，$AB=25,CD=60,AD=63,BC=16$，且 $\\angle ABD+\\angle BDC=90^\\circ$。求面积。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "把 $C$ 沿 $BD$ 的垂直平分线反射到 $C'$。",
+      "level2_hint": "验证反射后的两个三角形都以 $AC'$ 为斜边。",
+      "level3_solution": "反射把 $CD,CB$ 移成 $C'B,C'D$。给定角使 $\\triangle ABC'$ 在 $B$ 处为直角，故 $AC'=\\sqrt{25^2+60^2}=65$。由 $63^2+16^2=65^2$，$\\triangle ADC'$ 在 $D$ 处也为直角。四点共圆，且 $A,C'$ 在 $BD$ 异侧，故两条对角线在内部相交。反射保持原来的面积，因此所求为 $\\tfrac12(25\\cdot60+63\\cdot16)=1254$。",
+      "answer": "$1254$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "从相等两边确定两组角",
+      "stem": "凸四边形 $ABCD$ 中，$AD=AB=BC$，$\\angle BAD=60^\\circ$，$\\angle ABC=150^\\circ$。求 $\\angle ADC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "angle"
+      ],
+      "level1_hint": "$ABD$ 有两条等边和 $60^\\circ$ 的夹角。",
+      "level2_hint": "再比较三角形 $BCD$ 在 $B$ 处的角与两条等边。",
+      "level3_solution": "$AB=AD$ 且 $\\angle BAD=60^\\circ$，所以 $ABD$ 为等边三角形，$BD=BC$。$\\angle DBC=150^\\circ-60^\\circ=90^\\circ$，因此 $BCD$ 是以 $B$ 为直角顶点的等腰直角三角形，$\\angle BDC=45^\\circ$。沿凸四边形内的对角线 $DB$ 合并两角，得到 $\\angle ADC=60^\\circ+45^\\circ=105^\\circ$。",
+      "answer": "$105^\\circ$。",
+      "related_ids": [
+        "h06",
+        "h07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "矩形面积与对边乘积界",
+      "stem": "边长分别为 6、8 的矩形，比较它的面积和 $\\tfrac12(ac+bd)$。对一般矩形，该上界何时取到？",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "代入矩形的两对等长边。",
+      "level2_hint": "将上界与实际面积之差化成平方。",
+      "level3_solution": "设两个相邻边长为 $u,v$，矩形面积为 $uv$，而对边乘积上界为 $(u^2+v^2)/2$。差是 $(u-v)^2/2$，所以在 $u=v$ 时才取等。代入 $u=6,v=8$，实际面积 $48$，上界 $50$，两者相差 2。",
+      "answer": "面积为 48，上界为 50。一般矩形恰为正方形时取等。",
+      "related_ids": [
+        "h08",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "中点模型中的可变旋转量",
+      "stem": "在凸四边形 $ABCD$ 中，$M$ 是 $BC$ 的中点，$90^\\circ\\le\\theta=\\angle AMD<180^\\circ$。证明 $AD\\le AB+CD-BC\\cos\\theta$。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "旋转 $C,D$，让 $MD$ 的像来到 $MA$ 的另一侧。",
+      "level2_hint": "取旋转角 $360^\\circ-2\\theta$，观察 $B,M$ 与 $C$ 的像形成的弦。",
+      "level3_solution": "令 $C',D'$ 来自以 $M$ 为中心的旋转，方向取 $MD$ 远离 $MA$ 的一侧，旋转角为 $360^\\circ-2\\theta$。此时 $MD'$ 与 $MA$ 仍夹 $\\theta$，因而 $AD'=AD$。又 $MB=MC'=BC/2$，两射线夹角为 $2\\theta-180^\\circ$，故 $BC'=BC\\sin(\\theta-90^\\circ)=-BC\\cos\\theta$。由三角不等式，$AD'=AD\\le AB+BC'+C'D'$，且 $C'D'=CD$，代入即得。",
+      "answer": "$AD\\le AB+CD-BC\\cos\\theta$。",
+      "related_ids": [
+        "h08",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "两对相邻等边的面积上界",
+      "stem": "凸四边形 $ABCD$ 满足 $AB=BC=5$、$AD=CD=10$。求面积最大值，并给出能达到该值的构造。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "ineq"
+      ],
+      "level1_hint": "两组相邻等边使 $BD$ 垂直于 $AC$。",
+      "level2_hint": "面积上界为 50，若能让 $A,C$ 同在直径为 $BD$ 的圆上就会取等。",
+      "level3_solution": "以 $BD$ 为直径构造圆，再画以 $B$ 为圆心、半径 5 的圆。令 $BD=\\sqrt{5^2+10^2}=5\\sqrt5$，两圆交出在 $BD$ 两侧的点 $A,C$。由直径所对圆周角为直角，$AD=CD=\\sqrt{BD^2-5^2}=10$。所得两直角三角形 $BAD,BCD$ 各有面积 25，四边形面积为 50。任意满足题设的四边形都可沿 $BD$ 分成两个三角形，每个面积至多为 $\\tfrac12\\cdot5\\cdot10=25$，所以 50 是全局最大值。",
+      "answer": "最大值 50。可取 $BD=5\\sqrt5$，令 $A,C$ 为分别在 $BD$ 两侧、与 $B,D$ 距离为 5、10 的点。",
+      "related_ids": [
+        "h08",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "倍角、外角与等腰构造",
+      "when": "一个内角是另一个角的两倍，或有角平分线和它的对称像时。",
+      "content": "利用题中的角平分线、垂直平分线或高反射，再把 $2t$ 识别为外角，与其中的一个 $t$ 相减，得到另一个 $t$。确认像点顺序后可把等角化为等边。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h09",
+        "h10",
+        "w01",
+        "w09",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "等腰三角形的局部反射",
+      "when": "仅部分图形是等腰三角形、垂直中线或等距模型。",
+      "content": "先找保持等腰部分不变的轴，把其余点反射。比较原射线、像射线的顺序，挖掘对应角、对应距离，或拼出等边三角形。",
+      "question_ids": [
+        "h02",
+        "h04",
+        "h05",
+        "w04",
+        "w08",
+        "w10",
+        "w11",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "特殊角与坐标定量",
+      "when": "角度是 $15^\\circ,30^\\circ,45^\\circ,60^\\circ$ 等，或看见可拼合的直角。",
+      "content": "先用平行、内角和与反射定位，必要时选择底边作坐标轴。用正弦定理或勾股定理核对角度和面积，涉及平方根、和角公式要检查角的范围。",
+      "question_ids": [
+        "h06",
+        "h07",
+        "h11",
+        "h12",
+        "h13",
+        "w02",
+        "w03",
+        "w05",
+        "w12",
+        "w13",
+        "v03",
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "title": "几何不等式与取等条件",
+      "when": "比较边长、面积、不同高度，或者推导几何量的极值时。",
+      "content": "用反射、旋转或等角把长度放到同一条路径上，比较三角不等式的取等。距离差可先平方并利用分母单调性，面积界应同时检查三角函数和涉及边长的不等式。",
+      "question_ids": [
+        "h08",
+        "h14",
+        "w06",
+        "w07",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

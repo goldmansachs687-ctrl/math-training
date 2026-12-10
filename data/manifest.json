@@ -378,6 +378,73 @@
           "data_path": "./data/vol4a/lec07.json"
         }
       ]
+    },
+    {
+      "id": "vol4b",
+      "title": "第 4 期下册",
+      "chapter_start": 11,
+      "lectures": [
+        {
+          "id": "lec01",
+          "number": 1,
+          "chapter": "几何变换篇章",
+          "title": "几何变换之轴对称（一）",
+          "status": "ready",
+          "data_path": "./data/vol4b/lec01.json"
+        },
+        {
+          "id": "lec02",
+          "number": 2,
+          "chapter": "几何变换篇章",
+          "title": "几何变换之轴对称（二）",
+          "status": "ready",
+          "data_path": "./data/vol4b/lec02.json"
+        },
+        {
+          "id": "lec03",
+          "number": 3,
+          "chapter": "几何变换篇章",
+          "title": "几何变换之旋转（一）",
+          "status": "ready",
+          "data_path": "./data/vol4b/lec03.json"
+        },
+        {
+          "id": "lec04",
+          "number": 4,
+          "chapter": "几何变换篇章",
+          "title": "几何变换之旋转（二）",
+          "status": "ready",
+          "data_path": "./data/vol4b/lec04.json"
+        },
+        {
+          "id": "lec05",
+          "number": 5,
+          "chapter": "几何变换篇章",
+          "title": "几何变换之平移",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec06",
+          "number": 6,
+          "chapter": "组合篇章",
+          "title": "组合计数与组合最值",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec07",
+          "number": 7,
+          "chapter": "组合篇章",
+          "title": "抽屉原理与染色问题",
+          "status": "coming_soon"
+        },
+        {
+          "id": "lec08",
+          "number": 8,
+          "chapter": "组合篇章",
+          "title": "操作问题与最佳策略",
+          "status": "coming_soon"
+        }
+      ]
     }
   ]
 }

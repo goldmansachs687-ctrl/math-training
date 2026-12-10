@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="255" viewBox="0 0 432 255" role="img" aria-label="蝴蝶的反射作图">
+  <rect width="432" height="255" fill="white"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 5">
+    <path d="M104 51H328 M174 109H258 M172 206H260"/>
+  </g>
+  <path d="M216 23V230" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <g stroke="#17202a" fill="none" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M104 51V159H328 M104 51L216 159 260 206V159"/>
+    <path d="M216 159L187 109" stroke-dasharray="5 5"/>
+  </g>
+  <g stroke="#075985" fill="none" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M216 159L328 51V159 M216 159L172 206V159"/>
+    <path d="M216 159L245 109" stroke-dasharray="5 5"/>
+  </g>
+  <circle cx="187" cy="109" r="4" fill="#17202a"/>
+  <circle cx="245" cy="109" r="4" fill="#075985"/>
+  <text x="226" y="32" font-size="18" font-family="serif" font-style="italic">l</text>
+</svg>

@@ -1,0 +1,1508 @@
+{
+  "id": "lec03",
+  "title": "几何变换之旋转（一）",
+  "handout_summary": [
+    {
+      "title": "旋转与全等",
+      "content": "对准一个对应顶点，利用旋转保持距离和角度。半角处常以公共边应用边角边。"
+    },
+    {
+      "title": "大角与半角",
+      "content": "把大角一侧的线段旋到另一侧。用半角作共同角证全等，再按点序得线段和、差或勾股式。"
+    },
+    {
+      "title": "旋转覆盖与面积",
+      "content": "正方形中心处四等分；旋转线段时分层计算相同半径的角宽，重叠角段只算一次。"
+    },
+    {
+      "title": "坐标与距离",
+      "content": "根据水平、竖直分量列出数量积、叉积和距离公式；涉及延长线先处理有向长度与端点。"
+    },
+    {
+      "title": "对称与垂直平分线",
+      "content": "对应点到中心等距，可作两条垂直平分线。反用等距可判定两射线关于轴对称。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview29",
+      "book": "handout",
+      "kind": "map",
+      "title": "几何变换之旋转（一） · 知识互联网",
+      "blocks": [
+        {
+          "page": 29,
+          "image_path": "./assets/images/vol4b/lec03/overview29.webp",
+          "caption": "几何变换之旋转（一） · 知识互联网"
+        },
+        {
+          "page": 29,
+          "text": "对旋转变换的初步认识、大角夹半角模型。"
+        }
+      ]
+    },
+    {
+      "id": "guide34",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 大角夹半角模型",
+      "blocks": [
+        {
+          "page": 34,
+          "image_path": "./assets/images/vol4b/lec03/guide34.webp",
+          "caption": "板块二 · 大角夹半角模型"
+        },
+        {
+          "page": 34,
+          "text": "大角夹半角模型。\n（1）正方形 $ABCD$ 中，$\\angle EAF=45^\\circ,AH\\perp EF$，可得 ① $BE+DF=EF$，② $AH=AB$。\n（2）等腰直角 $\\triangle ABC$ 中，$\\angle MAN=45^\\circ$，可得 $DN^2+BM^2=MN^2$。"
+        },
+        {
+          "page": 34,
+          "note": "编校说明：第二图的斜边端点标为 $B,D$，正文“三角形 $ABC$”与图和公式的字母不一致；应按图理解为 $\\triangle ABD$。"
+        }
+      ]
+    },
+    {
+      "id": "reading39",
+      "book": "handout",
+      "kind": "reading",
+      "title": "四爷送寿礼",
+      "blocks": [
+        {
+          "page": 39,
+          "text": "假设今天皇阿玛生日，五位阿哥决定合送一份礼物。要是这五位阿哥出的黄金都相同，每个人拥有一样的决定权，唯有超过 3 人赞成，才能拍板定案要送啥。但要是出资不同，每位阿哥说话的份量就不一样了。\n其中，四爷数学特别好，他想买一本流传在夷洲的超有趣数学科普书，让皇阿玛喜欢上数学，关系可以更拉近一点。真是一位聪明的阿哥，应该要让他继承太子的。据说数学好是四爷脱颖而出的一大优势。\n因为这本书很稀有，又真的非常有趣，一时洛阳纸贵，定价高达 100 两黄金，四爷为了达成目的，决定多出一些钱。他巧妙地跟大家说：\n“我们凑个 100 两黄金，我多出一点无所谓，36 两。其他剩下来的余额，各位兄弟就平摊吧。”\n于是出资结果为（36 两，16 两，16 两，16 两，16 两）。\n这步棋下的非常高明，完美有效地利用了金钱换取权力。再解释清楚一点，在四爷出资 36 两的情况下，他只需要拉拢任意一位盟友，就拥有了 $36+16=52$ 的过半票数，可以买任何想要的东西。但要是四爷稍微小气点，数学差一点，只肯出到 32 两黄金，在出资情形（32 两，17 两，17 两，17 两，17 两）时，四爷想买数学书还得寻求至少 2 位阿哥的同意（四爷加任何 1 人也只有 49 票），得超过 3 人才能够通过表决，跟每人出 20 两时的状况相同。也就是说，四爷多出的 12 两都拿去打水漂了，一点意义也没有。要是其他三位阿哥决定拿这笔钱去买一个马桶盖，他也只能摸摸鼻子答应。\n权力的关键不仅在于谁出多少，更重要的是，谁能影响过半。\n计算（32 两，17 两，17 两，17 两，17 两）跟（20 两，20 两，20 两，20 两，20 两）这两种状况，如同前面的讨论，虽然四爷多出钱，但要决定一样礼物时，还是得获得 3 人以上的支持，5 个人的权力指数一模一样，并没有因为一个人多出钱而权力倾斜。但在（36 两，16 两，16 两，16 两，16 两）时，出 36 两黄金的四爷拥有过半的绝对权力，想送哪一本数学科普书都没问题。实际上的状况也是如此，四爷只要找到一个人支持他就好，但如果其他人要反对他，一定得四位结盟才行。\n如何掌握实权？\n我们会发现不少“看起来的权力”与“实际上的权力”相差许多的状况。例如，要是五位阿哥的出钱比例是（35 两，28 两，22 两，14 两，1 两），出 14 两黄金的人，刚好就是十四爷。但十四爷发现，自己明明出得也不算太少，想发表意见时，大家却只会耸耸肩敷衍他，没人认真听，就连出最多跟他最好的四爷也不大理睬他。\n“十四弟，你根本没办法影响决定啊，看看，这时候咱们的权力指数是（37%，28%，28%，3%，3%），你跟那穷到只攒得出 1 两黄金的十九弟一样没用啊。”\n十四爷忿忿不平，偏偏他阮囊羞涩无法加码。好在他平常常跟四爷一起混，数学也不差。他掐指一算后，立刻怂恿出四爷再多出 1 两，让第三名的阿哥少出 1 两。\n仅仅是 1 元的调整，调整后的权力指数顿时变成（45%，20%，20%，12%，3%）。四爷权力一口气上升 8%，四爷很满意。但最大的受益者其实是十四爷，权力指数从 3% 暴增到 12%！\n这背后的原因是，原本出最多钱的四爷得靠拉拢第二名、第三名才能过半，拉拢第四名的十四爷根本没意义。但只要四爷一加码，就算拉拢十四爷也能过半了。\n让自己变得被需要，不一定得提升自己的能力，也可以反过来，降低自己被需要的门坎。也因此，总是会出现“联合次要敌人，打击主要敌人”的场景。"
+        },
+        {
+          "page": 39,
+          "image_path": "./assets/images/vol4b/lec03/reading39.webp",
+          "caption": "四爷送寿礼"
+        },
+        {
+          "page": 39,
+          "note": "编校说明：按全文的规则，过半指票数严格大于 50。同额出资时三人已足够。“超过 3 人”按上下文为“至少 3 人”；调整后的四爷与十四爷合计恰为 50，还需至少 1 票。文中的权力指数对应五人按等可能顺序加入表决时，该人是使票数第一次超过 50 的一员的概率。逐一数 $5!=120$ 种顺序，最后两组分别为 $(44,34,34,4,4)/120$ 和 $(54,24,24,14,4)/120$。原书将百分数作了取整。"
+        }
+      ]
+    },
+    {
+      "id": "workbook15",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 15,
+          "image_path": "./assets/images/vol4b/lec03/workbook15.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 15,
+          "text": "10　几何变换之旋转（一）。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "30–37",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "38",
+        "count": 2,
+        "question_ids": [
+          "h10",
+          "h11"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "16–20",
+        "count": 8,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "21–24",
+        "count": 6,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 29,
+        "last_page": 40,
+        "pages": [
+          {
+            "page": 29,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "标题与知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "overview29"
+            ]
+          },
+          {
+            "page": 30,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块一 对旋转变换的初步认识",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 31,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 32,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 33,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 34,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二原书知识导航、配图和例题",
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [
+              "guide34"
+            ]
+          },
+          {
+            "page": 35,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 36,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及其配图",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "四爷送寿礼",
+            "question_ids": [],
+            "content_ids": [
+              "reading39"
+            ]
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记，未印正文或题目",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 15,
+        "last_page": 24,
+        "pages": [
+          {
+            "page": 15,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题",
+            "question_ids": [],
+            "content_ids": [
+              "workbook15"
+            ]
+          },
+          {
+            "page": 16,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 17,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 18,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 19,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 20,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 21,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 22,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 23,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 24,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "用相对坐标做旋转",
+      "motivation": "旋转中心不是原点，或格点位置不易直接数出。",
+      "derivation": "先将向量写为 $P-O$。逆时针旋转 $90^\\circ$ 的坐标规则是 $(x,y)\\mapsto(-y,x)$；转完再加 $O$。",
+      "example": "若 $O=(1,1),P=(4,2)$，旋转后是 $(1,1)+(-1,3)=(0,4)$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "分半径计算线段扫出的面积",
+      "motivation": "旋转的是线段时，扫过的区域边界可能不是标准扇形。",
+      "derivation": "若每个距离 $r$ 在原线上仅出现一次，且转角为 $\\theta$ 弧度，则固定半径扫过的角宽恒定。面积为 $\\frac{\\theta}{2}(r_{\\max}^2-r_{\\min}^2)$。",
+      "example": "距离从 $3$ 增至 $5$，旋转 $90^\\circ$ 时面积为 $\\frac{\\pi}{4}(25-9)=4\\pi$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "用半角把斜线与两投影联系",
+      "motivation": "同一顶点有两个等长的边，并给出大角的一半。",
+      "derivation": "把其中一条等边绕该顶点转到另一条，半角的公共边平分旋转形成的大角。用公共边和两条旋转等长的边判全等，再到新图中用勾股。",
+      "example": "在等腰直角三角形的半角构造中，两端小段为 $3,4$ 时，夹在中间的一段为 $5$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 格点旋转、扫过的区域与中心",
+      "stem": "（1）正方形网格中，$\\triangle ABC$ 为格点三角形（顶点都是格点），将 $\\triangle ABC$ 绕点 $A$ 按逆时针方向旋转 $90^\\circ$ 得到 $\\triangle AB_1C_1$。在正方形网格中，作出 $\\triangle AB_1C_1$（不要求写作法）。设网格小正方形的边长为 $1\\text{ cm}$，用阴影表示出旋转过程中线段 $BC$ 所扫过的图形，然后求出它的面积（结果保留 $\\pi$）。\n（2）如图，已知 $\\triangle ABC$ 绕某一点逆时针转动一个角度，得到旋转后的 $\\triangle A'B'C'$，其中 $A,B,C$ 的对应点分别是 $A',B',C'$。试确定旋转中心 $O$。",
+      "answer": "（1）以 $A=(0,0)$，$B_1=(0,4),C_1=(-3,4)$；阴影面积 $\\frac{9\\pi}{4}\\text{ cm}^2$。（2）$AA'$ 与 $BB'$ 的垂直平分线的交点为 $O$。",
+      "level1_hint": "从 $A$ 数原图两点的水平、竖直格数。",
+      "level2_hint": "将扫过图形的每一半径分别处理；中心到每对对应点等距。",
+      "level3_solution": "（1）取东、北为坐标正方向，图中 $B=(4,0),C=(4,3)$。按 $(x,y)\\mapsto(-y,x)$ 得 $B_1=(0,4),C_1=(-3,4)$。阴影的边界为 $BC,B_1C_1$ 和以 $A$ 为圆心的两段弧 $BB_1,CC_1$。沿半径 $r$ 分层，$BC$ 上到 $A$ 的距离从 $4$ 严格递增到 $5$，每一半径只有一个点；该点扫出 $90^\\circ$ 的弧。故各半径扫过的角宽与四分之一圆环相等，面积为 $\\frac\\pi4(5^2-4^2)=\\frac{9\\pi}4$ 平方厘米。\n（2）旋转保持点到中心的距离。连接 $AA',BB'$，作两线段的垂直平分线，图中它们不平行且相交于 $O$。它们分别表示到每对端点等距的所有点，交点是原旋转中心。可再用 $CC'$ 的垂直平分线经过 $O$ 复核。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "旋转覆盖与面积",
+        "对称与垂直平分线"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 28 页（PDF 第 30 页）",
+      "image_path": "./assets/images/vol4b/lec03/h01.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4b/lec03/h01-sweep.png",
+          "caption": "例 1（1）格点旋转及线段 BC 扫过的区域",
+          "alt": "原三角形与旋转后格点三角形共用顶点 A，线段 BC 到像线段 B1C1 的扫过区域由两条直线段和两段四分之一圆弧围成。"
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 将和转化为从同一点出发的线段",
+      "stem": "在五边形 $ABCDE$ 中，已知 $AB=AE,BC+DE=CD,\\angle ABC+\\angle AED=180^\\circ$。求证：$AD$ 平分 $\\angle CDE$。",
+      "answer": "$AD$ 平分 $\\angle CDE$。",
+      "level1_hint": "旋转哪条已知等长的边？",
+      "level2_hint": "利用两个已知角互补，让旋转后的对应点落在 $DE$ 的延长线上。",
+      "level3_solution": "绕 $A$ 将 $B$ 旋转到 $E$，记 $C$ 的像为 $F$。由题设角度互补及原图的方向，$EF$ 是 $ED$ 的反向射线，且 $EF=BC$，所以 $DF=DE+EF=CD$。旋转又给 $AF=AC$。于是直线 $AD$ 是线段 $CF$ 的垂直平分线，反射交换射线 $DC,DF$。因 $E$ 在 $DF$ 上，且 $DA$ 位于两射线之间，结论成立。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "对称与垂直平分线"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 29 页（PDF 第 31 页）",
+      "image_path": "./assets/images/vol4b/lec03/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 围绕正方形中心的四等分",
+      "stem": "（1）如图，两个相同的正方形纸片 $ABCD$ 和 $EFGH$，将纸片 $EFGH$ 的一个顶点 $E$ 放在纸片 $ABCD$ 对角线的交点 $O$ 处，那么正方形纸片 $EFGH$ 绕点 $O$ 无论怎样旋转，求证：两个正方形纸片重叠部分的面积总等于一个正方形面积的 $\\frac14$。\n（2）如图，$O$ 是边长为 $a$ 的正方形 $ABCD$ 的中心，将一块半径足够长、圆心角为直角的扇形纸板的圆心放在 $O$ 点处，并将纸板绕 $O$ 点旋转，其半径分别交 $AB,AD$ 于点 $M,N$。求证：正方形 $ABCD$ 的边被纸板覆盖部分的总长度为定值 $a$。",
+      "answer": "（1）重叠面积为一个正方形面积的 $\\frac14$。（2）覆盖的边长总为 $a$。",
+      "level1_hint": "把正方形的旋转对称性用在本题覆盖的直角上。",
+      "level2_hint": "比较四个相邻直角区域在正方形内部和周界的截取量。",
+      "level3_solution": "（1）设共同边长为 $a$，正方形 $ABCD$ 上任一点距 $O$ 不超过 $a/\\sqrt2<a$。所以在 $E$ 处的两条边射线夹出的直角区域内，凡属 $ABCD$ 的点都落在 $EFGH$ 中，它们各方向上到相应边的投影不超过 $a$。将直角区域绕 $O$ 依次转 $90^\\circ$，四份恰覆盖整个 $ABCD$，重叠边没有面积，四份由旋转全等，故所求为 $a^2/4$。\n（2）扇形半径足够长，可覆盖其两半径之间的全部正方形边界。每转 $90^\\circ$，边界覆盖部分映到下一份。四份在正方形的周界上合成全部边，公共端点没有长度，四份长度相同，故每份为 $4a/4=a$，即图中的 $AM+AN=a$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 29–30 页（PDF 第 31–32 页）",
+      "image_path": "./assets/images/vol4b/lec03/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 连续正方形重叠与菱形的等距",
+      "stem": "（1）有若干个边长都为 $2$ 的小正方形。若小正方形Ⅱ的一个顶点在小正方形Ⅰ的中心 $O_1$，如图所示；类似地小正方形Ⅲ的一个顶点在小正方形Ⅱ的中心 $O_2$，并且小正方形Ⅰ与小正方形Ⅲ不相重叠。如果若干个小正方形都按这种方法拼接，问需要几个小正方形能使拼接出的图形的阴影部分的面积等于一个小正方形的面积？给出证明过程。\n（2）如图 1，正方形 $ABCD$ 和正方形 $QMNP$，$M$ 是正方形 $ABCD$ 的对称中心，$MN$ 交 $AB$ 于 $F$，$QM$ 交 $AD$ 于 $E$。\n① 猜想：$ME$ 与 $MF$ 的数量关系。\n② 如图 2，若将原题中的“正方形”改为“菱形”，且 $\\angle M=\\angle B$，其他条件不变，探索线段 $ME$ 与线段 $MF$ 的数量关系，并加以证明。",
+      "answer": "（1）$5$ 个。（2）① $ME=MF$；② 按图所示相交方式，仍有 $ME=MF$。",
+      "level1_hint": "每增加一张，先看它与相邻纸片的重叠。",
+      "level2_hint": "第二问比较中心到相邻两条边的垂距，再看对应射线夹角。",
+      "level3_solution": "（1）与上一例相同，每对相邻的正方形重叠面积为 $2^2/4=1$。按图的连接规则令不相邻纸片不产生面积重叠，放 $n$ 张纸片时有 $n-1$ 块面积为 $1$ 的阴影。要等于一张纸片的面积 $4$，需要 $n-1=4$，故 $n=5$。例如将第 $j$ 张的左下角放在 $(j,j)$，$j=0,1,2,3,4$，可实现五张的拼接。\n（2）① 绕 $M$ 转 $90^\\circ$，使边 $AD$ 映到 $AB$，同时射线 $ME$ 映到射线 $MF$，则 $E$ 映为 $F$，所以 $ME=MF$。② 从 $M$ 分别向直线 $AD,AB$ 作垂足 $U,V$。菱形对角线平分 $\\angle DAB$，故 $MU=MV$。有 $\\angle UMV=180^\\circ-\\angle DAB=\\angle B=\\angle EMF$。按图，射线对 $MU,MV$ 与另一对射线 $ME,MF$ 转过的有向角相等，故对应的锐夹角相等；在垂足直角三角形中，$ME,MF$ 都等于同一垂距除以同一个角的余弦，故相等。若射线恰过垂足，等距结论仍成立。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "w03",
+        "w10",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 30–31 页（PDF 第 32–33 页）",
+      "image_path": "./assets/images/vol4b/lec03/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 旋转将三段放进同一个直角三角形",
+      "stem": "如图所示，在等腰直角 $\\triangle ABC$ 的斜边 $AB$ 上取两点 $M,N$，使 $\\angle MCN=45^\\circ$，记 $AM=m,MN=x,BN=n$。求证：以 $x,m,n$ 为边长的三角形的形状是直角三角形。",
+      "answer": "按图中 $A,M,N,B$ 的次序，所成三角形为直角三角形，斜边为 $x$。",
+      "level1_hint": "选择能把一条腰转到另一条腰的旋转。",
+      "level2_hint": "借两个 $45^\\circ$ 角用全等将 $MN$ 转到新连线上。",
+      "level3_solution": "绕 $C$ 旋转 $90^\\circ$ 将 $A$ 送到 $B$，把 $M$ 的像记为 $Q$。于是 $BQ=AM=m$，且 $BQ\\perp AB$。由点序可知 $CN$ 在 $CM,CQ$ 的夹角中，并将这个直角平分。由 $CM=CQ$、共边 $CN$ 与两个 $45^\\circ$，得 $\\triangle CMN\\cong\\triangle CQN$，所以 $MN=QN$。直角三角形 $QBN$ 的三边分别为 $m,n,x$，所以 $x^2=m^2+n^2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 32 页（PDF 第 34 页）",
+      "image_path": "./assets/images/vol4b/lec03/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 把三个条件化成同一方程",
+      "stem": "设 $E,F$ 分别为正方形 $ABCD$ 的边 $BC,CD$ 上的点，线段 $AE,AF$ 分别交对角线 $BD$ 于 $P,Q$ 两点。求证下列三个条件只要有一个成立，那么另外两个也成立：① $BE+DF=EF$；② $BP^2+QD^2=PQ^2$；③ $\\angle EAF=45^\\circ$。",
+      "answer": "三个条件等价，都可化为 $x+y+xy=1$，其中 $x=BE/AB,y=DF/AB$。",
+      "level1_hint": "设正方形边长为一个单位。",
+      "level2_hint": "分别将三条等式或角改写成 $BE,DF$ 的关系。",
+      "level3_solution": "将边长作为单位，取 $A=(0,0),B=(1,0),D=(0,1)$，则 $E=(1,x),F=(y,1)$。由 $x,y\\ge0$，① 两边平方后化为 $x+y+xy=1$。设 $p=BP/BD,q=QD/BD$，联立 $BD$ 的方程 $X+Y=1$ 与 $AE,AF$ 得 $p=x/(1+x),q=y/(1+y)$；且 $PQ/BD=1-p-q$。② 整理为 $1-2p-2q+2pq=0$，代入并通分，同样得 $x+y+xy=1$。③ 中 $\\overrightarrow{AE},\\overrightarrow{AF}$ 的叉积 $1-xy$ 与数量积 $x+y$ 都非负，夹角在 $[0^\\circ,90^\\circ]$，故夹角为 $45^\\circ$ 等价于两积相等，也就是上述方程。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与距离",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w08",
+        "w11",
+        "w12",
+        "c02"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 33 页（PDF 第 35 页）",
+      "image_path": "./assets/images/vol4b/lec03/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 旋转后的对齐线段决定加减",
+      "stem": "已知：正方形 $ABCD$ 中，$\\angle MAN=45^\\circ$，$\\angle MAN$ 绕点 $A$ 顺时针旋转，它的两边分别交 $CB,DC$（或它们的延长线）于点 $M,N$。如图 1，当 $\\angle MAN$ 绕点 $A$ 旋转到 $BM=DN$ 时，易证 $BM+DN=MN$。\n（1）如图 2，当 $\\angle MAN$ 绕点 $A$ 旋转到 $BM\\ne DN$ 时，线段 $BM,DN$ 和 $MN$ 之间有怎样的数量关系？写出猜想，并加以证明。\n（2）当 $\\angle MAN$ 绕点 $A$ 旋转到图 3 的位置时，线段 $BM,DN$ 和 $MN$ 之间又有怎样的数量关系？请直接写出你的猜想。",
+      "answer": "（1）$MN=BM+DN$。（2）按图 3 的点序，$MN=DN-BM$。",
+      "level1_hint": "绕 $A$ 把 $B$ 送到 $D$。",
+      "level2_hint": "确认 $D$ 位于两点之间，还是动点位于 $D,N$ 之间。",
+      "level3_solution": "（1）绕 $A$ 转 $90^\\circ$，使 $B$ 对应 $D$、$M$ 对应 $G$。则 $G$ 在直线 $CD$ 上且 $DG=BM$。由于 $\\angle MAG=90^\\circ$、图中 $AN$ 位于两边之间且 $\\angle MAN=45^\\circ$，有 $\\angle NAG=45^\\circ$。$AG=AM$、$AN$ 是公共边，故 $\\triangle ANG\\cong\\triangle ANM$，得 $MN=GN$。此时 $G$ 位于从 $D$ 远离 $C$ 的一侧，故 $GN=GD+DN=BM+DN$。\n（2）同样的转法给 $MN=GN$。图 3 中 $M$ 越过 $B$，故 $G$ 在 $DC$ 射线上；按图 $G$ 位于 $D,N$ 之间，因此 $GN=DN-DG=DN-BM$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 33 页（PDF 第 35 页）",
+      "image_path": "./assets/images/vol4b/lec03/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两底角互补时的旋转半角",
+      "stem": "（1）如图，在四边形 $ABCD$ 中，$AB=AD,\\angle B=\\angle D=90^\\circ$，$E,F$ 分别是边 $BC,CD$ 上的点，且 $\\angle EAF=\\frac12\\angle BAD$。求证：$EF=BE+FD$。\n（2）如图，在四边形 $ABCD$ 中，$AB=AD,\\angle B+\\angle D=180^\\circ$，$E,F$ 分别是边 $BC,CD$ 上的点，且 $\\angle EAF=\\frac12\\angle BAD$。第（1）问中的结论是否仍然成立？不用证明。\n（3）如图，在四边形 $ABCD$ 中，$AB=AD,\\angle B+\\angle D=180^\\circ$，$E,F$ 分别是边 $BC,CD$ 延长线上的点，且 $\\angle EAF=\\frac12\\angle BAD$，第（1）问中的结论是否仍然成立？若成立，请证明；若不成立，请写出它们之间的数量关系，并证明。",
+      "answer": "（1）$EF=BE+FD$。（2）成立。（3）按图 $EF=|BE-FD|$，且图示的次序给 $EF=BE-FD$。",
+      "level1_hint": "把 $AB$ 旋到 $AD$，看 $E$ 转到哪条直线上。",
+      "level2_hint": "半角使两个三角形全等，再用 $D$ 附近各点的先后确定线段和或差。",
+      "level3_solution": "（1）绕 $A$ 把 $B$ 送到 $D$，点 $E$ 的像为 $G$。因 $\\angle B=\\angle D=90^\\circ$ 且按图转向，$G$ 在 $CD$ 越过 $D$ 的延长线上，$DG=BE$。又 $AG=AE$，$\\angle EAG=\\angle BAD=2\\angle EAF$，所以 $\\angle EAF=\\angle FAG$，两三角形 $EAF,GAF$ 全等，$EF=FG=FD+DG$。\n（2）成立。两角互补仍使对应射线 $DG$ 与 $DC$ 方向相反。\n（3）用相同旋转得到 $AG=AE,DG=BE$，且按图 $AF$ 仍平分 $\\angle EAG$，所以 $EF=FG$。现在 $F,G$ 都在 $CD$ 越过 $D$ 的射线上，由共线点的距离得 $FG=|DG-DF|$；图中 $D,F,G$ 依次排列，故 $EF=BE-FD$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 34–35 页（PDF 第 36–37 页）",
+      "image_path": "./assets/images/vol4b/lec03/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 把半角问题化为六十度夹角",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC,\\angle BAC=2\\angle DAE=120^\\circ$。若 $BD=5,CE=8$，求 $DE$。",
+      "answer": "$7$。",
+      "level1_hint": "把 $BD$ 旋转到与 $CE$ 相接。",
+      "level2_hint": "用半角找 $DE$ 的等长线段，然后用三角形两边和夹角。",
+      "level3_solution": "绕 $A$ 将 $B$ 旋转到 $C$，点 $D$ 的像记为 $Q$，则 $CQ=BD=5$，$AQ=AD$。按图 $\\angle DAQ=120^\\circ$，而 $AE$ 将其平分为两个 $60^\\circ$，所以 $\\triangle DAE\\cong\\triangle QAE$，得 $DE=QE$。从底边向右的方向转 $120^\\circ$ 得 $\\overrightarrow{CQ}$，而射线 $CE$ 从右向左，因此 $\\angle QCE=60^\\circ$。在 $\\triangle QCE$ 中，$QE^2=5^2+8^2-2\\cdot5\\cdot8\\cos60^\\circ=49$，解得 $DE=7$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol4b/lec03/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 在等腰三角形内反解对边距离",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC$，$P$ 是 $\\triangle ABC$ 内任意一点，已知 $\\angle APC>\\angle APB$，求证：$PB>PC$。",
+      "answer": "$PB>PC$。",
+      "level1_hint": "同一段 $AP$ 与两个等长的对边在余弦定理中是固定的。",
+      "level2_hint": "先说明 $AP<AB$，再比较只剩一个自变量的式子。",
+      "level3_solution": "记 $AB=AC=s,AP=t$。以 $A$ 为圆心、半径 $s$ 的圆盘包含整个 $\\triangle ABC$，而内点 $P$ 满足 $t<s$；例如取射线 $AP$ 交 $BC$ 于 $X$，由圆盘的凸性，$AX\\le s$ 且 $AP<AX$。若 $PB$ 或 $PC$ 记为 $r$，余弦定理给相应角的余弦 $(t^2+r^2-s^2)/(2tr)=[r-(s^2-t^2)/r]/(2t)$，此式随 $r>0$ 严格递增。因 $\\angle APC>\\angle APB$，其余弦反而小，所以 $PC<PB$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与距离",
+        "对称与垂直平分线"
+      ],
+      "related_ids": [
+        "w10",
+        "w11",
+        "w12",
+        "e23"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4b/lec03/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 用周长和构造半角",
+      "stem": "如图所示，在四边形 $ABCD$ 中，$AB=BC,\\angle A=\\angle C=90^\\circ,\\angle B=135^\\circ$，$K,N$ 分别是 $AB,BC$ 上的点。若 $\\triangle BKN$ 的周长为 $AB$ 的 $2$ 倍，求 $\\angle KDN$ 的度数。",
+      "answer": "$22.5^\\circ$。",
+      "level1_hint": "周长条件可以把 $KN$ 写成靠外侧两段的和。",
+      "level2_hint": "转动其中一段，并利用全等说明 $DN$ 是新夹角的角平分线。",
+      "level3_solution": "由四边形内角和得 $\\angle ADC=45^\\circ$。直角三角形 $ABD,CBD$ 的斜边 $BD$ 相同、一条直角边 $AB=CB$，故 $DA=DC$。由周长条件，$KN=2AB-BK-BN=AK+CN$。绕 $D$ 将 $A$ 送到 $C$，$K$ 的像为 $G$，由两直角知 $G,C,N$ 共线且 $C$ 位于两者之间。因此 $GN=CG+CN=AK+CN=KN$，又 $DG=DK$，得 $\\triangle DNG\\cong\\triangle DNK$。$DN$ 按图平分 $\\angle KDG=\\angle ADC$，故 $\\angle KDN=45^\\circ/2=22.5^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w09",
+        "w14",
+        "e33",
+        "w04"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4b/lec03/h11.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 旋转补线后分解五边形面积",
+      "stem": "如图，在五边形 $ABCDE$ 中，$\\angle B=\\angle E=90^\\circ,AB=CD=AE=BC+DE=1$，求此五边形的面积。",
+      "answer": "$1$。",
+      "level1_hint": "连 $AC,AD$，把五边形分为三个三角形。",
+      "level2_hint": "旋转补出的三角形有已知的底和高。",
+      "level3_solution": "将 $AB$ 绕 $A$ 旋到 $AE$，把 $C$ 的像记为 $F$。两直角互补，所以按图 $D,E,F$ 依次共线，并且 $DF=DE+EF=DE+BC=1=CD$。另有 $AF=AC,AD$ 共边，故 $\\triangle ACD\\cong\\triangle AFD$。$\\triangle AFD$ 的底 $DF=1$，高为 $AE=1$，面积为 $1/2$。原五边形可分为 $\\triangle ABC,\\triangle ACD,\\triangle ADE$，其中两个直角三角形的面积和为 $(BC+DE)/2=1/2$，故总面积为 $1$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "旋转覆盖与面积"
+      ],
+      "related_ids": [
+        "h04",
+        "v02",
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 14 页（PDF 第 16 页）",
+      "image_path": "./assets/images/vol4b/lec03/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 纸片遮住周长的四分之一",
+      "stem": "如图，将边长为 $\\frac{1+n}{2}$（$n=1,2,3,\\ldots$）的正方形纸片从左到右顺次摆放，其对应的正方形的中心依次为 $A_1,A_2,A_3,\\ldots$。\n（1）① 若摆放前 $6$ 个正方形纸片，则图中被遮盖的线段（虚线部分）之和为 ______。\n（2）② 若摆放前 $n$（$n$ 为大于 $1$ 的整数）个正方形纸片，则图中被遮盖的线段（虚线部分）之和为 ______。",
+      "answer": "（1）$10$。（2）$\\frac{(n-1)(n+2)}4$。",
+      "level1_hint": "每次看两张相邻纸片。",
+      "level2_hint": "中心处的直角可以把前一张的周界分成四份。",
+      "level3_solution": "（1）按图的规则，后一张正方形的顶点落在前一张中心上，其两边在前一个正方形内夹出一个直角区域，外边足够长，所以遮去前一张周界的四分之一，即它的一条边长。五段合计 $1+\\frac32+2+\\frac52+3=10$。\n（2）第 $k$ 张被遮去 $\\frac{k+1}{2}$，且如图只计下一张的遮盖，最后一张无后续遮挡。因此求和 $\\sum_{k=1}^{n-1}\\frac{k+1}{2}=\\frac{(n-1)(n+2)}{4}$。\n编校说明：原文只说“顺次摆放”，公式使用原图的摆放规则。若不按图放置，遮盖长度可不同。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "v02",
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 14 页（PDF 第 16 页）",
+      "image_path": "./assets/images/vol4b/lec03/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 内外交点中的面积和与差",
+      "stem": "已知 $\\mathrm{Rt}\\triangle ABC$ 中，$AC=BC,\\angle C=90^\\circ$，$D$ 为 $AB$ 边的中点，$\\angle EDF=90^\\circ$。$\\angle EDF$ 绕 $D$ 点旋转，它的两边分别交 $AC,CB$（或它们的延长线）于 $E,F$。当 $\\angle EDF$ 绕 $D$ 点旋转到 $DE\\perp AC$ 于 $E$ 时（如图 1），易证 $S_{\\triangle DEF}+S_{\\triangle CEF}=\\frac12S_{\\triangle ABC}$。当旋转到 $DE$ 和 $AC$ 不垂直时，在图 2 和图 3 这两种情况下，上述结论是否成立？若成立，请给予证明；若不成立，三者又有怎样的数量关系？请写出猜想，不需证明。",
+      "answer": "图 2 仍有 $S_{\\triangle DEF}+S_{\\triangle CEF}=\\frac12 S_{\\triangle ABC}$；图 3 则有 $S_{\\triangle DEF}-S_{\\triangle CEF}=\\frac12 S_{\\triangle ABC}$。",
+      "level1_hint": "将 $AC,CB$ 作为坐标轴。",
+      "level2_hint": "写 $CE,CF$ 的有向长度，分清它们分别是否越过端点。",
+      "level3_solution": "取 $C=(0,0),A=(0,2s),B=(2s,0)$，则 $D=(s,s)$。设 $E=(0,s-t)$。按图的转向，$\\overrightarrow{DF}$ 是 $\\overrightarrow{DE}=(-s,-t)$ 经 $90^\\circ$ 旋转得到的 $(t,-s)$，所以 $F=(s+t,0)$。$\\triangle DEF$ 的面积为 $(s^2+t^2)/2$，$\\triangle CEF$ 的面积为 $|s^2-t^2|/2$。图 2 对应 $0<t<s$，两面积相加为 $s^2$；图 3 对应 $t>s$，两面积相减才为 $s^2$。而 $\\triangle ABC$ 的面积为 $2s^2$，故得两种关系。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离",
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "h09",
+        "v02",
+        "e21"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 15 页（PDF 第 17 页）",
+      "image_path": "./assets/images/vol4b/lec03/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 五条等边与一组半角",
+      "stem": "如图，五边形 $ABCDE$ 中，$AB=BC=CD=DE=EA,\\angle CAD=\\frac12\\angle BAE$，求 $\\angle BAE$。",
+      "answer": "$60^\\circ$。",
+      "level1_hint": "以 $A$ 为中心把 $AB$ 旋转到 $AE$。",
+      "level2_hint": "利用半角找出另一组三条相等的边，再结合等腰底角。",
+      "level3_solution": "设 $\\theta=\\angle CAD$，把 $B$ 绕 $A$ 转到 $E$，把 $C$ 的像记为 $F$。按图 $\\angle CAF=2\\theta$ 且 $AD$ 平分它，$AC=AF$，所以 $DF=DC$。再由 $EF=BC$ 以及原五边形等边，得 $\\triangle DEF$ 等边。设 $\\angle BAC=x,\\angle DAE=y$，则 $x+y=\\theta$，且旋转给 $\\angle EAF=x$。$AE=EF=ED$ 使 $\\angle AEF=180^\\circ-2x,\\angle AED=180^\\circ-2y$。由于 $D,F$ 在直线 $AE$ 的两侧，这两角的和是 $60^\\circ$ 或 $300^\\circ$；它又等于 $360^\\circ-2\\theta$。第一个取值会要求 $\\theta=150^\\circ$，与 $\\angle BAE=2\\theta<180^\\circ$ 矛盾，所以 $\\theta=30^\\circ$，所求角为 $60^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 15 页（PDF 第 17 页）",
+      "image_path": "./assets/images/vol4b/lec03/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 内外两种点序下的勾股关系",
+      "stem": "请阅读下列材料：如图 1，在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle BAC=90^\\circ,AB=AC$，点 $D,E$ 分别为线段 $BC$ 上两动点，若 $\\angle DAE=45^\\circ$，探究线段 $BD,DE,EC$ 的数量关系。小明的思路是把 $\\triangle AEC$ 绕点 $A$ 顺时针旋转 $90^\\circ$，得到 $\\triangle ABE'$，连结 $E'D$。\n（1）猜想 $BD,DE,EC$ 三条线段之间存在的数量关系式，并对猜想给予证明。\n（2）当动点 $E$ 在线段 $BC$ 上，动点 $D$ 运动在线段 $CB$ 的延长线上时，如图 2，其他条件不变，第（1）问中探究的结论是否发生改变？请说明猜想并给予证明。",
+      "answer": "（1）$BD^2+EC^2=DE^2$。（2）按图 2 的点序，结论不变。",
+      "level1_hint": "沿小明给定的转法标出对应边和直角。",
+      "level2_hint": "确认 $AD$ 在两个对应射线之间，两图下都可用边角边。",
+      "level3_solution": "（1）按小明的思路作 $E'$。$BE'=CE$ 且 $BE'\\perp BC$；按图 1，$\\angle DAE'=\\angle EAE'-\\angle DAE=45^\\circ$。所以用 $AE'=AE$ 和公共边 $AD$ 得 $\\triangle DAE'\\cong\\triangle DAE$，即 $DE'=DE$。直角三角形 $DBE'$ 给 $BD^2+BE'^2=DE'^2$，即所求。\n（2）按图 2，$D$ 超过 $B$，但 $AD$ 仍位于 $\\angle EAE'$ 内，并与 $AE$ 成 $45^\\circ$，所以上一问的全等证明照样给 $DE'=DE$。$BE'$ 与 $BD$ 仍垂直，勾股定理的平方长与点在 $B$ 的哪侧无关，所以等式保留。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 16 页（PDF 第 18 页）",
+      "image_path": "./assets/images/vol4b/lec03/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 一百二十度旋转与周长",
+      "stem": "在等边 $\\triangle ABC$ 的两边 $AB,AC$ 所在直线上分别有两点 $M,N$，$D$ 为 $\\triangle ABC$ 外一点，且 $\\angle MDN=60^\\circ,\\angle BDC=120^\\circ,BD=CD$。探究 $BM,CN,MN$ 之间的数量关系及 $\\triangle AMN$ 的周长 $Q$ 与等边 $\\triangle ABC$ 的周长 $L$ 的关系。\n（1）如图①，当点 $M,N$ 在边 $AB,AC$ 上，且 $DM=DN$ 时，填写 $BM,NC,MN$ 之间的数量关系式 ______；此时 $Q/L=$ ______。\n（2）如图②，当点 $M,N$ 在边 $AB,AC$ 上，且 $DM\\ne DN$ 时，猜想第（1）问的两个结论还成立吗？写出猜想并加以证明。\n（3）如图③，当点 $M,N$ 分别在边 $AB,CA$ 的延长线上时，若 $AN=x$，则 $Q=$ ______（用 $x,L$ 表示）。",
+      "answer": "（1）第一空 $MN=BM+CN$，第二空 $\\frac23$。（2）两个结论均成立。（3）$\\frac23L+2x$。",
+      "level1_hint": "以 $D$ 为中心旋转，把 $B$ 送到 $C$。",
+      "level2_hint": "比较旋转前后的射线方向，以及像点在 $C$ 的哪一侧。",
+      "level3_solution": "（1）绕 $D$ 将 $B$ 旋到 $C$，$M$ 的像记为 $M'$。按图，转角为 $120^\\circ$，$DN$ 平分 $\\angle MDM'$，因此 $\\triangle DMN\\cong\\triangle DM'N$。等边三角形的方向角给 $M'$ 在 $AC$ 越过 $C$ 的延长线上，且 $CM'=BM$，所以 $MN=M'N=BM+CN$。加上 $AM+AN$，得 $Q=2AB$，故 $Q/L=2/3$。\n（2）仍成立。全等只使用旋转等距 $DM=DM'$、公共边 $DN$ 及各 $60^\\circ$ 的夹角，不要求 $DM=DN$。因此按同样的点序，$MN=BM+CN$ 并仍有 $Q=AM+BM+AN+CN=2AB$。\n（3）这次 $M$ 越过 $B$，使 $M'$ 移到从 $C$ 向 $A$ 的射线上；按图在 $C,N$ 之间，故 $MN=M'N=CN-BM$，其中 $CN=AB+x$。$AM=AB+BM$，所以 $Q=(AB+BM)+x+(AB+x-BM)=2AB+2x=\\frac23L+2x$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 17 页（PDF 第 19 页）",
+      "image_path": "./assets/images/vol4b/lec03/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 把旋转中心移到等边三角形内部",
+      "stem": "如图所示，$\\triangle ABC$ 是边长为 $1$ 的正三角形，$\\triangle BDC$ 是顶角为 $120^\\circ$ 的等腰三角形。以 $D$ 为顶点作一个 $60^\\circ$ 的 $\\angle MDN$，点 $M,N$ 分别在 $AB,AC$ 上，求 $\\triangle AMN$ 的周长。",
+      "answer": "按图中 $D$ 位于 $\\triangle ABC$ 内，周长为 $1$。",
+      "level1_hint": "按图把 $D$ 识别为等边三角形中心。",
+      "level2_hint": "围绕 $D$ 将 $AB$ 旋到 $AC$；用射线角度确定像点与 $N$ 的次序。",
+      "level3_solution": "图中 $D$ 在等边三角形内且 $DB=DC,\\angle BDC=120^\\circ$，于是 $D$ 为等边三角形的中心，$DA=DB=DC$，三条射线两两夹角为 $120^\\circ$。绕 $D$ 顺时针转 $120^\\circ$，把 $B$ 送到 $A$、$A$ 送到 $C$，设 $M$ 的像为 $M'$。按图 $DN$ 平分 $\\angle MDM'$，所以两三角形 $DMN,DM'N$ 全等，$MN=M'N$。若将 $DA$ 定为 $90^\\circ$ 方向，$DM$ 可取 $90^\\circ$ 到 $210^\\circ$，$DN$ 可取 $-30^\\circ$ 到 $90^\\circ$，两者仅能相差 $60^\\circ$，故 $DM$ 不超过 $150^\\circ$，$DN$ 不低于 $30^\\circ$。这意味着 $M$ 在 $AB$ 靠 $A$ 的半段，$N$ 在 $AC$ 靠 $A$ 的半段，而 $AM'=BM\\ge1/2$，所以 $M'N=BM-AN$。合计周长 $AM+AN+MN=AM+BM=1$。\n编校说明：若把 $D$ 放到 $BC$ 另一侧，变为上一题前两图的结构，周长则为 $2$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 18 页（PDF 第 20 页）",
+      "image_path": "./assets/images/vol4b/lec03/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固 · 习题 8 · 对角线的分点转化成两个正切",
+      "stem": "在正方形 $ABCD$ 中，$BE=3,EF=5,DF=4$，求 $\\angle BAE+\\angle DCF$ 为多少度？",
+      "answer": "$45^\\circ$。",
+      "level1_hint": "先把整条对角线长算出来。",
+      "level2_hint": "从边的方向向两点作投影，得到两个角的正切。",
+      "level3_solution": "按图 $B,E,F,D$ 依次在同一对角线上，故 $BD=12$，正方形边长为 $12/\\sqrt2$。点 $E$ 相对 $B$ 的横、纵分量均为 $3/\\sqrt2$；点 $F$ 相对 $D$ 的两分量的绝对值均为 $4/\\sqrt2$。所以 $\\tan\\angle BAE=3/(12-3)=1/3$，$\\tan\\angle DCF=4/(12-4)=1/2$。两角均小于 $45^\\circ$，其和的正切为 $(1/3+1/2)/(1-1/6)=1$，故为 $45^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与距离",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h06",
+        "h09",
+        "c02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 8 · 印刷第 18 页（PDF 第 20 页）",
+      "image_path": "./assets/images/vol4b/lec03/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 1 · 外接点的六十度半角",
+      "stem": "如图所示，$\\triangle ABC$ 是边长为 $1$ 的正三角形，$\\triangle BDC$ 是顶角为 $120^\\circ$ 的等腰三角形。以 $D$ 为顶点作一个 $60^\\circ$ 的 $\\angle MDN$，点 $M,N$ 分别在 $AB,AC$ 上，求 $\\triangle AMN$ 的周长。",
+      "answer": "按本题的外置 $D$，周长为 $2$。",
+      "level1_hint": "留意本图的 $D$ 位于底边下方。",
+      "level2_hint": "绕 $D$ 旋转后，先判断像点在 $AC$ 的哪条射线上。",
+      "level3_solution": "按图 $D$ 与 $A$ 分居 $BC$ 两侧。绕 $D$ 顺时针转 $120^\\circ$ 将 $B$ 送到 $C$，点 $M$ 转到 $M'$。由等边三角形的边方向知 $M'$ 在 $AC$ 越过 $C$ 的延长线上，且 $CM'=BM$。$\\angle MDN=60^\\circ$，按图 $DN$ 平分 $\\angle MDM'$，由两边与夹角全等得 $MN=M'N=CN+BM$。故周长 $AM+AN+MN=AB+AC=2$。此题的正文与复习巩固习题 7 一样，图中的 $D$ 改为外置，结论随之变化。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h11",
+        "e33",
+        "h05",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 19 页（PDF 第 21 页）",
+      "image_path": "./assets/images/vol4b/lec03/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 2 · 用四条直线确定重叠多边形",
+      "stem": "如图，$\\triangle ABC$ 绕点 $A$ 顺时针旋转 $45^\\circ$ 得到 $\\triangle A'B'C'$，若 $\\angle BAC=90^\\circ,AB=AC=\\sqrt2$，则图中阴影部分的面积等于 ______。",
+      "answer": "$\\sqrt2-1$。",
+      "level1_hint": "给旋转前后的三角形都标上坐标。",
+      "level2_hint": "找出重叠部分的完整边界，再用三角形和梯形求积。",
+      "level3_solution": "取 $A=(0,0),B=(\\sqrt2,0),C=(0,\\sqrt2)$，旋转给 $B'=(1,-1),C'=(1,1)$。阴影上方边界依次为 $y=x$ 与 $x+y=\\sqrt2$，右边界为 $x=1$，下边界为 $y=0$。两上方线相交于 $(\\sqrt2/2,\\sqrt2/2)$，因此面积是从 $x=0$ 到 $\\sqrt2/2$ 的三角形面积 $1/4$，加上后一段宽 $1-\\sqrt2/2$、两端高 $\\sqrt2/2,\\sqrt2-1$ 的梯形面积。相加化简为 $\\sqrt2-1$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "h04",
+        "e23",
+        "h09",
+        "v02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 19 页（PDF 第 21 页）",
+      "image_path": "./assets/images/vol4b/lec03/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 3 · 正方形两邻边上的特殊角面积",
+      "stem": "如图，正方形 $ABCD$ 中，$AB=\\sqrt3$，点 $E,F$ 分别在 $BC,CD$ 上，且 $\\angle BAE=30^\\circ,\\angle DAF=15^\\circ$，求 $\\triangle AEF$ 的面积。",
+      "answer": "$3-\\sqrt3$。",
+      "level1_hint": "在两个直角三角形中先求 $BE,DF$。",
+      "level2_hint": "由两向量的横纵坐标求平行四边形面积，再除以二。",
+      "level3_solution": "取 $A$ 为原点，以 $AD,AB$ 为正坐标方向。$BE=\\sqrt3\\tan30^\\circ=1$，因此 $E=(1,\\sqrt3)$；$DF=\\sqrt3\\tan15^\\circ=\\sqrt3(2-\\sqrt3)=2\\sqrt3-3$，因此 $F=(\\sqrt3,2\\sqrt3-3)$。两向量的叉积绝对值为 $3-(2\\sqrt3-3)=6-2\\sqrt3$，其一半即为三角形面积 $3-\\sqrt3$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "e23",
+        "h04",
+        "h06",
+        "h09"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 20 页（PDF 第 22 页）",
+      "image_path": "./assets/images/vol4b/lec03/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 4 · 点序互换产生两个填空结果",
+      "stem": "等腰直角 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，点 $D,E$ 在 $AB$ 边上，$AD=3,BE=4,\\angle DCE=45^\\circ$，则 $DE=$ ______ 或 ______。",
+      "answer": "第一空 $5$，第二空 $7-2\\sqrt6$（两空可互换）。",
+      "level1_hint": "题目并未规定 $D,E$ 的左右次序。",
+      "level2_hint": "用夹角相等条件写带绝对值的方程，然后检查两个分支。",
+      "level3_solution": "设 $AB=2h$，取 $C=(0,h),A=(-h,0),B=(h,0)$，于是 $D=(3-h,0),E=(h-4,0)$，并有 $h\\ge2$。夹角为 $45^\\circ$，所以两个向量的叉积绝对值与数量积相等，即 $h|2h-7|=7h-12$。若 $2h\\ge7$，方程化为 $(h-6)(h-1)=0$，唯一符合范围者为 $h=6$，此时 $DE=5$。若 $2h<7$，方程给 $h^2=6$，$h=\\sqrt6$ 合法，得 $DE=7-2\\sqrt6$。两解的数量积 $7h-12$ 都为正，排除了 $135^\\circ$ 的夹角。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与距离",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h06",
+        "h09",
+        "c02",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 20 页（PDF 第 22 页）",
+      "image_path": "./assets/images/vol4b/lec03/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 5 · 转动三角尺时的阴影面积变化",
+      "stem": "一位同学拿了两块 $45^\\circ$ 的三角尺 $\\triangle MNK,\\triangle ACB$ 做了一个探究活动：将 $\\triangle MNK$ 的直角顶点 $M$ 放在 $\\triangle ABC$ 的斜边 $AB$ 的中点处，设 $AC=BC=a$。\n（1）如图 1，两个三角尺重叠部分为 $\\triangle ACM$，则重叠部分的面积为 ______，周长为 ______。\n（2）将图 1 中的 $\\triangle MNK$ 绕点 $M$ 逆时针旋转 $45^\\circ$，得到图 2，此时重叠部分的面积为 ______，周长为 ______。\n（3）如果将 $\\triangle MNK$ 绕 $M$ 旋转到不同于图 1、图 2 的位置，如图 3 所示，猜想此时重叠部分的面积为多少？并试着加以验证。",
+      "answer": "（1）第一空 $\\frac{a^2}{4}$，第二空 $(1+\\sqrt2)a$。（2）第一空 $\\frac{a^2}{4}$，第二空 $2a$。（3）按图 3 的转角和尺长，面积仍为 $\\frac{a^2}{4}$。",
+      "level1_hint": "第（1）问使用斜边中线，第（2）问辨认重叠图形。",
+      "level2_hint": "把等腰直角三角形补为正方形，再用中心直角区域的四等分。",
+      "level3_solution": "（1）$CM$ 是中线，所以面积为原三角形的一半，即 $a^2/4$。$AM=CM=AB/2=a/\\sqrt2$，再加 $AC=a$ 得周长 $(1+\\sqrt2)a$。\n（2）旋转后，图中的重叠部分由过 $M$ 的两条平行于 $AC,BC$ 的线与两条直角边围成，边长均为 $a/2$，所以面积 $a^2/4$，周长 $2a$。\n（3）补出以 $AC,BC$ 为两邻边的正方形，$M$ 是它的中心。按图 3，三角尺在 $M$ 的直角区域位于 $\\triangle ABC$ 所在的半个正方形内。三角尺两腰足够长时，重叠就是该直角区域与正方形的交。由中心处的四等分，面积为 $a^2/4$。具体地，图 2 覆盖点 $C$ 要求旋转尺腰长至少为 $a$；这一条件还保证正方形内任何点沿两把直角方向的投影之和不超过 $a$，故斜边不会切去所需重叠。\n编校说明：第（3）问依赖“如图 3”所示的位置；若转到直角区域指向 $AB$ 外侧，则重叠可以为零。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "旋转覆盖与面积"
+      ],
+      "related_ids": [
+        "h04",
+        "v02",
+        "h01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 21 页（PDF 第 23 页）",
+      "image_path": "./assets/images/vol4b/lec03/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 6 · 分别处理梯形内交点与延长线",
+      "stem": "（1）如图 1，在等腰梯形 $ABCD$ 中，$AD\\parallel BC,AB=BC=CD$，点 $M,N$ 分别在 $AD,CD$ 上。若 $\\angle MBN=\\frac12\\angle ABC$，试探究线段 $MN,AM,CN$ 有怎样的数量关系？请直接写出猜想，不用证明。\n（2）如图 2，在四边形 $ABCD$ 中，$AB=BC,\\angle ABC+\\angle ADC=180^\\circ$，点 $M,N$ 分别在 $DA,CD$ 的延长线上。若 $\\angle MBN=\\frac12\\angle ABC$ 仍成立，请进一步探究线段 $MN,AM,CN$ 的数量关系。写出猜想，并给予证明。",
+      "answer": "（1）$MN=AM+CN$。（2）按图所示，$MN=CN-AM$。",
+      "level1_hint": "把 $BA$ 旋到 $BC$，使 $AM$ 的像落到直线 $CD$ 上。",
+      "level2_hint": "半角给全等，直线上的点序决定是相加还是相减。",
+      "level3_solution": "（1）绕 $B$ 将 $A$ 送到 $C$，点 $M$ 的像为 $P$。等腰梯形满足 $\\angle A+\\angle C=180^\\circ$，由此 $P$ 在 $CD$ 越过 $C$ 的延长线上。因 $BN$ 平分 $\\angle MBP$，由边角边有 $MN=PN=PC+CN=AM+CN$。\n（2）条件给 $\\angle A+\\angle C=180^\\circ$，故同样旋转时，射线 $AD$ 映到 $CD$ 的反向射线，而 $M$ 位于 $DA$ 越过 $A$ 的一侧，所以 $P$ 在 $CD$ 射线上。$BN$ 仍按图平分 $\\angle MBP$，所以 $MN=PN$。按图 $P$ 在 $C,N$ 之间，得 $PN=CN-CP=CN-AM$。若另取延长线导致位置次序改变，应先写 $PN=|CN-AM|$ 再判断符号。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h11",
+        "e33",
+        "h05",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol4b/lec03/w14.webp"
+    },
+    {
+      "id": "v01",
+      "title": "绕非原点旋转",
+      "stem": "将点 $P=(5,1)$ 绕 $O=(2,1)$ 逆时针旋转 $90^\\circ$。求像点坐标。",
+      "answer": "$(2,4)$。",
+      "level1_hint": "先减去旋转中心的坐标。",
+      "level2_hint": "转动后把相对坐标再换回原坐标。",
+      "level3_solution": "先以旋转中心 $O$ 作相对坐标的原点，原点到 $P$ 的位移为 $(5-2,1-1)=(3,0)$。逆时针旋转四分之一周将向右的位移变为向上的位移 $(0,3)$，它的长度仍为 $3$。加回旋转中心坐标，得像点 $(2+0,1+3)=(2,4)$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "方形纸片的边界四等分",
+      "stem": "一个边长为 $7$ 的正方形，过中心的两条互相垂直的射线夹出一个直角区域。求该区域内的正方形周界总长度。",
+      "answer": "$7$。",
+      "level1_hint": "想象将整个直角区域绕中心转动。",
+      "level2_hint": "四份覆盖完整周界且公共点不计长度。",
+      "level3_solution": "以正方形中心为旋转中心，将所给直角区域连续转动 $90^\\circ$，得到四份。由于正方形每转四分之一周就与自身重合，四个区域截得的周界长度相等，且它们把整条周界的长度 $28$ 恰好分完。因此一份的长度是 $28/4=7$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "w01",
+        "w02",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "半角构造后的线长",
+      "stem": "等腰直角三角形 $ABC$ 的直角在 $A$，点 $D,E$ 在斜边上且依次为 $B,D,E,C$。若 $BD=6,CE=8$，且 $\\angle DAE=45^\\circ$，求 $DE$。",
+      "answer": "$10$。",
+      "level1_hint": "以 $A$ 为中心把两条等长的腰对齐。",
+      "level2_hint": "把 $DE$ 转为一个直角三角形的斜边。",
+      "level3_solution": "绕 $A$ 将 $C$ 旋到 $B$，记 $E$ 的像为 $E_1$，则 $BE_1=CE=8$ 且 $BE_1\\perp BC$。$AD$ 平分由 $AE,AE_1$ 组成的直角，且 $AE=AE_1$，故 $DE=DE_1$。在直角三角形 $DBE_1$ 中，$DE_1=\\sqrt{6^2+8^2}=10$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "旋转中心与坐标增量",
+      "stem": "平面中 $O=(1,2),P=(5,3)$。将 $P$ 绕 $O$ 逆时针旋转 $90^\\circ$，求像点 $Q$。",
+      "answer": "$Q=(0,6)$。",
+      "level1_hint": "把点的位置写成相对于旋转中心的位移。",
+      "level2_hint": "每转 $90^\\circ$ 用规则 $(x,y)\\mapsto(-y,x)$。",
+      "level3_solution": "先采用以 $O$ 为原点、轴方向不变的相对坐标，$\\overrightarrow{OP}=(4,1)$。逆时针四分之一周后，相对坐标变为 $(-1,4)$，旋转保持点到中心的距离。将相对坐标重新加上中心坐标，因此在原坐标系中像点为 $(0,6)$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "旋转中心与坐标增量",
+      "stem": "平面中 $O=(-2,3),P=(0,1)$。将 $P$ 绕 $O$ 逆时针旋转 $90^\\circ$，求像点 $Q$。",
+      "answer": "$Q=(0,5)$。",
+      "level1_hint": "把点的位置写成相对于旋转中心的位移。",
+      "level2_hint": "每转 $90^\\circ$ 用规则 $(x,y)\\mapsto(-y,x)$。",
+      "level3_solution": "先采用以 $O$ 为原点、轴方向不变的相对坐标，$\\overrightarrow{OP}=(2,-2)$。逆时针四分之一周后，相对坐标变为 $(2,2)$，旋转保持点到中心的距离。将相对坐标重新加上中心坐标，因此在原坐标系中像点为 $(0,5)$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "旋转中心与坐标增量",
+      "stem": "平面中 $O=(4,-1),P=(7,-5)$。将 $P$ 绕 $O$ 逆时针旋转 $90^\\circ$，求像点 $Q$。",
+      "answer": "$Q=(8,2)$。",
+      "level1_hint": "把点的位置写成相对于旋转中心的位移。",
+      "level2_hint": "每转 $90^\\circ$ 用规则 $(x,y)\\mapsto(-y,x)$。",
+      "level3_solution": "先采用以 $O$ 为原点、轴方向不变的相对坐标，$\\overrightarrow{OP}=(3,-4)$。逆时针四分之一周后，相对坐标变为 $(4,3)$，旋转保持点到中心的距离。将相对坐标重新加上中心坐标，因此在原坐标系中像点为 $(8,2)$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等"
+      ],
+      "related_ids": [
+        "h11",
+        "w09",
+        "w10",
+        "w13"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "切线位置上的线段旋转",
+      "stem": "$O=(0,0),P=(2,0),Q=(2,3)$。线段 $PQ$ 绕 $O$ 转过 $\\pi/2$ 弧度，求扫过的面积。",
+      "answer": "$\\frac{9\\pi}{4}$。",
+      "level1_hint": "逐点看待线段，相同半径上有几个起点？",
+      "level2_hint": "以角宽乘平方距离差的一半来求面积。",
+      "level3_solution": "线段 $PQ$ 上的点为 $(2,y)$，其中 $0\\le y\\le 3$。每个点到原点的距离随 $y$ 严格递增，其平方为 $4+y^2$。每一半径只出现一次，转过的角宽都是 $\\pi/2$，所以扫过面积为 $\\frac{\\pi}{4}(13-4)=\\frac{9\\pi}{4}$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "h04",
+        "w03",
+        "w10",
+        "w11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "切线位置上的线段旋转",
+      "stem": "$O=(0,0),P=(4,0),Q=(4,3)$。线段 $PQ$ 绕 $O$ 转过 $\\pi/3$ 弧度，求扫过的面积。",
+      "answer": "$\\frac{9\\pi}{6}$。",
+      "level1_hint": "逐点看待线段，相同半径上有几个起点？",
+      "level2_hint": "以角宽乘平方距离差的一半来求面积。",
+      "level3_solution": "线段 $PQ$ 上的点为 $(4,y)$，其中 $0\\le y\\le 3$。每个点到原点的距离随 $y$ 严格递增，其平方为 $16+y^2$。每一半径只出现一次，转过的角宽都是 $\\pi/3$，所以扫过面积为 $\\frac{\\pi}{6}(25-16)=\\frac{9\\pi}{6}$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "h04",
+        "w03",
+        "w10",
+        "w11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "切线位置上的线段旋转",
+      "stem": "$O=(0,0),P=(5,0),Q=(5,12)$。线段 $PQ$ 绕 $O$ 转过 $\\pi/6$ 弧度，求扫过的面积。",
+      "answer": "$\\frac{144\\pi}{12}$。",
+      "level1_hint": "逐点看待线段，相同半径上有几个起点？",
+      "level2_hint": "以角宽乘平方距离差的一半来求面积。",
+      "level3_solution": "线段 $PQ$ 上的点为 $(5,y)$，其中 $0\\le y\\le 12$。每个点到原点的距离随 $y$ 严格递增，其平方为 $25+y^2$。每一半径只出现一次，转过的角宽都是 $\\pi/6$，所以扫过面积为 $\\frac{\\pi}{12}(169-25)=\\frac{144\\pi}{12}$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "w10",
+        "w11",
+        "h04",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "将半角线段转成斜边",
+      "stem": "在等腰直角 $\\triangle ABC$ 中，$\\angle A=90^\\circ$。点 $D,E$ 在斜边上，依次为 $B,D,E,C$，$\\angle DAE=45^\\circ$。已知 $BD=9,CE=12$，求 $DE$。",
+      "answer": "$DE=15$。",
+      "level1_hint": "把 $E$ 旋转到过 $B$ 的垂线上。",
+      "level2_hint": "在旋转后的直角三角形中利用勾股定理。",
+      "level3_solution": "绕 $A$ 把 $AC$ 转到 $AB$，点 $E$ 对应 $E_1$，故 $BE_1=CE=12$，并且 $BE_1\\perp BD$。由 $\\angle DAE=\\angle DAE_1=45^\\circ$、$AE=AE_1$ 和公共边 $AD$，两个三角形全等，因此 $DE=DE_1$。直角三角形 $BDE_1$ 给 $DE_1=\\sqrt{9^2+12^2}=15$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "将半角线段转成斜边",
+      "stem": "在等腰直角 $\\triangle ABC$ 中，$\\angle A=90^\\circ$。点 $D,E$ 在斜边上，依次为 $B,D,E,C$，$\\angle DAE=45^\\circ$。已知 $BD=8,CE=15$，求 $DE$。",
+      "answer": "$DE=17$。",
+      "level1_hint": "把 $E$ 旋转到过 $B$ 的垂线上。",
+      "level2_hint": "在旋转后的直角三角形中利用勾股定理。",
+      "level3_solution": "绕 $A$ 把 $AC$ 转到 $AB$，点 $E$ 对应 $E_1$，故 $BE_1=CE=15$，并且 $BE_1\\perp BD$。由 $\\angle DAE=\\angle DAE_1=45^\\circ$、$AE=AE_1$ 和公共边 $AD$，两个三角形全等，因此 $DE=DE_1$。直角三角形 $BDE_1$ 给 $DE_1=\\sqrt{8^2+15^2}=17$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "将半角线段转成斜边",
+      "stem": "在等腰直角 $\\triangle ABC$ 中，$\\angle A=90^\\circ$。点 $D,E$ 在斜边上，依次为 $B,D,E,C$，$\\angle DAE=45^\\circ$。已知 $BD=7,CE=24$，求 $DE$。",
+      "answer": "$DE=25$。",
+      "level1_hint": "把 $E$ 旋转到过 $B$ 的垂线上。",
+      "level2_hint": "在旋转后的直角三角形中利用勾股定理。",
+      "level3_solution": "绕 $A$ 把 $AC$ 转到 $AB$，点 $E$ 对应 $E_1$，故 $BE_1=CE=24$，并且 $BE_1\\perp BD$。由 $\\angle DAE=\\angle DAE_1=45^\\circ$、$AE=AE_1$ 和公共边 $AD$，两个三角形全等，因此 $DE=DE_1$。直角三角形 $BDE_1$ 给 $DE_1=\\sqrt{7^2+24^2}=25$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "旋转与全等",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "h11",
+        "w09",
+        "w14",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "格点线段扫过时避免重复面积",
+      "stem": "线段的两端为 $(-3,4),(3,4)$。将线段绕原点逆时针旋转 $90^\\circ$，求它扫过的面积。",
+      "answer": "$\\frac{9\\pi}{4}+25\\arccos(4/5)-12$。",
+      "level1_hint": "固定半径，线段上可能同时有两个点。",
+      "level2_hint": "两起点的夹角小于转角，比较极角区间的并集。",
+      "level3_solution": "对半径 $r\\in[4,5]$，线段上的两个点关于正纵轴对称，两射线夹角为 $2\\arccos(4/r)$，不超过 $2\\arccos(4/5)<90^\\circ$。因此两次扫过的角区间总有重合，合成角宽为 $\\pi/2+2\\arccos(4/r)$。其中 $\\pi/2$ 部分给四分之一圆环面积 $9\\pi/4$。其余角宽对应原线段的两个交点之间、半径在 $4$ 到 $5$ 的区域，等于顶角 $2\\arccos(4/5)$ 的半径 $5$ 扇形中，原线段外侧的圆弓形。扇形面积为 $25\\arccos(4/5)$，两半径与原线段围成底 $6$、高 $4$ 的三角形，面积 $12$，所以两部分合计为 $\\frac{9\\pi}{4}+25\\arccos(4/5)-12$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "旋转覆盖与面积",
+        "坐标与距离"
+      ],
+      "related_ids": [
+        "w10",
+        "w11",
+        "e23",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "从半角关系求正方形内最短连线",
+      "stem": "单位正方形 $ABCD$ 中，点 $E,F$ 分别在 $BC,CD$ 上，满足 $\\angle EAF=45^\\circ$。求 $EF$ 的最小值，并给出取等位置。",
+      "answer": "$2(\\sqrt2-1)$，在 $BE=DF=\\sqrt2-1$ 时取得。",
+      "level1_hint": "从半角关系写出两条短边的和与积。",
+      "level2_hint": "用固定和时乘积最大来界定这个和。",
+      "level3_solution": "设 $x=BE,y=DF$，由半角条件化得 $x+y+xy=1$，同时 $EF=x+y$。令 $t=x+y$，则 $xy=1-t$。由于 $(x-y)^2\\ge0$，有 $1-t\\le t^2/4$，所以 $(t+2)^2\\ge8$。$t\\ge0$ 只允许 $t\\ge2\\sqrt2-2$。等号要求 $x=y=\\sqrt2-1$，该值在边长范围内且满足 $x+y+xy=1$，因此能取到。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "坐标与距离",
+        "大角与半角"
+      ],
+      "related_ids": [
+        "w11",
+        "w12",
+        "h06",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "旋转与全等",
+      "when": "出现固定旋转中心、等长边与旋转角。",
+      "content": "对准一个对应顶点，利用旋转保持距离和角度。半角处常以公共边应用边角边。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h07",
+        "h08",
+        "h09",
+        "h11",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w09",
+        "w10",
+        "w13",
+        "w14",
+        "v01",
+        "v02",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "大角与半角",
+      "when": "一个顶角等于另一个角的两倍。",
+      "content": "把大角一侧的线段旋到另一侧。用半角作共同角证全等，再按点序得线段和、差或勾股式。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h11",
+        "w04",
+        "w05",
+        "w06",
+        "w07",
+        "w08",
+        "w09",
+        "w11",
+        "w12",
+        "w14",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "旋转覆盖与面积",
+      "when": "需要计算旋转覆盖面积、周界或扫过区域。",
+      "content": "正方形中心处四等分；旋转线段时分层计算相同半径的角宽，重叠角段只算一次。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h04",
+        "w01",
+        "w02",
+        "w03",
+        "w10",
+        "w11",
+        "w13",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c01"
+      ]
+    },
+    {
+      "title": "坐标与距离",
+      "when": "给出格点、大小角、面积或边长的代数条件。",
+      "content": "根据水平、竖直分量列出数量积、叉积和距离公式；涉及延长线先处理有向长度与端点。",
+      "question_ids": [
+        "h04",
+        "h06",
+        "h09",
+        "h10",
+        "w03",
+        "w08",
+        "w10",
+        "w11",
+        "w12",
+        "e21",
+        "e22",
+        "e23",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "对称与垂直平分线",
+      "when": "寻找旋转中心、等距关系或比较同一顶点周围的角。",
+      "content": "对应点到中心等距，可作两条垂直平分线。反用等距可判定两射线关于轴对称。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1538 @@
+{
+  "id": "lec04",
+  "title": "几何变换之旋转（二）",
+  "handout_summary": [
+    {
+      "title": "六十度旋转",
+      "content": "绕一个顶点作六十度旋转，由两等距射线得到等边三角形和等长弦，拼接已知长度。"
+    },
+    {
+      "title": "九十度旋转",
+      "content": "绕直角顶点旋转九十度，产生一对等长垂直的向量；用旋转所得直角三角形做勾股计算。"
+    },
+    {
+      "title": "余弦与坐标",
+      "content": "借边长平方差、数量积、叉积与余弦定理求值，区分图形内外和取值分支。"
+    },
+    {
+      "title": "费马点与最短折线",
+      "content": "用外侧等边三角形把三段折线拼起来，用共线判断取等；或用三个方向的投影求统一下界。"
+    },
+    {
+      "title": "中点与向量旋转",
+      "content": "用两端点位置向量的平均数表示中点，证明两个差向量经固定旋转或倍乘后相等。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview41",
+      "book": "handout",
+      "kind": "map",
+      "title": "几何变换之旋转（二） · 知识互联网",
+      "blocks": [
+        {
+          "page": 41,
+          "image_path": "./assets/images/vol4b/lec04/overview41.webp",
+          "caption": "几何变换之旋转（二） · 知识互联网"
+        },
+        {
+          "page": 41,
+          "text": "等边三角形中的旋转、等腰直角三角形中的旋转、组合图形、三角形的费马点问题。"
+        }
+      ]
+    },
+    {
+      "id": "guide42",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 等边三角形中的旋转",
+      "blocks": [
+        {
+          "page": 42,
+          "image_path": "./assets/images/vol4b/lec04/guide42.webp",
+          "caption": "板块一 · 等边三角形中的旋转"
+        },
+        {
+          "page": 42,
+          "text": "因为在旋转角为 $60^\\circ$ 的旋转变换下，任意一组对应点与旋转中心恰好构成一个正三角形的三个顶点，这样，对于条件中含有正三角形的平面几何问题，我们即可以考虑用旋转角为 $60^\\circ$ 的旋转变换处理。旋转中心可以选取正三角形的某个顶点。"
+        }
+      ]
+    },
+    {
+      "id": "guide44",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 等腰直角三角形中的旋转",
+      "blocks": [
+        {
+          "page": 44,
+          "image_path": "./assets/images/vol4b/lec04/guide44.webp",
+          "caption": "板块二 · 等腰直角三角形中的旋转"
+        },
+        {
+          "page": 44,
+          "text": "因为在旋转角为 $90^\\circ$ 的旋转变换下，任意一组对应点与旋转中心恰好构成一个等腰直角三角形的三个顶点，这样，对于条件中含有等腰直角三角形的平面几何问题，我们即可以考虑用旋转角为 $90^\\circ$ 的旋转变换处理。旋转中心可以选取等腰直角三角形的直角顶点。"
+        }
+      ]
+    },
+    {
+      "id": "reading51",
+      "book": "handout",
+      "kind": "reading",
+      "title": "PI",
+      "blocks": [
+        {
+          "page": 51,
+          "text": "在《疑犯追踪》里，有这样一段话：\n“$\\pi$，圆周长与其直径之比，这是开始。后面一直有，无穷无尽。永不重复。就是说在这串数字中，包含每种可能的组合。你的生日，储物柜密码，你的社保号码，都在其中某处。如果把这些数字转换为字母，就能得到所有的单词，无数种组合。你婴儿时发出的第一个音节，你心上人的名字，你一辈子从始至终的故事，我们做过或说过的每件事，宇宙中所有无限的可能，都在这个简单的圆中。用这些信息做什么，它有什么用，取决于你们。”\n很多观众看到这一段之后十分感动，还有人感慨：为什么我们的数学老师没有这么教我们呢？\n之所以我们的老师不讲，是因为这段话在数学上是不对的。\n这段话的前两句话正确地描述了 $\\pi$ 的一个属性：无穷无尽且永不重复——换句话说，$\\pi$ 是个“无限不循环小数”，也就是“无理数”。但是，一个无理数并不一定能包含“每种可能的数字组合”。\n举个简单的反例：$0.909009000900009000009\\ldots$\n这个数的特点是，两个“9”之间的距离会越来越长，每次多一个 0，直到无限。它是无穷无尽的，也是不循环的，因此是无理的；但别说“每种可能的数字组合”了，它连 0 到 9 这十个数字都凑不齐呢！\n那 pi 是什么？\n非常遗憾的是，目前为止我们只证明了 pi 是个无理数。pi 是包含所有可能的吗？是所有数字出现频率趋于一致的吗？是每一位上的数字都随机的吗？全都不知道。\n当然，我们都已经计算出 pi 的几百亿位了，可以看看它们的分布来猜规律；也可以通过一些其他数学方法拐弯抹角地试图推断。可惜，这是数学，数学是靠证明说话的，只要拿不出证明，数学家就不能安心睡好觉。\nP. S. 下面是一些和 pi 相关的网页：\nhttp://www.angio.net/pi/piquery\n这是一个数据库，存储了 pi 的前 2 亿位。如果你输入一串数字，它会告诉你这串数字在 pi 的哪几位出现了，出现了多少次，能搜到任一八位数生日的概率是 86%。\n比如本人的八位数生日前 2 亿位里出现了 4 次，第一次出现在 8800 万处。"
+        },
+        {
+          "page": 51,
+          "image_path": "./assets/images/vol4b/lec04/reading51.webp",
+          "caption": "PI"
+        },
+        {
+          "page": 51,
+          "note": "编校说明：这里的“永不重复”指不存在无限重复的固定周期，局部数字串可以反复出现。圆周率还已被证明是超越数；无理性和超越性本身都不足以证明它包含所有有限数字串。将八位串的单窗命中率近似按 $10^{-8}$ 处理，并粗略近似忽略窗口重叠，$2\\times10^8$ 个窗口的至少一次命中率约为 $1-e^{-2}$；这只是估算，不是由圆周率的无理性推出的概率。"
+        }
+      ]
+    },
+    {
+      "id": "workbook25",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 25,
+          "image_path": "./assets/images/vol4b/lec04/workbook25.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 25,
+          "text": "11　几何变换之旋转（二）。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "42–48",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "49–50",
+        "count": 3,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "26–29",
+        "count": 8,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "30–33",
+        "count": 6,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 41,
+        "last_page": 52,
+        "pages": [
+          {
+            "page": 41,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "标题与知识互联网",
+            "question_ids": [],
+            "content_ids": [
+              "overview41"
+            ]
+          },
+          {
+            "page": 42,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块一 等边三角形中的旋转",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide42"
+            ]
+          },
+          {
+            "page": 43,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及配图",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 44,
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二 等腰直角三角形中的旋转",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [
+              "guide44"
+            ]
+          },
+          {
+            "page": 45,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及配图",
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 46,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块三 组合图形",
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 47,
+            "kinds": [
+              "例题"
+            ],
+            "description": "板块四 三角形的费马点问题",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 48,
+            "kinds": [
+              "例题"
+            ],
+            "description": "本讲原题及配图",
+            "question_ids": [
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 49,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "思维拓展训练",
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 50,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "本讲原题及配图",
+            "question_ids": [
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 51,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "PI",
+            "question_ids": [],
+            "content_ids": [
+              "reading51"
+            ]
+          },
+          {
+            "page": 52,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记，未印正文或题目",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 25,
+        "last_page": 33,
+        "pages": [
+          {
+            "page": 25,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题",
+            "question_ids": [],
+            "content_ids": [
+              "workbook25"
+            ]
+          },
+          {
+            "page": 26,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 27,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 28,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 29,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固",
+            "question_ids": [
+              "w07",
+              "w08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 30,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w09",
+              "w10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 31,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 32,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 33,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习",
+            "question_ids": [
+              "w14"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "由三条长度拼出直角角度",
+      "motivation": "等边三角形中一点到三个顶点的距离恰为一组勾股数。",
+      "derivation": "选一个顶点转 $60^\\circ$。三段距离组成的新三角形若有直角，原图内部点的相应夹角为 $150^\\circ$。",
+      "example": "若 $PA=3,PB=4,PC=5$，则内点处 $\\angle APB=150^\\circ$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "直角三角形的同侧正方形距离",
+      "motivation": "直角三角形和以斜边为边的正方形共边。",
+      "derivation": "令 $O$ 为正方形中心且正方形同直角顶点 $A$ 在同侧。用斜边作轴，整理坐标得 $2AO^2=(AB-AC)^2$。",
+      "example": "$AB=5,AC=8$ 时，$AO=3/\\sqrt2$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "三段折线的取等条件",
+      "motivation": "两个或三个固定端点的距离和需要求最值。",
+      "derivation": "分别向从候选点指向三顶点的单位向量投影。若三向量的和为零，投影项中的候选点偏移量会抵消，得到全局下界。",
+      "example": "等边三角形边长为 $s$ 时，三距离和最小值为 $s\\sqrt3$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 三段顶点距离拼成三角形",
+      "stem": "（1）$P$ 是等边 $\\triangle ABC$ 内一点，又 $\\angle APB,\\angle BPC,\\angle CPA$ 的大小之比是 $5:6:7$，则以 $PA,PB,PC$ 为边的三角形的三个内角的大小之比是（　）（从小到大）。A. $2:3:4$　B. $3:4:5$　C. $4:5:6$　D. 不能确定。\n（2）在等边 $\\triangle ABC$ 中，$P$ 为 $BC$ 边上一点，设以 $AP,BP,CP$ 为边组成的新三角形的最大内角为 $\\theta$，则（　）。A. $\\theta\\ge90^\\circ$　B. $\\theta\\le120^\\circ$　C. $\\theta=120^\\circ$　D. $\\theta=135^\\circ$。",
+      "answer": "（1）A，$2:3:4$。（2）$\\theta=120^\\circ$，故 C 为精确值；A、B 的不等式也成立。",
+      "level1_hint": "把到某个顶点的距离作为六十度旋转得到的弦。",
+      "level2_hint": "内点的三角顺次减去六十度；边上点还可直接用坐标。",
+      "level3_solution": "（1）绕 $A$ 把 $C$ 转到 $B$，$P$ 的像为 $P_1$。则 $PP_1=PA$，$BP_1=PC$，所以 $\\triangle BPP_1$ 把三段长度拼在一起。由 $P$ 在原三角形内及 $\\angle APP_1=60^\\circ$，角 $\\angle BPP_1=\\angle APB-60^\\circ$。按同样的旋转关系，另外两角分别为 $\\angle BPC-60^\\circ,\\angle CPA-60^\\circ$。原来的三个角之和为 $360^\\circ$，按比求得 $100^\\circ,120^\\circ,140^\\circ$，减去 $60^\\circ$ 得 $40^\\circ,60^\\circ,80^\\circ$。\n（2）令 $BP=u,CP=v$，在原图所示 $BC$ 的内部，$u,v>0$。以 $B=(0,0),C=(u+v,0)$、$A=((u+v)/2,\\sqrt3(u+v)/2)$ 代入距离，得 $AP^2=u^2+v^2+uv$。这说明 $AP$ 为最大边，余弦定理给其对角的余弦 $-1/2$，故为 $120^\\circ$。\n编校说明：第二问如按单选理解，A、B 同样为真，只有 C 给出精确角度。若把点 $P$ 选在 $B$ 或 $C$，三边之一为零，不组成题设三角形。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w09",
+        "w12"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 40 页（PDF 第 42 页）",
+      "image_path": "./assets/images/vol4b/lec04/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 三四五距离的内点和外点",
+      "stem": "（1）如图，$P$ 是等边 $\\triangle ABC$ 内一点，若 $PA=3,PB=4,PC=5$，求 $\\angle APB$ 的度数。\n（2）如图，$P$ 是等边 $\\triangle ABC$ 外一点，若 $PA=3,PB=4,PC=5$，求 $\\angle APB$ 的度数。\n（3）如图所示，$P$ 是等边 $\\triangle ABC$ 内部一点，$PC=3,PA=4,PB=5$，求 $\\triangle ABC$ 的边长。",
+      "answer": "（1）$150^\\circ$。（2）$30^\\circ$。（3）$\\sqrt{25+12\\sqrt3}$。",
+      "level1_hint": "把三个长度放在一个三角形中，识别三四五边长。",
+      "level2_hint": "区分内点和外点的射线顺序，或者用平方距离反查。",
+      "level3_solution": "（1）绕 $A$ 将 $C$ 转到 $B$，记 $P$ 的像为 $P_1$，则 $PP_1=PA=3$，$BP_1=PC=5$，另有 $BP=4$。由勾股定理逆定理，$\\angle BPP_1=90^\\circ$，所以按内点的射线次序 $\\angle APB=90^\\circ+60^\\circ=150^\\circ$。\n（2）同样的旋转给 $\\angle BPP_1=90^\\circ$，而 $PA$ 与 $PP_1$ 的夹角为 $60^\\circ$，因此通常角 $\\angle APB$ 可能是 $30^\\circ$ 或 $150^\\circ$。设等边三角形边长为 $s$，取 $A=(0,0),B=(s,0),C=(s/2,\\sqrt3s/2)$。三条距离平方相减决定 $P$ 的坐标为 $\\left((s^2-7)/(2s),(s^2-25)/(2\\sqrt3s)\\right)$。若角为 $150^\\circ$，余弦定理给 $s^2=25+12\\sqrt3$，代入可见纵坐标为正且小于 $\\sqrt3$ 乘点到两端的水平距离中的较小值，故是内点。若角为 $30^\\circ$，则 $s^2=25-12\\sqrt3>0$，纵坐标小于零，是外点，符合题意。\n（3）将第一问的顶点名称依次改为 $C,A,B$，得 $\\angle CPA=150^\\circ$。在 $\\triangle CPA$ 中用余弦定理得 $CA^2=3^2+4^2-2\\cdot3\\cdot4\\cos150^\\circ=25+12\\sqrt3$，取正平方根。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w09",
+        "w12"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 41 页（PDF 第 43 页）",
+      "image_path": "./assets/images/vol4b/lec04/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 旋转折线拉直到最长两点距离",
+      "stem": "如图所示，$\\triangle ABD$ 是等边三角形，在 $\\triangle ABC$ 中，$BC=a,CA=b$。问：当 $\\angle ACB$ 为何值时，$C,D$ 两点的距离最大？最大值是多少？",
+      "answer": "$\\angle ACB=120^\\circ$ 时，最大距离为 $a+b$。",
+      "level1_hint": "把 $CD$ 变成从 $B$ 出发的线段。",
+      "level2_hint": "三角不等式给上界，再检查何时原来的角允许共线。",
+      "level3_solution": "绕 $A$ 将 $D$ 转到 $B$，记 $C$ 的像为 $E$。于是 $BE=CD$，而 $\\triangle ACE$ 是等边三角形，故 $CE=CA=b$。由三角不等式 $CD=BE\\le BC+CE=a+b$。等号恰在 $B,C,E$ 顺次共线时成立，$CA$ 与 $CE$ 的夹角为 $60^\\circ$，所以与 $CB$ 的夹角为 $120^\\circ$。反之，按图 $C,D$ 在 $AB$ 两侧，取 $\\angle ACB=120^\\circ$，旋转构造使 $CE$ 与 $CB$ 方向相反，实现取等。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "六十度旋转",
+        "费马点与最短折线"
+      ],
+      "related_ids": [
+        "w06",
+        "v03",
+        "w11",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 42 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol4b/lec04/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 同一条斜边与弦的长度平方",
+      "stem": "四边形 $ABCD$ 被对角线 $BD$ 分为等腰直角三角形 $ABD$ 和直角三角形 $CBD$，其中 $\\angle A$ 和 $\\angle C$ 都是直角，另一条对角线 $AC$ 的长度为 $2$，求四边形 $ABCD$ 的面积。",
+      "answer": "$2$。",
+      "level1_hint": "两直角顶点位于哪一条直径的圆上？",
+      "level2_hint": "选斜边中点为原点，再用两点坐标算另一条对角线。",
+      "level3_solution": "两个直角三角形以 $BD$ 为共同斜边。令 $BD$ 中点为原点，设 $B=(-s,0),D=(s,0)$。由于 $ABD$ 等腰，按图 $A=(0,s)$，而 $C=(x,y)$ 在下半圆，满足 $x^2+y^2=s^2$。所以 $AC^2=x^2+(y-s)^2=2s(s-y)$。四边形面积为以 $BD$ 为底的两块三角形面积之和，等于 $2s(s-y)/2=AC^2/2=2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w02",
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 42 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol4b/lec04/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 用斜边作正方形后的中点距离",
+      "stem": "如图，以 $\\mathrm{Rt}\\triangle ABC$ 的斜边 $BC$ 为一边在 $\\triangle ABC$ 同侧作正方形 $BCEF$，设正方形的中心为 $O$，连接 $AO$。如果 $AB=4,AO=6\\sqrt2$，求 $AC$ 的长。",
+      "answer": "$16$。",
+      "level1_hint": "将斜边作为横轴，写出正方形中心坐标。",
+      "level2_hint": "用同一面积将斜边乘高代换为两条直角边之积。",
+      "level3_solution": "取 $B=(0,0),C=(s,0)$，按同侧条件 $A=(x,y)$ 且 $y>0$，$O=(s/2,s/2)$。直角在 $A$，所以 $x(s-x)=y^2$，进而得到 $AO^2=s^2/2-sy$。而同一个三角形的两种面积公式给 $AB\\cdot AC=sy$，勾股定理给 $AB^2+AC^2=s^2$，故 $2AO^2=(AB-AC)^2$。代入得 $|4-AC|=12$，正值解只有 $AC=16$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w02",
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol4b/lec04/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 由三个距离反推正方形面积",
+      "stem": "如图所示，$P$ 为正方形 $ABCD$ 内一点，若 $PA=a,PB=2a,PC=3a$（$a>0$）。\n（1）求 $\\angle APB$ 的度数。\n（2）求正方形的面积。",
+      "answer": "（1）$135^\\circ$。（2）$(5+2\\sqrt2)a^2$。",
+      "level1_hint": "以 $B$ 为原点，三条距离平方相减。",
+      "level2_hint": "二次方程的两个根中，只有一个能使点在正方形内部。",
+      "level3_solution": "（1）选 $a$ 作为单位。设 $B=(0,0),A=(0,s),C=(s,0),P=(x,y)$。由 $PA^2=1,PB^2=4,PC^2=9$ 依次相减得 $x=(s^2-5)/(2s),y=(s^2+3)/(2s)$。代入 $x^2+y^2=4$ 后，令 $t=s^2$，得 $t^2-10t+17=0$，即 $t=5\\pm2\\sqrt2$。因 $P$ 在内部，$x>0$ 要求 $t>5$，故只取 $5+2\\sqrt2$。在 $\\triangle APB$ 应用余弦定理，$\\cos\\angle APB=(1+4-t)/4=-\\sqrt2/2$，所以是 $135^\\circ$。\n（2）计算得到的 $s^2$ 是以 $a$ 为边长单位后的面积。乘回 $a^2$，得 $(5+2\\sqrt2)a^2$。所得 $x,y$ 均在 $0,s$ 之间，符合内点。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦与坐标",
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "w02",
+        "v02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 43 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol4b/lec04/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 旋转变化中保持等长垂直",
+      "stem": "已知正方形 $ABCD$ 和等腰 $\\mathrm{Rt}\\triangle BEF$，$EF=BE,\\angle BEF=90^\\circ$。按图甲放置，使点 $F$ 在 $BC$ 上，取 $DF$ 的中点 $G$，连接 $EG,CG$。\n（1）探索 $EG,CG$ 的数量关系和位置关系，并说明理由。\n（2）将图甲中 $\\triangle BEF$ 绕 $B$ 点顺时针旋转 $45^\\circ$ 得图乙，连接 $DF$，取 $DF$ 的中点 $G$，问第（1）问中的结论是否成立？\n（3）将图甲中 $\\triangle BEF$ 绕 $B$ 点转动任意角度（旋转角在 $0^\\circ$ 到 $90^\\circ$ 之间）得图丙，连接 $DF$，取 $DF$ 的中点 $G$，问第（1）问中的结论是否成立，请说明理由。",
+      "answer": "（1）$EG=CG$，且 $EG\\perp CG$。（2）仍成立。（3）仍成立。",
+      "level1_hint": "用 $F$ 的坐标表示 $E$ 和中点 $G$。",
+      "level2_hint": "比较两个向量，看是否交换分量并按九十度转动改变一个符号。",
+      "level3_solution": "（1）取 $B=(0,0),C=(s,0),D=(s,s)$，其中 $s>0$。将转动中的 $F$ 一般地写为 $(x,y)$，则等腰直角构造及图示方向给 $E=((x-y)/2,(x+y)/2)$。中点 $G=((s+x)/2,(s+y)/2)$，所以 $\\overrightarrow{EG}=((s+y)/2,(s-x)/2)$，$\\overrightarrow{CG}=((x-s)/2,(s+y)/2)$。后者是前者逆时针转 $90^\\circ$ 所得，因此等长垂直，在图甲令 $y=0$ 即可。\n（2）成立。旋转后 $E,F$ 仍保持第（1）问的坐标关系，向量等式完全相同。\n（3）成立。第（1）问已采用任意 $x,y$，等式无需增加角度条件。且 $BF$ 的长度最多为 $s$，不可能有 $F=(s,-s)$，因而两向量不会同时为零。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点与向量旋转",
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "w14",
+        "w01",
+        "w02",
+        "v02"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 44 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol4b/lec04/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 费马点把三段折线拉直",
+      "stem": "若 $P$ 为 $\\triangle ABC$ 所在平面上一点，且 $\\angle APB=\\angle BPC=\\angle CPA=120^\\circ$，则点 $P$ 叫做 $\\triangle ABC$ 的费马点。如图，在锐角 $\\triangle ABC$ 外侧作等边 $\\triangle ACB'$，连结 $BB'$。求证：$BB'$ 过费马点 $P$，且 $BB'=PA+PB+PC$。",
+      "answer": "$B,P,B'$ 共线，且 $BB'=PA+PB+PC$。",
+      "level1_hint": "由外侧等边三角形找旋转中心。",
+      "level2_hint": "比较转动前后的三个一百二十度夹角，确定折线能否拉直。",
+      "level3_solution": "先说明这样的点存在：三距离和在平面上连续且趋向无穷大，所以取得最小值。在任一顶点，沿该点内角平分线向内移动，三距离和的右导数是 $1-2\\cos(\\text{顶角}/2)<0$，故最小点不是顶点。由三距离和在其余位置的最小值条件，指向三顶点的单位向量之和为零。三个单位向量和为零使两两夹角为 $120^\\circ$（将任意两向量之和与第三向量等长后平方），于是得到费马点。\n绕 $A$ 将 $C$ 转到 $B'$，$P$ 的像为 $P'$。$APP'$ 等边，故 $PP'=PA$，又 $P'B'=PC$。依图取转向后，$\\overrightarrow{PP'}$ 由 $\\overrightarrow{PA}$ 朝 $PC$ 转过 $60^\\circ$，与 $\\overrightarrow{PB}$ 反向。$\\overrightarrow{P'B'}$ 恰由 $\\overrightarrow{PC}$ 朝 $PA$ 转过 $60^\\circ$，与 $\\overrightarrow{PP'}$ 同向。因此 $B,P,P',B'$ 顺次共线，相加即得 $BB'=PA+PB+PC$。这一存在性论证和旋转结论也适用于三个内角都小于 $120^\\circ$ 的三角形。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "w06",
+        "v03",
+        "w11",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 45 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol4b/lec04/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 最大角一百二十度时的顶点最优",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle BAC=120^\\circ$，$P$ 是 $\\triangle ABC$ 内部一点，试比较 $PA+PB+PC$ 与 $AB+AC$ 的大小关系。",
+      "answer": "$PA+PB+PC>AB+AC$。",
+      "level1_hint": "在 $AC$ 远离 $B$ 一侧作等边三角形。",
+      "level2_hint": "用平角识别直线长度，再检查折线取等需要什么位置。",
+      "level3_solution": "在 $AC$ 外侧构造等边 $\\triangle ACB'$，把点 $P$ 绕 $A$ 与 $C$ 同时转过 $60^\\circ$，记其像为 $P'$，则 $PP'=PA,P'B'=PC$。因为 $\\angle BAC=120^\\circ$，$AB$ 的反向射线是 $AB'$，所以 $BB'=AB+AC$。由折线不短于直线，$PB+PP'+P'B'\\ge BB'$。若相等，则 $P$ 必须在 $BB'$ 所在直线上，亦即在 $AB$ 所在直线上，与 $P$ 是内部点矛盾。因此取严格大于。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "w06",
+        "v03",
+        "w11",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 45 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol4b/lec04/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 等腰直角三角形的最短三段和",
+      "stem": "点 $P$ 到等腰 $\\mathrm{Rt}\\triangle ABC$ 三个顶点的距离和的最小值为 $\\sqrt2+\\sqrt6$，求 $AB$ 的长度。",
+      "answer": "按图直角在 $B$，$AB=2$。",
+      "level1_hint": "在一条直角边外侧搭出等边三角形。",
+      "level2_hint": "将距离和的最小值写作一个以两条腰为已知边的三角形的第三边。",
+      "level3_solution": "设 $AB=BC=s$。在 $BC$ 的另一侧（相对 $A$）作等边 $\\triangle BCC'$。绕 $B$ 转 $60^\\circ$ 使 $C$ 到 $C'$、$P$ 到 $P'$，则 $PA+PB+PC=AP+PP'+P'C'\\ge AC'$。三内角均小于 $120^\\circ$，距离和的最小点非顶点且到三顶点的单位向量和为零，因此三个夹角均为 $120^\\circ$。在该点三段折线拉直，取得 $AC'$。因 $\\angle ABC'=150^\\circ$，有 $AC'^2=2s^2-2s^2\\cos150^\\circ=(2+\\sqrt3)s^2$。已知 $(\\sqrt2+\\sqrt6)^2=4(2+\\sqrt3)$，因此 $s=2$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "w07"
+      ],
+      "source_ref": "讲义 · 例 10 · 印刷第 46 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol4b/lec04/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 从三个顶点距离求等边三角形边长",
+      "stem": "设 $P$ 是正 $\\triangle ABC$ 内部的一点，$PA=a,PB=b,PC=c$。试用 $a,b,c$ 表示正 $\\triangle ABC$ 的边长。",
+      "answer": "$\\sqrt{\\frac{a^2+b^2+c^2+4\\sqrt3\\,T}{2}}$，其中 $T$ 为以 $a,b,c$ 为边的三角形的面积。",
+      "level1_hint": "由旋转拼出以 $a,b,c$ 为边的三角形。",
+      "level2_hint": "把原来的夹角写成这个三角形的一个角加六十度，再展开余弦。",
+      "level3_solution": "绕 $A$ 将 $C$ 转到 $B$，设 $P$ 的像为 $P_1$。于是 $\\triangle BPP_1$ 的三边为 $a,b,c$，令该三角形中 $a,b$ 的夹角为 $\\gamma$，面积为 $T$。因 $P$ 为内点，$\\angle APB=\\gamma+60^\\circ$。设原边长为 $s$，余弦定理给 $s^2=a^2+b^2-2ab\\cos(\\gamma+60^\\circ)$。展开，使用 $2ab\\cos\\gamma=a^2+b^2-c^2$ 及 $ab\\sin\\gamma=2T$，得到 $s^2=(a^2+b^2+c^2)/2+2\\sqrt3 T$。若需只用三边，可用海伦公式 $T=\\sqrt{p(p-a)(p-b)(p-c)}$，$p=(a+b+c)/2$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "w09",
+        "w12",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol4b/lec04/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 外角平分线上两支都满足等距",
+      "stem": "在等腰直角 $\\triangle ABC$ 的直角顶点 $C$ 的外角平分线上取一点 $D$，使得 $AD=AB$。直线 $AD$ 与 $BC$ 交于 $E$。求证：$BD=BE$。",
+      "answer": "$BD=BE$（把 $BC$ 按直线理解，外角平分线的两个交点均成立）。",
+      "level1_hint": "令直角的两边沿坐标轴。",
+      "level2_hint": "先用题设求外角平分线截在等距圆上的参数关系。",
+      "level3_solution": "以共同直角边为单位，令 $C=(0,0),A=(1,0),B=(0,1)$，外角平分线所在直线为 $y=-x$。设 $D=(t,-t)$，由 $AD=AB$ 得 $2t^2-2t-1=0$，所以 $t\\ne1$。直线 $AD$ 与纵轴交于 $E=(0,t/(t-1))$，从而 $BD^2=2t^2+2t+1=4t+2$，$BE^2=1/(1-t)^2$。利用 $2t^2=2t+1$，可化简 $(4t+2)(1-t)^2=1$，因此两段平方相等，两段长都非负，故 $BD=BE$。两根给出的 $E$ 都在直线 $BC$ 上，若把“交于 $BC$”限定在线段内，只取相应的根。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦与坐标",
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "e23",
+        "w02",
+        "v02",
+        "e21"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 47 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol4b/lec04/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 检验费马三段和的源书等式",
+      "stem": "考虑如图 1、图 2 所示的 $\\triangle ABC$ 和 $\\triangle PQR$。在 $\\triangle ABC$ 中，$\\angle ADB=\\angle BDC=\\angle CDA=120^\\circ$。图 1 标记 $BC=a,CA=b,AB=c,DA=u,DB=v,DC=w$；图 2 标记外部等边三角形的边为 $x$，内点到 $P,Q,R$ 的距离依次为 $a,b,c$。求证：$x=u$。",
+      "answer": "原书的 $x=u$ 不成立；按图中数据可证 $x=u+v+w$。",
+      "level1_hint": "先比较图 1 的 $u,b$ 与图 2 的 $b,x$。",
+      "level2_hint": "把两图通过同一组三边 $a,b,c$ 及它们组成的三角形面积联系起来。",
+      "level3_solution": "先按图取各段正长。由余弦定理，$b^2=u^2+w^2+uw>u^2$，故 $b>u$。而图 2 内点到 $Q$ 的距离 $b$ 小于等边三角形的边长 $x$，因此 $x>u$。\n编校说明：原书确印“$x=u$”。可由题设证明的等式是 $x=u+v+w$。将图 2 的内点及一个顶点一起转 $60^\\circ$，将三段距离拼成边长为 $a,b,c$ 的三角形。若面积为 $T$，旋转后三角形中 $a,b$ 的夹角比原内点的对应夹角小 $60^\\circ$，展开余弦可得 $x^2=(a^2+b^2+c^2)/2+2\\sqrt3T$。由于拼出的三角形三边与图 1 相同，$T$ 等于图 1 的面积；其三个 $120^\\circ$ 三角形给 $T=\\frac{\\sqrt3}{4}(uv+vw+wu)$。又两侧距离公式给 $a^2+b^2+c^2=2(u^2+v^2+w^2)+uv+vw+wu$。代入后为 $(u+v+w)^2$，故 $x=u+v+w$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "余弦与坐标",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "w09",
+        "w11",
+        "w12",
+        "w04"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 48 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol4b/lec04/h13.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 对角旋转给度量恒等式",
+      "stem": "如图，已知在 $\\triangle ABC$ 中，$AB=AC,\\angle BAC=90^\\circ$，点 $D$ 是 $BC$ 上的任意一点，探究 $BD^2+CD^2$ 与 $AD^2$ 的关系，并证明你的结论。",
+      "answer": "$BD^2+CD^2=2AD^2$。",
+      "level1_hint": "取图中的 $E$ 为点 $D$ 的旋转像。",
+      "level2_hint": "在两个不同的直角三角形内表示 $DE^2$。",
+      "level3_solution": "绕 $A$ 将 $B$ 转到 $C$，点 $D$ 的像为 $E$。旋转给 $CE=BD$，并且 $\\angle DCE=90^\\circ$，所以 $DE^2=CD^2+CE^2=CD^2+BD^2$。又 $AD=AE$ 且 $\\angle DAE=90^\\circ$，所以 $DE^2=AD^2+AE^2=2AD^2$。合并得到所求等式，点 $D$ 为端点时相应一项为零，等式仍成立。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol4b/lec04/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 一百三十五度配合九十度旋转",
+      "stem": "$D,E$ 是等腰 $\\mathrm{Rt}\\triangle ABC$ 斜边 $BC$ 所在直线上的两点，满足 $\\angle DAE=135^\\circ$；求证：$CD^2+BE^2=DE^2$。",
+      "answer": "按图的 $D,B,C,E$ 次序，$CD^2+BE^2=DE^2$。",
+      "level1_hint": "留意 $135^\\circ$ 再转 $90^\\circ$ 后的通常夹角。",
+      "level2_hint": "使一条远端线段的像垂直于原斜边，再比较两个三角形。",
+      "level3_solution": "按图将 $B$ 绕 $A$ 转到 $C$，把 $E$ 的像记为 $E'$，则 $CE'=BE$ 且 $CE'\\perp CD$。射线 $AE$ 按图远离 $AD$ 转过 $90^\\circ$，所以两射线的有向角转过 $225^\\circ$，通常角 $\\angle DAE'=360^\\circ-225^\\circ=135^\\circ$。又 $AE=AE'$ 和 $AD$ 共边，因此 $\\triangle DAE\\cong\\triangle DAE'$，得 $DE=DE'$，再用直角三角形 $DCE'$ 的勾股定理即可。\n编校说明：若只指定两点在直线上而互换 $D,E$，对应的平方关系也要交换两个点的角色；正文等式按原图点序成立。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "v02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol4b/lec04/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 将三个内角各减去六十度",
+      "stem": "$P$ 为等边 $\\triangle ABC$ 内一点，$\\angle APB=113^\\circ,\\angle APC=123^\\circ$。求证：以 $AP,BP,CP$ 为边可以构成一个三角形，并确定所构成三角形的各内角度数。",
+      "answer": "能，三个角为 $53^\\circ,63^\\circ,64^\\circ$。",
+      "level1_hint": "将一条距离转到以另一个顶点为端点。",
+      "level2_hint": "内点周围三角相加为周角，旋转后的角各减少六十度。",
+      "level3_solution": "绕 $A$ 把 $C$ 转到 $B$，设 $P$ 的像为 $P'$。由于 $\\triangle APP'$ 等边，$PP'=AP$，而 $BP'=CP$，所以 $\\triangle BPP'$ 具有所需三边。射线次序给 $\\angle BPP'=\\angle APB-60^\\circ$；另外两个旋转对应位置同理，所得角是 $\\angle APC-60^\\circ$ 和 $\\angle BPC-60^\\circ$。这里 $\\angle BPC=360^\\circ-113^\\circ-123^\\circ=124^\\circ$，减去六十度后得到 $53^\\circ,63^\\circ,64^\\circ$，皆为正，故三角形非退化。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "v01"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol4b/lec04/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 等腰条件补全不同角度可能",
+      "stem": "如图，$P$ 是正 $\\triangle ABC$ 内一点，$\\angle APC=130^\\circ$。将 $\\triangle BPC$ 绕点 $B$ 逆时针方向旋转 $60^\\circ$ 得到 $\\triangle BP'A$，连结 $PP'$。当 $\\angle BPC$ 为多少度时，$\\triangle APP'$ 是等腰三角形？",
+      "answer": "$100^\\circ,115^\\circ$ 或 $130^\\circ$。",
+      "level1_hint": "先给旋转后新三角形三个边标上原长度。",
+      "level2_hint": "分别枚举七十度是底角或顶角，并检查对应的是哪个原角。",
+      "level3_solution": "旋转给 $AP'=PC,PP'=BP$；$\\triangle APP'$ 的三角分别由原来 $P$ 处的三角减 $60^\\circ$，并按相邻两边的长度对应。原 $\\angle APC=130^\\circ$ 对应新三角形中夹在长度 $AP,AP'$ 之间的角 $\\angle PAP'$，大小为 $70^\\circ$。等腰三角形可以有两个 $70^\\circ$ 和一个 $40^\\circ$，也可以有一个 $70^\\circ$ 和两个 $55^\\circ$。原 $\\angle BPC$ 对应新三角形中夹在长度 $BP,PC$（即 $P'P,P'A$）之间的角 $\\angle AP'P$ 再加 $60^\\circ$，故可能为 $100^\\circ,115^\\circ,130^\\circ$。\n这些角都可实现：任选上述角度对应的 $\\triangle APP'$，以 $PP'$ 为边在 $A$ 的另一侧作等边 $\\triangle BPP'$，采用图示转向使 $P'$ 是 $P$ 绕 $B$ 转 $60^\\circ$ 的像，再把 $A$ 反向转 $60^\\circ$ 得 $C$。三个从 $P$ 出发的相邻角依次是原小三角形内角各加 $60^\\circ$；每个都小于 $180^\\circ$，所以 $P$ 位于等边 $\\triangle ABC$ 内，且满足 $\\angle APC=130^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h10",
+        "h01",
+        "h02",
+        "h11"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol4b/lec04/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 构造两条直角边后使用勾股",
+      "stem": "在凸四边形 $ABCD$ 中，$\\angle ABC=30^\\circ,\\angle ADC=60^\\circ,AD=CD$。求证：$BD^2=AB^2+BC^2$。",
+      "answer": "$BD^2=AB^2+BC^2$。",
+      "level1_hint": "先判断三角形 $ADC$ 的形状。",
+      "level2_hint": "把 $CB$ 旋到从 $A$ 出发的一条线段，并检查新夹角。",
+      "level3_solution": "由 $DA=DC$ 和 $\\angle ADC=60^\\circ$，三角形 $ADC$ 等边。绕 $D$ 将 $C$ 转到 $A$，设 $B$ 的像为 $B'$。则 $AB'=CB$，且 $DBB'$ 等边，故 $BB'=BD$。按图，方向 $AB'$ 由 $CB$ 旋转 $60^\\circ$ 得到，与 $AB$ 的夹角为 $\\angle ABC+60^\\circ=90^\\circ$。于是直角三角形 $BAB'$ 中，$BD^2=BB'^2=AB^2+AB'^2=AB^2+BC^2$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h10",
+        "h01",
+        "h02",
+        "h11"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4b/lec04/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 折线共线与三角不等式",
+      "stem": "（1）如图所示，在四边形 $ABCD$ 中，$AB=AD,\\angle BAD=60^\\circ,\\angle BCD=120^\\circ$。证明：$BC+DC=AC$。\n（2）如图所示，在四边形 $ABCD$ 中，$AB=BC,\\angle ABC=60^\\circ$，$P$ 为四边形 $ABCD$ 内部一点，$\\angle APD=120^\\circ$。证明：$PA+PD+PC\\ge BD$。",
+      "answer": "（1）$BC+DC=AC$。（2）$PA+PD+PC\\ge BD$。",
+      "level1_hint": "找旋转角为六十度的等边三角形。",
+      "level2_hint": "一问要证明三点共线，另一问只需用折线的长度下界。",
+      "level3_solution": "（1）由 $AB=AD,\\angle BAD=60^\\circ$ 知 $\\triangle ABD$ 等边。绕 $B$ 将 $D$ 旋到 $A$，点 $C$ 的像记为 $C'$. 旋转给 $CC'=BC$ 和 $C'A=CD$。按图，$\\overrightarrow{CC'}$ 是 $\\overrightarrow{CB}$ 向内转 $60^\\circ$ 的方向，$\\overrightarrow{C'A}$ 是 $\\overrightarrow{CD}$ 向内转 $60^\\circ$ 的方向，两方向因 $\\angle BCD=120^\\circ$ 而重合。故 $C,C',A$ 顺次共线，$AC=CC'+C'A=BC+CD$。\n（2）由等腰及 $60^\\circ$ 知 $\\triangle ABC$ 等边。绕 $A$ 将 $C$ 送到 $B$ 的旋转同时将 $P$ 送到 $P'$. 有 $PP'=PA$，$P'B=PC$。不论折线是否拉直，从 $B$ 经 $P',P$ 到 $D$ 的长度总不小于 $BD$，故 $BD\\le BP'+P'P+PD=PC+PA+PD$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "v03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4b/lec04/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 投影给费马点的距离和下界",
+      "stem": "已知 $O$ 是 $\\triangle ABC$ 内一点，$\\angle AOB=\\angle BOC=\\angle COA=120^\\circ$；$P$ 是 $\\triangle ABC$ 内任一点。求证：$PA+PB+PC\\ge OA+OB+OC$（$O$ 为费马点）。",
+      "answer": "$PA+PB+PC\\ge OA+OB+OC$，且仅 $P=O$ 时取等。",
+      "level1_hint": "用从费马点到三个顶点的方向作投影。",
+      "level2_hint": "三条两两夹角 $120^\\circ$ 的单位向量之和恰为零。",
+      "level3_solution": "设从 $O$ 指向 $A,B,C$ 的单位向量分别是 $u_A,u_B,u_C$。三者两两夹角 $120^\\circ$，所以平方展开有 $|u_A+u_B+u_C|^2=3+6\\cos120^\\circ=0$，即向量和为零。由有向投影不超过长度，$PA\\ge \\overrightarrow{PA}\\cdot u_A=OA-\\overrightarrow{OP}\\cdot u_A$；对 $B,C$ 同样写出两式后求和，关于 $OP$ 的项相消，得所求。若同时取等，$\\overrightarrow{PA},\\overrightarrow{PB},\\overrightarrow{PC}$ 各与对应的从 $O$ 出发的射线同向，因此 $P$ 在 $OA$ 与 $OB$ 两条不同直线的交点，即 $O$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h10",
+        "h13",
+        "c01",
+        "c02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 27 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol4b/lec04/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固 · 习题 8 · 两固定顶点与一个动点的最短连线",
+      "stem": "在矩形 $ABCD$ 中，$AB=600,BC=1000$，$P$ 是内部一点，$Q$ 是 $BC$ 边上任意一点，试确定点 $P,Q$ 的位置，使得 $PA+PD+PQ$ 最小，并求出这个最小值。",
+      "answer": "取 $B=(0,0),C=(1000,0)$。$P=(500,600-500/\\sqrt3),Q=(500,0)$，最小值 $600+500\\sqrt3$。",
+      "level1_hint": "固定 $P$ 时选择离它最近的 $Q$。",
+      "level2_hint": "对称位置先定横坐标，再给含高度的距离和找取等下界。",
+      "level3_solution": "设 $P=(x,y)$，取 $t=600-y>0$。固定 $P$ 时，$Q$ 取在其正下方，才有最短距离 $PQ=y$。由于向量 $(x,t),(1000-x,t)$ 的和为 $(1000,2t)$，三角不等式给 $PA+PD\\ge2\\sqrt{500^2+t^2}$，等号只在 $x=500$。将向量 $(500,t)$ 投影到单位向量 $(\\sqrt3/2,1/2)$，得 $2\\sqrt{500^2+t^2}\\ge500\\sqrt3+t$，等号在 $t=500/\\sqrt3$ 时取得。该 $t$ 在 $0,600$ 之间，故内点存在。加上 $PQ=600-t$ 得最短为 $600+500\\sqrt3$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h10",
+        "h13",
+        "c01",
+        "c02"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 8 · 印刷第 27 页（PDF 第 29 页）",
+      "image_path": "./assets/images/vol4b/lec04/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 1 · 三四五距离三种图形",
+      "stem": "（1）如图，$P$ 是等边 $\\triangle ABC$ 内一点，若 $PA=3,PB=4,PC=5$，求 $\\angle APB$ 的度数。\n（2）如图，$P$ 是等边 $\\triangle ABC$ 外一点，若 $PA=3,PB=4,PC=5$，求 $\\angle APB$ 的度数。\n（3）如图所示，$P$ 是等边 $\\triangle ABC$ 内部一点，$PC=3,PA=4,PB=5$，求 $\\triangle ABC$ 的边长。",
+      "answer": "（1）$150^\\circ$。（2）$30^\\circ$。（3）$\\sqrt{25+12\\sqrt3}$。",
+      "level1_hint": "用旋转构造以 $3,4,5$ 为边的直角三角形。",
+      "level2_hint": "题意分别指定内点与外点，按射线次序或坐标区别两个候选角。",
+      "level3_solution": "（1）绕 $A$ 将 $C$ 转到 $B$，记 $P$ 的像为 $P_1$，则 $PP_1=PA=3$，$BP_1=PC=5$，另有 $BP=4$。由勾股定理逆定理，$\\angle BPP_1=90^\\circ$，所以按内点的射线次序 $\\angle APB=90^\\circ+60^\\circ=150^\\circ$。\n（2）同样的旋转给 $\\angle BPP_1=90^\\circ$，而 $PA$ 与 $PP_1$ 的夹角为 $60^\\circ$，因此通常角 $\\angle APB$ 可能是 $30^\\circ$ 或 $150^\\circ$。设等边三角形边长为 $s$，取 $A=(0,0),B=(s,0),C=(s/2,\\sqrt3s/2)$。三条距离平方相减决定 $P$ 的坐标为 $\\left((s^2-7)/(2s),(s^2-25)/(2\\sqrt3s)\\right)$。若角为 $150^\\circ$，余弦定理给 $s^2=25+12\\sqrt3$，代入可见纵坐标为正且小于 $\\sqrt3$ 乘点到两端的水平距离中的较小值，故是内点。若角为 $30^\\circ$，则 $s^2=25-12\\sqrt3>0$，纵坐标小于零，是外点，符合题意。\n（3）将第一问的顶点名称依次改为 $C,A,B$，得 $\\angle CPA=150^\\circ$。在 $\\triangle CPA$ 中用余弦定理得 $CA^2=3^2+4^2-2\\cdot3\\cdot4\\cos150^\\circ=25+12\\sqrt3$，取正平方根。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h11",
+        "h13",
+        "h10",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 28 页（PDF 第 30 页）",
+      "image_path": "./assets/images/vol4b/lec04/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 2 · 九十度旋转得到垂直的两条新边",
+      "stem": "如图，在四边形 $ABCD$ 中，$AD=4,CD=3,\\angle ABC=\\angle ACB=\\angle ADC=45^\\circ$，则 $BD$ 的长为 ______。",
+      "answer": "$\\sqrt{41}$。",
+      "level1_hint": "先从两个四十五度的角认出等腰直角三角形。",
+      "level2_hint": "将点 $D$ 旋转后比较它的像处的两个四十五度角。",
+      "level3_solution": "前两个 $45^\\circ$ 角说明 $AB=AC$ 且 $\\angle BAC=90^\\circ$。按图绕 $A$ 将 $C$ 送到 $B$，设 $D$ 的像为 $D'$。则 $BD'=CD=3$，且 $\\triangle ADD'$ 是等腰直角三角形，$DD'=4\\sqrt2$、$\\angle AD'D=45^\\circ$。旋转还给 $\\angle AD'B=\\angle ADC=45^\\circ$；按图两角在 $D'A$ 的两侧，故 $\\angle DD'B=90^\\circ$。勾股定理得 $BD=\\sqrt{(4\\sqrt2)^2+3^2}=\\sqrt{41}$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "h12",
+        "e23",
+        "h04",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 28 页（PDF 第 30 页）",
+      "image_path": "./assets/images/vol4b/lec04/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 3 · 判别费马点旋转的四个命题",
+      "stem": "如图，$O$ 是锐角三角形 $ABC$ 内一点，$\\angle AOB=\\angle BOC=\\angle COA=120^\\circ$；$P$ 是 $\\triangle ABC$ 内不同于 $O$ 的另一点。$\\triangle A'BO',\\triangle A'BP'$ 分别由 $\\triangle AOB,\\triangle APB$ 旋转而得，旋转角都为 $60^\\circ$。下列结论正确的有（　）。\n① $\\triangle O'BO$ 为等边三角形，且 $A',O',O,C$ 在一条直线上。\n② $A'O'+O'O=AO+BO$。\n③ $A'P'+P'P=PA+PB$。\n④ $PA+PB+PC>AO+BO+CO$。\nA. 1 个　B. 2 个　C. 3 个　D. 4 个",
+      "answer": "D，四个都正确。",
+      "level1_hint": "分别对 $O$ 与 $P$ 做同样的旋转比较。",
+      "level2_hint": "先找共线和等长，再核实严格不等式的取等条件。",
+      "level3_solution": "① 旋转角是 $60^\\circ$，$BO'=BO$，所以 $\\triangle BOO'$ 等边；用费马点三个 $120^\\circ$ 角，得 $\\overrightarrow{A'O'},\\overrightarrow{O'O},\\overrightarrow{OC}$ 同向，故四点共线。② 旋转保距给 $A'O'=AO$，等边给 $O'O=BO$。③ 同样，$A'P'=PA$，而 $\\triangle BP'P$ 等边给 $P'P=BP$。④ 根据前三项，经过 $O,O'$ 的折线长度等于直线 $A'C$ 的长度。更一般地，设 $u_A,u_B,u_C$ 为由 $O$ 指向三个顶点的单位向量，则三者和为零，给出 $PA+PB+PC\\ge OA+OB+OC$。三处向量投影同时取等要求 $P$ 同时在 $OA$ 和 $OB$ 上，只有 $P=O$，题设 $P\\ne O$，所以严格大于。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h13",
+        "h08",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 29 页（PDF 第 31 页）",
+      "image_path": "./assets/images/vol4b/lec04/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 4 · 另一组三距离求等边三角形长",
+      "stem": "如图所示，$P$ 是等边 $\\triangle ABC$ 中的一点，$PA=2,PB=2\\sqrt3,PC=4$，试求 $\\triangle ABC$ 的边长。",
+      "answer": "$2\\sqrt7$。",
+      "level1_hint": "先比较三条给定线段的平方。",
+      "level2_hint": "新三角形为直角时，对应的原角应加六十度。",
+      "level3_solution": "这三条距离满足 $2^2+(2\\sqrt3)^2=4^2$，所以旋转拼成的新三角形中，长度为 $PA,PB$ 的两边夹角为 $90^\\circ$。原图的内点角 $\\angle APB$ 由此增加 $60^\\circ$，得到 $150^\\circ$。在 $\\triangle APB$ 中应用余弦定理，$AB^2=4+12-2\\cdot2\\cdot2\\sqrt3\\cos150^\\circ=28$，故边长为 $2\\sqrt7$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "六十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h11",
+        "h13",
+        "h10",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 29 页（PDF 第 31 页）",
+      "image_path": "./assets/images/vol4b/lec04/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 5 · 旋转菱形后中点连线仍有固定比",
+      "stem": "问题：如图 1，在菱形 $ABCD$ 和菱形 $BEFG$ 中，点 $A,B,E$ 在同一条直线上，$P$ 是线段 $DF$ 的中点，连接 $PG,PC$。若 $\\angle ABC=\\angle BEF=60^\\circ$，探究 $PG$ 与 $PC$ 的位置关系及 $\\frac{PG}{PC}$ 的值。小聪同学的思路是延长 $GP$ 交 $DC$ 于点 $H$，构造全等三角形。请参考其思路，探究并解决下列问题：\n（1）写出上面问题中线段 $PG$ 与 $PC$ 的位置关系及 $\\frac{PG}{PC}$ 的值。\n（2）将图 1 中的菱形 $BEFG$ 绕点 $B$ 顺时针旋转，使菱形 $BEFG$ 的对角线 $BF$ 恰好与菱形 $ABCD$ 的边 $AB$ 在同一条直线上，原问题中的其他条件不变（如图 2）。在第（1）问中得到的两个结论是否发生变化？写出猜想并加以证明。",
+      "answer": "（1）非退化时 $PG\\perp PC,\\frac{PG}{PC}=\\sqrt3$。（2）不变。",
+      "level1_hint": "点 $P$ 是中点，可以从两个端点直接写坐标。",
+      "level2_hint": "把 $BFG$ 视为等边三角形，用固定的旋转关系表示 $G$。",
+      "level3_solution": "（1）令 $AB=a,BE=b$，选 $B=(0,0),A=(-a,0),C=(-a/2,\\sqrt3 a/2),D=(-3a/2,\\sqrt3 a/2)$。图 1 中 $F=(b/2,\\sqrt3 b/2),G=(-b/2,\\sqrt3 b/2)$。取 $P=(D+F)/2$ 后得到 $\\overrightarrow{PC}=(a-b)(1,\\sqrt3)/4$、$\\overrightarrow{PG}=(a-b)(3,-\\sqrt3)/4$，两向量的数量积为零，长度之比为 $\\sqrt3$。\n编校说明：如果两菱形边长相同，则图 1 的 $P,C,G$ 重合，原文中的比值及两线夹角都无定义。\n（2）令 $R$ 表示逆时针旋转 $90^\\circ$ 的向量运算，点 $C,D,F,G$ 的位置向量记为 $c,d,f,g$。因 $BFG$ 是等边三角形，按图转向始终有 $g=f/2+\\sqrt3 Rf/2$；又 $P$ 的位置向量为 $(d+f)/2$。由第一问的坐标可直接验证 $-\\sqrt3 R(2c-d)=-d$，所以 $g-(d+f)/2=-\\sqrt3 R(c-(d+f)/2)$，即 $\\overrightarrow{PG}=-\\sqrt3 R\\overrightarrow{PC}$。图 2 的 $f$ 水平，而 $2c-d$ 的纵分量非零，故 $P\\ne C$，确有垂直及固定比值。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与向量旋转",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h11",
+        "h13",
+        "e13",
+        "h07"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 30 页（PDF 第 32 页）",
+      "image_path": "./assets/images/vol4b/lec04/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 6 · 两等腰直角三角形联立中点关系",
+      "stem": "已知：在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=BC$；在 $\\mathrm{Rt}\\triangle ADE$ 中，$AD=DE$，连结 $EC$，取 $EC$ 的中点 $M$，连结 $DM$ 和 $BM$。\n（1）若点 $D$ 在边 $AC$ 上，点 $E$ 在边 $AB$ 上且与点 $B$ 不重合，如图 1，探索 $BM,DM$ 的关系并证明。\n（2）将图 1 中的 $\\triangle ADE$ 绕点 $A$ 逆时针旋转小于 $45^\\circ$ 的角，如图 2，第（1）问中的结论是否仍成立？若不成立，举出反例；若成立，给予证明。\n（3）如图，条件不变，将等腰直角三角形 $ADE$ 绕点 $A$ 按逆时针方向旋转 $45^\\circ$，结论“$\\triangle BMD$ 为等腰直角三角形”成立吗？\n（4）如图，将等腰直角三角形 $ADE$ 绕点 $A$ 按逆时针方向旋转 $90^\\circ$，其余条件不变，结论“$\\triangle BMD$ 为等腰直角三角形”还成立吗？",
+      "answer": "（1）$BM=DM$，且 $BM\\perp DM$。（2）仍成立。（3）成立。（4）成立。",
+      "level1_hint": "把 $AC$ 放到坐标轴上，旋转的小三角形始终保持固定的两边夹角。",
+      "level2_hint": "用向量运算表达直角与中点，可以让四问共用同一个等式。",
+      "level3_solution": "（1）取 $A=(0,0),B=(s,s),C=(2s,0)$，其中 $s>0$。令 $R$ 为逆时针旋转 $90^\\circ$ 的向量运算，将 $D,E,M$ 的位置向量分别写为 $d,e,m$。原图 $e=d+Rd$，中点 $m=(C+e)/2$。由于 $2B-C=RC$ 且 $R^2d=-d$，代入可知 $B-m=-R(d-m)$。所以 $BM=DM$，方向互相垂直。\n（2）仍成立。旋转同时作用于 $d$ 与 $e$，关系 $e=d+Rd$ 不变，故同一中点恒等式适用。\n（3）成立。上式对任何旋转角都成立；$d$ 的长度在旋转中保持，且原图 $E$ 在 $AB$ 上不与 $B$ 重合，故 $AD=AE/\\sqrt2<s$，因而 $D$ 始终不等于 $B$，所得三角形非退化。\n（4）成立。九十度旋转后，同样有 $B-m=-R(d-m)$ 且 $D\\ne B$，因此仍是以 $M$ 为直角顶点的等腰直角三角形。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与向量旋转",
+        "九十度旋转"
+      ],
+      "related_ids": [
+        "h07",
+        "h12",
+        "e23",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 31 页（PDF 第 33 页）",
+      "image_path": "./assets/images/vol4b/lec04/w14.webp"
+    },
+    {
+      "id": "v01",
+      "title": "把等边三角形内点的角缩小",
+      "stem": "在等边 $\\triangle ABC$ 内有一点 $P$，$\\angle APB=110^\\circ,\\angle BPC=120^\\circ$。求以 $PA,PB,PC$ 为三边的新三角形的内角。",
+      "answer": "$50^\\circ,60^\\circ,70^\\circ$。",
+      "level1_hint": "向同一个顶点转动六十度，把三段长度放到一起。",
+      "level2_hint": "从内点周围的周角求第三个原角。",
+      "level3_solution": "绕 $A$ 将 $C$ 转到 $B$，设 $P$ 对应 $P'$，则 $BP'=PC,PP'=PA$，所以三段距离可以拼成 $\\triangle BPP'$。内点的射线次序使 $\\angle BPP'=\\angle APB-60^\\circ$，其余角同理各减去 $60^\\circ$。已知两个角分别为 $110^\\circ,120^\\circ$，第三个原角为 $130^\\circ$，故三个新角为 $50^\\circ,60^\\circ,70^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "直径圆上的对角线面积",
+      "stem": "四边形 $ABCD$ 中，$A,C$ 分居 $BD$ 两侧，$AB=AD$，且 $\\angle A=\\angle C=90^\\circ$。若 $AC=6$，求四边形面积。",
+      "answer": "$18$。",
+      "level1_hint": "把两个直角顶点放到同一个直径圆上。",
+      "level2_hint": "将面积与另一条对角线的平方表达成同一数量。",
+      "level3_solution": "取 $BD$ 中点为原点，令 $B=(-s,0),D=(s,0)$，则 $A=(0,s)$，$C=(x,y)$ 满足 $x^2+y^2=s^2$ 且 $y<0$。所以 $AC^2=2s(s-y)=36$。以 $BD$ 为底的两三角形高为 $s,-y$，两面积相加得 $s(s-y)=18$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "正三角形内的距离和",
+      "stem": "等边 $\\triangle ABC$ 的边长为 $6$。平面上动点 $P$ 到三个顶点的距离和最小是多少？",
+      "answer": "$6\\sqrt3$，在等边三角形的中心取到。",
+      "level1_hint": "对称中心到三个顶点的距离相同。",
+      "level2_hint": "用三个互成一百二十度的方向投影，给出所有点共用的下界。",
+      "level3_solution": "取中心为 $O$。从 $O$ 朝三个顶点的三个单位向量互成 $120^\\circ$ 且和为零。将从 $P$ 到各顶点的向量分别向这些方向投影并相加，得到三段长度和不小于 $OA+OB+OC$。等边三角形的高为 $3\\sqrt3$，中心到每个顶点为高的 $2/3$，所以和值是 $6\\sqrt3$，在 $P=O$ 时取到。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "费马点与最短折线",
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "内部点的直角旋转模型",
+      "stem": "设 $P$ 是等边三角形 $ABC$ 内部点，$PA=5,PB=12,PC=13$，求 $\\angle APB$。",
+      "answer": "$150^\\circ$。",
+      "level1_hint": "找出由三段已知长度组成的三角形。",
+      "level2_hint": "检查三边的平方关系和原角的六十度增量。",
+      "level3_solution": "绕 $A$ 把 $C$ 转到 $B$，设 $P$ 的像为 $P'$。由六十度旋转得到 $PP'=PA=5$，$BP'=PC=13$，还有 $BP=12$。因为 $5^2+12^2=13^2$，勾股定理的逆定理给 $\\angle BPP'=90^\\circ$。按内部点的顺序 $\\angle APB=\\angle BPP'+60^\\circ=150^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "内部点的直角旋转模型",
+      "stem": "设 $P$ 是等边三角形 $ABC$ 内部点，$PA=8,PB=15,PC=17$，求 $\\angle APB$。",
+      "answer": "$150^\\circ$。",
+      "level1_hint": "找出由三段已知长度组成的三角形。",
+      "level2_hint": "检查三边的平方关系和原角的六十度增量。",
+      "level3_solution": "绕 $A$ 把 $C$ 转到 $B$，设 $P$ 的像为 $P'$。由六十度旋转得到 $PP'=PA=8$，$BP'=PC=17$，还有 $BP=15$。因为 $8^2+15^2=17^2$，勾股定理的逆定理给 $\\angle BPP'=90^\\circ$。按内部点的顺序 $\\angle APB=\\angle BPP'+60^\\circ=150^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "内部点的直角旋转模型",
+      "stem": "设 $P$ 是等边三角形 $ABC$ 内部点，$PA=7,PB=24,PC=25$，求 $\\angle APB$。",
+      "answer": "$150^\\circ$。",
+      "level1_hint": "找出由三段已知长度组成的三角形。",
+      "level2_hint": "检查三边的平方关系和原角的六十度增量。",
+      "level3_solution": "绕 $A$ 把 $C$ 转到 $B$，设 $P$ 的像为 $P'$。由六十度旋转得到 $PP'=PA=7$，$BP'=PC=25$，还有 $BP=24$。因为 $7^2+24^2=25^2$，勾股定理的逆定理给 $\\angle BPP'=90^\\circ$。按内部点的顺序 $\\angle APB=\\angle BPP'+60^\\circ=150^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "六十度旋转"
+      ],
+      "related_ids": [
+        "h11",
+        "h13",
+        "w09",
+        "w11"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "同侧正方形的中心到直角顶点",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle A=90^\\circ,AB=5,AC=7$。在斜边 $BC$ 上，向与 $A$ 同侧作正方形，中心为 $O$。求 $AO$。",
+      "answer": "$\\frac{2\\sqrt2}{2}$。",
+      "level1_hint": "用斜边作为坐标轴。",
+      "level2_hint": "三角形的两种面积算法会消去斜边与高的乘积。",
+      "level3_solution": "记 $BC=s$，令 $B=(0,0),C=(s,0),A=(x,y)$ 且 $y>0$，因此 $O=(s/2,s/2)$。右角条件给 $x(s-x)=y^2$，所以 $AO^2=s^2/2-sy$。用面积关系 $sy=AB\\cdot AC$ 替换，再用勾股定理得 $2AO^2=(AB-AC)^2=(5-7)^2$。取非负平方根即得所求。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "同侧正方形的中心到直角顶点",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle A=90^\\circ,AB=8,AC=3$。在斜边 $BC$ 上，向与 $A$ 同侧作正方形，中心为 $O$。求 $AO$。",
+      "answer": "$\\frac{5\\sqrt2}{2}$。",
+      "level1_hint": "用斜边作为坐标轴。",
+      "level2_hint": "三角形的两种面积算法会消去斜边与高的乘积。",
+      "level3_solution": "记 $BC=s$，令 $B=(0,0),C=(s,0),A=(x,y)$ 且 $y>0$，因此 $O=(s/2,s/2)$。右角条件给 $x(s-x)=y^2$，所以 $AO^2=s^2/2-sy$。用面积关系 $sy=AB\\cdot AC$ 替换，再用勾股定理得 $2AO^2=(AB-AC)^2=(8-3)^2$。取非负平方根即得所求。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "同侧正方形的中心到直角顶点",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle A=90^\\circ,AB=12,AC=7$。在斜边 $BC$ 上，向与 $A$ 同侧作正方形，中心为 $O$。求 $AO$。",
+      "answer": "$\\frac{5\\sqrt2}{2}$。",
+      "level1_hint": "用斜边作为坐标轴。",
+      "level2_hint": "三角形的两种面积算法会消去斜边与高的乘积。",
+      "level3_solution": "记 $BC=s$，令 $B=(0,0),C=(s,0),A=(x,y)$ 且 $y>0$，因此 $O=(s/2,s/2)$。右角条件给 $x(s-x)=y^2$，所以 $AO^2=s^2/2-sy$。用面积关系 $sy=AB\\cdot AC$ 替换，再用勾股定理得 $2AO^2=(AB-AC)^2=(12-7)^2$。取非负平方根即得所求。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "九十度旋转",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h12",
+        "h04",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "等边三角形的最短距离和",
+      "stem": "等边三角形的边长为 $9$，动点 $P$ 在任意平面位置。求点 $P$ 到三个顶点的距离和的最小值。",
+      "answer": "$9\\sqrt3$。",
+      "level1_hint": "先找三个到顶点方向互成一百二十度的点。",
+      "level2_hint": "用各方向的投影长度之和给任意动点作统一估计。",
+      "level3_solution": "中心 $O$ 到三个顶点的距离分别等于三角形的高乘 $2/3$，即 $9\\sqrt3/3$。从 $O$ 向三个顶点的单位向量和为零，分别将从 $P$ 出发的向量向这些方向投影，三项的偏移量抵消，所以三段距离和至少等于 $O$ 到三个顶点的距离和。取 $P=O$ 达到下界，最小值为 $9\\sqrt3$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "费马点与最短折线"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "等边三角形的最短距离和",
+      "stem": "等边三角形的边长为 $10$，动点 $P$ 在任意平面位置。求点 $P$ 到三个顶点的距离和的最小值。",
+      "answer": "$10\\sqrt3$。",
+      "level1_hint": "先找三个到顶点方向互成一百二十度的点。",
+      "level2_hint": "用各方向的投影长度之和给任意动点作统一估计。",
+      "level3_solution": "中心 $O$ 到三个顶点的距离分别等于三角形的高乘 $2/3$，即 $10\\sqrt3/3$。从 $O$ 向三个顶点的单位向量和为零，分别将从 $P$ 出发的向量向这些方向投影，三项的偏移量抵消，所以三段距离和至少等于 $O$ 到三个顶点的距离和。取 $P=O$ 达到下界，最小值为 $10\\sqrt3$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "费马点与最短折线"
+      ],
+      "related_ids": [
+        "h08",
+        "h09",
+        "h10",
+        "w06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "等边三角形的最短距离和",
+      "stem": "等边三角形的边长为 $12$，动点 $P$ 在任意平面位置。求点 $P$ 到三个顶点的距离和的最小值。",
+      "answer": "$12\\sqrt3$。",
+      "level1_hint": "先找三个到顶点方向互成一百二十度的点。",
+      "level2_hint": "用各方向的投影长度之和给任意动点作统一估计。",
+      "level3_solution": "中心 $O$ 到三个顶点的距离分别等于三角形的高乘 $2/3$，即 $12\\sqrt3/3$。从 $O$ 向三个顶点的单位向量和为零，分别将从 $P$ 出发的向量向这些方向投影，三项的偏移量抵消，所以三段距离和至少等于 $O$ 到三个顶点的距离和。取 $P=O$ 达到下界，最小值为 $12\\sqrt3$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "费马点与最短折线"
+      ],
+      "related_ids": [
+        "h13",
+        "w11",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "矩形的高度不足时的下确界",
+      "stem": "在矩形 $ABCD$ 中，$AB=2,BC=12$，$P$ 在矩形内部，$Q$ 在边 $BC$ 上。求 $PA+PD+PQ$ 的下确界，并说明是否能取得。",
+      "answer": "下确界为 $4\\sqrt{10}$，不能在内部取得。",
+      "level1_hint": "先利用对称定横坐标，并选正下方的 $Q$。",
+      "level2_hint": "比较一元式在实际开区间内的单调性。",
+      "level3_solution": "以 $B=(0,0),C=(12,0)$，令 $t$ 为 $P$ 到上边 $AD$ 的距离，$0<t<2$。对任意固定 $t$，取 $P$ 在竖直中轴且 $Q$ 为其下方垂足才最短，此时和为 $F(t)=2\\sqrt{36+t^2}+2-t$。导数为 $2t/\\sqrt{36+t^2}-1$，在 $0<t<2$ 内恒为负，因为 $3t^2<36$。所以下确界为 $F(2)=4\\sqrt{10}$，但 $t=2$ 时 $P$ 在下底上，超出题设的内部范围。让 $t$ 从下方趋近 $2$ 可任意接近这个值。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "费马点与最短折线",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h13",
+        "h10",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "有一角超过一百二十度时的最短距离和",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle BAC=140^\\circ,AB=7,AC=9$，动点 $P$ 在平面任意位置。求 $PA+PB+PC$ 的最小值及全部取等点。",
+      "answer": "最小值 $16$，仅 $P=A$ 时取得。",
+      "level1_hint": "在最大角的顶点取两个固定方向做投影。",
+      "level2_hint": "检查两个单位向量和的长度是否小于一。",
+      "level3_solution": "设 $u,v$ 是从 $A$ 指向 $B,C$ 的单位向量。两项有向投影给 $PB+PC\\ge AB+AC-\\overrightarrow{AP}\\cdot(u+v)$。因为 $\\angle BAC=140^\\circ$，$|u+v|=2\\cos70^\\circ<1$。于是 $PA+PB+PC\\ge16+(1-|u+v|)PA$，若 $P\\ne A$ 就严格大于 $16$。代入 $P=A$，距离和为 $0+7+9=16$，故仅该点取等。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "费马点与最短折线",
+        "余弦与坐标"
+      ],
+      "related_ids": [
+        "h13",
+        "h10",
+        "w07",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "六十度旋转",
+      "when": "图中有等边三角形，或可补出等边三角形。",
+      "content": "绕一个顶点作六十度旋转，由两等距射线得到等边三角形和等长弦，拼接已知长度。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h13",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w09",
+        "w11",
+        "w12",
+        "w13",
+        "v01",
+        "v03",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "九十度旋转",
+      "when": "图中有等腰直角三角形或正方形。",
+      "content": "绕直角顶点旋转九十度，产生一对等长垂直的向量；用旋转所得直角三角形做勾股计算。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h12",
+        "w01",
+        "w02",
+        "w10",
+        "w14",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "余弦与坐标",
+      "when": "需要计算旋转后的角、面积或长度。",
+      "content": "借边长平方差、数量积、叉积与余弦定理求值，区分图形内外和取值分支。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h04",
+        "h05",
+        "h06",
+        "h10",
+        "h11",
+        "h12",
+        "h13",
+        "w02",
+        "w04",
+        "w05",
+        "w07",
+        "w08",
+        "w09",
+        "w12",
+        "v02",
+        "e21",
+        "e22",
+        "e23",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "费马点与最短折线",
+      "when": "从动点连到三个固定点或动点，要求距离和最值。",
+      "content": "用外侧等边三角形把三段折线拼起来，用共线判断取等；或用三个方向的投影求统一下界。",
+      "question_ids": [
+        "h03",
+        "h08",
+        "h09",
+        "h10",
+        "h13",
+        "w06",
+        "w07",
+        "w08",
+        "w11",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "中点与向量旋转",
+      "when": "固定图形与旋转图形由中点连结。",
+      "content": "用两端点位置向量的平均数表示中点，证明两个差向量经固定旋转或倍乘后相等。",
+      "question_ids": [
+        "h07",
+        "w13",
+        "w14"
+      ]
+    }
+  ]
+}

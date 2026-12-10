@@ -1,0 +1,173 @@
+{
+  "id": "vol4b",
+  "title": "第 4 期下册",
+  "chapter_start": 11,
+  "books": {
+    "handout": "03.初中数学竞赛-第4期下册（讲义）.pdf",
+    "workbook": "01.初中数学竞赛-第4期下册（练习册）.pdf"
+  },
+  "page_coverage": {
+    "handout": [
+      3,
+      104
+    ],
+    "workbook": [
+      3,
+      64
+    ]
+  },
+  "lectures": {
+    "lec01": {
+      "chapter": "几何变换篇章",
+      "title": "几何变换之轴对称（一）",
+      "pages": {
+        "handout": [
+          3,
+          18
+        ],
+        "workbook": [
+          3,
+          8
+        ]
+      },
+      "counts": {
+        "handout": [
+          15,
+          26
+        ],
+        "workbook": [
+          12,
+          15
+        ]
+      }
+    },
+    "lec02": {
+      "chapter": "几何变换篇章",
+      "title": "几何变换之轴对称（二）",
+      "pages": {
+        "handout": [
+          19,
+          28
+        ],
+        "workbook": [
+          9,
+          14
+        ]
+      },
+      "counts": {
+        "handout": [
+          14,
+          14
+        ],
+        "workbook": [
+          13,
+          13
+        ]
+      }
+    },
+    "lec03": {
+      "chapter": "几何变换篇章",
+      "title": "几何变换之旋转（一）",
+      "pages": {
+        "handout": [
+          29,
+          40
+        ],
+        "workbook": [
+          15,
+          24
+        ]
+      },
+      "counts": {
+        "handout": [
+          11,
+          17
+        ],
+        "workbook": [
+          14,
+          21
+        ]
+      }
+    },
+    "lec04": {
+      "chapter": "几何变换篇章",
+      "title": "几何变换之旋转（二）",
+      "pages": {
+        "handout": [
+          41,
+          52
+        ],
+        "workbook": [
+          25,
+          33
+        ]
+      },
+      "counts": {
+        "handout": [
+          13,
+          19
+        ],
+        "workbook": [
+          14,
+          21
+        ]
+      }
+    },
+    "lec05": {
+      "chapter": "几何变换篇章",
+      "title": "几何变换之平移",
+      "pages": {
+        "handout": [
+          53,
+          66
+        ],
+        "workbook": [
+          34,
+          40
+        ]
+      }
+    },
+    "lec06": {
+      "chapter": "组合篇章",
+      "title": "组合计数与组合最值",
+      "pages": {
+        "handout": [
+          67,
+          80
+        ],
+        "workbook": [
+          41,
+          52
+        ]
+      }
+    },
+    "lec07": {
+      "chapter": "组合篇章",
+      "title": "抽屉原理与染色问题",
+      "pages": {
+        "handout": [
+          81,
+          92
+        ],
+        "workbook": [
+          53,
+          58
+        ]
+      }
+    },
+    "lec08": {
+      "chapter": "组合篇章",
+      "title": "操作问题与最佳策略",
+      "pages": {
+        "handout": [
+          93,
+          104
+        ],
+        "workbook": [
+          59,
+          64
+        ]
+      }
+    }
+  }
+}

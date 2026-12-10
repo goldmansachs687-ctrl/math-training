@@ -29,6 +29,8 @@ from check_vol4a_lec01_02 import verify_lec01 as verify_vol4a_lec01, verify_lec0
 from check_vol4a_lec03_04 import verify_lec03 as verify_vol4a_lec03, verify_lec04 as verify_vol4a_lec04
 from check_vol4a_lec05_06 import verify_lec05 as verify_vol4a_lec05, verify_lec06 as verify_vol4a_lec06
 from check_vol4a_lec07 import verify_lec07 as verify_vol4a_lec07
+from check_vol4b_lec01_02 import verify_lec01 as verify_vol4b_lec01, verify_lec02 as verify_vol4b_lec02
+from check_vol4b_lec03_04 import verify_lec03 as verify_vol4b_lec03, verify_lec04 as verify_vol4b_lec04
 from check_original import verify as check_original, verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,6 +115,10 @@ LECTURE_CHECKS = {
     ("vol4a", "lec05"): verify_vol4a_lec05,
     ("vol4a", "lec06"): verify_vol4a_lec06,
     ("vol4a", "lec07"): verify_vol4a_lec07,
+    ("vol4b", "lec01"): verify_vol4b_lec01,
+    ("vol4b", "lec02"): verify_vol4b_lec02,
+    ("vol4b", "lec03"): verify_vol4b_lec03,
+    ("vol4b", "lec04"): verify_vol4b_lec04,
 }
 
 
