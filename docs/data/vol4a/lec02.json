@@ -1,0 +1,1490 @@
+{
+  "id": "lec02",
+  "title": "勾股定理",
+  "handout_summary": [
+    {
+      "title": "底高关系、面积拼图与投影恒等式",
+      "content": "先用同一面积的两种表达或分割面积取等。设底边两端为 $(0,0),(a,0)$，顶点横坐标可以在底边范围之外，两条勾股式相减可先算有向投影，再求高。涉及射影等式可用相似，涉及第三边上点的距离可作加权消项。"
+    },
+    {
+      "title": "找直角、求边长，再核对位置和等号",
+      "content": "在矩形、三角形或立体中看清相关直角。折叠先写旋转或反射保持的长度，统一代入勾股式。目标是根式和或折线长度时，用合位移建立下界，再用同向条件核对下界能否取到。"
+    },
+    {
+      "title": "先识别最长边再比较平方和",
+      "content": "确认正边长和非退化。设最长边为 $c$，若 $a^2+b^2=c^2$，就由逆定理得到直角在 $c$ 的对面；余弦定理继续给出平方差正为锐角、负为钝角。先判断参数范围再选合法根。"
+    },
+    {
+      "title": "展开曲面并验证可达和最短",
+      "content": "把可通过的邻面放到同一平面，用展开图里的直线段作为候选，再检查线段是否经过有效面。不同相邻面路径或周向差可能不同，比较所有可行方案；必要时以经过指定边界点的距离下界排除其它路线。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 17,
+          "text": "2　勾股定理与逆定理\n知识互联网\n勾股定理与逆定理 → 勾股定理、勾股定理的逆定理、勾股定理的应用"
+        },
+        {
+          "page": 17,
+          "image_path": "./assets/images/vol4a/lec02/map01.webp",
+          "caption": "知识互联网 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "workbook-title",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册题扉",
+      "blocks": [
+        {
+          "page": 16,
+          "text": "2　勾股定理与逆定理"
+        },
+        {
+          "page": 16,
+          "image_path": "./assets/images/vol4a/lec02/workbook-title.webp",
+          "caption": "练习册题扉 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "reading28",
+      "book": "handout",
+      "kind": "reading",
+      "title": "费尔马（Fermat）大定理",
+      "blocks": [
+        {
+          "page": 28,
+          "text": "勾股弦定理，简称勾股定理，也叫毕达哥拉斯定理。汉朝的《周髀算经》中，记载了公元前 11 世纪商朝的商高，引述大禹发现了勾股定理的特例：“故折矩，以为勾广三，股修四，弦隅五。……故禹之所以治天下者，此数之所生也。”\n勾股定理的形式可以用一个方程来表示 $X^2+Y^2=Z^2$，此方程有无数的整数解，比如周髀算经上的 $3^2+4^2=5^2$，即 $9+16=25$。如果方程等式不变，未知数的幂由 2 升到 3、4、5、……，这个方程还有整数解吗？\n1637 年，法国业余大数学家费尔马（Pierre de Fremat）在《丢番图算术》一书关于勾股数问题的页边上，写下猜想：$an+bn=cn$ 是不可能有整数解的（这里 $n$ 大于 2；$a,b,c,n$ 都是非零整数）。此猜想后来就称为费尔马大定理。费尔马还写道“我对此有绝妙的证明，但此页边太窄写不下”。近 360 年来，费尔马大定理高潮迭起，传奇不断。德国的沃尔夫斯克勒为费尔马大定理设悬赏 10 万马克（相当于现在 160 万美元多），期限 1908–2007 年。无数人耗尽心力，空留浩叹。最现代的电脑加数学技巧，验证了 400 万以内的 $N$，但这对最终证明无济于事。\n终于在 1994 年，挑战人类 3 个世纪，耗尽人类众多最杰出大脑的精力，也让千千万万业余者痴迷的费尔马猜想，终于被英国数学家安德鲁·怀尔斯攻克，证明过程综合了 350 多年前人的成果，论文达 150 多页，而费尔马当初的“我对此有绝妙的证明，但此页边太窄写不下”已被大家公认是不可能的。"
+        },
+        {
+          "page": 28,
+          "image_path": "./assets/images/vol4a/lec02/reading28.webp",
+          "caption": "费尔马（Fermat）大定理"
+        },
+        {
+          "page": 28,
+          "note": "编校说明：公式中的 $n$ 是指数，猜想的标准表述是整数 $n>2$ 时，$a^n+b^n=c^n$ 没有正整数解；对于非零整数，奇数次幂可以移项并取绝对值归入正整数情形，偶数次幂可直接取绝对值。费尔马的法文姓名拼写为 Pierre de Fermat。"
+        }
+      ]
+    },
+    {
+      "id": "heading18",
+      "book": "handout",
+      "kind": "guide",
+      "title": "思维探究训练 · 板块一　勾股定理",
+      "blocks": [
+        {
+          "page": 18,
+          "text": "思维探究训练\n板块一　勾股定理"
+        },
+        {
+          "page": 18,
+          "image_path": "./assets/images/vol4a/lec02/heading18.webp",
+          "caption": "思维探究训练 · 板块一　勾股定理 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "heading21",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　勾股定理的逆定理",
+      "blocks": [
+        {
+          "page": 21,
+          "text": "板块二　勾股定理的逆定理"
+        },
+        {
+          "page": 21,
+          "image_path": "./assets/images/vol4a/lec02/heading21.webp",
+          "caption": "板块二　勾股定理的逆定理 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "heading23",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块三　勾股定理的应用",
+      "blocks": [
+        {
+          "page": 23,
+          "text": "板块三　勾股定理的应用"
+        },
+        {
+          "page": 23,
+          "image_path": "./assets/images/vol4a/lec02/heading23.webp",
+          "caption": "板块三　勾股定理的应用 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "heading25",
+      "book": "handout",
+      "kind": "guide",
+      "title": "思维拓展训练",
+      "blocks": [
+        {
+          "page": 25,
+          "text": "思维拓展训练"
+        },
+        {
+          "page": 25,
+          "image_path": "./assets/images/vol4a/lec02/heading25.webp",
+          "caption": "思维拓展训练 · 原书"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 18–24",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 25–27",
+        "count": 6,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 17–19",
+        "count": 8,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 20–21",
+        "count": 7,
+        "question_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 17,
+        "last_page": 29,
+        "pages": [
+          {
+            "page": 17,
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ],
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "本讲题扉与各板块的知识互联网。"
+          },
+          {
+            "page": 18,
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "heading18"
+            ],
+            "kinds": [
+              "栏目标题",
+              "例题"
+            ],
+            "description": "思维探究训练，板块一　勾股定理及相应原题。"
+          },
+          {
+            "page": 19,
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 2、例 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 21,
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [
+              "heading21"
+            ],
+            "kinds": [
+              "栏目标题",
+              "例题"
+            ],
+            "description": "板块二　勾股定理的逆定理及相应原题。"
+          },
+          {
+            "page": 22,
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 6、例 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 23,
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": [
+              "heading23"
+            ],
+            "kinds": [
+              "栏目标题",
+              "例题"
+            ],
+            "description": "板块三　勾股定理的应用及相应原题。"
+          },
+          {
+            "page": 24,
+            "question_ids": [
+              "h10"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 10在本页的题目、小问与配图。"
+          },
+          {
+            "page": 25,
+            "question_ids": [
+              "h11",
+              "h12",
+              "h13"
+            ],
+            "content_ids": [
+              "heading25"
+            ],
+            "kinds": [
+              "栏目标题",
+              "思维拓展",
+              "例题"
+            ],
+            "description": "思维拓展训练及相应原题。"
+          },
+          {
+            "page": 26,
+            "question_ids": [
+              "h14",
+              "h15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 4、拓展 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 27,
+            "question_ids": [
+              "h16"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 6在本页的题目、小问与配图。"
+          },
+          {
+            "page": 28,
+            "question_ids": [],
+            "content_ids": [
+              "reading28"
+            ],
+            "kinds": [
+              "阅读"
+            ],
+            "description": "费尔马（Fermat）大定理。"
+          },
+          {
+            "page": 29,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 16,
+        "last_page": 21,
+        "pages": [
+          {
+            "page": 16,
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ],
+            "kinds": [
+              "题扉"
+            ],
+            "description": "练习册本讲题扉。"
+          },
+          {
+            "page": 17,
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2、习题 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 18,
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 4、习题 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 19,
+            "question_ids": [
+              "w06",
+              "w07",
+              "w08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 6、习题 7、习题 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 20,
+            "question_ids": [
+              "w09",
+              "w10",
+              "w11"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 21,
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14",
+              "w15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5、练习 6、练习 7在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "从直角解边到折线最小值",
+      "motivation": "从盒内最长杆、折纸与例 8 的根式和归纳长度计算。",
+      "derivation": "已知两直角边，斜边平方是二者平方和。已知斜边和一条直角边，用减法求另一边。折线可以将每段写成有向位移，长度下界是合向量的长度，等号需要各段同向。",
+      "example": "例：给定 $x+y=9$、$x,y>0$，$\\sqrt{x^2+1}+\\sqrt{y^2+4}\\ge\\sqrt{9^2+3^2}=3\\sqrt{10}$。等号对应 $x:y=1:2$，取 $x=3,y=6$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "勾股定理的逆用与参数检查",
+      "motivation": "从例 5 和平方关系找出是否有直角及角型。",
+      "derivation": "对正边长先满足严格三角不等式，再在最大边 $c$ 与两小边 $a,b$ 之间检验平方。$a^2+b^2=c^2$ 可判直角；平方差的正负用余弦定理解释。含参数时考虑候选斜边变化。",
+      "example": "例：$6,8,10$ 满足 $6+8>10$，且 $6^2+8^2=100=10^2$，所以是以 $10$ 为斜边的直角三角形。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "面积、射影和中线的勾股推式",
+      "motivation": "从两个面积拼图推广到平分、垂足与三边求面积。",
+      "derivation": "直角三角形的平方关系既可用高分割，也可用相似比例形成射影等式。垂足分斜边为 $u,v$ 时，高平方为 $uv$。对一般三角形，作向底边的有向投影并写两个勾股等式，消元后计算高。",
+      "example": "例：斜边被高分成 $2,8$ 两段，高由射影定理得 $\\sqrt{2\\cdot8}=4$。斜边为 $10$，以其为底可算面积 $10\\cdot4/2=20$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 两种面积拼图与基本应用",
+      "stem": "（1）图 1 和图 2 中的三角形都是直角三角形，四边形都是正方形，利用图 1 或图 2 两个图形中的有关面积等量关系都能证明数学中一个十分著名的定理。这个定理称为____，该定理的结论其数学表达是____。其中图 1 是中国数学史上有名的____（数学家的名字）弦图，又叫勾股圆方图。请简单写出两个图的证明过程。图 1 的外方形边长为斜边 $c$，图 2 的外方形边长为 $a+b$。\n（2）直角三角形中，两条边长分别为 $3$ 和 $4$，另一条边长为____。\n（3）直角三角形中，两直角边为 $a,b$，斜边为 $c$，斜边上的高为 $h$，则 $ab$ 与 $ch$ 的大小关系为____。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "把一个大正方形的面积写成四个三角形与中间正方形的面积和。",
+      "level2_hint": "第（2）问未指定 $4$ 是直角边，须分情况。",
+      "level3_solution": "（1）设两直角边 $a,b$，斜边 $c$。图 1 每个内角由两直角三角形锐角互余确定，中央正方形边长 $|b-a|$。分割外方形得 $c^2=4(ab/2)+(b-a)^2=a^2+b^2$。图 2 的四个三角形在中央围成边长 $c$ 的直角四边形（同样由互余可证），则 $(a+b)^2=4(ab/2)+c^2$，移项得同式。赵爽弦图对应图 1；等腰直角时中央小正方形边长可为零，面积等式仍成立。\n（2）若 $3,4$ 均为直角边，则斜边 $5$；若 $4$ 为斜边，则另一直角边 $\\sqrt{4^2-3^2}=\\sqrt7$。较短的 $3$ 不可能作斜边。\n（3）将面积分别表示为 $ab/2$、$ch/2$，相等即得。",
+      "answer": "（1）三空依次为勾股定理、$a^2+b^2=c^2$、赵爽。两图证明见解析。\n（2）$5$ 或 $\\sqrt7$。\n（3）$ab=ch$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 18 页",
+      "image_path": "./assets/images/vol4a/lec02/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 《几何原本》的三个正方形证明",
+      "stem": "勾股证明的方法成百上千种，其中《几何原本》中的证法非常经典，是在一个我们非常熟悉的几何图形中实现的（如图所示）。同学们，如果直角三角形 $ABC$ 的三边长为 $a,b,c$（$c$ 为斜边），试利用此图证明 $a^2+b^2=c^2$。图中 $ABHF,ACED,CBNM$ 是分别作在三边外侧的正方形，$BC=a,AC=b,AB=c$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "将斜边上的正方形分成两个矩形。",
+      "level2_hint": "连接 $BD,FC$，比较 $\\triangle BAD$ 与 $\\triangle FAC$ 的面积。",
+      "level3_solution": "过 $C$ 作 $AB$ 的垂线，交 $AB$ 于 $K$、交 $FH$ 于 $L$，则斜边正方形被分成矩形 $AKLF$ 和 $KBHL$。先连接 $BD,FC$。因 $BA=FA,AD=AC$，且 $\\angle BAD=\\angle FAC$（均为 $90^\\circ+\\angle BAC$），两三角形 $\\triangle BAD,\\triangle FAC$ 全等。$B,C,E$ 共线且 $CE\\parallel AD$，所以 $\\triangle BAD$ 面积为正方形 $ACED$ 面积的一半；$\\triangle FAC$ 以 $AF$ 为底，到 $AF$ 的高是 $AK$，所以面积是矩形 $AKLF$ 的一半。故 $S_{AKLF}=b^2$。同理连接 $AN,HC$，$\\triangle ABN\\cong\\triangle HBC$；$A,C,M$ 共线且 $CM\\parallel BN$，由同样的底高关系得 $S_{KBHL}=a^2$。相加得斜边正方形面积 $c^2=a^2+b^2$。",
+      "answer": "$a^2+b^2=c^2$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 19 页",
+      "image_path": "./assets/images/vol4a/lec02/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 垂足位置和等长梯子",
+      "stem": "（1）已知 $\\triangle ABC$ 中 $AB=13,AC=15$，高 $AD=12$，则 $BC$ 的长为____。\n（2）如图，梯子 $AB$ 斜靠在墙面上，$AC\\perp BC$，$AC=BC$，当梯子的顶端 $A$ 沿 $AC$ 方向下滑 $x$ 米时，梯足 $B$ 沿 $CB$ 方向滑动 $y$ 米，则 $x$ 与 $y$ 的大小关系是（　）。A. $x=y$　B. $x>y$　C. $x<y$　D. 不确定。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "高的垂足可以在三角形底边外部。",
+      "level2_hint": "梯子两次的长度相等，将两个平方和作差。",
+      "level3_solution": "（1）由勾股定理 $BD=\\sqrt{13^2-12^2}=5$、$CD=\\sqrt{15^2-12^2}=9$。$D$ 在线段 $BC$ 内时，$BC=BD+CD=14$；$D$ 在其延长线上且 $B,C$ 同侧时，$BC=CD-BD=4$。两种点序都能实现。\n（2）令原直角边长为 $s$，滑动后为 $s-x,s+y$。等长式 $(s-x)^2+(s+y)^2=2s^2$ 给 $2s(x-y)=x^2+y^2$。真实下滑时右边严格大于零，故 $x>y$。",
+      "answer": "（1）$14$ 或 $4$。\n（2）B。",
+      "related_ids": [
+        "v01",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 19 页",
+      "image_path": "./assets/images/vol4a/lec02/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 空间对角线、连续放大与折叠",
+      "stem": "（1）如图，将一根 $25$ cm 长的细木棒放入长、宽、高分别为 $8$ cm、$6$ cm 和 $10\\sqrt3$ cm 的长方体无盖盒子中，求细木棒露在盒外面的最短长度是多少。\n（2）已知 $\\triangle ABC$ 是直角边长为 $1$ 的等腰直角三角形，以 $\\mathrm{Rt}\\triangle ABC$ 的斜边 $AC$ 为直角边，画第二个等腰 $\\mathrm{Rt}\\triangle ACD$，再以 $\\mathrm{Rt}\\triangle ACD$ 的斜边 $AD$ 为直角边，画第三个等腰 $\\mathrm{Rt}\\triangle ADE,\\ldots$，依此类推，第 $n$ 个等腰直角三角形的斜边长是____。\n（3）已知如图所示，折叠长方形的一边 $AD$，使点 $D$ 落在 $BC$ 边的点 $F$ 处。如果 $AB=8$ cm，$BC=10$ cm，求 $EC$ 的长。图中折痕为 $AE$，$E$ 在 $CD$ 上。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "立体题先沿底面求对角线；折叠题记录所有位置不变的点。",
+      "level2_hint": "等腰直角三角形的斜边与直角边之比恒定；第三问用 $ED=EF$。",
+      "level3_solution": "（1）底面对角线长 $\\sqrt{8^2+6^2}=10$。盒内两点在水平和平面垂直方向的最大分离分别为 $10$ 和 $10\\sqrt3$，同时可在一对相对顶点达到，所以盒内最长线段是 $\\sqrt{10^2+(10\\sqrt3)^2}=20$ cm。棍从底面一角斜伸到上口对角可取到，外露为 $25-20=5$ cm。\n（2）斜边每步是当前直角边的 $\\sqrt2$ 倍，从 $1$ 开始第 $n$ 个为 $(\\sqrt2)^n$。\n（3）因 $A,E$ 在折痕上，$AF=AD=10$、$EF=ED$。在直角 $\\triangle ABF$ 中 $BF=\\sqrt{10^2-8^2}=6$，故 $FC=4$。设 $EC=t$，则 $ED=8-t$；$\\triangle ECF$ 给 $(8-t)^2=t^2+4^2$，解得 $t=3$，符合点在线段上的条件。",
+      "answer": "（1）$5$ cm。\n（2）$(\\sqrt2)^n$。\n（3）$3$ cm。",
+      "related_ids": [
+        "v01",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4a/lec02/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 比例、连续整数和通用勾股数组",
+      "stem": "（1）如果把直角三角形的两条直角边同时扩大到原来的 $2$ 倍，那么斜边扩大到原来的（　）。A. $1$ 倍　B. $2$ 倍　C. $3$ 倍　D. $4$ 倍。\n（2）若一个直角三角形三边的长分别是三个连续的自然数，则这个三角形的周长为____。\n（3）下面几组数：① $7,8,9$；② $12,9,15$；③ $m^2+n^2,m^2-n^2,2mn$（$m,n$ 均为正整数，$m>n$）；④ $a^2,a^2+1,a^2+2$。其中能组成直角三角形的三边长的是（　）。A. ①②　B. ②③　C. ①③　D. ③④。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "识别最长边，先验证两个平方和是否等于它的平方。",
+      "level2_hint": "第（3）问区分恒成立的数组与只有特殊参数能成立的数组。",
+      "level3_solution": "（1）新斜边平方为 $(2a)^2+(2b)^2=4c^2$，取正平方根得 $2c$。\n（2）设三边为 $n,n+1,n+2$，勾股等式化为 $(n-3)(n+1)=0$，只取 $n=3$，周长为 $12$。\n（3）① $49+64\\ne81$；② $12^2+9^2=15^2$；③ $(m^2-n^2)^2+(2mn)^2=(m^2+n^2)^2$，各边为正。④设 $u=a^2$，勾股式 $u^2+(u+1)^2=(u+2)^2$ 只在 $u=3$ 或 $-1$ 成立，此处仅 $u=3$ 可取，④并非恒成立，所以按选项取 B。\n编校说明：原文未给④的参数范围，若“能”理解为存在某个参数，则②③④都能，原选项没有这一组合。",
+      "answer": "（1）B。\n（2）$12$。\n（3）按各组恒成立选 B；④在 $a^2=3$ 时也能组成。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4a/lec02/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 分割四边形并求两个直角面积",
+      "stem": "已知如图，四边形 $ABCD$ 中，$AB=3$ cm，$AD=4$ cm，$BC=13$ cm，$CD=12$ cm，且 $\\angle A=90^\\circ$，求四边形 $ABCD$ 的面积。图中 $A,C$ 在对角线 $BD$ 两侧。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "连接 $BD$，由一个直角求对角线。",
+      "level2_hint": "比较 $\\triangle BCD$ 三边的平方。",
+      "level3_solution": "连接 $BD$，在 $\\triangle ABD$ 中得 $BD=\\sqrt{3^2+4^2}=5$ cm。另一个三角形中 $5^2+12^2=13^2$，故 $\\triangle BCD$ 在 $D$ 处直角。两个三角形在 $BD$ 两侧，面积相加为 $\\frac12\\cdot3\\cdot4+\\frac12\\cdot5\\cdot12=6+30=36$ 平方厘米。",
+      "answer": "$36$ 平方厘米。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 22 页",
+      "image_path": "./assets/images/vol4a/lec02/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 倍长中线构造直角",
+      "stem": "在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$AB=\\sqrt2,AD=\\sqrt6,AC=\\sqrt{26}$，求证 $\\angle ADB=30^\\circ$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "将中线延长到原长度的两倍。",
+      "level2_hint": "由两条对角线互相平分得到平行四边形，搬移一条边的长度。",
+      "level3_solution": "延长 $AD$ 至 $E$ 使 $DE=AD$。因 $BD=DC$，四边形 $ABEC$ 的两对角线互相平分，故是平行四边形，$BE=AC=\\sqrt{26}$。在 $\\triangle ABE$ 中 $AB^2+AE^2=2+24=26=BE^2$，所以 $AB\\perp AE$。在直角 $\\triangle ABD$ 中 $BD=\\sqrt{2+6}=\\sqrt8$，而 $AB=BD/2$，故$\\angle ADB$ 为对着半斜边的 $30^\\circ$ 锐角。",
+      "answer": "$\\angle ADB=30^\\circ$。",
+      "related_ids": [
+        "v02",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 22 页",
+      "image_path": "./assets/images/vol4a/lec02/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两个根式的折线最短路",
+      "stem": "若 $x>0,y>0$ 且 $x+y=12$，求 $\\sqrt{x^2+4}+\\sqrt{y^2+9}$ 的最小值。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "把两个根式看成两段有水平和竖直分量的斜线。",
+      "level2_hint": "位移合向量是 $(12,5)$，何时两根向量同向？",
+      "level3_solution": "将两段视为向量 $(x,2)$ 与 $(y,3)$ 的长度。由折线长度不小于端点直线段，所求不小于 $\\sqrt{(x+y)^2+(2+3)^2}=13$。等号恰在两个向量同向，即 $x/2=y/3$。结合 $x+y=12$ 得 $x=24/5,y=36/5$，均为正，所以下界能够达到。",
+      "answer": "最小值为 $13$，在 $(x,y)=(24/5,36/5)$ 时取得。",
+      "related_ids": [
+        "v01",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 23 页",
+      "image_path": "./assets/images/vol4a/lec02/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 由三边反求高度和根式比较",
+      "stem": "（1）求三边长为 $\\sqrt{10},\\sqrt{29},\\sqrt{61}$ 的三角形的面积。\n（2）比较大小：$\\sqrt5+2\\sqrt{10}+\\sqrt{13}$ ____ $8\\sqrt2$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "第一问用勾股定理求水平投影；第二问可分别估计各根式。",
+      "level2_hint": "对于正数 $p,q$，$\\sqrt{p^2+q^2}\\ge(p+q)/\\sqrt2$。",
+      "level3_solution": "（1）以 $\\sqrt{10}$ 为底，设相邻 $\\sqrt{29}$ 边在底方向的有向投影为 $t$、高为 $h$。由 $t^2+h^2=29$ 和 $(\\sqrt{10}-t)^2+h^2=61$，相减得 $t=-11/\\sqrt{10}$，于是 $h=13/\\sqrt{10}$，面积 $\\sqrt{10}\\,h/2=13/2$。负投影说明垂足在延长线上。\n（2）由 $(p-q)^2\\ge0$，得 $\\sqrt{p^2+q^2}\\ge(p+q)/\\sqrt2$。用 $(p,q)=(1,2),(1,3),(2,3)$ 分别估计三个根式，各组均不相等，故左边严格大于 $(3+2\\cdot4+5)/\\sqrt2=8\\sqrt2$。",
+      "answer": "（1）$\\frac{13}{2}$。\n（2）$>$。",
+      "related_ids": [
+        "v01",
+        "w04"
+      ],
+      "source_ref": "讲义 · 经典例题 9 · PDF 第 23 页",
+      "image_path": "./assets/images/vol4a/lec02/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 钝角和锐角三角形统一求高",
+      "stem": "（1）已知钝角三角形的三边为 $2,3,4$，求该三角形的面积。图中 $AB=3,AC=2,BC=4$。\n（2）已知锐角三角形的三边为 $5,7,8$，求该三角形的面积。图中 $AB=5,AC=7,BC=8$。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "以最长边为底，将相邻两侧分别写成两个直角三角形。",
+      "level2_hint": "两个勾股等式相减可以先求垂足的横坐标。",
+      "level3_solution": "（1）令 $B=(0,0),C=(4,0),A=(t,h)$，取 $h>0$。由 $t^2+h^2=9$、$(4-t)^2+h^2=4$ 相减得 $t=21/8$，故 $h=\\sqrt{9-(21/8)^2}=3\\sqrt{15}/8$。面积是 $4h/2$。\n（2）同样令底两端横坐标为 $0,8$，顶点为 $(t,h)$。由 $t^2+h^2=25,(8-t)^2+h^2=49$，得 $t=5/2$，$h=5\\sqrt3/2$，代入 $8h/2$ 得 $10\\sqrt3$。",
+      "answer": "（1）$\\frac{3\\sqrt{15}}4$。\n（2）$10\\sqrt3$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 经典例题 10 · PDF 第 24 页",
+      "image_path": "./assets/images/vol4a/lec02/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 三个根式相加的不等式",
+      "stem": "已知 $a,b,c$ 均为正实数，求证 $\\sqrt{a^2+b^2}+\\sqrt{b^2+c^2}+\\sqrt{c^2+a^2}\\ge\\sqrt2(a+b+c)$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "比较每个根式与所对应两正数的算术平均。",
+      "level2_hint": "由 $(a-b)^2\\ge0$ 开始，轮换三次。",
+      "level3_solution": "由 $(a-b)^2\\ge0$ 有 $2(a^2+b^2)\\ge (a+b)^2$，因两边开平方都非负，得 $\\sqrt{a^2+b^2}\\ge(a+b)/\\sqrt2$。对 $(b,c),(c,a)$ 同理，三式相加即可得到结论。三式都取等要求三个数同时相等。",
+      "answer": "不等式成立，当且仅当 $a=b=c$ 时取等号。",
+      "related_ids": [
+        "v01",
+        "w04"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 25 页",
+      "image_path": "./assets/images/vol4a/lec02/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 用三个坐标点构造指定三边",
+      "stem": "已知 $a,b$ 是正数，求以 $\\sqrt{a^2+b^2},\\sqrt{a^2+4b^2},\\sqrt{4a^2+b^2}$ 为边的三角形的面积。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "每个根式可以看作两个横纵坐标之差的平方和。",
+      "level2_hint": "取 $O=(0,0)$，尝试让另外两个顶点的横坐标互为相反数。",
+      "level3_solution": "取 $O=(0,0),P=(a,b),Q=(-a,2b)$。则 $OP^2=a^2+b^2$、$OQ^2=a^2+4b^2$、$PQ^2=(2a)^2+b^2$，恰是所给三边的平方。由坐标面积公式，$2S=|a\\cdot2b-b(-a)|=3ab>0$，构成非退化三角形，面积为 $3ab/2$。",
+      "answer": "$\\frac32ab$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 25 页",
+      "image_path": "./assets/images/vol4a/lec02/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 海伦—秦九韶公式的有向投影证明",
+      "stem": "海伦—秦九韶公式。已知 $\\triangle ABC$ 三个顶点的对边为 $a,b,c$。求证三角形的面积为 $S=\\sqrt{p(p-a)(p-b)(p-c)}$，其中 $p=(a+b+c)/2$ 为 $\\triangle ABC$ 的半周长。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "用一个坐标式同时处理垂足在底边内或外。",
+      "level2_hint": "先用两个勾股关系消去投影，最后把平方差分成四个线性因子。",
+      "level3_solution": "令 $B=(0,0),C=(a,0),A=(t,h)$，取 $h>0$，$t$ 允许为负。由 $c^2=t^2+h^2,b^2=(a-t)^2+h^2$ 得 $2at=a^2+c^2-b^2$。又 $S=ah/2$，所以 $16S^2=4a^2c^2-(a^2+c^2-b^2)^2$。分成 $((a+c)^2-b^2)(b^2-(a-c)^2)$，再分成 $(a+b+c)(a+c-b)(b+c-a)(a+b-c)$，即 $16p(p-a)(p-b)(p-c)$。因为各因子由三角不等式均为正，取正平方根得公式。",
+      "answer": "$S=\\sqrt{p(p-a)(p-b)(p-c)}$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 25 页",
+      "image_path": "./assets/images/vol4a/lec02/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 直角三角形的射影定理",
+      "stem": "射影定理：如图，已知 $\\mathrm{Rt}\\triangle ABC,\\angle ACB=90^\\circ$，$CD\\perp AB$ 于点 $D$。求证 $AC^2=AD\\cdot AB,BC^2=BD\\cdot BA,CD^2=AD\\cdot BD$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "斜边上的高把大三角形分成两个相似的小三角形。",
+      "level2_hint": "从对应的直角和一个锐角出发，列出三条相似比例。",
+      "level3_solution": "$\\triangle ACD\\sim\\triangle ABC$，由 $\\angle A$ 公共及直角对应，得 $AD/AC=AC/AB$。同理 $\\triangle CBD\\sim\\triangle ABC$，得 $BD/BC=BC/BA$。两小三角形也相似，$\\triangle ACD\\sim\\triangle CBD$，故 $AD/CD=CD/BD$。各式交叉相乘就是要证的三个等式。",
+      "answer": "$AC^2=AD\\cdot AB,\\ BC^2=BD\\cdot BA,\\ CD^2=AD\\cdot BD$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 26 页",
+      "image_path": "./assets/images/vol4a/lec02/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 5 · 斯特瓦尔特定理的消项证明",
+      "stem": "Stewart（斯特瓦尔特／斯台沃特）定理：如图，设 $P$ 为 $\\triangle ABC$ 的 $BC$ 边上任一点 $P\\ne B,P\\ne C$。求证 $AB^2\\cdot CP+AC^2\\cdot BP=AP^2\\cdot BC+BC\\cdot BP\\cdot CP$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "以 $P$ 为坐标原点，使 $B,C$ 分别在横轴两侧。",
+      "level2_hint": "左边按 $CP,BP$ 加权后，含 $A$ 横坐标一次项的系数会抵消。",
+      "level3_solution": "令 $m=BP,n=CP$，取 $P=(0,0),B=(-m,0),C=(n,0),A=(u,v)$。左边等于 $n((u+m)^2+v^2)+m((u-n)^2+v^2)$。展开后 $2umn$ 与 $-2umn$ 抵消，剩下 $(m+n)(u^2+v^2)+(m+n)mn$。由于 $u^2+v^2=AP^2$、$m+n=BC$，这正是右式。",
+      "answer": "$AB^2\\cdot CP+AC^2\\cdot BP=AP^2\\cdot BC+BC\\cdot BP\\cdot CP$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 26 页",
+      "image_path": "./assets/images/vol4a/lec02/h15.webp"
+    },
+    {
+      "id": "h16",
+      "title": "拓展 6 · 中线、角平分线及等腰的斯特瓦尔特推式",
+      "stem": "Stewart 定理的推广。\n（1）中线长公式：设 $AP$ 为 $\\triangle ABC$ 的 $BC$ 边上中线。求证 $AP^2=\\frac12 AB^2+\\frac12 AC^2-\\frac14 BC^2$。\n（2）角平分线长公式：设 $AP$ 为 $\\triangle ABC$ 的 $\\angle A$ 的角平分线。求证 $AP^2=AB\\cdot AC-BP\\cdot PC$。\n（3）设 $P$ 为等腰 $\\triangle ABC$ 的底边 $BC$ 的任一点。求证 $AP^2=AB^2-BP\\cdot CP$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "分别用中点比例、角平分线定理、腰长相等简化一个基本等式。",
+      "level2_hint": "先将斯特瓦尔特等式两边除以 $BC>0$。",
+      "level3_solution": "斯特瓦尔特定理给 $AP^2+BP\\cdot CP=(AB^2\\cdot CP+AC^2\\cdot BP)/BC$。\n（1）$BP=CP=BC/2$，代入右侧得平方和的一半，再减去 $BC^2/4$。\n（2）由内角平分线定理 $BP:CP=AB:AC$，设 $BP=kAB,CP=kAC$（$k>0$）。右侧化为 $(kAB^2AC+kAC^2AB)/(kAB+kAC)=AB\\cdot AC$，移项即得。\n（3）因 $AB^2=AC^2$，右侧化为 $AB^2(BP+CP)/BC=AB^2$。若 $P$ 为端点，乘积为零，$AP$ 等于一腰，仍成立。",
+      "answer": "（1）$AP^2=\\frac12 AB^2+\\frac12 AC^2-\\frac14 BC^2$。\n（2）$AP^2=AB\\cdot AC-BP\\cdot PC$。\n（3）$AP^2=AB^2-BP\\cdot CP$。",
+      "related_ids": [
+        "v03",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 6 · PDF 第 27 页",
+      "image_path": "./assets/images/vol4a/lec02/h16.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 相邻整数的平方差产生勾股数",
+      "stem": "已知 $a,b,c$ 是三角形的三边长，$a=2n^2+2n,b=2n+1,c=2n^2+2n+1$（$n$ 为大于 $1$ 的自然数），试说明 $\\triangle ABC$ 为直角三角形。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "$c$ 比 $a$ 恰好多 $1$。",
+      "level2_hint": "比较 $c^2-a^2$ 与 $b^2$。",
+      "level3_solution": "$c=a+1$，故 $c^2-a^2=(c-a)(c+a)=2a+1=4n^2+4n+1=(2n+1)^2=b^2$。题设已保证正边长并组成三角形，所以由勾股定理逆定理，该三角形是直角三角形，$c$ 是斜边。",
+      "answer": "$\\triangle ABC$ 为直角三角形，$c$ 为斜边。",
+      "related_ids": [
+        "v02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 17 页",
+      "image_path": "./assets/images/vol4a/lec02/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 大、小正方形和斜边高",
+      "stem": "（1）如图，若大正方形的面积是 $13$，小正方形的面积为 $1$，短直角边为 $a$，长直角边为 $b$，则 $a^3+b^4$ 的值等于（　）。A. $17$　B. $43$　C. $89$　D. $145$。图中四个全等直角三角形围住小正方形。\n（2）直角三角形两直角边边长为 $3$ 和 $4$，则斜边上的高长为____。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "中央小正方形的边长是两直角边的差。",
+      "level2_hint": "把 $b-a=1$ 和 $a^2+b^2=13$ 联立。",
+      "level3_solution": "（1）图中 $b-a=\\sqrt1=1$，外正方形边是斜边，故 $a^2+b^2=13$。代入 $b=a+1$ 得 $a^2+a-6=0$，正边长只取 $a=2$，所以 $b=3$，$a^3+b^4=8+81=89$。\n（2）斜边长 $\\sqrt{3^2+4^2}=5$。用面积关系 $5h=3\\cdot4$ 得高为 $12/5$。",
+      "answer": "（1）C，$89$。\n（2）$\\frac{12}{5}$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 17 页",
+      "image_path": "./assets/images/vol4a/lec02/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 逐层传递正方形的面积",
+      "stem": "如图，所有的四边形都是正方形，所有的三角形都是直角三角形，其中最大的正方形的边长为 $7$ cm，则正方形 $A,B,C,D$ 的面积之和为____ $\\mathrm{cm}^2$。图中两个中间正方形为大正方形上方直角三角形的两直角边上的正方形。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "勾股定理等价于哪个正方形面积等于另外两个的和？",
+      "level2_hint": "从标号 $A,B,C,D$ 的最外层往内合并。",
+      "level3_solution": "左上的直角三角形给出中间左方的正方形面积为 $S_A+S_B$；右上的给出中间右方的面积为 $S_C+S_D$。底下最大的正方形在第三个直角三角形的斜边上，面积等于两中间正方形面积之和。因此所求为 $7^2=49$ 平方厘米。",
+      "answer": "$49$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 17 页",
+      "image_path": "./assets/images/vol4a/lec02/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 三种折叠中的等距与高",
+      "stem": "（1）把图 1 的矩形纸片 $ABCD$ 折叠，$B,C$ 两点恰好重合落在 $AD$ 边上的点 $P$ 处（如图 2）。已知 $\\angle MPN=90^\\circ,PM=5,PN=12$，那么矩形纸片 $ABCD$ 的面积为____。图中 $M,N$ 是原边 $BC$ 上未动的点。\n（2）如图，已知矩形 $ABCD$ 沿直线 $BD$ 折叠，使点 $C$ 落在 $C'$ 处，$BC$ 交 $AD$ 于 $E$，$AD=16,AB=8$，求 $DE$ 的长。\n（3）如图，矩形 $ABCD$ 的长 $AD=9$ cm，宽 $AB=3$ cm，将它折叠，使点 $D$ 与点 $B$ 重合，求折叠后 $BE$ 的长和折痕 $EF$ 的长分别是（　）。A. $5$ cm，$\\sqrt{10}$ cm　B. $5$ cm，$3$ cm　C. $6$ cm，$\\sqrt{10}$ cm　D. $5$ cm，$4$ cm。图中 $E,F$ 分别在 $AD,BC$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "折痕上的点到原顶点和折后顶点的距离一样。",
+      "level2_hint": "第一问用 $MN$ 作直角三角形斜边并求高；第三问对两端各列一个等距方程。",
+      "level3_solution": "（1）$BM=PM=5,CN=PN=12$，且 $MN=\\sqrt{5^2+12^2}=13$。原 $BC=5+13+12=30$。因为 $P$ 在原 $AD$ 上，矩形的高是 $P$ 到 $MN$ 的距离，用 $\\triangle PMN$ 面积两式得高 $5\\cdot12/13=60/13$。相乘得 $1800/13$。\n（2）折射给 $\\angle EBD=\\angle DBC$，平行给 $\\angle DBC=\\angle BDE$，所以 $BE=DE$。设 $DE=t$，则 $AE=16-t$，$\\triangle ABE$ 给 $t^2=8^2+(16-t)^2$，解得 $10$。\n（3）取 $B=(0,0),A=(0,3),D=(9,3)$。设 $E=(e,3),F=(f,0)$。$EB=ED$ 给 $e^2+9=(9-e)^2$，所以 $e=4,BE=5$。$FB=FD$ 给 $f^2=(9-f)^2+9$，所以 $f=5$。两端横差 $1$、竖差 $3$，$EF=\\sqrt{10}$。\n编校说明：（2）原文的“$BC$ 交 $AD$”按折后的 $BC'$ 理解，原来的 $BC$ 与 $AD$ 平行。",
+      "answer": "（1）$\\frac{1800}{13}$。\n（2）$10$。\n（3）A。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 18 页",
+      "image_path": "./assets/images/vol4a/lec02/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 把根式不等式解释为三角不等式",
+      "stem": "设 $a,b,c,d$ 都是正数，求证 $\\sqrt{a^2+c^2+d^2+2cd}+\\sqrt{b^2+c^2}>\\sqrt{a^2+b^2+d^2+2ab}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "先识别根号中隐藏的完全平方。",
+      "level2_hint": "找两个横向都为正、纵向符号相反的向量，使合向量恰好对应右边。",
+      "level3_solution": "左边第一项等于向量 $(a,c+d)$ 的长度，第二项等于 $(b,-c)$ 的长度，两向量的和是 $(a+b,d)$，其长度正是右边。两个原向量横分量都正而纵分量异号，不能同向，故由严格三角不等式，两段长度和大于合向量长度。",
+      "answer": "严格不等式成立。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 18 页",
+      "image_path": "./assets/images/vol4a/lec02/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 构造三个根式边长并求面积",
+      "stem": "已知 $a,b,c,d$ 是正数，试证：存在以 $\\sqrt{b^2+c^2},\\sqrt{a^2+(c+d)^2},\\sqrt{(a+b)^2+d^2}$ 为三条边的三角形，并求这个三角形的面积。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "用三个点坐标配出所需的横、纵差。",
+      "level2_hint": "从原点依次沿 $(b,-c)$ 和 $(a,c+d)$ 走，两步的总位移是多少？",
+      "level3_solution": "取 $O=(0,0),P=(b,-c),Q=(a+b,d)$。三边向量为 $(b,-c),(a,c+d),(a+b,d)$，相应长度就是所给三个根式。前两向量的行列式为 $b(c+d)+ac=ac+bc+bd>0$，说明三点不共线且三角形确实存在。其面积等于行列式绝对值的一半。",
+      "answer": "存在，面积为 $\\frac12(ac+bc+bd)$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 19 页",
+      "image_path": "./assets/images/vol4a/lec02/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "习题 7 · 凹四边形用大、小直角三角形相减",
+      "stem": "如图所示的一块四边形地 $\\mathrm{Rt}\\triangle ABC$，已知 $AD=12$ m，$CD=9$ m，$\\angle ADC=90^\\circ,AB=39$ m，$BC=36$ m，求这块地的面积。图中凹四边形按 $A,D,C,B$ 依次连接。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "先算出凹口的跨边 $AC$。",
+      "level2_hint": "检查大三角形是否直角，然后减去凹进去的小三角形。",
+      "level3_solution": "在 $\\triangle ADC$ 中，$AC=\\sqrt{12^2+9^2}=15$ m。因为 $15^2+36^2=39^2$，所以 $\\triangle ABC$ 在 $C$ 处直角，面积为 $15\\cdot36/2=270$。按图从中减去 $\\triangle ADC$ 的面积 $12\\cdot9/2=54$，得到 $216$ 平方米。\n编校说明：原文把“四边形地”和“$\\mathrm{Rt}\\triangle ABC$”连写。实际求阴凹边界 $A,D,C,B$ 围起的四边形，而非整个 $\\triangle ABC$。",
+      "answer": "$216$ 平方米。",
+      "related_ids": [
+        "v02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 7 · PDF 第 19 页",
+      "image_path": "./assets/images/vol4a/lec02/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "习题 8 · 正方形内的三条斜线逆判直角",
+      "stem": "如图，$E,F$ 分别是正方形 $ABCD$ 中 $BC$ 和 $CD$ 边上的点，且 $AB=4$，$CE=\\frac14BC$，$F$ 为 $CD$ 的中点。连接 $AF,AE$，问 $\\triangle AEF$ 是什么三角形？请说明理由。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "分别给 $AE,AF,EF$ 找一个直角三角形。",
+      "level2_hint": "只需计算三条边的平方，不必开根。",
+      "level3_solution": "正方形边长 $4$，所以 $CE=1,BE=3,DF=CF=2$。由各个直角三角形，$AE^2=4^2+3^2=25$，$AF^2=4^2+2^2=20$，$EF^2=1^2+2^2=5$。最后 $20+5=25$，由勾股定理的逆定理，$AF\\perp EF$。",
+      "answer": "$\\triangle AEF$ 在 $F$ 点为直角。",
+      "related_ids": [
+        "v02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 8 · PDF 第 19 页",
+      "image_path": "./assets/images/vol4a/lec02/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 1 · 直角三角形两条中线的平方和",
+      "stem": "如图，若 $\\mathrm{Rt}\\triangle ABC$ 两直角边上的中线分别为 $AE$ 和 $BD$，则 $AE^2+BD^2$ 与 $AB^2$ 的比值为（　）。A. $\\frac34$　B. $1$　C. $\\frac54$　D. $\\frac32$。图中 $\\angle C=90^\\circ$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "把中点产生的两个半边都写出。",
+      "level2_hint": "分别对 $\\triangle ACE$ 和 $\\triangle BCD$ 用勾股。",
+      "level3_solution": "令 $AC=a,BC=b$。因为 $CE=b/2,CD=a/2$，得 $AE^2=a^2+b^2/4$、$BD^2=b^2+a^2/4$。相加为 $\\frac54(a^2+b^2)$，而 $AB^2=a^2+b^2>0$，相除得 $5/4$。",
+      "answer": "C，$\\frac54$。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4a/lec02/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 2 · 长方体表面的全局最短线路",
+      "stem": "如图，长方体的长为 $15$，宽为 $10$，高为 $20$，点 $B$ 离点 $C$ 的距离为 $5$。一只蚂蚁如果要沿着长方体的表面从点 $A$ 爬到点 $B$，需要爬行的最短距离是（　）。A. $5\\sqrt{21}$　B. $35$　C. $10\\sqrt5+5$　D. $25$。图中 $A$ 在右后下角，$C$ 在右前上角，$B$ 在上前棱上。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "展开最短路"
+      ],
+      "level1_hint": "先展开右面与前面，得到可达路线与长度。",
+      "level2_hint": "还要检查先经过顶面或底面的路，不能凭一张展开图断定最短。",
+      "level3_solution": "沿右面和前面展开，横向跨过 $10+5=15$，高度差 $20$，直线全在两面内，路线长 $25$。只走侧面时，底面周界上的最短横移已是 $15$（另一向是 $35$），所以至少 $25$。若先在底面走到前棱或左棱再离底，已经至少走 $10$，加高度差至少 $20$，不能更短；若从右棱或后棱离底，前段可由 $A$ 到离底点一段同棱直线代替，不增加路程。于是只须检查第一次进入顶面的点 $T$：若在右棱，设它距右前上角为 $y$，两段长度至少为 $\\sqrt{20^2+(10-y)^2}+\\sqrt{5^2+y^2}\\ge\\sqrt{25^2+10^2}>25$。若在后棱或左棱，顶面到 $B$ 已至少 $10$，总长至少 $30$。若在前棱并向 $B$ 的左边，侧面横移已不少于 $15$；若在 $B$ 的右边，设 $TB=t$，侧面横移至少为 $15-t$，加上顶面 $t$，由三角不等式仍至少 $25$。综上最小值为 $25$。",
+      "answer": "D，$25$。",
+      "related_ids": [
+        "w12"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4a/lec02/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 3 · 正方形之外的两种勾股面积关系",
+      "stem": "如图 1，分别以直角三角形 $ABC$ 三边为边向外作三个正方形，其面积分别用 $S_1,S_2,S_3$ 表示，则不难证明 $S_1=S_2+S_3$。图示 $S_1$ 均对应斜边。\n（1）如图 2，分别以直角三角形 $ABC$ 三边为直径向外作三个半圆，其面积分别用 $S_1,S_2,S_3$ 表示，那么三者之间有什么关系？（不必证明）\n（2）如图 3，分别以直角三角形 $ABC$ 三边为边向外作三个正三角形，其面积分别用 $S_1,S_2,S_3$ 表示，请你确定三者关系并加以证明。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "半圆面积和同边长的等边三角形面积各正比于什么？",
+      "level2_hint": "在勾股等式的每一项乘上同一个面积系数。",
+      "level3_solution": "记两直角边为 $a,b$，斜边为 $c$。\n（1）直径为 $s$ 的半圆面积为 $\\pi s^2/8$，将 $c^2=a^2+b^2$ 乘 $\\pi/8$ 即得关系。\n（2）边长 $s$ 的等边三角形高为 $\\sqrt3 s/2$，所以面积为 $\\sqrt3 s^2/4$。三个边的正三角形面积使用相同系数 $\\sqrt3/4$，故勾股等式同乘这个系数仍得 $S_1=S_2+S_3$。",
+      "answer": "（1）$S_1=S_2+S_3$。\n（2）$S_1=S_2+S_3$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 20 页",
+      "image_path": "./assets/images/vol4a/lec02/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 4 · 同一杯壁内外的展开路线",
+      "stem": "如图，圆柱形玻璃杯，高为 $6$ cm，底面周长为 $16$ cm，在杯内离杯底 $2$ cm 的点 $C$ 处有一滴蜂蜜。此时一只蚂蚁正好在杯外壁，离杯上沿 $2$ cm、与蜂蜜相对的点 $A$ 处，则蚂蚁到达蜂蜜的最短距离为____ cm。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "展开最短路"
+      ],
+      "level1_hint": "把杯外壁与内壁沿上沿相接后摊成平面。",
+      "level2_hint": "相对两点的最短周向位移是半个周长。",
+      "level3_solution": "视杯壁厚度可忽略，路线经杯口从外壁进入内壁。沿周向展开，再把内壁关于杯口线翻到外壁的另一侧，得到两个点横向差至少为 $16/2=8$ cm、纵向差为 $2+(6-2)=6$ cm。平面线段最短，其长度为 $\\sqrt{8^2+6^2}=10$ cm，直线与上沿相交，折回杯壁可实现。",
+      "answer": "$10$。",
+      "related_ids": [
+        "w10"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4a/lec02/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 5 · 连续整数边三角形的锐钝角分类",
+      "stem": "$3,4,5$ 是最简单的勾股数，这表明三边长为连续整数的直角三角形是存在的，并且只有一个（为什么？）。由此研究边长为连续整数的三角形。问题：\n（1）边长为连续整数的钝角三角形存在吗？如果存在，有多少个？\n（2）边长为连续整数的锐角三角形存在吗？如果存在，有多少个？",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "先令边长为 $n,n+1,n+2$，筛选合法整数。",
+      "level2_hint": "根据最长边对角最大，用另两边平方和与最长边平方比较。",
+      "level3_solution": "按三角不等式，$n+(n+1)>n+2$ 当且仅当 $n>1$，故 $n\\ge2$。平方差 $n^2+(n+1)^2-(n+2)^2=(n-3)(n+1)$。它等于零仅当 $n=3$，这证明题干的唯一勾股数结论。\n（1）该差小于零时最大角为钝角，合法整数只有 $n=2$，即 $(2,3,4)$。\n（2）该差大于零时最大角也为锐角，整数 $n\\ge4$ 全部满足，因而有无穷多个。",
+      "answer": "直角三角形只有 $(3,4,5)$。\n（1）存在，只有 $(2,3,4)$。\n（2）存在，有无穷多个，即 $n\\ge4$ 时的 $(n,n+1,n+2)$。",
+      "related_ids": [
+        "v02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4a/lec02/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "练习 6 · 三条根式边决定很小的面积",
+      "stem": "求三边长为 $\\sqrt{13},\\sqrt{89},\\sqrt{170}$ 的三角形的面积。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "平方后数值较大，可以用有向投影避免复杂根式乘积。",
+      "level2_hint": "以 $\\sqrt{13}$ 为底，分别用两个勾股式求投影和高。",
+      "level3_solution": "以 $\\sqrt{13}$ 为底，令相邻 $\\sqrt{89}$ 边在底方向的有向投影为 $t$、高为 $h$。由 $t^2+h^2=89,(\\sqrt{13}-t)^2+h^2=170$ 作差得 $t=-34/\\sqrt{13}$，代入得 $h^2=89-34^2/13=1/13$。所以面积 $\\sqrt{13}\\,h/2=1/2$。",
+      "answer": "$\\frac12$。",
+      "related_ids": [
+        "v03",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4a/lec02/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "练习 7 · 直线短于折线的严格不等式",
+      "stem": "$a>0,b>c>0$，求证 $\\sqrt{a^2+c^2}+b-c>\\sqrt{a^2+b^2}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "把 $b-c$ 看成纯竖直的一段。",
+      "level2_hint": "合位移的水平和竖直分量分别是 $a,b$。",
+      "level3_solution": "沿向量 $(a,c)$ 走第一段，再沿 $(0,b-c)$ 走第二段，折线长为 $\\sqrt{a^2+c^2}+b-c$。起点到终点的向量是 $(a,b)$，直线长为 $\\sqrt{a^2+b^2}$。因 $a>0,b-c>0$，两段不共线，三角不等式严格成立。",
+      "answer": "严格不等式成立。",
+      "related_ids": [
+        "v01",
+        "h03"
+      ],
+      "source_ref": "练习册 · 补充练习 7 · PDF 第 21 页",
+      "image_path": "./assets/images/vol4a/lec02/w15.webp"
+    },
+    {
+      "id": "v01",
+      "title": "未知第三边的两种角色",
+      "stem": "直角三角形两条边分别为 $5$ 和 $13$，求第三条边所有可能长度。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "较大的一条已知边可能是斜边，也可能是直角边。",
+      "level2_hint": "分别对平方和与平方差开正根。",
+      "level3_solution": "若 $13$ 为斜边，另一直角边为 $\\sqrt{13^2-5^2}=12$。若 $5$ 与 $13$ 都是直角边，斜边为 $\\sqrt{13^2+5^2}=\\sqrt{194}$。较短边 $5$ 不可能是斜边，两组所得长度都构成非退化直角三角形。",
+      "answer": "$12$ 或 $\\sqrt{194}$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "把参数平方转化为已知整数边",
+      "stem": "三角形的三边长为 $k,k+7,k+8$，其中 $k>0$。如它是直角三角形，求 $k$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "最长边只能是 $k+8$。",
+      "level2_hint": "展开 $k^2+(k+7)^2=(k+8)^2$ 后保留正根。",
+      "level3_solution": "由勾股定理，$k^2+(k+7)^2=(k+8)^2$，化简为 $k^2-2k-15=0$。因式为 $(k-5)(k+3)$，只保留正根 $k=5$。三边为 $5,12,13$，确为直角三角形。",
+      "answer": "$5$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "两种面积公式算斜边高",
+      "stem": "直角三角形两直角边为 $9,40$，求斜边上的高。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "先用勾股关系求斜边。",
+      "level2_hint": "设高为 $h$，用两种底高积求同一个面积。",
+      "level3_solution": "斜边长为 $\\sqrt{9^2+40^2}=\\sqrt{1681}=41$。若其上高为 $h$，从两种面积表示有 $9\\cdot40/2=41h/2$，故高为 $360/41$。",
+      "answer": "$\\frac{360}{41}$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "空间对角线的两次勾股",
+      "stem": "长方体的长、宽、高为 $6,8,24$，求一根能完全放入盒中的最长细直杆长度。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "先求底面两个最远顶点的距离。",
+      "level2_hint": "再把平面位移和竖直位移看成两条直角边。",
+      "level3_solution": "底面任意两点间距不超过对角线 $10$，高度差不超过 $24$。因此空间线段不超过 $\\sqrt{10^2+24^2}=26$。盒内的一对相对空间顶点同时达到两个分量的上界，所以长度 $26$ 可以实现。",
+      "answer": "$26$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "把折痕上的相等距离平方式消项",
+      "stem": "矩形 $ABCD$ 中 $AD=15,AB=9$。沿经过 $A$ 的折痕折叠，使 $D$ 落在 $BC$ 上的 $F$，折痕与 $CD$ 交于 $E$。求 $CE$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "先用 $AF=AD$ 求 $BF$。",
+      "level2_hint": "在 $CEF$ 中使用 $EF=ED$ 构造方程。",
+      "level3_solution": "因为 $A$ 在折痕上，$AF=AD=15$，得到 $BF=\\sqrt{15^2-9^2}=12$、$FC=15-12=3$。设 $CE=x$，则 $ED=9-x=EF$。在直角三角形 $ECF$ 有 $(9-x)^2=x^2+3^2$，化简得 $x=4$，符合 $0<x<9$。",
+      "answer": "$4$。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "三个根式在同向条件下取最小",
+      "stem": "正实数 $x,y,z$ 满足 $x+y+z=24$。求 $\\sqrt{x^2+4}+\\sqrt{y^2+9}+\\sqrt{z^2+16}$ 的最小值，以及取到它的条件。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "把每一项当作一段折线的长度。",
+      "level2_hint": "三个向量同向时才会沿起点、终点的直线前进。",
+      "level3_solution": "三段折线的位移取 $(x,2),(y,3),(z,4)$，合位移是 $(24,9)$，故长度至少为 $\\sqrt{24^2+9^2}=\\sqrt{657}$。等号要求三向量同向，等价于 $x/2=y/3=z/4=24/9$。此时三数为正且和为 $24$，故下界可取。",
+      "answer": "最小为 $\\sqrt{657}=3\\sqrt{73}$，在 $x:y:z=2:3:4$ 时取得。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "区分锐角、直角与钝角的平方差",
+      "stem": "三角形三边为 $6,7,10$，判断它的角型。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "最大角对着最长边。",
+      "level2_hint": "比较 $6^2+7^2$ 与 $10^2$。",
+      "level3_solution": "先由 $6+7>10$ 验证可以成三角形。最长边所对角最大，且 $6^2+7^2=85<10^2=100$。由余弦定理，该最大角余弦为负，因此它是钝角，整个三角形为钝角三角形。",
+      "answer": "钝角三角形。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "相差固定整数的勾股数组",
+      "stem": "有一个三角形的边长为 $n,n+2,n+4$，其中 $n$ 是正整数。求使其为直角三角形的 $n$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "$n+4$ 必须是斜边。",
+      "level2_hint": "化简平方方程，并检查三边是否退化。",
+      "level3_solution": "列 $n^2+(n+2)^2=(n+4)^2$，化简得 $n^2-4n-12=(n-6)(n+2)=0$。正整数只取 $6$，相应三边 $6,8,10$ 满足 $6+8>10$ 及平方和等式，所以确为直角。",
+      "answer": "$n=6$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "固定两边时的直角分支与钝角范围",
+      "stem": "三角形的一对边为 $7,24$，第三条边为 $x$。求使三角形为直角三角形的所有实数 $x$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "勾股逆判"
+      ],
+      "level1_hint": "三角不等式先限制边长。",
+      "level2_hint": "最长边可能是固定边 $24$，也可能是 $x$。",
+      "level3_solution": "三角不等式给 $17<x<31$。若 $x$ 为斜边，$x^2=7^2+24^2=625$，得 $25$。若 $24$ 为斜边，则 $x^2=24^2-7^2=527$，得 $\\sqrt{527}$。两值均在区间内且分别满足相应最长边条件，故都可取。",
+      "answer": "$x=25$ 或 $\\sqrt{527}$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "平方根形式三边构造求面积",
+      "stem": "以 $\\sqrt5,\\sqrt{10},\\sqrt{17}$ 为边的三角形面积是多少？",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "先写出两组勾股式求投影。",
+      "level2_hint": "以 $\\sqrt5$ 为底，边 $\\sqrt{10}$ 的投影可为负。",
+      "level3_solution": "令 $\\sqrt{10}$ 边向底边方向的投影为 $t$，高为 $h$。由 $t^2+h^2=10,(\\sqrt5-t)^2+h^2=17$，得 $t=-1/\\sqrt5$，$h^2=10-1/5=49/5$。因此面积为 $\\sqrt5(7/\\sqrt5)/2=7/2$。",
+      "answer": "$\\frac72$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "射影关系求一条高和两腰",
+      "stem": "一个直角三角形的斜边被斜边上的高分成长度 $4,9$ 的两段。求这条高，并求两直角边。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "斜边长为两段和。",
+      "level2_hint": "射影定理把高的平方变为两段的乘积，把直角边的平方变为整段与其投影的乘积。",
+      "level3_solution": "斜边长为 $13$，由射影定理，高的平方为 $4\\cdot9=36$，高为 $6$。两直角边的平方依次为 $13\\cdot4=52$、$13\\cdot9=117$，取正根即得。两结果的平方和为 $169=13^2$。",
+      "answer": "高为 $6$，两直角边为 $2\\sqrt{13},3\\sqrt{13}$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "三边与中线的平方恒等式",
+      "stem": "已知三角形 $AB=7,AC=9,BC=8$，求从 $A$ 出发的中线长度。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "将斯特瓦尔特关系取 $BP=PC$。",
+      "level2_hint": "两侧边平方平均以后，还须减去半底的平方。",
+      "level3_solution": "令 $M$ 为 $BC$ 中点。中线公式给 $AM^2=(AB^2+AC^2)/2-(BC/2)^2=(49+81)/2-16=49$，所以 $AM=7$。边长 $7,8,9$ 满足三角不等式，三角形与这条中线都非退化。",
+      "answer": "$7$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "三个根式的等号条件和取整限制",
+      "stem": "正整数 $x,y,z$ 满足 $x+y+z=14$，求 $\\sqrt{x^2+1}+\\sqrt{y^2+4}+\\sqrt{z^2+16}$ 的最小值，并找出所有取等数组。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "勾股解长"
+      ],
+      "level1_hint": "折线首尾距离下界适用于所有允许整数。",
+      "level2_hint": "等号要求三个向量都沿着同一条正向射线，检查比例能否取整数。",
+      "level3_solution": "将三个根式看作位移 $(x,1),(y,2),(z,4)$ 的长度。合位移为 $(14,7)$，三角不等式给下界 $\\sqrt{14^2+7^2}=7\\sqrt5$。由于三纵坐标都正，等号须使三向量同向，即 $x:y:z=1:2:4$，结合和为 $14$ 唯一得到 $(2,4,8)$。这一组三数全为正整数，能达下界。",
+      "answer": "最小 $7\\sqrt5$，只在 $(2,4,8)$ 时取得。",
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "射影等式的逆用与非退化重建",
+      "stem": "一三角形中，某条边被另一顶点的垂足分成正长度 $u,v$，且高 $h$ 满足 $h^2=uv$。证明该三角形必为直角三角形，并说明固定边长 $u+v$ 时高的最大可能值及取等条件。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "面积与勾股"
+      ],
+      "level1_hint": "先用两个小直角三角形表示大三角形的两侧边。",
+      "level2_hint": "给定和时乘积最大，检查什么时候达到。",
+      "level3_solution": "设底边两端为 $B,C$，垂足为 $D$，起点为 $A$。由勾股定理，$AB^2=h^2+u^2$、$AC^2=h^2+v^2$，所以 $AB^2+AC^2=2uv+u^2+v^2=(u+v)^2=BC^2$。勾股逆定理给 $\\angle A=90^\\circ$。又 $(u-v)^2\\ge0$ 说明 $uv\\le(u+v)^2/4$，取正平方根得 $h\\le(u+v)/2$，且只有 $u=v$ 时取等。此时按该高度立起垂线即可构造对应等腰直角三角形。",
+      "answer": "三角形的直角在高的起点。高最多为 $(u+v)/2$，当且仅当 $u=v$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "底高关系、面积拼图与投影恒等式",
+      "when": "要求三角形面积，或面积、射影、中线和角平分线之间的等式时。",
+      "content": "先用同一面积的两种表达或分割面积取等。设底边两端为 $(0,0),(a,0)$，顶点横坐标可以在底边范围之外，两条勾股式相减可先算有向投影，再求高。涉及射影等式可用相似，涉及第三边上点的距离可作加权消项。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h10",
+        "h12",
+        "h13",
+        "h14",
+        "h15",
+        "h16",
+        "w02",
+        "w03",
+        "w06",
+        "w11",
+        "w14",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    },
+    {
+      "title": "找直角、求边长，再核对位置和等号",
+      "when": "求梯子、折叠、空间长度或若干根式之和时。",
+      "content": "在矩形、三角形或立体中看清相关直角。折叠先写旋转或反射保持的长度，统一代入勾股式。目标是根式和或折线长度时，用合位移建立下界，再用同向条件核对下界能否取到。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h08",
+        "h09",
+        "h11",
+        "w04",
+        "w05",
+        "w09",
+        "w15",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c01"
+      ]
+    },
+    {
+      "title": "先识别最长边再比较平方和",
+      "when": "已知三边或三边表达式，要求判直角、锐角或钝角时。",
+      "content": "确认正边长和非退化。设最长边为 $c$，若 $a^2+b^2=c^2$，就由逆定理得到直角在 $c$ 的对面；余弦定理继续给出平方差正为锐角、负为钝角。先判断参数范围再选合法根。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "w01",
+        "w07",
+        "w08",
+        "w13",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "展开曲面并验证可达和最短",
+      "when": "长方体或圆柱表面上的最短线路问题。",
+      "content": "把可通过的邻面放到同一平面，用展开图里的直线段作为候选，再检查线段是否经过有效面。不同相邻面路径或周向差可能不同，比较所有可行方案；必要时以经过指定边界点的距离下界排除其它路线。",
+      "question_ids": [
+        "w10",
+        "w12"
+      ]
+    }
+  ]
+}

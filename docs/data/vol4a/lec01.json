@@ -1,0 +1,1935 @@
+{
+  "id": "lec01",
+  "title": "等腰三角形",
+  "handout_summary": [
+    {
+      "title": "在同一个三角形中互换等边与等角",
+      "content": "先注明腰、底与顶角。用“等边对等角”“等角对等边”把已知转成对边或对角关系。结合内角和、外角及相邻补角计算。不指定哪个是腰或顶角的一边一个角时，分别假设其角色并检查全部候选。"
+    },
+    {
+      "title": "绕中心或顶点旋转等边构造",
+      "content": "先明确旋转中心与方向，再逐点写出对应关系。绕正三角形中心转 $120^\\circ$ 会交换顶点，绕顶点转 $60^\\circ$ 可以构造等边三角形。对多段关系也可把横、纵分量作为同一基准，比较旋转后的向量。"
+    },
+    {
+      "title": "用等距轨迹和角度枚举构造",
+      "content": "底边给定时，第三点在其中垂线上，或到一个端点的距离等于给定边长。多组条件需分类相交、检查退化和重复。指定角的分割应先算各块的三个角，逐块用等角对等边检验。"
+    },
+    {
+      "title": "用垂直平分线建立轴对称",
+      "content": "顶点到两个端点等距，位于底边中垂线上。等腰三角形的顶角平分线、底边中线及高是同一直线。若有两条中线等长，可取重心把相等长度移到同一个点；若条件为多边形的对应角边，可逐段反射验证。"
+    },
+    {
+      "title": "用勾股关系判定或计算直角三角形",
+      "content": "标明直角所在顶点，其对边是斜边。检验勾股等式时先取最长边作为斜边候选。若要斜边高，可把面积分别写成两直角边之积的一半、斜边与高之积的一半。"
+    }
+  ],
+  "knowledge_guide": [
+    {
+      "id": "workbook-preview",
+      "book": "workbook",
+      "title": "预习模块",
+      "sections": [
+        {
+          "id": "preview04",
+          "title": "等腰三角形、等边三角形、勾股定理",
+          "blocks": [
+            {
+              "page": 4,
+              "text": "预习模块\n一、等腰三角形\n1. 等腰三角形的定义：有两条边相等的三角形叫做等腰三角形。\n其中相等的两条边称之为等腰三角形的腰，另一条边称之为等腰三角形的底边，底边上的两个角称之为等腰三角形的底角，底边所对的角称之为等腰三角形的顶角。\n2. 等腰三角形的性质：（1）两腰相等。（2）两底角相等。（3）“三线合一”，即顶角平分线、底边上的中线、底边上的高互相重合。（4）是轴对称图形，底边的垂直平分线是它的对称轴。\n3. 等腰三角形的判定：（1）有两条边相等的三角形是等腰三角形。（2）有两个角相等的三角形是等腰三角形。（3）同一边上的中线、高线、顶角的角平分线中有两条重合。\n4. 等腰直角三角形的性质：顶角等于 $90^\\circ$，底角等于 $45^\\circ$，两直角边相等。\n等腰直角三角形的判定：（1）顶角为 $90^\\circ$ 的等腰三角形。（2）底角为 $45^\\circ$ 的等腰三角形。\n二、等边三角形\n1. 等边三角形的定义：有三条边相等的三角形叫做等边三角形，也称正三角形。\n2. 等边三角形的性质：三边都相等，三个角都相等，每一个角都等于 $60^\\circ$。等边三角形作为特殊的等腰三角形，具有等腰三角形的所有的性质。\n3. 等边三角形的判定：（1）三条边都相等的三角形是等边三角形。（2）三个角都相等的三角形是等边三角形。（3）有两个角是 $60^\\circ$ 的三角形是等边三角形。（4）有一个角是 $60^\\circ$ 的等腰三角形是等边三角形。\n4. 含 $30^\\circ$ 角的直角三角形，$30^\\circ$ 所对直角边是斜边的一半。\n三、勾股定理和逆定理\n1. 勾股定理的内容\n如果直角三角形的两直角边分别是 $a,b$，斜边为 $c$，那么 $a^2+b^2=c^2$，即直角三角形中两直角边的平方和等于斜边的平方。\n注：勾——最短的边、股——较长的直角边、弦——斜边。"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol4a/lec01/preview04-1.webp",
+              "caption": "等腰三角形、等边三角形、勾股定理原图 1"
+            },
+            {
+              "page": 4,
+              "image_path": "./assets/images/vol4a/lec01/preview04-2.webp",
+              "caption": "等腰三角形、等边三角形、勾股定理原图 2"
+            }
+          ]
+        },
+        {
+          "id": "preview05",
+          "title": "勾股定理的证明与逆定理",
+          "blocks": [
+            {
+              "page": 5,
+              "text": "原图为直角三角形 $ABC$，$BC=a$、$CA=b$、$AB=c$，直角在 $C$。\n勾股定理反映了直角三角形中三边间的关系，因此利用它可以解决有关边长的计算问题，也可以解决与直角三角形有关的一些平方关系的证明问题。\n一些常见的直角三角形的边长之比有：$1:1:\\sqrt2$（对于等腰直角三角形），$1:\\sqrt3:2$（对于有一个角是 $30^\\circ$ 的直角三角形），$3:4:5$，$5:12:13$ 等，熟记这些结论有助于快速计算直角三角形的边长。\n2. 勾股定理的证明：\n（1）方法一：将四个全等的直角三角形拼成如图所示的正方形：\n$S_{正方形ABCD}=(a+b)^2=c^2+4\\times\\frac12ab$，$\\therefore a^2+b^2=c^2$。\n（2）方法二：将四个全等的直角三角形拼成如图所示的正方形：\n$S_{正方形EFGH}=c^2=(a-b)^2+4\\times\\frac12ab$，$\\therefore a^2+b^2=c^2$。\n（3）方法三：“总统”法（James Garfield）。如图所示将两个直角三角形拼成直角梯形：\n$S_{梯形ABCD}=\\frac{(a+b)(a+b)}2=2\\times\\frac12ab+\\frac12c^2$，$\\therefore a^2+b^2=c^2$。\n3. 勾股定理的逆定理：\n如果三角形中两边的平方和等于第三边的平方，那么前两边的夹角一定是直角。即在 $\\triangle ABC$ 中，如果 $AB^2+BC^2=AC^2$，那么 $\\triangle ABC$ 是直角三角形。"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol4a/lec01/preview05-1.webp",
+              "caption": "勾股定理的证明与逆定理原图 1"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol4a/lec01/preview05-2.webp",
+              "caption": "勾股定理的证明与逆定理原图 2"
+            },
+            {
+              "page": 5,
+              "image_path": "./assets/images/vol4a/lec01/preview05-3.webp",
+              "caption": "勾股定理的证明与逆定理原图 3"
+            }
+          ]
+        },
+        {
+          "id": "preview06",
+          "title": "勾股数及直角三角形",
+          "blocks": [
+            {
+              "page": 6,
+              "text": "利用此定理可以判断三角形的形状，在 $\\triangle ABC$ 中，设 $AB=c,BC=a,AC=b$。\n1. 若 $c^2<a^2+b^2$，则角 $C$ 是锐角；\n2. 若 $c^2>a^2+b^2$，则角 $C$ 是钝角。\n4. 常见勾股数：\n满足 $a^2+b^2=c^2$ 的三个正整数，称为勾股数。勾股数扩大相同倍数后，仍为勾股数。\n常用勾股数：$3,4,5$；$5,12,13$；$7,24,25$；$8,15,17$。\n常用满足勾股关系的三个实数：$1,\\sqrt3,2$；$1,2,\\sqrt5$；$1,3,\\sqrt{10}$；$2,3,\\sqrt{13}$。\n5. 勾股数的构造\n利用一定的方式可以构造出所有勾股数，例如：令 $a=m^2-n^2,b=2mn,c=m^2+n^2$（其中 $m,n$ 为正整数），这样可以得到所有的勾股数组。若 $m,n$ 互质，且 $m,n$ 一奇一偶，则可以得到 $a,b,c$ 互质的勾股数组。\n四、直角三角形的性质和判定\n1. 直角三角形的性质：\n（1）两锐角互余；（2）三边满足勾股定理；（3）斜边上的中线等于斜边的一半；（4）$30^\\circ$ 角所对的直角边等于斜边的一半。\n另外，直角三角形中还有一个重要的结论：两直角边的乘积等于斜边与斜边上高的乘积，即 $ab=ch$。\n2. 直角三角形的判定：\n（1）有一个角是直角；（2）两锐角互余；（3）勾股定理的逆定理；（4）一条边上的中线等于这条边的一半。\n五、特殊的直角三角形\n特殊的直角三角形是指 $(30^\\circ,60^\\circ,90^\\circ)$ 和 $(45^\\circ,45^\\circ,90^\\circ)$ 的直角三角形，它们的三条边之间有特殊的比例关系，分别是 $1:\\sqrt3:2$ 和 $1:1:\\sqrt2$，熟练运用这种特殊的比例关系，能够在解题过程中大幅提高解题的速度与正确率。\n等腰直角三角形是集等腰三角形和直角三角形为一体的特殊图形，除具备等腰三角形和直角三角形的所有性质以外，它的底边中线也同时具备了“三线合一”和“斜边中线”的共同特点，可谓“集大成者”。另外，等腰直角三角形还可以看成是正方形的“半成品”，因此“还原正方形”也是等腰直角三角形常用的辅助线做法之一。\n六、直角三角形斜边中线\n直角三角形的斜边中线是直角三角形中最重要的线之一，它既体现了特殊位置（中点），又体现了特殊数量关系（一半），可谓“一举两得”。除此之外更重要的是，一条斜边中线还可以把直角三角形分成两个等腰三角形，这种由特殊图形到特殊图形的变化是解决三角形问题的常用手段。"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol4a/lec01/preview06-1.webp",
+              "caption": "勾股数及直角三角形原图 1"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol4a/lec01/preview06-2.webp",
+              "caption": "勾股数及直角三角形原图 2"
+            },
+            {
+              "page": 6,
+              "image_path": "./assets/images/vol4a/lec01/preview06-3.webp",
+              "caption": "勾股数及直角三角形原图 3"
+            },
+            {
+              "page": 6,
+              "note": "编校说明：参数应取整数 $m>n>0$。原始勾股数在交换两直角边后可写成所列形式，一般勾股数还须允许乘上正整数公因子，例如 $9,12,15$。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "map01",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 5,
+          "text": "1　等腰三角形\n知识互联网\n等腰三角形 → 等腰三角形、等边三角形"
+        },
+        {
+          "page": 5,
+          "image_path": "./assets/images/vol4a/lec01/map01.webp",
+          "caption": "知识互联网 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "workbook-title",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册题扉",
+      "blocks": [
+        {
+          "page": 3,
+          "text": "1　等腰三角形"
+        },
+        {
+          "page": 3,
+          "image_path": "./assets/images/vol4a/lec01/workbook-title.webp",
+          "caption": "练习册题扉 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "chapter09",
+      "book": "handout",
+      "kind": "guide",
+      "title": "第九章　特殊三角形篇章",
+      "blocks": [
+        {
+          "page": 4,
+          "text": "9\nSpecial Triangle\n第九章　特殊三角形篇章\n第01讲　等腰三角形\n第02讲　勾股定理\n第03讲　直角三角形"
+        },
+        {
+          "page": 4,
+          "image_path": "./assets/images/vol4a/lec01/chapter09.webp",
+          "caption": "第九章　特殊三角形篇章 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "reading15",
+      "book": "handout",
+      "kind": "reading",
+      "title": "所有三角形都是等腰三角形",
+      "blocks": [
+        {
+          "page": 15,
+          "text": "这是一个颇为古老的数学把戏。最近又开始在网上流传。不妨来看看这个神奇的结论是如何得到的。\n在一个任意 $\\triangle ABC$ 中，作 $A$ 点的角平分线，交 $BC$ 边的垂直平分线 $A'O$ 于点 $O$。然后过 $O$ 点分别做 $AB$ 与 $AC$ 边上的垂线，垂足为 $C$ 和 $B$。\n显然 $\\triangle ACO\\cong\\triangle ABO$，所以 $AC=AB$，$CO=BO$，\n又因为 $BO=CO$，$\\angle OBC=\\angle OCB=90^\\circ$，\n所以 $\\triangle BOC\\cong\\triangle COB$，所以 $CB=BC$\n所以 $AB=AC+CB=AB+BC=AC$，即 $\\triangle ABC$ 是等腰三角形。\n其实，平面几何的谬误大多都是在有误差的图上做文章的。实际上，角平分线会与其相对的垂直平分线并不相交于三角形内，而是交于三角形外部。所以即使有 $AC=AB$，$BC=BC$，我们也能一眼看出 $AB=AC+AB$，$AC=BC-BC$。"
+        },
+        {
+          "page": 15,
+          "image_path": "./assets/images/vol4a/lec01/reading15.webp",
+          "caption": "所有三角形都是等腰三角形"
+        },
+        {
+          "page": 15,
+          "note": "编校说明：原书正文若干垂足漏印撇号，以两幅原图的 $C'$、$B'$ 为准；实际成立的是 $AC'=AB'$、$C'O=B'O$ 和 $BC'=CB'$。下图所示位置有 $AB=AC'+C'B$、$AC=AB'-B'C$，不能同时把两条边都写成两段和。若原三角形已经等腰，内角平分线与底边垂直平分线重合。"
+        }
+      ]
+    },
+    {
+      "id": "heading6",
+      "book": "handout",
+      "kind": "guide",
+      "title": "思维探究训练 · 板块一　等腰三角形",
+      "blocks": [
+        {
+          "page": 6,
+          "text": "思维探究训练\n板块一　等腰三角形"
+        },
+        {
+          "page": 6,
+          "image_path": "./assets/images/vol4a/lec01/heading6.webp",
+          "caption": "思维探究训练 · 板块一　等腰三角形 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "heading8",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二　等边三角形",
+      "blocks": [
+        {
+          "page": 8,
+          "text": "板块二　等边三角形"
+        },
+        {
+          "page": 8,
+          "image_path": "./assets/images/vol4a/lec01/heading8.webp",
+          "caption": "板块二　等边三角形 · 原书"
+        }
+      ]
+    },
+    {
+      "id": "heading11",
+      "book": "handout",
+      "kind": "guide",
+      "title": "思维拓展训练",
+      "blocks": [
+        {
+          "page": 11,
+          "text": "思维拓展训练"
+        },
+        {
+          "page": 11,
+          "image_path": "./assets/images/vol4a/lec01/heading11.webp",
+          "caption": "思维拓展训练 · 原书"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 6–10",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 11–14",
+        "count": 8,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "预习测试",
+        "pages": "PDF 7–10",
+        "count": 12,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 11–13",
+        "count": 7,
+        "question_ids": [
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18",
+          "w19"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 14–15",
+        "count": 6,
+        "question_ids": [
+          "w20",
+          "w21",
+          "w22",
+          "w23",
+          "w24",
+          "w25"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 3,
+        "last_page": 16,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "章扉陪页"
+            ],
+            "description": "第九章章扉左侧深色跨页设计，仅有横向装饰线。"
+          },
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [
+              "chapter09"
+            ],
+            "kinds": [
+              "章扉",
+              "目录"
+            ],
+            "description": "第九章章扉及章内三讲目录。"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "map01"
+            ],
+            "kinds": [
+              "题扉",
+              "知识互联网"
+            ],
+            "description": "本讲题扉与各板块的知识互联网。"
+          },
+          {
+            "page": 6,
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "heading6"
+            ],
+            "kinds": [
+              "栏目标题",
+              "例题"
+            ],
+            "description": "思维探究训练，板块一　等腰三角形及相应原题。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "h02",
+              "h03",
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 2、例 3、例 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": [
+              "heading8"
+            ],
+            "kinds": [
+              "栏目标题",
+              "例题"
+            ],
+            "description": "板块二　等边三角形及相应原题。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含例 8、例 9在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": [
+              "heading11"
+            ],
+            "kinds": [
+              "栏目标题",
+              "思维拓展",
+              "例题"
+            ],
+            "description": "思维拓展训练及相应原题。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 3、拓展 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "h14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "h15",
+              "h16",
+              "h17"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含拓展 6、拓展 7、拓展 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [],
+            "content_ids": [
+              "reading15"
+            ],
+            "kinds": [
+              "阅读"
+            ],
+            "description": "所有三角形都是等腰三角形。"
+          },
+          {
+            "page": 16,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "原书学习笔记留白页。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 3,
+        "last_page": 15,
+        "pages": [
+          {
+            "page": 3,
+            "question_ids": [],
+            "content_ids": [
+              "workbook-title"
+            ],
+            "kinds": [
+              "题扉"
+            ],
+            "description": "练习册本讲题扉。"
+          },
+          {
+            "page": 4,
+            "question_ids": [],
+            "content_ids": [
+              "preview04"
+            ],
+            "kinds": [
+              "预习模块"
+            ],
+            "description": "等腰三角形、等边三角形、勾股定理。"
+          },
+          {
+            "page": 5,
+            "question_ids": [],
+            "content_ids": [
+              "preview05"
+            ],
+            "kinds": [
+              "预习模块"
+            ],
+            "description": "勾股定理的证明与逆定理。"
+          },
+          {
+            "page": 6,
+            "question_ids": [],
+            "content_ids": [
+              "preview06"
+            ],
+            "kinds": [
+              "预习模块"
+            ],
+            "description": "勾股数及直角三角形。"
+          },
+          {
+            "page": 7,
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 1、练习 2在本页的题目、小问与配图。"
+          },
+          {
+            "page": 8,
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 3、练习 4在本页的题目、小问与配图。"
+          },
+          {
+            "page": 9,
+            "question_ids": [
+              "w05",
+              "w06",
+              "w07",
+              "w08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 5、练习 6、练习 7、练习 8在本页的题目、小问与配图。"
+          },
+          {
+            "page": 10,
+            "question_ids": [
+              "w09",
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "预习测试"
+            ],
+            "description": "原书预习测试，含练习 9、练习 10、练习 11、练习 12在本页的题目、小问与配图。"
+          },
+          {
+            "page": 11,
+            "question_ids": [
+              "w13",
+              "w14",
+              "w15"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 1、习题 2、习题 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 12,
+            "question_ids": [
+              "w16",
+              "w17"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 4、习题 5在本页的题目、小问与配图。"
+          },
+          {
+            "page": 13,
+            "question_ids": [
+              "w18",
+              "w19"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书复习巩固，含习题 6、习题 7在本页的题目、小问与配图。"
+          },
+          {
+            "page": 14,
+            "question_ids": [
+              "w20",
+              "w21",
+              "w22"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 1、练习 2、练习 3在本页的题目、小问与配图。"
+          },
+          {
+            "page": 15,
+            "question_ids": [
+              "w23",
+              "w24",
+              "w25"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含练习 4、练习 5、练习 6在本页的题目、小问与配图。"
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "等腰三角形的两类基本条件",
+      "motivation": "从例 1 的角追踪推广到只有部分信息的分类。",
+      "derivation": "等腰三角形的两腰相等当且仅当其两个底角相等。只有一个角或一条边的数值而未注明位置时，分别设其为顶角或底角、腰或底，并检验正角与严格三角不等式。",
+      "example": "例：等腰三角形一角 $40^\\circ$。若为顶角，两底角各 $70^\\circ$；若为底角，顶角 $100^\\circ$。两组角都为正且总和 $180^\\circ$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "中垂线、重心和三线合一",
+      "motivation": "从练习 2 和两条中线等长的原题出发，用等距找对称轴。",
+      "derivation": "底边中垂线是两端点的等距集合。只要能证明一个顶点与另一个点都在其上，就能识别对称轴。中线与重心提供固定比例，常可把两条已知中线转换成从同一点出发的等长线段。",
+      "example": "例：等腰三角形的底边 $12$、高 $8$。高垂足平分底边，半底长 $6$，两腰均由勾股定理得 $\\sqrt{6^2+8^2}=10$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "等边三角形里的六十度旋转",
+      "motivation": "从例 5 和例 7 看同一旋转同时决定边长与角方向。",
+      "derivation": "对同一点旋转时，中心到点的距离不变，方向角加上相同转角。当转角为 $60^\\circ$，转前点、转后点与中心构成等边三角形。连续两次关于过同一中心的直线反射，等价于按照两轴间的有向角旋转两倍。",
+      "example": "例：点 $P$ 距 $O$ 为 $4$，绕 $O$ 旋转 $60^\\circ$ 得 $Q$。三角形 $OPQ$ 两腰都是 $4$，顶角是 $60^\\circ$，因此等边，$PQ=4$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 等腰与等边的基本追角",
+      "stem": "（1）如图，在 $\\triangle ABC$ 中，$AB=AC$，点 $E$ 是 $CA$ 延长线上一点，点 $F$ 在 $AB$ 上，且 $\\angle AEF=\\angle AFE$。求证 $EF\\perp BC$。\n（2）如图，在 $\\triangle ABC$ 中，$\\angle B=\\angle C$，$D$ 在 $BC$ 上，$\\angle BAD=50^\\circ$，在 $AC$ 上取一点 $E$，使得 $\\angle ADE=\\angle AED$，求 $\\angle EDC$ 的度数。\n（3）如图，$AB=AC=AD,\\angle BAC=50^\\circ$，求 $\\angle BDC$。图中 $AC$ 在 $\\angle BAD$ 内，$DB$ 在 $\\angle CDA$ 内。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "根据相等边或角，写出各个小等腰三角形的角。",
+      "level2_hint": "第（2）问可设公共底角为 $b$，第（3）问比较两个角差。",
+      "level3_solution": "（1）记 $\\angle BAC=a$，则 $\\angle EAF=180^\\circ-a$，所以 $\\angle AFE=a/2$。过 $F$ 作平行于 $BC$ 的射线，取朝右的方向，和 $FA$ 的夹角等于 $\\angle ABC=(180^\\circ-a)/2$；图中 $FA$ 位于该平行射线和 $FE$ 之间。相加得 $90^\\circ$，所以 $EF\\perp BC$。\n（2）记 $\\angle B=\\angle C=b$，则 $\\angle DAE=130^\\circ-2b$。$\\angle ADE=(180^\\circ-\\angle DAE)/2=25^\\circ+b$，而 $\\angle ADC=180^\\circ-b-\\angle DAE=50^\\circ+b$。两者相减得 $25^\\circ$。\n（3）因 $AB=AD$ 与 $AC=AD$，$\\angle BDA=(180^\\circ-\\angle BAD)/2$，$\\angle CDA=(180^\\circ-\\angle CAD)/2$。图中 $DB$ 位于 $DA,DC$ 之间，故 $\\angle BDC=\\angle CDA-\\angle BDA=(\\angle BAD-\\angle CAD)/2=\\angle BAC/2=25^\\circ$。",
+      "answer": "（1）$EF\\perp BC$。\n（2）$25^\\circ$。\n（3）$25^\\circ$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 1 · PDF 第 6 页",
+      "image_path": "./assets/images/vol4a/lec01/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 切线从顶点还是底角发出",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC$。若过 $\\triangle ABC$ 一个顶点的直线可将 $\\triangle ABC$ 分成两个等腰三角形，求 $\\triangle ABC$ 各内角的度数。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "按被切分的是顶角还是底角分类。",
+      "level2_hint": "角在三角形内部，等腰条件转化为三个内角中哪两个相等。",
+      "level3_solution": "以度数计，设底角为 $b$，顶角 $a=180-2b$。若从 $A$ 切，两个分角 $x,y$ 各与一个底角 $b$ 同属小等腰三角形，因此各只能取 $b$ 或 $(180-b)/2$，第三种等角方式会把该分角取成 $a$，使另一个为零。由 $x+y=a$，两者均取 $b$ 得 $b=45$，各取一种得 $b=36$，均取 $(180-b)/2$ 则给 $b=0$，不合。若从底角 $B$ 切，令靠 $BA$ 的分角为 $x\\in(0,b)$。小三角形在 $A$ 一侧的三角为 $a,x,2b-x$，等腰要求 $x=a$ 或 $x=4b-180$；小三角形在 $C$ 一侧的三角为 $b,b-x,a+x$，要求 $x=3b-180$ 或 $(3b-180)/2$。两组候选交叉联立，只有 $b=72,x=36$ 及 $b=540/7,x=180/7$ 同时满足 $0<x<b$。每组给出的内部射线都与对边相交，按两个小三角形的角可核验均等腰。",
+      "answer": "按 $(\\angle A,\\angle B,\\angle C)$ 顺序有 $(90^\\circ,45^\\circ,45^\\circ)$、$(108^\\circ,36^\\circ,36^\\circ)$、$(36^\\circ,72^\\circ,72^\\circ)$、$\\left(\\frac{180^\\circ}{7},\\frac{540^\\circ}{7},\\frac{540^\\circ}{7}\\right)$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 2 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4a/lec01/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 角平分与正弦求长度比",
+      "stem": "在 $\\triangle ABC$ 中，已知 $AB=AC,\\angle A=40^\\circ$，$P$ 为 $AB$ 上一点，$\\angle ACP=20^\\circ$，则 $\\frac{BC}{AP}=$____。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "将大等腰三角形沿顶角平分成两半。",
+      "level2_hint": "在小三角形 $ACP$ 中，先求出 $\\angle APC$，再用正弦定理。",
+      "level3_solution": "设 $M$ 为 $BC$ 中点。由等腰三角形三线合一，$AM\\perp BC$ 且 $\\angle CAM=20^\\circ$，所以 $BC=2CM=2AC\\sin20^\\circ$。在 $\\triangle ACP$ 中，$\\angle APC=180^\\circ-40^\\circ-20^\\circ=120^\\circ$，正弦定理给 $AP=AC\\sin20^\\circ/\\sin120^\\circ$。相除得到比值 $2\\sin120^\\circ=\\sqrt3$。",
+      "answer": "$\\sqrt3$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 3 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4a/lec01/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 外心和半角的精确计算",
+      "stem": "在 $\\triangle ABC$ 中，已知 $AB=AC,\\angle BAC=80^\\circ$，$D$ 在 $AB$ 上，$\\angle ACD=20^\\circ$，$O$ 是 $\\triangle ABC$ 的外心，求 $\\angle AOD$ 的度数。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "从小三角形 $\\triangle ACD$ 找出一组相等边。",
+      "level2_hint": "以 $A$ 为原点、对称轴为纵轴，分别写出 $O,D$ 的坐标。",
+      "level3_solution": "在 $\\triangle ACD$ 中，$\\angle CDA=80^\\circ=\\angle CAD$，故 $CD=CA$。将 $AC$ 取作单位长，以 $A$ 为原点、$AO$ 为纵轴，有 $C=(\\sin40^\\circ,\\cos40^\\circ)$，$B=(-\\sin40^\\circ,\\cos40^\\circ)$。外心 $O=(0,o)$，由 $OB=OA$ 得 $o=1/(2\\cos40^\\circ)$。设 $AD=d$，则 $D=(-d\\sin40^\\circ,d\\cos40^\\circ)$；由 $CD=1$ 得 $d=2\\cos80^\\circ$。因此 $\\tan\\angle AOD=\\frac{d\\sin40^\\circ}{o-d\\cos40^\\circ}=\\frac{\\sin20^\\circ}{\\cos20^\\circ-2\\cos80^\\circ}$。分母等于 $\\sqrt3\\sin20^\\circ$，因为 $2\\cos80^\\circ=\\cos20^\\circ-\\sqrt3\\sin20^\\circ$。分母正，说明 $D$ 在 $O$ 的上方且 $\\angle AOD$ 为锐角，故该角恰好 $30^\\circ$。",
+      "answer": "$30^\\circ$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 经典例题 4 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4a/lec01/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 旋转映射两条线段",
+      "stem": "如图，$\\triangle ABC$ 中，$AB=BC=CA,AE=CD$，$AD,BE$ 相交于 $P$，$BQ\\perp AD$ 于 $Q$。求证 $BP=2PQ$。图中 $D$ 在 $BC$ 上，$E$ 在 $CA$ 上，$Q$ 在 $P,D$ 之间。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "等边三角形绕中心转 $120^\\circ$ 会原位重合。",
+      "level2_hint": "把 $C$ 旋到 $A$，看 $D$ 和线段 $AD$ 分别旋到哪里。",
+      "level3_solution": "将等边三角形绕中心转 $120^\\circ$，取使 $C\\to A,A\\to B$ 的方向。由 $CD=AE$，$BC$ 上距 $C$ 为 $CD$ 的点 $D$ 对应 $CA$ 上距 $A$ 相同的点 $E$。所以 $AD$ 旋到 $BE$，两直线的较小夹角为 $60^\\circ$。在直角三角形 $BPQ$ 中，$P$ 处角为该锐角，故 $\\angle PBQ=30^\\circ$，其对边 $PQ$ 为斜边 $BP$ 的一半。",
+      "answer": "$BP=2PQ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 5 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4a/lec01/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 两次轴对称化为一次旋转",
+      "stem": "$\\triangle ABC$ 是边长为 $2\\sqrt3$ 的等边三角形。点 $D$ 在三角形内，到边 $AB$ 的距离是 $1$，到 $A$ 点的距离是 $2$。点 $E$ 和点 $D$ 关于边 $AB$ 对称，点 $F$ 和点 $E$ 关于边 $AC$ 对称，则点 $F$ 到 $BC$ 的距离是____。图中 $A$ 在 $BC$ 上方，$F$ 在 $A$ 的右上方。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "用直角三角形先求 $AD$ 与 $AB$ 的夹角。",
+      "level2_hint": "关于交于 $A$ 的两直线依次反射，合成以 $A$ 为中心的旋转。",
+      "level3_solution": "设 $P$ 为 $D$ 到 $AB$ 的垂足，则 $\\sin\\angle DAB=DP/AD=1/2$。$D$ 在 $60^\\circ$ 顶角内部，故 $\\angle DAB=30^\\circ$，$AD$ 位于竖直的角平分线上。先关于 $AB$ 反射再关于 $AC$ 反射，结果等于绕 $A$ 将射线 $AD$ 按图转 $120^\\circ$，故 $AF=2$ 且从向右水平线向上偏 $30^\\circ$，其竖直上升量为 $2\\sin30^\\circ=1$。等边 $\\triangle ABC$ 的高是 $3$，所以距离为 $4$。",
+      "answer": "$4$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 6 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4a/lec01/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 旋转后按三个角逐一分类",
+      "stem": "如图，点 $O$ 是等边 $\\triangle ABC$ 内一点，$\\angle AOB=110^\\circ,\\angle BOC=\\alpha$。将 $\\triangle BOC$ 绕点 $C$ 按顺时针方向旋转 $60^\\circ$ 得 $\\triangle ADC$，连接 $OD$。\n（1）求证 $\\triangle COD$ 是等边三角形。\n（2）当 $\\alpha=150^\\circ$ 时，试判断 $\\triangle AOD$ 的形状，并说明理由。\n（3）探究当 $\\alpha$ 为多少度时，$\\triangle AOD$ 是等腰三角形。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "先把旋转前后关于 $C,D,O$ 的角写出来。",
+      "level2_hint": "将 $AOD$ 的三个角写成关于 $\\alpha$ 的式子，再两两比较。",
+      "level3_solution": "（1）旋转保持距离，给出 $CO=CD$ 与 $\\angle OCD=60^\\circ$，从而等边。\n（2）由（1）及图中射线相对顺序，$\\angle AOD=360^\\circ-110^\\circ-\\alpha-60^\\circ=190^\\circ-\\alpha$，$\\angle ADO=\\angle ADC-60^\\circ=\\alpha-60^\\circ$。因此 $\\angle DAO=50^\\circ$。当 $\\alpha=150^\\circ$，$\\angle ADO=90^\\circ$。\n（3）令两个变量角分别等于 $50^\\circ$，给 $\\alpha=140^\\circ$ 或 $110^\\circ$；令两个变量角互相相等，得 $\\alpha=125^\\circ$。这些值在图示位置可达到：令 $O$ 沿三角形内部的 $\\angle AOB=110^\\circ$ 的连续圆弧从 $AC$ 向 $BC$ 移动，$\\angle BOC$ 在边界分别趋于 $70^\\circ$ 和 $180^\\circ$，中间值均能取到。",
+      "answer": "（1）$\\triangle COD$ 是等边三角形。\n（2）在 $D$ 处为直角的三角形。\n（3）$\\alpha=110^\\circ,125^\\circ$ 或 $140^\\circ$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 7 · PDF 第 9 页",
+      "image_path": "./assets/images/vol4a/lec01/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两条六十度射线上的长度和",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=AC$，$D$ 是 $\\triangle ABC$ 外的一点，且 $\\angle ABD=60^\\circ,\\angle ACD=60^\\circ$。求证 $BD+DC=AB$。图中 $D$ 在右侧，两条朝向 $D$ 的射线分别由 $BA,CA$ 同向旋转 $60^\\circ$ 得到。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "先观察图上两次旋转的方向是否相同。",
+      "level2_hint": "把同一次旋转从两个等式中消去，再比较水平方向的分量。",
+      "level3_solution": "以 $A$ 为原点、$BC$ 向右为横轴方向，设 $B=(-s,-h),C=(s,-h)$。令 $R$ 表示顺时针转 $60^\\circ$，$u=BD/AB,v=CD/AC$。由图中方向，$\\overrightarrow{BD}=uR(-\\overrightarrow{AB})$，$\\overrightarrow{CD}=vR(-\\overrightarrow{AC})$。将两式相减可得 $R^{-1}(\\overrightarrow{BC})=v\\overrightarrow{AC}-u\\overrightarrow{AB}$。比较横坐标，左边是 $2s\\cos60^\\circ=s$，右边是 $(u+v)s$，所以 $u+v=1$，即结论。\n编校说明：图示方位是必要条件。若只看文字，可取 $B=(-1,0),C=(1,0),A=(0,1/\\sqrt3),D=(0,-1/\\sqrt3)$，仍满足两个角为 $60^\\circ$ 且 $D$ 在外部，但 $BD+DC=2AB$。",
+      "answer": "按图 $BD+DC=AB$。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 8 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 外作等边三角形的顶点关系",
+      "stem": "已知如图，等边三角形 $ABC$，在 $AB$ 上取点 $D$，在 $AC$ 上取点 $E$，使 $AD=AE$。作等边 $\\triangle PCD,\\triangle QAE,\\triangle RAB$。求证 $P,Q,R$ 是等边三角形的三个顶点。图中 $R,A,Q$ 共线，$P$ 在 $BC$ 下方。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "在水平底边的上方和下方统一建立点坐标。",
+      "level2_hint": "外作等边顶点可用沿已知向量旋转 $60^\\circ$ 得到。",
+      "level3_solution": "取 $B=(0,0),C=(2,0),A=(1,\\sqrt3)$。设 $AD/AB=t$，则 $D=(1-t,\\sqrt3(1-t))$，$E=(1+t,\\sqrt3(1-t))$。依图将相应边绕端点转 $60^\\circ$，得到 $R=(-1,\\sqrt3),Q=(1+2t,\\sqrt3)$；将向量 $CD$ 逆时针转 $60^\\circ$ 后加到 $C$ 得 $P=(t,-\\sqrt3 t)$。$RQ$ 的中点在 $x=t$，线段长为 $2(1+t)$，从 $P$ 到该线的高为 $\\sqrt3(1+t)$，因此 $PR=PQ=2(1+t)=RQ$。",
+      "answer": "$\\triangle PQR$ 为等边三角形。",
+      "related_ids": [
+        "v03",
+        "w05"
+      ],
+      "source_ref": "讲义 · 经典例题 9 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 逐根搭建等长钢管",
+      "stem": "$\\angle MON$ 是一个钢架，$\\angle MON=10^\\circ$，在其内部添加一些钢管 $BC,CD,DE,EF,FG,\\ldots$，添加的钢管长度都与 $OB$ 相等。图中 $B,D,F$ 在 $ON$ 上，$C,E,G$ 在 $OM$ 上，各自沿射线由近到远。\n（1）当添加到第五根钢管时，求 $\\angle FGM$ 的度数。\n（2）假设 $OM,ON$ 足够长，能无限地添加下去吗？如果能，请说明理由；如果不能，则最多能添加几根？",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "每相邻两根等长钢管和架子的一段组成等腰三角形。",
+      "level2_hint": "比较某一折点相邻的两个角，再找新交点何时和旧交点重合。",
+      "level3_solution": "（1）$\\triangle OBC$ 中 $OB=BC$，故第 1 根落点的内向角 $\\angle BCO=10^\\circ$。在相邻钢管 $BC,CD$ 形成的等腰三角形，$B$ 处底角由原三角形外角得到 $20^\\circ$，$D$ 处也是 $20^\\circ$。记第 $j$ 根落点的内向角为 $\\theta_j$。由相邻两根组成的等腰三角形，其底角是 $\\theta_j$、顶角是 $180^\\circ-2\\theta_j$。顶角处沿钢架同一条直线分成三小角，另两角依次是 $\\theta_{j-1}$ 和下一根所对应的底角 $\\theta_{j+1}$。三角相加为平角，故 $\\theta_{j+1}=2\\theta_j-\\theta_{j-1}$，角度按 $10^\\circ$ 等差增长。第五根为 $50^\\circ$，所问外向角为 $130^\\circ$。\n（2）新钢管的端点可视为以旧端点为圆心、以钢管长为半径的圆与另一臂的第二个交点。此交点严格在前一次交点的外侧，当且仅当相邻等腰三角形的底角 $j\\cdot10^\\circ<90^\\circ$。第 1 至 8 根都符合；第 9 根时，圆在旧交点处与另一臂相切，只重复旧点，不能再添。",
+      "answer": "（1）$130^\\circ$。\n（2）不能，最多再添 $8$ 根。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 1 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4a/lec01/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 五角星及方格边界的等腰三角形计数",
+      "stem": "（1）如图，由正五边形延长各边所得的五角星中有____个等腰三角形（利用图中已经存在的线段）。图中五条支承线分别是 $AD,DB,BE,EC,CA$。\n（2）如图，正方形 $ABCD$ 中，$H,E,F,P$ 分别是各边的中点，以这 $8$ 个点为顶点，能够成多少个等腰三角形？图中右侧中点标为 $G$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等腰构造"
+      ],
+      "level1_hint": "先确定几何对象如何唯一选择，避免数到同一个三角形两次。",
+      "level2_hint": "五角星选三条线，正方形通过唯一的等腰三角形顶点计数。",
+      "level3_solution": "（1）五条不同边线两两相交且不存在三线共点。任意选三条线，在五角星给定的线段上形成一个非退化三角形。五条线的选择模式可看作从正五边形五边中删去一对相邻边或一对不相邻边。两种模式都各有一条反射对称轴，所成三角形均为等腰，所以共有 $\\binom53=10$ 个。\n（2）给方框八点等间距坐标 $(0,0),(0,1),(0,2),(1,0),(1,2),(2,0),(2,1),(2,2)$。角点作等腰顶点时，等距点对按平方距离 $1,4,5$ 各一对，均不共线；四角共 $12$ 个。边中点作顶点时，平方距离 $1$ 的同边点对共线须剔除，平方距离 $2,5$ 的点对各一对，四个中点共 $8$ 个。整数网格不含非退化等边三角形（面积若等边将是非零有理数乘 $\\sqrt3$，但坐标面积有理），所以每个等腰三角形只记一次，共 $20$。\n编校说明：原题文字写 $P$，图上该右侧中点标为 $G$，它们指同一个位置。",
+      "answer": "（1）$10$ 个。\n（2）$20$ 个。",
+      "related_ids": [
+        "w16",
+        "h12"
+      ],
+      "source_ref": "讲义 · 思维拓展 2 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4a/lec01/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 同时形成等腰三角形的构造点全集",
+      "stem": "（1）在正 $\\triangle ABC$ 所在平面上找点 $P$，使 $\\triangle PAB,\\triangle PBC,\\triangle PCA$ 同时为等腰三角形，作出这些点。\n（2）在正方形 $ABCD$ 所在平面上找点 $P$，使 $\\triangle PAB,\\triangle PBC,\\triangle PCD,\\triangle PDA$ 同时为等腰三角形，这样的点 $P$ 你能发现几个？请作出这些点。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等腰构造"
+      ],
+      "level1_hint": "任一给定底边和 $P$ 组成等腰三角形，$P$ 可以在什么圆或直线上？",
+      "level2_hint": "按 $P$ 到原图各顶点的距离中，有几个等于原边长分类。",
+      "level3_solution": "（1）设原边长为 $s$。若 $P$ 到三个顶点的距离均不等于 $s$，每边只能作底，故须到三顶点等距，只能取原三角形的中心。若恰有一个距离为 $s$，例如 $PA=s$，另一条件是 $PB=PC$。作以 $A$ 为心的半径 $s$ 的圆和 $BC$ 的中垂线，有两个交点；轮换 $A,B,C$ 得六点。若至少两个距离为 $s$，例如 $PA=PB=s$，以 $A,B$ 为圆心的两圆交于 $C$ 与 $C$ 关于 $AB$ 的对称点。旧顶点退化，取另一个；原三边共给三点。三类互异，均满足每边的等腰条件。\n（2）无一个距离等于边长时只得正方形中心。恰一个等于边长时，其余三个顶点沿相邻的边成链，距离必须相等，仍只能是中心，与假设不符。三个距离不可能均等于边长，因为任取三顶点的外接圆半径是边长的 $\\sqrt2/2$。恰两个相邻顶点的距离等于边长时，于其连边两侧作两个等边三角形，两个新顶点都同时在另一条对边的中垂线上。四条边各给两点。若距离为边长的是一对对角顶点，两圆交点只有另两个旧顶点，均退化。故总数 $1+8=9$。",
+      "answer": "（1）$10$ 个。\n（2）$9$ 个。作法见分支。",
+      "related_ids": [
+        "w16",
+        "h11"
+      ],
+      "source_ref": "讲义 · 思维拓展 3 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4a/lec01/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 4 · 四种等边三角形的分割",
+      "stem": "正三角形给人一种“稳如泰山”的美感，它具有独特的对称性。请你用四种不同的方法，将正三角形分割成四个等腰三角形（在图中画出分割线，并指出必要的度数）。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等腰构造"
+      ],
+      "level1_hint": "等边三角形是等腰三角形，直角三角形的斜边中线也有特殊的等长性质。",
+      "level2_hint": "也可以先切去一个小等边三角形，或让两个分点分别落在一条内部线段上。",
+      "level3_solution": "画法一：连接三边的三个中点，得到四个 $60^\\circ,60^\\circ,60^\\circ$ 的三角形。\n画法二：作 $A$ 到 $BC$ 的高 $AM$。分别取 $AB,AC$ 的中点 $X,Y$，连 $MX,MY$。两个直角三角形的斜边中线等于斜边的一半，于是每半边里各得一个等边三角形和一个 $30^\\circ,30^\\circ,120^\\circ$ 的三角形。\n画法三：在 $BC$ 取 $P$ 使 $\\angle BAP=20^\\circ$。在 $B$ 作射线交 $AP$ 于 $X$，使 $\\angle ABX=20^\\circ$；在 $C$ 作射线交 $AP$ 于 $Y$，使 $\\angle ACY=40^\\circ$。四块为 $ABX,BXP,ACY,CYP$，用内角和依次得 $(20^\\circ,20^\\circ,140^\\circ)$、$(40^\\circ,40^\\circ,100^\\circ)$、$(40^\\circ,40^\\circ,100^\\circ)$、$(20^\\circ,80^\\circ,80^\\circ)$。\n画法四：在 $BA,BC$ 上取 $D,E$，使 $BD=BE=\\frac23AB$，取 $DE$ 中点 $F$。连接 $DE,AF,CF$。$\\triangle BDE$ 等边，$AD=DF$、$CE=EF$，两处夹角为 $120^\\circ$，故 $ADF,CEF$ 的另外两角各 $30^\\circ$。最后 $F$ 位于 $B$ 的角平分线上，$AF=CF$，从 $A,C$ 各去掉 $30^\\circ$ 得 $\\triangle AFC$ 的底角各 $30^\\circ$。",
+      "answer": "四种画法见解析。所得四块的角在各法中均可逐一核实。",
+      "related_ids": [
+        "w16",
+        "h11"
+      ],
+      "source_ref": "讲义 · 思维拓展 4 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4a/lec01/h13.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4a/lec01/solution-h13.svg",
+          "caption": "等边三角形的四种分割示意",
+          "alt": "按解析顺序示意中点连线、斜边中线、两条定角射线、截去等边角及中点连线。"
+        }
+      ]
+    },
+    {
+      "id": "h14",
+      "title": "拓展 5 · 五边形的对称轴怎样确定",
+      "stem": "（1）已知：如图，五边形 $ABCDE$ 中，$AB=AE,\\angle B=\\angle E,BC=ED,AH\\perp CD$。求证：① $CH=DH$；② $AH$ 平分 $\\angle BAE$。\n（2）已知：如图，五边形 $ABCDE$ 中，$\\angle B=\\angle E,\\angle C=\\angle D,BC=DE$，$M$ 为 $CD$ 中点。求证 $AM\\perp CD$。两图都是按顺序标记的凸五边形。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "连接 $AC,AD$，或先把 $C,D$ 关于中垂线互换。",
+      "level2_hint": "第一问用全等找出等腰三角形，第二问沿等角与等长逐步做反射。",
+      "level3_solution": "（1）① 由 $AB=AE,BC=ED$ 与夹角 $\\angle B=\\angle E$，$\\triangle ABC\\cong\\triangle AED$，得 $AC=AD$。在等腰 $\\triangle ACD$ 中，$AH\\perp CD$，三线合一给 $CH=DH$。② 同一性质给 $\\angle CAH=\\angle HAD$，而两个全等三角形给 $\\angle BAC=\\angle DAE$，相加得 $\\angle BAH=\\angle HAE$。\n（2）关于 $CD$ 的中垂线反射，$C$ 与 $D$ 互换。因 $\\angle C=\\angle D$，图中射线 $CB$ 与 $DE$ 互换；$BC=DE$ 则给 $B$ 与 $E$ 互换。又 $\\angle B=\\angle E$，射线 $BA$ 与 $EA$ 也互换。它们唯一的交点 $A$ 被反射后仍是 $A$，所以 $A$ 在该中垂线上，即 $AM\\perp CD$。",
+      "answer": "（1）① $CH=DH$。② $AH$ 平分 $\\angle BAE$。\n（2）$AM\\perp CD$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 5 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4a/lec01/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 6 · 两条高相等推出等腰",
+      "stem": "如果一个三角形有两条高相等，则这个三角形为等腰三角形。已知如图，$\\triangle ABC$ 中，$BE\\perp AC,CD\\perp AB,BE=CD$。求证 $AB=AC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "同一个三角形的面积可用不同的底和高表示。",
+      "level2_hint": "将 $AC,AB$ 分别当作底，令两个面积算式相等。",
+      "level3_solution": "以 $AC$ 为底，面积为 $\\frac12AC\\cdot BE$；以 $AB$ 为底，面积为 $\\frac12AB\\cdot CD$。两者相等，而已知高 $BE=CD>0$。约去这个共同的正因子，得到 $AC=AB$，即原三角形等腰。",
+      "answer": "$AB=AC$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 6 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/h15.webp"
+    },
+    {
+      "id": "h16",
+      "title": "拓展 7 · 两条中线相等推出等腰",
+      "stem": "如果一个三角形有两条中线相等，则这个三角形为等腰三角形。已知如图，$\\triangle ABC$ 中，$D$ 为 $AB$ 中点，$E$ 为 $AC$ 中点，$BE=CD$。求证 $AB=AC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "先取两条中线的交点。",
+      "level2_hint": "用重心把两条相等的中线变成一对等长半径。",
+      "level3_solution": "记 $G=BE\\cap CD$，由重心性质 $BG=\\frac23BE$，$CG=\\frac23CD$，所以 $BG=CG$。因此 $G$ 在 $BC$ 的中垂线上。取 $M$ 为 $BC$ 中点，第三条中线 $AM$ 通过 $G$，故直线 $AM$ 正是 $BC$ 的中垂线；$A$ 到 $B,C$ 等距，结论成立。",
+      "answer": "$AB=AC$。",
+      "related_ids": [
+        "v02",
+        "w02"
+      ],
+      "source_ref": "讲义 · 思维拓展 7 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/h16.webp"
+    },
+    {
+      "id": "h17",
+      "title": "拓展 8 · 两条内角平分线相等推出等腰",
+      "stem": "（斯坦纳——雷米欧斯定理 Steiner–Lehmus Theorem）如果一个三角形有两条内角平分线相等，则这个三角形为等腰三角形。已知如图，$\\triangle ABC$ 中，$BE$ 平分 $\\angle ABC$，$CD$ 平分 $\\angle ACB$，$BE=CD$。求证 $AB=AC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "用同一个面积分别表示两条内角平分线的长度。",
+      "level2_hint": "若一内角较大，则其半角余弦更小，同时与它对应的另一个长度因子也更小。",
+      "level3_solution": "记 $a=BC,b=CA,c=AB$。由面积 $\\frac12 ac\\sin B=\\frac12 BE(a+c)\\sin(B/2)$，得 $BE=\\frac{2ac}{a+c}\\cos(B/2)$。同理 $CD=\\frac{2ab}{a+b}\\cos(C/2)$。若 $B>C$，大角对大边给 $b>c$，故 $c/(a+c)<b/(a+b)$，且 $0<\\cos(B/2)<\\cos(C/2)$，推出 $BE<CD$，矛盾。若 $C>B$，交换两角同样矛盾。因而 $B=C$，等角对等边得 $AB=AC$。",
+      "answer": "$AB=AC$。",
+      "related_ids": [
+        "v01",
+        "w01"
+      ],
+      "source_ref": "讲义 · 思维拓展 8 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/h17.webp"
+    },
+    {
+      "id": "w01",
+      "title": "练习 1 · 等边对等角与逆定理",
+      "stem": "（1）已知：如图，$\\triangle ABC$ 中，$AB=AC$。求证 $\\angle B=\\angle C$（等边对等角）。\n（2）已知：如图，$\\triangle ABC$ 中，$\\angle B=\\angle C$。求证 $AB=AC$（等角对等边）。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "分别把 $B,C$ 的角色交换一次。",
+      "level2_hint": "比较 $\\triangle ABC$ 与 $\\triangle ACB$，找公共边或公共角。",
+      "level3_solution": "（1）在 $\\triangle ABC$ 和 $\\triangle ACB$ 中，原两腰各自与对方对应腰相等，且二者夹角同为 $\\angle BAC$，由边角边全等得到 $\\angle B=\\angle C$。\n（2）两三角形的两个底角分别对应相等，夹边都是 $BC$，由角边角全等，得到 $AB=AC$。",
+      "answer": "（1）$\\angle B=\\angle C$。\n（2）$AB=AC$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 预习测试 1 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4a/lec01/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "练习 2 · 高、中线和角平分线互推",
+      "stem": "（1）如图，$\\triangle ABC$ 中，$AD$ 既是角平分线又是高，求证 $AD$ 也是中线。\n（2）如图，$\\triangle ABC$ 中，$AD$ 既是高又是中线，求证 $AD$ 也是角平分线。\n（3）如图，$\\triangle ABC$ 中，$AD$ 既是角平分线又是中线，求证 $AD$ 也是高。各图中 $D$ 都在 $BC$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "每问先把两条已知性质分别改写成角相等、垂直或边相等。",
+      "level2_hint": "用相应全等判定，或先借角平分线定理得到两腰相等。",
+      "level3_solution": "（1）两子三角形在 $D$ 均是直角，在 $A$ 的分角相等，夹边 $AD$ 公共，故全等而 $BD=DC$。\n（2）$BD=DC$，$AD$ 公共，夹角 $\\angle ADB=\\angle ADC=90^\\circ$，由边角边全等得两个 $A$ 处的角相等。\n（3）由内角平分线定理，$AB/AC=BD/DC=1$。于是 $AB=AC$，与 $AD$ 公共、$BD=DC$ 合用边边边全等，得相邻的 $\\angle ADB,\\angle ADC$ 相等，二者各 $90^\\circ$。",
+      "answer": "（1）$BD=DC$。\n（2）$\\angle BAD=\\angle DAC$。\n（3）$AD\\perp BC$。",
+      "related_ids": [
+        "v02",
+        "h14"
+      ],
+      "source_ref": "练习册 · 预习测试 2 · PDF 第 7 页",
+      "image_path": "./assets/images/vol4a/lec01/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "练习 3 · 等腰条件中的分支和填空",
+      "stem": "（1）在 $\\triangle ABC$ 中，$AB=AC$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于点 $D$，如果 $\\angle A=40^\\circ$，那么 $\\angle BDC$ 的度数是____。\n（2）等腰三角形的两条边长分别为 $3$ cm 和 $7$ cm，则它的周长是____ cm。等腰三角形的一边长为 $4$，周长为 $9$，那么它的腰长是____。\n（3）已知一个等腰三角形两内角的度数之比为 $1:4$，则这个等腰三角形顶角的度数是____。\n（4）已知一个等腰三角形的周长为 $L$，则它的腰长 $x$ 的取值范围是____，底边长 $y$ 的取值范围是____。\n（5）在 $\\triangle ABC$ 中，$AB=AC$，它的周长为 $24$，过点 $A$ 作 $AD\\perp BC$，垂足为 $D$，$\\triangle ABD$ 的周长为 $20$，则 $AD$ 的长为____。\n（6）等腰三角形的底边长 $5$ cm，一腰上的中线把这个三角形分成两部分，这两部分的周长之差为 $3$ cm，那么这个等腰三角形的腰长是____ cm。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "等腰题里面遇到只给一个边长或角比时，先分假设的角色。",
+      "level2_hint": "周长差中公共中线以及一腰的两个相等半段会抵消。",
+      "level3_solution": "（1）底角为 $70^\\circ$，$\\angle DBC=35^\\circ$，在 $\\triangle DBC$ 中得 $180^\\circ-70^\\circ-35^\\circ=75^\\circ$。\n（2）腰为 $3$ 则 $3+3<7$，排除；腰为 $7$ 时周长为 $17$。后半问若 $4$ 是腰，底为 $1$，可行；若 $4$ 是底，腰为 $5/2$，也有 $2(5/2)>4$。\n（3）若顶角小，三角比为 $1:4:4$，得顶角 $20^\\circ$；若顶角大，比为 $4:1:1$，得 $120^\\circ$。\n（4）$2x+y=L$，$0<y<2x$ 化成 $L/4<x<L/2$，代回线性关系给 $0<y<L/2$。\n（5）$D$ 也是底边中点，所以 $AB+BD=(AB+AC+BC)/2=12$，$AD=20-12=8$。\n（6）设腰长为 $x$。两部分公共中线及腰的两个等半段抵消，得 $|x-5|=3$，即 $x=2$ 或 $8$；$x=2$ 时 $2x<5$，排除。",
+      "answer": "（1）$75^\\circ$。\n（2）两空：$17$；$4$ 或 $\\frac52$。\n（3）$20^\\circ$ 或 $120^\\circ$。\n（4）两空：$\\frac L4<x<\\frac L2$；$0<y<\\frac L2$。\n（5）$8$。\n（6）$8$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 预习测试 3 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4a/lec01/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "练习 4 · 逐个辨认等边三角形",
+      "stem": "下面给出的五种三角形：①所有外角都相等的三角形；②三边上的高都相等的三角形；③有两个角是 $60^\\circ$ 的三角形；④有一个角是 $60^\\circ$ 的等腰三角形；⑤以等边三角形三边中点为顶点的三角形。其中是等边三角形的个数有（　）。A. $2$ 个　B. $3$ 个　C. $4$ 个　D. $5$ 个。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "可以分别使用等角或等边作为判据。",
+      "level2_hint": "高相等可借同一个面积公式，中点连线可借中位线定理。",
+      "level3_solution": "①外角相等，其补角即内角相等。②同一个面积等于任一边与对应高乘积的一半，高都相等即各边相等。③第三角由内角和也为 $60^\\circ$。④若 $60^\\circ$ 是底角，另一底角也相等；若是顶角，两个底角各为 $60^\\circ$。⑤三条中位线各为原边长的一半，互相相等。五种均等边。",
+      "answer": "D，$5$ 个。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 预习测试 4 · PDF 第 8 页",
+      "image_path": "./assets/images/vol4a/lec01/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "练习 5 · 等角六边形的斜边投影",
+      "stem": "如图，一个六边形的内角都相等，其中四条边的长分别是 $3,7,4,8$，则另外两条边的长度的和 $a+b$ 等于____。沿图边界顺时针从水平上边起，边长依次是 $3,7,4,8,b,a$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "先用六边形内角和求每次转弯的度数。",
+      "level2_hint": "闭合折线总的向上量恰好等于总的向下量。",
+      "level3_solution": "六边形内角各为 $120^\\circ$，因此沿边每次转 $60^\\circ$。两水平边不贡献高度变化；边长 $7,4$ 的两段向下，各与水平成 $60^\\circ$，向下总量 $(7+4)\\sin60^\\circ$。边长 $b,a$ 的两段向上，向上总量 $(a+b)\\sin60^\\circ$。闭合相等，消去正数 $\\sin60^\\circ$ 得 $a+b=11$。",
+      "answer": "$11$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 预习测试 5 · PDF 第 9 页",
+      "image_path": "./assets/images/vol4a/lec01/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "练习 6 · 最长边的平方检验",
+      "stem": "下列各组数是三角形的三边，能组成直角三角形的一组数是（　）。A. $2,3,4$　B. $3,4,5$　C. $6,8,12$　D. $\\sqrt3,\\sqrt4,\\sqrt5$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "只有最长边可能做斜边。",
+      "level2_hint": "用两短边平方和逐组比较。",
+      "level3_solution": "四组两短边平方和与最长边平方依次为 $(13,16),(25,25),(100,144),(7,5)$。只有 B 的两个值相等，所以按勾股定理的逆定理只能选择 B。",
+      "answer": "B。",
+      "related_ids": [
+        "w07",
+        "w08"
+      ],
+      "source_ref": "练习册 · 预习测试 6 · PDF 第 9 页",
+      "image_path": "./assets/images/vol4a/lec01/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "练习 7 · 两组勾股数共用同一斜边",
+      "stem": "五根小木棒，其长度分别为 $7,15,20,24,25$，现将它们摆成两个直角三角形，其中正确的是（　）。A、B、C、D 为图示四种拼法。图 C 用 $25$ 作公共边，两侧分别是 $7,24$ 与 $15,20$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "找出五个长度中哪些三元组满足勾股关系。",
+      "level2_hint": "两个三角形必须共用一条木棒，检查该长度。",
+      "level3_solution": "逐组三边比较平方和，只有 $7^2+24^2=25^2$ 和 $15^2+20^2=25^2$ 两组共同适用。它们必须把 $25$ 长的木棒作为公共斜边，且其余四根分别成对位于两侧，选项 C 正好满足。",
+      "answer": "C。",
+      "related_ids": [
+        "w06",
+        "w08"
+      ],
+      "source_ref": "练习册 · 预习测试 7 · PDF 第 9 页",
+      "image_path": "./assets/images/vol4a/lec01/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "练习 8 · 整数边和比例边分类",
+      "stem": "$a,b,c$ 是 $\\triangle ABC$ 的三边，则 ① $a=9,b=80,c=81$；② $a=8,b=15,c=17$；③ $a:b:c=3:4:5$；④ $a=13,b=60,c=61$。上述四个三角形中直角三角形有（　）。A. $1$ 个　B. $2$ 个　C. $3$ 个　D. $4$ 个。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "把最长边和另两边平方比较，比例组可直接用最简比。",
+      "level2_hint": "第④组核算 $13^2+60^2$，看是否等于 $61^2$。",
+      "level3_solution": "① $9^2+80^2=6481\\ne81^2$。② $8^2+15^2=17^2$。③ $3^2+4^2=5^2$，各边同乘同一正数后仍成立。④ $13^2+60^2=3769$，而 $61^2=3721$，不相等。因此只有②③两个直角三角形。\n编校说明：保留图中最后一组的数值 $13,60,61$，并用④补全位置编号。",
+      "answer": "B，$2$ 个。\n编校说明：①、④均不满足勾股关系，④ 的标号在原图中漏印。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "练习册 · 预习测试 8 · PDF 第 9 页",
+      "image_path": "./assets/images/vol4a/lec01/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "练习 9 · 用角度排除非直角条件",
+      "stem": "适合下列条件的三角形中是直角三角形的是（　）。A. $\\angle A=\\angle B=\\angle C$。B. $\\angle A:\\angle B:\\angle C=1:2:3$。C. $\\angle B=\\angle C=30^\\circ$。D. $2\\angle A=\\angle B$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "用内角和检查是否一定出现 $90^\\circ$。",
+      "level2_hint": "只有一个倍数关系时可以举反例。",
+      "level3_solution": "A 的三角均为 $60^\\circ$；B 的三角为 $30^\\circ,60^\\circ,90^\\circ$；C 的 $\\angle A$ 为 $120^\\circ$。D 只给 $B=2A$，例如 $A=40^\\circ,B=80^\\circ,C=60^\\circ$ 也满足而非直角。因此只选 B。",
+      "answer": "B。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "练习册 · 预习测试 9 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 10 · 两直角边给出斜边上的高",
+      "stem": "$\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ,AC=9,BC=12$，则点 $C$ 到 $AB$ 的距离是（　）。A. $\\frac{36}5$　B. $\\frac{12}{25}$　C. $\\frac94$　D. $\\frac{3\\sqrt3}{4}$。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "先用勾股定理求斜边。",
+      "level2_hint": "用同一个面积的两种表示求高。",
+      "level3_solution": "$AB=\\sqrt{9^2+12^2}=15$。设从 $C$ 到 $AB$ 的距离为 $h$，以两直角边计算面积为 $9\\cdot12/2$，以斜边作底为 $15h/2$。两式相等解得 $h=108/15=36/5$。",
+      "answer": "A，$\\frac{36}5$。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "练习册 · 预习测试 10 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 11 · 由两直角边的和推积",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$a,b$ 为直角边，$c$ 为斜边，若 $a+b=14,c=10$，则其斜边上的高为____。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "勾股预习"
+      ],
+      "level1_hint": "展开两直角边和的平方。",
+      "level2_hint": "求到 $ab$ 后，用面积等于 $\\frac12 ch$。",
+      "level3_solution": "由勾股定理 $a^2+b^2=c^2=100$，又 $(a+b)^2=196$，相减得 $2ab=96$，所以 $ab=48$。当斜边上的高为 $h$ 时，面积同样给 $ch=ab$，因此 $h=48/10=24/5$。",
+      "answer": "$\\frac{24}{5}$。",
+      "related_ids": [
+        "w06",
+        "w07"
+      ],
+      "source_ref": "练习册 · 预习测试 11 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 12 · 到三边的距离和及三段投影和",
+      "stem": "如图，若 $P$ 是边长为 $a$ 的等边 $\\triangle ABC$ 内的任一点，$P$ 到三边的距离为 $PD,PE,PF$，求证：\n（1）$PD+PE+PF=\\frac{\\sqrt3}{2}a$。\n（2）$AD+BE+CF=\\frac32a$。图中 $D,E,F$ 分别是 $P$ 向 $AC,AB,BC$ 的垂足。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "第一问把三个小三角形的面积相加。",
+      "level2_hint": "第二问把每段分别看成沿 $AC,BA,CB$ 的有向投影。",
+      "level3_solution": "（1）$\\triangle APC,\\triangle ABP,\\triangle BCP$ 恰好铺满原三角形。由公共底边长 $a$ 得 $\\frac a2(PD+PE+PF)=\\frac a2\\cdot\\frac{\\sqrt3}2a$，除以 $a/2$ 得结论。\n（2）记 $AC,BA,CB$ 方向的单位向量为 $u,v,w$。它们首尾接成等边三角形，故 $u+v+w=0$。三段的长度分别为 $(P-A)\\cdot u,(P-B)\\cdot v,(P-C)\\cdot w$，总和与 $P$ 无关，因为含 $P$ 的部分点乘 $u+v+w=0$。可把这个代数式代入 $P=A$ 核算，三项依次为 $0,a,a/2$，所以总和为 $3a/2$。",
+      "answer": "（1）$PD+PE+PF=\\frac{\\sqrt3}{2}a$。\n（2）$AD+BE+CF=\\frac32a$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 预习测试 12 · PDF 第 10 页",
+      "image_path": "./assets/images/vol4a/lec01/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "习题 1 · 腰上的高和外角的分类",
+      "stem": "（1）若等腰三角形一腰上的高和另一腰的夹角为 $25^\\circ$，则该三角形的一个底角为（　）。A. $32.5^\\circ$　B. $57.5^\\circ$　C. $65^\\circ$ 或 $57.5^\\circ$　D. $32.5^\\circ$ 或 $57.5^\\circ$。\n（2）$\\triangle ABC$ 的一个内角的大小是 $40^\\circ$，且 $\\angle A=\\angle B$，那么 $\\angle C$ 的外角的大小是（　）。A. $140^\\circ$　B. $80^\\circ$ 或 $100^\\circ$　C. $100^\\circ$ 或 $140^\\circ$　D. $80^\\circ$ 或 $140^\\circ$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "垂足可以在腰或其延长线上，不能只看一个位置。",
+      "level2_hint": "第二问中 $40^\\circ$ 可能是顶角或底角。",
+      "level3_solution": "（1）设顶角为 $a$。一腰的高线与该腰夹 $90^\\circ$，因此其与另一腰的较小夹角等于 $|90^\\circ-a|$。由 $|90^\\circ-a|=25^\\circ$ 得 $a=65^\\circ$ 或 $115^\\circ$，底角分别为 $57.5^\\circ,32.5^\\circ$。\n（2）若 $A=B=40^\\circ$，则 $C=100^\\circ$，外角 $80^\\circ$；若 $C=40^\\circ$，则外角 $140^\\circ$，另一类底角各为 $70^\\circ$。",
+      "answer": "（1）D。\n（2）D。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 1 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4a/lec01/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "习题 2 · 两条中垂线把两底角移到顶点",
+      "stem": "$\\triangle ABC$ 的两边 $AB$ 和 $AC$ 的垂直平分线分别交 $BC$ 于 $D,E$。若 $\\angle BAC+\\angle DAE=150^\\circ$，求 $\\angle BAC$。图中 $B,D,E,C$ 依次共线。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "中垂线上的点到两个端点距离相等。",
+      "level2_hint": "将 $\\angle BAD,\\angle EAC$ 换成原三角形的底角。",
+      "level3_solution": "因为 $D$ 在 $AB$ 的中垂线上，$DA=DB$，所以 $\\angle BAD=\\angle ABC$。同理 $EA=EC$ 给 $\\angle EAC=\\angle ACB$。设 $\\angle BAC=a$，从图示顺序得 $\\angle DAE=a-\\angle B-\\angle C=2a-180^\\circ$。由 $a+2a-180^\\circ=150^\\circ$，解得 $a=110^\\circ$。",
+      "answer": "$110^\\circ$。",
+      "related_ids": [
+        "v02",
+        "h14"
+      ],
+      "source_ref": "练习册 · 复习巩固 2 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4a/lec01/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "习题 3 · 多级等长链还原七分之一平角",
+      "stem": "在 $\\triangle ABC$ 中，$AB=AC,BC=BD=ED=EA$，求 $\\angle A$。图中 $E$ 在 $AB$ 上，$D$ 在 $AC$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "将 $\\angle A$ 记为 $x$，逐个找出等腰小三角形。",
+      "level2_hint": "$BCD$ 和 $AED$ 提供角，$BDE$ 再把其中一个角加倍。",
+      "level3_solution": "设 $\\angle A=x$。在 $\\triangle BCD$ 中 $BC=BD$，所以 $C,D$ 两角各为原底角 $(180^\\circ-x)/2$，从而 $\\angle CBD=x$。$\\triangle AED$ 中 $EA=ED$，两底角为 $x$，故 $\\angle AED=180^\\circ-2x$，其邻补角 $\\angle BED=2x$。又 $BD=ED$，故 $\\angle EBD=2x$，原底角 $\\angle ABC=3x$。联立 $x+2\\cdot3x=180^\\circ$，得 $x=180^\\circ/7$。",
+      "answer": "$\\frac{180^\\circ}{7}$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 3 · PDF 第 11 页",
+      "image_path": "./assets/images/vol4a/lec01/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "习题 4 · 分割直角、锐角和钝角三角形",
+      "stem": "（1）如图 1，$\\triangle ABC$ 中 $\\angle C=90^\\circ$，请用直尺和圆规作一条直线，把 $\\triangle ABC$ 分割成两个等腰三角形（不写作法，保留作图痕迹）。原图 $\\angle A=24^\\circ$。\n（2）已知内角度数的两个三角形，如图 2、图 3 所示。请判断能否分别画一条直线把它们分割成两个等腰三角形。若能，请写出分割后两个等腰三角形顶角的度数。图 2 的 $A,B,C$ 为 $24^\\circ,72^\\circ,84^\\circ$；图 3 为 $24^\\circ,52^\\circ,104^\\circ$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等腰构造"
+      ],
+      "level1_hint": "一条分割线必须穿过某个原顶点，否则有一块是四边形。",
+      "level2_hint": "对于两未知小角，可列“任选两角相等”得到的有限候选。",
+      "level3_solution": "（1）以 $A,B$ 为圆心、相同且大于 $AB/2$ 的半径画两弧，过交点的直线交 $AB$ 于中点 $M$，再连 $CM$ 并保留等半径圆弧。斜边中点满足 $MA=MB=MC$，故有两个等腰三角形。\n（2）设分割原角为 $T$，左右分角为 $u,T-u$，另外两个原角为 $v,w$。左三角等腰要求 $u$ 属于 $\\{v,(180-v)/2,180-2v\\}$，右三角要求 $T-u$ 属于 $\\{w,(180-w)/2,180-2w\\}$。依次把图 2、图 3 的 $A,B,C$ 当作 $T$，并限定 $0<u<T$、另两角正。图 2 仅当 $T=72$、$v=24,w=84,u=24$ 成立，两组三角为 $(24,24,132),(48,84,48)$；图 3 三种顶点的候选交集均为空，故不能。",
+      "answer": "（1）连 $C$ 与 $AB$ 中点。\n（2）图 2 能，两个顶角为 $132^\\circ,84^\\circ$；图 3 不能。",
+      "related_ids": [
+        "h11",
+        "h12"
+      ],
+      "source_ref": "练习册 · 复习巩固 4 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4a/lec01/w16.webp"
+    },
+    {
+      "id": "w17",
+      "title": "习题 5 · 直角中的四十五度折角",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$D,E$ 为 $AB$ 上两点，若 $AE=AC,\\angle DCE=45^\\circ$，求证 $BC=BD$。图中 $A,D,E,B$ 依次在斜边上。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "先在 $\\triangle AEC$ 使用等腰条件。",
+      "level2_hint": "把 $\\angle BCD$ 和 $\\angle BDC$ 表达成同一个 $\\angle A$。",
+      "level3_solution": "设 $\\angle A=a$，因 $AE=AC$，$\\angle ACE=90^\\circ-a/2$。由直角 $\\angle ACB$ 得 $\\angle BCE=a/2$，所以 $\\angle BCD=45^\\circ+a/2$。又 $\\angle CBD=\\angle CBA=90^\\circ-a$，于是 $\\angle BDC=180^\\circ-(90^\\circ-a)-(45^\\circ+a/2)=45^\\circ+a/2$。等角对等边得到 $BC=BD$。",
+      "answer": "$BC=BD$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 5 · PDF 第 12 页",
+      "image_path": "./assets/images/vol4a/lec01/w17.webp"
+    },
+    {
+      "id": "w18",
+      "title": "习题 6 · 六十度投影落在中点",
+      "stem": "如图，$\\triangle ABC$ 为等边三角形，延长 $BC$ 到 $D$，又延长 $BA$ 到 $E$，使 $AE=BD$，连接 $CE,DE$，求证 $\\triangle CDE$ 为等腰三角形。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "作 $E$ 到 $BD$ 的垂线，考察垂足的位置。",
+      "level2_hint": "沿 $BE$ 的长度在 $BD$ 方向上的投影是它的一半。",
+      "level3_solution": "设 $E$ 到直线 $BD$ 的垂足为 $H$。由于 $\\angle EBD=60^\\circ$，且 $BE=BA+AE=BC+BD$，得到 $BH=BE\\cos60^\\circ=(BC+BD)/2$。图中 $C,D$ 在同一射线上，所以 $H$ 是 $CD$ 中点。因 $EH$ 为中垂线，$EC=ED$。",
+      "answer": "$EC=ED$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 6 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4a/lec01/w18.webp"
+    },
+    {
+      "id": "w19",
+      "title": "习题 7 · 一百二十度的两个三十度",
+      "stem": "如图，在等边 $\\triangle ABC$ 中，$BE$ 是 $AC$ 边上的中线，$D$ 在 $BA$ 的延长线上，$AE=AD$。求证 $DE=EB$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "等边三角形的中线也是高。",
+      "level2_hint": "用 $\\angle DAE$ 求 $\\angle ED B$，再用垂直关系求 $\\angle DBE$。",
+      "level3_solution": "因为 $\\angle BAC=60^\\circ$，$AD$ 反向延长 $AB$，故 $\\angle DAE=120^\\circ$。$AD=AE$ 给 $\\angle ADE=30^\\circ$，也即 $\\angle EDB=30^\\circ$。由三线合一，$BE\\perp AC$，所以 $\\angle DBE=90^\\circ-60^\\circ=30^\\circ$。$\\triangle DEB$ 中两角相等，得 $DE=EB$。",
+      "answer": "$DE=EB$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 复习巩固 7 · PDF 第 13 页",
+      "image_path": "./assets/images/vol4a/lec01/w19.webp"
+    },
+    {
+      "id": "w20",
+      "title": "练习 1 · 内外角平分线形成等腰直角三角形",
+      "stem": "$\\triangle ABC$ 中，$\\angle CAB-\\angle B=90^\\circ$，$\\angle C$ 的平分线与 $AB$ 交于 $L$，$\\angle C$ 的外角平分线与 $BA$ 的延长线交于 $N$。已知 $CL=3$，则 $CN=$____。图中 $B,L,A,N$ 依次共线。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "内外角平分线相夹多少度？",
+      "level2_hint": "令 $\\angle B=b$，先求 $\\angle BLC$ 再取补角。",
+      "level3_solution": "令 $\\angle B=b$，则 $\\angle A=b+90^\\circ$，从而 $\\angle C=90^\\circ-2b$。在 $\\triangle BCL$ 中 $\\angle BCL=45^\\circ-b$，所以 $\\angle BLC=135^\\circ$，邻补角 $\\angle CLN=45^\\circ$。$CL,CN$ 分别平分 $C$ 的内角和相邻外角，因此互相垂直。$\\triangle CLN$ 是等腰直角三角形，得 $CN=CL=3$。",
+      "answer": "$3$。",
+      "related_ids": [
+        "v02",
+        "h14"
+      ],
+      "source_ref": "练习册 · 补充练习 1 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/w20.webp"
+    },
+    {
+      "id": "w21",
+      "title": "练习 2 · 含参数三边的等腰枚举",
+      "stem": "已知等腰三角形三边的长分别是 $4x-2,x+1,15-6x$，则它的周长是____。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "三对边中的任意一对都可能是腰。",
+      "level2_hint": "联立得出三组候选后，逐组验证三边正且满足严格不等式。",
+      "level3_solution": "若 $4x-2=x+1$，得 $x=1$，边长为 $2,2,9$，不能成三角形。若 $4x-2=15-6x$，得 $x=17/10$，边长为 $24/5,27/10,24/5$，合法且周长为 $123/10$。若 $x+1=15-6x$，得 $x=2$，边长 $6,3,3$ 退化。故只有所给结果。",
+      "answer": "$\\frac{123}{10}$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 2 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/w21.webp"
+    },
+    {
+      "id": "w22",
+      "title": "练习 3 · 四个等腰三角形提供同一夹角",
+      "stem": "$\\triangle ABC$ 中，$AM=AN,CN=CP,AB=AQ,CB=CG$。试比较 $\\angle MNP$ 与 $\\angle GBQ$ 的大小。图中 $G,N,Q$ 依次在 $AC$ 上，$M$ 在 $AB$ 上，$P$ 在 $BC$ 上。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "先把四个小等腰三角形的底角用 $\\angle A,\\angle C$ 表示。",
+      "level2_hint": "在 $N$ 用平角减去两角，在 $B$ 用重叠的两角减去整个 $\\angle ABC$。",
+      "level3_solution": "记 $\\angle A=a,\\angle C=c$。由等腰性质，$\\angle ANM=(180^\\circ-a)/2$、$\\angle CNP=(180^\\circ-c)/2$，故 $\\angle MNP=(a+c)/2$。同理 $\\angle ABQ=(180^\\circ-a)/2$，$\\angle GBC=(180^\\circ-c)/2$。图中这两角的共同部分正是 $\\angle GBQ$，其和减去 $\\angle ABC=180^\\circ-a-c$ 后为 $(a+c)/2$，所以相等。",
+      "answer": "$\\angle MNP=\\angle GBQ$。",
+      "related_ids": [
+        "v01",
+        "h01"
+      ],
+      "source_ref": "练习册 · 补充练习 3 · PDF 第 14 页",
+      "image_path": "./assets/images/vol4a/lec01/w22.webp"
+    },
+    {
+      "id": "w23",
+      "title": "练习 4 · 六十度投影与直线交点的不变量",
+      "stem": "如图，过边长为 $1$ 的等边 $\\triangle ABC$ 的边 $AB$ 上一点 $P$，作 $PE\\perp AC$ 于 $E$，$Q$ 为 $BC$ 延长线上一点，当 $PA=CQ$ 时，连接 $PQ$ 交 $AC$ 边于点 $D$，则 $DE$ 的长为（　）。A. $\\frac13$　B. $\\frac12$　C. $\\frac23$　D. 不能确定。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "把 $P,Q$ 的变化都用同一个 $PA$ 表示。",
+      "level2_hint": "检查 $PQ$ 的中点是否一直落在 $AC$ 上。",
+      "level3_solution": "取 $B=(0,0),C=(1,0),A=(1/2,\\sqrt3/2)$。设 $PA=t$，则 $P=(1-t)A$，$Q=(1+t,0)$。$PQ$ 中点可写成 $A+\\frac{1+t}{2}(C-A)$，它位于 $AC$，故 $AD=(1+t)/2$。直角三角形 $APE$ 给 $AE=t\\cos60^\\circ=t/2$。相减得 $DE=AD-AE=1/2$，与 $P$ 的位置无关。",
+      "answer": "B，$\\frac12$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 4 · PDF 第 15 页",
+      "image_path": "./assets/images/vol4a/lec01/w23.webp"
+    },
+    {
+      "id": "w24",
+      "title": "练习 5 · 三条互成六十度的垂线组成等边三角形",
+      "stem": "如图，在等边三角形 $ABC$ 中，点 $P,Q,R$ 分别在边 $AB,BC,CA$ 上，且 $PQ\\perp BC,QR\\perp CA,RP\\perp AB$。求证 $\\triangle PQR$ 为等边三角形。",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "把三条边线同时旋转九十度，比较它们的夹角。",
+      "level2_hint": "注意从图上向内的两个垂线方向给的是锐角而非补角。",
+      "level3_solution": "两条边的垂线之间的较小夹角等于两原边之间的较小夹角，因此 $PQ,QR$ 的夹角为 $60^\\circ$ 或 $120^\\circ$，另外两对同理。由于 $\\triangle PQR$ 非退化，三个正内角均只能在这两个数中取值，而角和必须为 $180^\\circ$，故三角只能全为 $60^\\circ$，即等边。",
+      "answer": "$\\triangle PQR$ 为等边三角形。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 5 · PDF 第 15 页",
+      "image_path": "./assets/images/vol4a/lec01/w24.webp"
+    },
+    {
+      "id": "w25",
+      "title": "练习 6 · 外作等边三角形的全等与面积",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle ACB=60^\\circ,AC>BC$，又 $\\triangle ABC',\\triangle BCA',\\triangle CAB'$ 都是 $\\triangle ABC$ 形外的等边三角形，而点 $D$ 在 $AC$ 上，且 $BC=DC$。\n（1）证明 $\\triangle C'BD\\cong\\triangle B'DC$。\n（2）证明 $\\triangle AC'D\\cong\\triangle DB'A$。\n（3）对 $\\triangle ABC,\\triangle ABC',\\triangle BCA',\\triangle CAB'$，你能否得出关于面积的等量关系？",
+      "origin_tag": "练习册原题",
+      "tier": "L3",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "用 $AC,BC$ 做坐标或向量的两个长度参数。",
+      "level2_hint": "第一、二问可用同一组平方距离做 SSS。第三问用 $60^\\circ$ 夹角计算面积。",
+      "level3_solution": "取 $C=(0,0),A=(a,0),B=(b/2,\\sqrt3 b/2)$，其中 $a>b>0$。由 $CD=b$ 得 $D=(b,0)$。外作等边从相应端点旋转 $60^\\circ$，得到 $B'=(a/2,-\\sqrt3 a/2)$、$C'=(a/2+b,\\sqrt3 a/2)$。\n（1）坐标距离给 $C'D=a=B'C$、$BD=b=DC$（$\\triangle BCD$ 本身等边），且 $C'B^2=AB^2=a^2+b^2-ab=B'D^2$，故边边边全等。\n（2）$AC'=AB=DB'$，$C'D=B'A=a$，$AD=DA$，同样由边边边全等。\n（3）原三角形面积为 $ab\\sin60^\\circ/2=\\sqrt3 ab/4$。三个外作等边三角形面积按边长平方分别为 $\\frac{\\sqrt3}{4}(a^2+b^2-ab),\\frac{\\sqrt3}{4}b^2,\\frac{\\sqrt3}{4}a^2$，代入可见等式成立。\n编校说明：图左下的外作等边顶点补作 $B'$，原图左下重复标成 $B$；本题文字已明确外三角形顶点。",
+      "answer": "（1）$\\triangle C'BD\\cong\\triangle B'DC$。\n（2）$\\triangle AC'D\\cong\\triangle DB'A$。\n（3）$S_{ABC}+S_{ABC'}=S_{BCA'}+S_{CAB'}$。",
+      "related_ids": [
+        "v03",
+        "h05"
+      ],
+      "source_ref": "练习册 · 补充练习 6 · PDF 第 15 页",
+      "image_path": "./assets/images/vol4a/lec01/w25.webp"
+    },
+    {
+      "id": "v01",
+      "title": "等腰角的双向分类",
+      "stem": "一个等腰三角形有一个内角是 $50^\\circ$，求它的三个内角。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "这个角可能是顶角，也可能是底角。",
+      "level2_hint": "用两个底角相等与内角和分别计算。",
+      "level3_solution": "若 $50^\\circ$ 是顶角，其余两个角相等，各为 $(180^\\circ-50^\\circ)/2=65^\\circ$。若 $50^\\circ$ 是底角，另一个底角也为 $50^\\circ$，顶角为 $80^\\circ$。两组三角均全正且和为 $180^\\circ$，故都能实现。",
+      "answer": "$(50^\\circ,65^\\circ,65^\\circ)$ 或 $(80^\\circ,50^\\circ,50^\\circ)$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "由底边和半周长得两腰",
+      "stem": "等腰 $\\triangle ABC$ 中，$AB=AC$，周长为 $34$，从 $A$ 向 $BC$ 的高的垂足为 $D$，且 $BD=5$。求 $AB$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "顶角处到底边的高还有哪两种性质？",
+      "level2_hint": "先把整条底边还原，再从周长扣除。",
+      "level3_solution": "在等腰三角形中，顶点到底边的高也是中线，故 $BC=2BD=10$。两腰长度和为 $34-10=24$，每腰为 $12$。所算边长满足 $12+12>10$，所以给出的条件确可构成三角形。",
+      "answer": "$12$。",
+      "related_ids": [
+        "h14",
+        "h15"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "等边中心与六十度交角",
+      "stem": "等边 $\\triangle ABC$ 的边 $BC,CA$ 上分别取点 $D,E$，使 $CD=AE$。若 $AD,BE$ 相交，求两直线夹的锐角。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "考虑绕等边三角形中心转 $120^\\circ$。",
+      "level2_hint": "使 $C$ 旋到 $A$ 时，$D$ 和直线 $AD$ 会去哪里？",
+      "level3_solution": "取将 $C$ 送到 $A$ 的中心旋转，三个顶点依次换位，$A$ 送到 $B$。由于 $CD=AE$，点 $D$ 被送到 $E$，因此 $AD$ 旋为 $BE$。直线旋转 $120^\\circ$ 后形成的较小夹角是其补角 $60^\\circ$。",
+      "answer": "$60^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "由底角差求唯一等腰形状",
+      "stem": "一个等腰三角形的顶角比每个底角大 $30^\\circ$，求三角。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "将共同的底角作为未知数。",
+      "level2_hint": "三个角相加后可得一元一次方程。",
+      "level3_solution": "令底角为 $b$，等腰使另外一个底角也为 $b$。顶角为 $b+30^\\circ$，由内角和得 $3b+30^\\circ=180^\\circ$，所以 $b=50^\\circ$。顶角 $80^\\circ$ 也为正，三角确实存在。",
+      "answer": "顶角 $80^\\circ$，两个底角均为 $50^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "腰长候选与三角不等式",
+      "stem": "一个周长为 $24$ 的等腰三角形有一边为 $6$。求两腰长度。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "分别假设 $6$ 是腰或底。",
+      "level2_hint": "最长边必须严格小于另外两边的和。",
+      "level3_solution": "若 $6$ 为腰，底边是 $24-12=12$，正好等于两腰之和，不能构成三角形。若 $6$ 为底，则每腰 $(24-6)/2=9$，满足严格三角不等式，所以只有后一组。",
+      "answer": "两腰各长 $9$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "由两条腰高的长度比较顶角对边",
+      "stem": "在 $\\triangle ABC$ 中，$B$ 到直线 $AC$ 的距离为 $4$，$C$ 到直线 $AB$ 的距离为 $6$，求 $AB:AC$ 并比较 $\\angle B,\\angle C$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "同一个三角形面积可由两组底与高计算。",
+      "level2_hint": "长边对应较大的角，且两组底高乘积相等。",
+      "level3_solution": "由面积公式，$4AC=6AB$，故 $AB:AC=2:3$。由于 $AC>AB$，大边对大角给出 $\\angle B>\\angle C$。距离取到的是整条直线，因此垂足在边内或外都适用。",
+      "answer": "$AB:AC=2:3$，$\\angle B>\\angle C$。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "中线和高得到两个对称截距",
+      "stem": "等腰 $\\triangle ABC$ 的两个腰长均为 $13$，底边 $BC=10$，从 $A$ 向 $BC$ 的高为 $AD$。求 $AD$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "先把底边对半。",
+      "level2_hint": "在直角三角形 $ABD$ 中使用勾股定理。",
+      "level3_solution": "等腰三角形的底边高同时是中线，所以 $BD=5$。以 $AB=13$ 为斜边，$BD=5$ 为一直角边，得到 $AD^2=13^2-5^2=144$。高为正，故 $AD=12$。",
+      "answer": "$12$。",
+      "related_ids": [
+        "h14",
+        "h15"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "利用两条中线相等恢复对称轴",
+      "stem": "在 $\\triangle ABC$ 中，$BE,CD$ 是两条中线且相等，已知 $BC=16$、第三条中线长为 $15$，求 $AB,AC$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "两条中线被重心按相同的比切分。",
+      "level2_hint": "由重心到 $B,C$ 等距可确定第三条中线的方向。",
+      "level3_solution": "令 $G$ 为重心。$BG=2BE/3=2CD/3=CG$，故 $G$ 在 $BC$ 的中垂线上。第三中线把 $A,G$ 与 $BC$ 中点连起来，因而它就是这条中垂线。半底为 $8$，中线长 $15$，腰长为 $\\sqrt{8^2+15^2}=17$。",
+      "answer": "$AB=AC=17$。",
+      "related_ids": [
+        "h14",
+        "h15"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "由两个等距条件得到整条对称轴",
+      "stem": "四边形 $ABCD$ 中，$AB=AD,CB=CD$，且 $A,C$ 互异。证明直线 $AC$ 是 $BD$ 的垂直平分线，并说明当 $A,C$ 位于 $BD$ 同侧时结论是否改变。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "轴对称与三线合一"
+      ],
+      "level1_hint": "分别用一个等距条件定位 $A,C$。",
+      "level2_hint": "过两点只能作一条直线。",
+      "level3_solution": "由 $AB=AD$，点 $A$ 到 $B,D$ 等距，位于 $BD$ 的垂直平分线上。由 $CB=CD$，点 $C$ 也位于这条线上。因为 $A\\ne C$，两点的连线就是这条垂直平分线。证明只用了等距，故两点位于 $BD$ 同侧或异侧均成立。",
+      "answer": "$AC$ 是 $BD$ 的垂直平分线，同侧时结论仍成立。",
+      "related_ids": [
+        "h14",
+        "h15"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "等边旋转后的第三边",
+      "stem": "$ABC$ 为等边三角形，$P$ 不在 $A$ 点。将 $P$ 绕 $A$ 逆时针旋转 $60^\\circ$ 得 $Q$，若 $AP=7$，求 $PQ$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "旋转后 $AQ$ 和 $AP$ 关系如何？",
+      "level2_hint": "等腰三角形顶角若为 $60^\\circ$，其余两角也都是 $60^\\circ$。",
+      "level3_solution": "旋转保持到中心的距离，所以 $AQ=AP=7$；同时 $\\angle PAQ=60^\\circ$。$\\triangle APQ$ 的两个底角相等，又都等于 $(180^\\circ-60^\\circ)/2=60^\\circ$，故三角形等边，$PQ=7$。",
+      "answer": "$7$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "两轴夹角决定合成旋转",
+      "stem": "两直线过同一点 $O$，第二条相对于第一条逆时针偏 $35^\\circ$。点 $P$ 依次关于第一、第二条线反射得 $Q,R$。若 $P$ 不在 $O$，求 $\\angle POR$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "用相对于第一条轴的有向方向角表示 $OP$。",
+      "level2_hint": "关于方向角为 $\\theta$ 的直线反射，将方向角 $u$ 改成 $2\\theta-u$。",
+      "level3_solution": "取第一条轴方向为零，设 $OP$ 方向角为 $u$。第一次反射把它变为 $-u$；第二次按 $2\\cdot35^\\circ-(-u)$ 反射，得到 $70^\\circ+u$。因此 $OP,OR$ 的较小夹角是 $70^\\circ$。",
+      "answer": "$70^\\circ$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "一个等边相邻顶点的等距比较",
+      "stem": "在等边 $\\triangle ABC$ 中，点 $D,E$ 分别在 $AB,BC$ 上，且 $AD=BE$。求 $CD$ 与 $AE$ 的关系并证明。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "旋转等边"
+      ],
+      "level1_hint": "选一个中心旋转，使 $A$ 到 $B$。",
+      "level2_hint": "边 $AB$ 送到 $BC$ 时，两点依据相同的起点距离互相对应。",
+      "level3_solution": "绕等边三角形中心作把 $A$ 旋到 $B$ 的 $120^\\circ$ 旋转。它还将 $B$ 送到 $C$，$C$ 送到 $A$。由于 $AD=BE$，$D$ 恰被送到 $BC$ 上的 $E$。所以线段 $CD$ 旋成 $AE$，由旋转保持长度有 $CD=AE$。",
+      "answer": "$CD=AE$。",
+      "related_ids": [
+        "h05",
+        "h06"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "正方形内部的等腰点和周边距离和",
+      "stem": "正方形 $ABCD$ 边长为 $2$。找出所有正方形内部的点 $P$，使 $P$ 与正方形每一边都组成非退化等腰三角形。求相应 $PA+PB+PC+PD$ 的所有可能值。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "等腰构造"
+      ],
+      "level1_hint": "对每个顶点，将到 $P$ 的距离是否等于边长分开。",
+      "level2_hint": "除中心外，作一条边的正反两个等边三角形，核对它们和对边的关系。",
+      "level3_solution": "若四段距离皆不等于 $2$，各边均须作底，所以 $P$ 是中心。若恰一段距离等于 $2$，其余三个点沿相邻边成链且等距，也只会得到中心，矛盾。三段或更多不可能同时等于 $2$，因为任三顶点的外接圆半径是 $\\sqrt2$。恰两段等于 $2$ 时，若对应对角顶点，两圆相交于另两个方形顶点，均退化；若对应邻角，则是同一条边向内或向外组成的等边三角形的第三顶点，只有向内的一点合格，因为其高 $\\sqrt3<2$。故共五点。中心到四角各为 $\\sqrt2$。对每一个等边第三顶点，到该边两个端点的距离各为 $2$，到对边两个端点的距离各为 $\\sqrt{1+(2-\\sqrt3)^2}=\\sqrt{8-4\\sqrt3}$，得到所列两种和。",
+      "answer": "正方形中心与四个内侧等边第三顶点，共 $5$ 点。距离和为 $4\\sqrt2$ 或 $4+2\\sqrt{8-4\\sqrt3}$。",
+      "related_ids": [
+        "h11",
+        "h12"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "内角平分线与原角的反向排序",
+      "stem": "在任意非退化三角形中，证明三个角从小到大排列时，三个内角平分线长度从大到小排列；若有两角相等，说明等号如何出现。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "等边等角"
+      ],
+      "level1_hint": "角平分线可以由面积分成两个子三角形来计算。",
+      "level2_hint": "对两个角分别写出公式并比较其中两个同向变化的正因子。",
+      "level3_solution": "设对边为 $a,b,c$，角 $B,C$ 的内平分线长分别为 $\\ell_B,\\ell_C$。面积两种表示给 $\\ell_B=2ac\\cos(B/2)/(a+c)$，$\\ell_C=2ab\\cos(C/2)/(a+b)$。若 $B>C$，则 $b>c$，函数 $u/(a+u)$ 在正数上递增，所以 $\\frac{c}{a+c}<\\frac{b}{a+b}$；同时余弦在两半角所在的 $(0^\\circ,90^\\circ)$ 严格递减，故 $\\ell_B<\\ell_C$。$B=C$ 时两因子都相等。循环比较其他两对即可得到完整排序。",
+      "answer": "较大角的内角平分线较短，两角相等时平分线长度相等。",
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "在同一个三角形中互换等边与等角",
+      "when": "目标是角度、相等边，或需穷举一个等腰三角形的可能形状时。",
+      "content": "先注明腰、底与顶角。用“等边对等角”“等角对等边”把已知转成对边或对角关系。结合内角和、外角及相邻补角计算。不指定哪个是腰或顶角的一边一个角时，分别假设其角色并检查全部候选。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h10",
+        "h17",
+        "w01",
+        "w03",
+        "w04",
+        "w13",
+        "w15",
+        "w17",
+        "w19",
+        "w21",
+        "w22",
+        "v01",
+        "e11",
+        "e12",
+        "e13",
+        "c02"
+      ]
+    },
+    {
+      "title": "绕中心或顶点旋转等边构造",
+      "when": "题目给等边三角形、六十度旋转、反射合成或多组相应长度时。",
+      "content": "先明确旋转中心与方向，再逐点写出对应关系。绕正三角形中心转 $120^\\circ$ 会交换顶点，绕顶点转 $60^\\circ$ 可以构造等边三角形。对多段关系也可把横、纵分量作为同一基准，比较旋转后的向量。",
+      "question_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "w05",
+        "w12",
+        "w18",
+        "w23",
+        "w24",
+        "w25",
+        "v03",
+        "e31",
+        "e32",
+        "e33"
+      ]
+    },
+    {
+      "title": "用等距轨迹和角度枚举构造",
+      "when": "需要找全部等腰点、数等腰图形或把图形分成等腰三角形时。",
+      "content": "底边给定时，第三点在其中垂线上，或到一个端点的距离等于给定边长。多组条件需分类相交、检查退化和重复。指定角的分割应先算各块的三个角，逐块用等角对等边检验。",
+      "question_ids": [
+        "h11",
+        "h12",
+        "h13",
+        "w16",
+        "c01"
+      ]
+    },
+    {
+      "title": "用垂直平分线建立轴对称",
+      "when": "题目中同时出现等距离、高、中线或角平分线时。",
+      "content": "顶点到两个端点等距，位于底边中垂线上。等腰三角形的顶角平分线、底边中线及高是同一直线。若有两条中线等长，可取重心把相等长度移到同一个点；若条件为多边形的对应角边，可逐段反射验证。",
+      "question_ids": [
+        "h14",
+        "h15",
+        "h16",
+        "w02",
+        "w14",
+        "w20",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "用勾股关系判定或计算直角三角形",
+      "when": "需要用三边判断直角，或由直角边求斜边上的高时。",
+      "content": "标明直角所在顶点，其对边是斜边。检验勾股等式时先取最长边作为斜边候选。若要斜边高，可把面积分别写成两直角边之积的一半、斜边与高之积的一半。",
+      "question_ids": [
+        "w06",
+        "w07",
+        "w08",
+        "w09",
+        "w10",
+        "w11"
+      ]
+    }
+  ]
+}

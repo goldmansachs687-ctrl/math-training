@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 290" role="img" aria-labelledby="title">
+<title id="title">等边三角形分成四个等腰三角形：四种作法</title>
+<rect width="1080" height="290" rx="12" fill="white"/>
+<path d="M 134.00 70.79 L 34.00 244.00 L 234.00 244.00 Z" fill="none" stroke="#152431" stroke-width="2.4"/>
+<path d="M 134.00 244.00 L 84.00 157.40" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 134.00 244.00 L 184.00 157.40" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 84.00 157.40 L 184.00 157.40" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<text x="138.00" y="61.79" fill="#152431" font-size="16" font-family="sans-serif">A</text>
+<text x="38.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">B</text>
+<text x="238.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">C</text>
+<text x="138.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">M</text>
+<text x="88.00" y="152.40" fill="#152431" font-size="16" font-family="sans-serif">X</text>
+<text x="188.00" y="152.40" fill="#152431" font-size="16" font-family="sans-serif">Y</text>
+<text x="134" y="29" text-anchor="middle" fill="#087c96" font-size="20" font-family="sans-serif">1</text>
+<path d="M 404.00 70.79 L 304.00 244.00 L 504.00 244.00 Z" fill="none" stroke="#152431" stroke-width="2.4"/>
+<path d="M 404.00 70.79 L 404.00 244.00" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 404.00 244.00 L 354.00 157.40" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 404.00 244.00 L 454.00 157.40" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<text x="408.00" y="61.79" fill="#152431" font-size="16" font-family="sans-serif">A</text>
+<text x="308.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">B</text>
+<text x="508.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">C</text>
+<text x="408.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">M</text>
+<text x="358.00" y="152.40" fill="#152431" font-size="16" font-family="sans-serif">X</text>
+<text x="458.00" y="152.40" fill="#152431" font-size="16" font-family="sans-serif">Y</text>
+<text x="404" y="29" text-anchor="middle" fill="#087c96" font-size="20" font-family="sans-serif">2</text>
+<path d="M 674.00 70.79 L 574.00 244.00 L 774.00 244.00 Z" fill="none" stroke="#152431" stroke-width="2.4"/>
+<path d="M 674.00 70.79 L 643.46 244.00" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 574.00 244.00 L 655.52 175.60" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 774.00 244.00 L 651.33 199.35" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<text x="678.00" y="61.79" fill="#152431" font-size="16" font-family="sans-serif">A</text>
+<text x="578.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">B</text>
+<text x="778.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">C</text>
+<text x="647.46" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">P</text>
+<text x="659.52" y="170.60" fill="#152431" font-size="16" font-family="sans-serif">X</text>
+<text x="655.33" y="194.35" fill="#152431" font-size="16" font-family="sans-serif">Y</text>
+<text x="674" y="29" text-anchor="middle" fill="#087c96" font-size="20" font-family="sans-serif">3</text>
+<path d="M 944.00 70.79 L 844.00 244.00 L 1044.00 244.00 Z" fill="none" stroke="#152431" stroke-width="2.4"/>
+<path d="M 910.67 128.53 L 977.33 244.00" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 944.00 70.79 L 944.00 186.26" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<path d="M 1044.00 244.00 L 944.00 186.26" stroke="#087c96" stroke-width="2.4" fill="none"/>
+<text x="948.00" y="61.79" fill="#152431" font-size="16" font-family="sans-serif">A</text>
+<text x="848.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">B</text>
+<text x="1048.00" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">C</text>
+<text x="891.67" y="129.53" fill="#152431" font-size="16" font-family="sans-serif">D</text>
+<text x="981.33" y="263.00" fill="#152431" font-size="16" font-family="sans-serif">E</text>
+<text x="948.00" y="181.26" fill="#152431" font-size="16" font-family="sans-serif">F</text>
+<text x="944" y="29" text-anchor="middle" fill="#087c96" font-size="20" font-family="sans-serif">4</text>
+</svg>

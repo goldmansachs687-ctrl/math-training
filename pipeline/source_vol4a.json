@@ -1,0 +1,159 @@
+{
+  "id": "vol4a",
+  "title": "第 4 期上册",
+  "chapter_start": 9,
+  "books": {
+    "handout": "06.初中数学竞赛-第4期上册（讲义）.pdf",
+    "workbook": "02.初中数学竞赛-第4期上册（练习册）.pdf"
+  },
+  "page_coverage": {
+    "handout": [
+      3,
+      99
+    ],
+    "workbook": [
+      3,
+      68
+    ]
+  },
+  "lectures": {
+    "lec01": {
+      "chapter": "特殊三角形篇章",
+      "title": "等腰三角形",
+      "pages": {
+        "handout": [
+          3,
+          16
+        ],
+        "workbook": [
+          3,
+          15
+        ]
+      },
+      "counts": {
+        "handout": [
+          17,
+          25
+        ],
+        "workbook": [
+          25,
+          38
+        ]
+      }
+    },
+    "lec02": {
+      "chapter": "特殊三角形篇章",
+      "title": "勾股定理",
+      "pages": {
+        "handout": [
+          17,
+          29
+        ],
+        "workbook": [
+          16,
+          21
+        ]
+      },
+      "counts": {
+        "handout": [
+          16,
+          27
+        ],
+        "workbook": [
+          15,
+          20
+        ]
+      }
+    },
+    "lec03": {
+      "chapter": "特殊三角形篇章",
+      "title": "直角三角形",
+      "pages": {
+        "handout": [
+          30,
+          42
+        ],
+        "workbook": [
+          22,
+          28
+        ]
+      },
+      "counts": {
+        "handout": [
+          14,
+          20
+        ],
+        "workbook": [
+          16,
+          22
+        ]
+      }
+    },
+    "lec04": {
+      "chapter": "四边形篇章",
+      "title": "平行四边形",
+      "pages": {
+        "handout": [
+          43,
+          58
+        ],
+        "workbook": [
+          29,
+          47
+        ]
+      },
+      "counts": {
+        "handout": [
+          16,
+          34
+        ],
+        "workbook": [
+          32,
+          47
+        ]
+      }
+    },
+    "lec05": {
+      "chapter": "四边形篇章",
+      "title": "矩形、菱形",
+      "pages": {
+        "handout": [
+          59,
+          70
+        ],
+        "workbook": [
+          48,
+          54
+        ]
+      }
+    },
+    "lec06": {
+      "chapter": "四边形篇章",
+      "title": "正方形",
+      "pages": {
+        "handout": [
+          71,
+          84
+        ],
+        "workbook": [
+          55,
+          62
+        ]
+      }
+    },
+    "lec07": {
+      "chapter": "四边形篇章",
+      "title": "中点的妙用",
+      "pages": {
+        "handout": [
+          85,
+          99
+        ],
+        "workbook": [
+          63,
+          68
+        ]
+      }
+    }
+  }
+}

@@ -25,6 +25,8 @@ from check_vol3_lec01_02 import verify_lec01 as verify_vol3_lec01, verify_lec02 
 from check_vol3_lec03_04 import verify_lec03 as verify_vol3_lec03, verify_lec04 as verify_vol3_lec04
 from check_vol3_lec05_06 import verify_lec05 as verify_vol3_lec05, verify_lec06 as verify_vol3_lec06
 from check_vol3_lec07 import verify_lec07 as verify_vol3_lec07
+from check_vol4a_lec01_02 import verify_lec01 as verify_vol4a_lec01, verify_lec02 as verify_vol4a_lec02
+from check_vol4a_lec03_04 import verify_lec03 as verify_vol4a_lec03, verify_lec04 as verify_vol4a_lec04
 from check_original import verify as check_original, verify_extensions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,6 +104,10 @@ LECTURE_CHECKS = {
     ("vol3", "lec05"): verify_vol3_lec05,
     ("vol3", "lec06"): verify_vol3_lec06,
     ("vol3", "lec07"): verify_vol3_lec07,
+    ("vol4a", "lec01"): verify_vol4a_lec01,
+    ("vol4a", "lec02"): verify_vol4a_lec02,
+    ("vol4a", "lec03"): verify_vol4a_lec03,
+    ("vol4a", "lec04"): verify_vol4a_lec04,
 }
 
 
@@ -114,6 +120,10 @@ def verify(volume_id, lecture_id, data):
     if volume_id == "vol3":
         from audit_vol3 import validate_questions
         validate_questions(data)
+    elif volume_id in {"vol4a", "vol4b", "vol5", "vol6a"}:
+        from audit_volume import validate_questions, validate_sources
+        validate_questions(data)
+        validate_sources(volume_id, lecture_id, data)
     LECTURE_CHECKS[key](data)
     return len(data["questions"])
 

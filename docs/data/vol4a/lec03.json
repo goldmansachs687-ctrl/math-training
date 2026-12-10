@@ -1,0 +1,1578 @@
+{
+  "id": "lec03",
+  "title": "直角三角形",
+  "handout_summary": [
+    {
+      "title": "面积与斜边高",
+      "content": "同一面积可用两条直角边，或用斜边和斜边高表示。投影两段的乘积还等于高的平方。"
+    },
+    {
+      "title": "坐标与垂直",
+      "content": "顺着垂直的方向取坐标轴，用数量积判定垂直，用平方距离比较线段。"
+    },
+    {
+      "title": "特殊角与角和",
+      "content": "将角转化为边长比，或用等腰、互余和两角和关系归并。"
+    },
+    {
+      "title": "中点与直径圆",
+      "content": "斜边中点到三个顶点等距。反过来，三点若在同一直径圆上，则第三个顶点为直角。"
+    },
+    {
+      "title": "动点与边界",
+      "content": "先列出合法范围，然后检查端点、临界值和角度分支，最值必须核实可达。"
+    },
+    {
+      "title": "整数平方差",
+      "content": "把平方差分解为正整数因子对。枚举后回代，核实奇偶与长度条件。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview30",
+      "book": "handout",
+      "kind": "map",
+      "title": "直角三角形 · 本讲导图",
+      "blocks": [
+        {
+          "page": 30,
+          "image_path": "./assets/images/vol4a/lec03/overview30.webp",
+          "caption": "直角三角形 · 本讲导图"
+        },
+        {
+          "page": 30,
+          "text": "直角三角形的性质和判定、特殊的直角三角形、直角三角形斜边中线。"
+        }
+      ]
+    },
+    {
+      "id": "reading41",
+      "book": "handout",
+      "kind": "reading",
+      "title": "泰勒斯测量金字塔",
+      "blocks": [
+        {
+          "page": 41,
+          "text": "泰勒斯（公元前 624 年至前 547 年），出生在小亚细亚爱奥尼亚西岸的米利都城的一个奴隶主贵族家庭。他年轻时，曾到很多国家游学。回到家乡米利都后，他创办了希腊最早的哲学学派——爱奥尼亚学派，并继续从事哲学、数学、天文学等学科的研究。恩格斯在他的《自然辩证法》中是这样评述泰斯勒的：他是希腊最古老的哲学家、自然科学家、几何学家，是古希腊第一位享有世界声誉，有“科学之父”和“希腊数学的鼻祖”美称的伟大学者。\n提起埃及这个古老神秘、充满智慧的国度，人们首先想到的金字塔。金字塔是古埃及国王的陵墓，建于公元前 2000 多年。古埃及人民仅靠简单的工具，竟能建造出这样雄伟而精致的建筑，真是奇迹！虽历经漫长的岁月，它们如今仍巍峨的送礼着。但是，在金字塔建成的 1000 多年里，人们都无法测量出金字塔的高度——他们实在太高大了。\n约公元前 600 年，泰勒斯从遥远的希腊来到了埃及。在此之前，他已经到过很多东方国家，学习了各国的数学和天文知识。到埃及后，他学会了土地丈量的方法和规则。他学到的这些知识能够帮助他解决这个千古难题吗？\n泰勒斯已经观察金字塔很久了：底部是正方形，四个侧面都是相同的等腰三角形（有两条边相等的三角形）。要测量出底部正方形的边长并不困难，但仅仅知道这一点还无法解决问题。他苦苦思索着。\n当他看到金字塔在阳光下的影子时，他突然想到办法了。这一天，阳光的角度很合适，他把他底下的所有东西都拖出一条长长的影子。泰勒斯仔细地观察着影子的变化，找出金字塔地面正方形的一边的中点（这个点到边的两边的距离相等），并作了标记。然后他笔直地站立在沙地上，并请人不断测量他的影子的长度。当影子的长度和他的身高相等时，他立即跑过去的测量金字塔影子的顶点到做标记的中点的距离。他稍做计算，就得出了这座金字塔的高度。\n当他算出金字塔高度时，围观的人十分惊讶，纷纷问他是怎样算出金字塔的高度的。泰勒斯一边在沙地上画图示意，一边解释说：“当我笔直地站立在沙地上时，我和我的影构成了一个直角三角形。当我的影子和我的身高相等时，就构成了一个等腰直角三角形。二这时金字塔的高（金字塔顶点到底面正方形中心的连线）和金字塔影子的顶点到底面正方形中心的连线也构成了一个等腰直角三角形。因为这个巨大的等腰直角三角形的两个腰也相等。”他停顿了一下，又说：“刚才金字塔的影子的顶点与我做标记的中心的连线，恰好与这个中点所在的边垂直，这时就很容易计算出金字塔影子的顶点与底面正方形中心的距离了。它等于底面正方形边长的一半加上我刚才测量的距离，算出来的数值也就是金字塔的高度了。”"
+        },
+        {
+          "page": 41,
+          "image_path": "./assets/images/vol4a/lec03/reading41.webp",
+          "caption": "泰勒斯测量金字塔"
+        },
+        {
+          "page": 41,
+          "note": "编校说明：原书正文的“泰斯勒”指泰勒斯，“巍峨的送礼着”依句意为“巍峨地耸立着”。计算取底面水平、塔尖在底面中心正上方，且地面的影子方向与底边垂直；若日照方向偏斜，须另外求影尖与底面中心的距离。"
+        }
+      ]
+    },
+    {
+      "id": "workbook22",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "直角三角形（复习巩固 · 补充练习）",
+      "blocks": [
+        {
+          "page": 22,
+          "image_path": "./assets/images/vol4a/lec03/workbook22.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 22,
+          "text": "直角三角形。复习巩固、补充练习。"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "例题",
+        "pages": "31–37",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "拓展提升",
+        "pages": "38–40",
+        "count": 4,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "23–26",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "27–28",
+        "count": 7,
+        "question_ids": [
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 30,
+        "last_page": 42,
+        "pages": [
+          {
+            "page": 30,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "标题与导图",
+            "question_ids": [],
+            "content_ids": [
+              "overview30"
+            ]
+          },
+          {
+            "page": 31,
+            "kinds": [
+              "题目"
+            ],
+            "description": "板块一 直角三角形的性质和判定",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 32,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 33,
+            "kinds": [
+              "题目"
+            ],
+            "description": "板块二 特殊的直角三角形",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 34,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h05",
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 35,
+            "kinds": [
+              "题目"
+            ],
+            "description": "板块三 直角三角形斜边中线",
+            "question_ids": [
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 36,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 37,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h09",
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 38,
+            "kinds": [
+              "题目"
+            ],
+            "description": "拓展提升",
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 39,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h13"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 40,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题与随题图",
+            "question_ids": [
+              "h14"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 41,
+            "kinds": [
+              "阅读"
+            ],
+            "description": "课外阅读",
+            "question_ids": [],
+            "content_ids": [
+              "reading41"
+            ]
+          },
+          {
+            "page": 42,
+            "kinds": [
+              "笔记"
+            ],
+            "description": "笔记区，未印正文或习题",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 22,
+        "last_page": 28,
+        "pages": [
+          {
+            "page": 22,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "标题与栏目",
+            "question_ids": [],
+            "content_ids": [
+              "workbook22"
+            ]
+          },
+          {
+            "page": 23,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 24,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 25,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 26,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 27,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 28,
+            "kinds": [
+              "题目"
+            ],
+            "description": "本讲原题",
+            "question_ids": [
+              "w13",
+              "w14",
+              "w15",
+              "w16"
+            ],
+            "content_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "斜边上的高与两段投影",
+      "motivation": "多个线段都落在同一条斜边上。",
+      "derivation": "设直角为 $C$，$CD$ 是斜边上的高。三组直角三角形互相相似，故 $CD^2=AD\\cdot BD$，$AC^2=AB\\cdot AD$，$BC^2=AB\\cdot BD$。",
+      "example": "$AD=4,BD=9$ 时，$CD=6$，而 $AC^2=52$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "投影与中点圆",
+      "motivation": "一组点的坐标变化，直角却保持不变。",
+      "derivation": "若 $X$ 是点 $D$ 到过点 $A$ 的直线的垂足，那么 $\\angle AXD=90^\\circ$，$X$ 在以 $AD$ 为直径的圆上。其圆心是 $AD$ 的中点。",
+      "example": "$A=(0,0),D=(4,2)$ 时，两坐标轴的垂足分别为 $(4,0),(0,2)$，均距中点 $(2,1)$ 为 $\\sqrt5$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "平方差与因数对",
+      "motivation": "整数边或整数投影常把几何问题变成因数枚举。",
+      "derivation": "把方程 $a^2-b^2=k$ 写成 $(a-b)(a+b)=k$，正因子对必须同奇偶，且 $b>0$ 时第二因子严格较大。",
+      "example": "$k=45$ 的因数对为 $(1,45),(3,15),(5,9)$，可得 $(a,b)=(23,22),(9,6),(7,2)$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 垂直判定与等面积求高",
+      "stem": "（1）如图，已知图中每个小正方形的边长为 $1$，则点 $C$ 到 $AB$ 所在直线的距离等于 ______。取方格左下角为原点，图中 $A=(0,4),B=(4,1),C=(2,0)$。\n（2）如图，正方形 $ABCD$ 的边长为 $4$，$E,F$ 分别在 $BC,CD$ 上，且 $BE=CF=3$，$AE,BF$ 相交于 $M$，求 $BM$ 的长。\n（3）若直角三角形的两条直角边长为 $a,b$，斜边为 $c$，斜边上的高为 $h$，求证：① $\\frac1{a^2}+\\frac1{b^2}=\\frac1{h^2}$；② $a+b<c+h$。",
+      "answer": "（1）$2$。（2）$\\frac{12}{5}$。（3）① 倒数平方和为 $1/h^2$；② $a+b<c+h$。",
+      "level1_hint": "先找能表示同一面积的两组底和高。",
+      "level2_hint": "第（2）问先检查两线的方向是否垂直，再用两种方式表示 $\\triangle ABE$ 的面积。",
+      "level3_solution": "（1）$\\overrightarrow{CA}=(-2,4)$、$\\overrightarrow{CB}=(2,1)$，数量积为 $0$。所以 $CA=2\\sqrt5,CB=\\sqrt5$ 为直角边，$AB=5$ 为斜边。设所求距离为 $h$，由 $AB\\cdot h=CA\\cdot CB=10$ 得 $h=2$。\n（2）取 $D=(0,0),A=(0,4),B=(4,4),C=(4,0)$，则 $E=(4,1),F=(1,0)$。$\\overrightarrow{AE}=(4,-3)$ 与 $\\overrightarrow{BF}=(-3,-4)$ 数量积为 $0$，所以 $BM$ 是 $\\triangle ABE$ 在 $AE$ 上的高。$AE=5$，两种算法给 $AE\\cdot BM=AB\\cdot BE=12$，于是 $BM=12/5$。\n（3）① 由面积等式 $ab=ch$ 和勾股定理 $a^2+b^2=c^2$，得 $1/a^2+1/b^2=c^2/(a^2b^2)=1/h^2$。② 代入 $h=ab/c$，差 $c+h-(a+b)=(c-a)(c-b)/c>0$，因为斜边严格比两条直角边长。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "面积与斜边高",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 29 页（PDF 第 31 页）",
+      "image_path": "./assets/images/vol4a/lec03/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 将垂直条件化为勾股等式",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle A=90^\\circ$，点 $D$ 为 $BC$ 的中点，点 $E,F$ 分别为 $AB,AC$ 上的点，且 $ED\\perp FD$。以线段 $BE,EF,FC$ 为边能否构成一个三角形？若能，请判断该三角形的形状。",
+      "answer": "能，为以 $BE,FC$ 为直角边、$EF$ 为斜边的直角三角形（按图示内点）。",
+      "level1_hint": "把两条互相垂直的边放在两坐标轴上。",
+      "level2_hint": "将 $\\overrightarrow{DE}\\cdot\\overrightarrow{DF}=0$ 与目标边的平方和联系起来。",
+      "level3_solution": "取 $A=(0,0),B=(b,0),C=(0,c)$，设 $E=(e,0),F=(0,f)$，则 $D=(b/2,c/2)$。$DE\\perp DF$ 等价于 $be+cf=(b^2+c^2)/2$。因此 $BE^2+FC^2=(b-e)^2+(c-f)^2=e^2+f^2=EF^2$。图中 $E,F$ 为内点，$BE,FC$ 皆正，能作一个以其为直角边的三角形，斜边恰为 $EF$。\n编校说明：若将“边上的点”理解为可取使 $BE$ 或 $FC$ 为零的端点，不能组成非退化三角形。图示按内点处理。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "w01",
+        "w02",
+        "w05",
+        "w08"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 30 页（PDF 第 32 页）",
+      "image_path": "./assets/images/vol4a/lec03/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 两种特殊角的边长比",
+      "stem": "探究下列三角形三条边长之间的关系。\n（1）$\\triangle ABC$ 中，$\\angle C=90^\\circ$，$\\angle A=\\angle B=45^\\circ$。\n（2）$\\triangle ABC$ 中，$\\angle C=90^\\circ$，$\\angle A=30^\\circ$，$\\angle B=60^\\circ$。",
+      "answer": "（1）$BC:CA:AB=1:1:\\sqrt2$。（2）$BC:CA:AB=1:\\sqrt3:2$。",
+      "level1_hint": "先确认两个直角三角形的斜边都是哪一条。",
+      "level2_hint": "第一问两直角边相等；第二问可将小直角边对应的图形拼成等边三角形。",
+      "level3_solution": "（1）等角对等边，所以 $BC=CA$。设两边长度为 $s$，勾股定理给 $AB=s\\sqrt2$。\n（2）将 $B$ 关于 $AC$ 反射到 $B'$，则 $B,C,B'$ 共线且 $BB'=2BC$。因为 $\\angle BAB'=60^\\circ$ 且 $AB=AB'$，$\\triangle ABB'$ 等边。故 $AB=2BC$，勾股定理给 $CA=\\sqrt3\\,BC$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "w08",
+        "v01"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 31 页（PDF 第 33 页）",
+      "image_path": "./assets/images/vol4a/lec03/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 方格方向角求和",
+      "stem": "三个正方形如图中排列，$AC,AD,AE$ 为三条对角线，求 $\\angle1+\\angle2+\\angle3$ 的度数。$A$ 为最左格左上角，$B,C,D,E$ 为下边上顺次四个格点，标出的角为各斜线与向左水平射线所成的锐角。",
+      "answer": "$90^\\circ$。",
+      "level1_hint": "把三个角看成高为 1、水平长度各不相同的直角三角形的锐角。",
+      "level2_hint": "分别写正切；后两个角的正切和用两角和公式计算。",
+      "level3_solution": "设每格边长为 $1$，三个正切依次为 $1,1/2,1/3$。所以 $\\angle1=45^\\circ$，且另外两角之和小于 $90^\\circ$。两角和正切是 $(1/2+1/3)/(1-1/6)=1$，所以 $\\angle2+\\angle3=45^\\circ$。三角之和为 $90^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "w08",
+        "v01"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 31 页（PDF 第 33 页）",
+      "image_path": "./assets/images/vol4a/lec03/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 交换长短直角边后取中点",
+      "stem": "两个全等的含 $30^\\circ,60^\\circ$ 角的三角板 $ADE$ 和三角板 $ABC$，如图所示放置，$E,A,C$ 三点在一条直线上，连结 $BD$，取 $BD$ 的中点 $M$，连结 $ME,MC$。试判断 $\\triangle EMC$ 的形状，并说明理由。图示 $DE,CB$ 为同侧的垂线，$EA,CB$ 为较长的直角边。",
+      "answer": "按图，$\\triangle EMC$ 是以 $M$ 为直角顶点的等腰直角三角形。",
+      "level1_hint": "把 $EC$ 当作横轴，写出 $B,D$ 的坐标。",
+      "level2_hint": "比较 $M$ 的高度与 $EC$ 的半长。",
+      "level3_solution": "按图令较短直角边为 $s$、较长直角边为 $t$，则 $ED=AC=s$、$EA=CB=t$。取 $E=(0,0),C=(s+t,0)$，得 $D=(0,s),B=(s+t,t)$。中点 $M=((s+t)/2,(s+t)/2)$，所以 $ME=MC$，且 $\\overrightarrow{ME}\\cdot\\overrightarrow{MC}=0$，即 $\\triangle EMC$ 为直角在 $M$ 的等腰直角三角形。\n编校说明：结论用到原图把长、短直角边交错摆放。若两块都把同样长的直角边放在底线上，仍为等腰，但一般不在 $M$ 成直角。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点与直径圆",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "w02",
+        "e21",
+        "e22",
+        "e23"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 32 页（PDF 第 34 页）",
+      "image_path": "./assets/images/vol4a/lec03/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 同一直线两侧的夹角斜率",
+      "stem": "已知：如图，$\\triangle ABC$ 中，$AB=AC$、$\\angle BAC=90^\\circ$，$D$ 是 $AC$ 的中点，$AF\\perp BD$ 于 $E$，交 $BC$ 于 $F$，连接 $DF$。求证：$\\angle ADB=\\angle CDF$。",
+      "answer": "$\\angle ADB=\\angle CDF$。",
+      "level1_hint": "选 $AB,AC$ 为坐标轴，可令两条腰都长 $2$。",
+      "level2_hint": "先用斜率确定 $AF$ 与 $BC$ 的交点，再比较 $D$ 处两锐角的正切。",
+      "level3_solution": "以 $A$ 为原点，让 $AB,AC$ 为两正轴并选单位使 $B=(2,0),C=(0,2)$，于是 $D=(0,1)$。$BD$ 斜率为 $-1/2$，所以 $AF$ 为 $y=2x$。联立 $BC$ 的 $x+y=2$ 得 $F=(2/3,4/3)$。相对向下的 $DA$，$DB$ 的横移与竖降之比为 $2/1=2$；相对向上的 $DC$，$DF$ 的横移与竖升之比为 $(2/3)/(1/3)=2$。两夹角都是锐角且正切相等，故得证。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与垂直",
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "w08",
+        "w14",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 32 页（PDF 第 34 页）",
+      "image_path": "./assets/images/vol4a/lec03/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 斜边中线的双向判断",
+      "stem": "请证明下列命题：\n（1）直角三角形的斜边中线等于斜边的一半。图中 $\\angle C=90^\\circ$，$D$ 为 $AB$ 中点。\n（2）如果三角形一边上的中线等于这边的一半，那么这个三角形是直角三角形。图中检验 $CD=AB/2$。",
+      "answer": "（1）$CD=AB/2$。（2）$\\angle ACB=90^\\circ$。",
+      "level1_hint": "两问都是关于顶点到某个中点的距离。",
+      "level2_hint": "把边的中点当作一个圆心，尝试证明三个顶点位于同一圆上。",
+      "level3_solution": "（1）按原图将 $CD$ 延长到 $E$ 使 $DE=CD$。对角线 $AB,CE$ 互相平分，故四边形 $ACBE$ 为平行四边形；$AC\\perp CB$，于是为矩形，$CE=AB$。因此 $CD=AB/2$。\n（2）设中点为 $D$，有 $DA=DB=AB/2$。若 $CD=AB/2$，则 $A,B,C$ 均在以 $D$ 为圆心、$DA$ 为半径的圆上，且 $AB$ 是直径。直径所对圆周角为 $90^\\circ$，即 $\\angle C=90^\\circ$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点与直径圆"
+      ],
+      "related_ids": [
+        "w02",
+        "w06",
+        "w07",
+        "w09"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 33 页（PDF 第 35 页）",
+      "image_path": "./assets/images/vol4a/lec03/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 两条垂线寻找共同斜边",
+      "stem": "（1）如图，在 $\\triangle ABC$ 中，$BE,CF$ 分别为边 $AC,AB$ 上的高，$D$ 为 $BC$ 的中点，$DM\\perp EF$ 于 $M$。求证：$FM=EM$。\n（2）如图，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 边上一点，过 $D$ 点作 $DE\\perp AB$ 于 $E$、$DF\\perp AC$ 于 $F$，$M,N$ 分别是 $AD,EF$ 的中点。求证：$MN\\perp EF$。",
+      "answer": "（1）$FM=EM$（$EF$ 有定义）。（2）$MN\\perp EF$（$M,N$ 互异且 $EF$ 有定义）。",
+      "level1_hint": "两个直角三角形分别共用哪一条斜边？",
+      "level2_hint": "用相等的斜边中线让一点到两个垂足等距。",
+      "level3_solution": "（1）$BE\\perp EC$、$CF\\perp FB$，所以 $\\triangle BEC,\\triangle BFC$ 都以 $BC$ 为斜边。$D$ 是中点，故 $DE=DF=BC/2$。$D$ 位于 $EF$ 的垂直平分线上，而 $DM$ 就是从 $D$ 向 $EF$ 作的垂线，所以 $M$ 是 $EF$ 中点，$FM=EM$。\n（2）在直角三角形 $AED,AFD$ 中，斜边同为 $AD$，故 $ME=MF=AD/2$。因 $N$ 是 $EF$ 中点，$M,N$ 位于 $EF$ 的垂直平分线上，按图 $M\\ne N$，所以 $MN\\perp EF$。\n编校说明：按原图中的互异点理解。若第（1）问取 $\\angle A=90^\\circ$，可有 $E=F=A$，直线 $EF$ 不定义。第（2）问还须排除 $M=N$，例如 $A=(0,0),B=(2,0),C=(0,2),D=(1,1)$ 时两中点重合。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点与直径圆"
+      ],
+      "related_ids": [
+        "w02",
+        "w06",
+        "w07",
+        "w09"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 34 页（PDF 第 36 页）",
+      "image_path": "./assets/images/vol4a/lec03/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 对边较短决定反解角的分支",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC<BC$，若 $BC\\cdot AC=\\frac14 AB^2$，则 $\\angle B=$ ______。",
+      "answer": "$15^\\circ$。",
+      "level1_hint": "两直角边除以斜边分别是哪两个三角函数？",
+      "level2_hint": "用倍角式，把 $AC<BC$ 化为角度的范围。",
+      "level3_solution": "令 $\\angle B=\\theta$。$AC/AB=\\sin\\theta,BC/AB=\\cos\\theta$，条件给 $\\sin2\\theta=2\\sin\\theta\\cos\\theta=1/2$。因 $AC<BC$，有 $0^\\circ<\\theta<45^\\circ$，所以 $2\\theta$ 在锐角范围且只能取 $30^\\circ$，最终 $\\theta=15^\\circ$。另一个正弦相同的角是 $150^\\circ$，超出这里的范围，故题设决定唯一角度。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "特殊角与角和",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "v01",
+        "w11",
+        "w01",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol4a/lec03/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 滑动端点时用三角不等式找上界",
+      "stem": "如图，$\\angle MON=90^\\circ$，$\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AB=2$，$AC=1$，$AB$ 在 $\\angle MON$ 上滑动，求 $OC$ 的最大值。点 $A,B$ 分别在 $OM,ON$ 上。",
+      "answer": "最大值 $3$（允许 $B=O$）。",
+      "level1_hint": "可以先用 $OA+AC$ 估计 $OC$。",
+      "level2_hint": "找出 $OA=2$ 的端点配置，再检查是否能同时达到三角不等式取等。",
+      "level3_solution": "由两条垂直射线上 $OA^2+OB^2=AB^2=4$，知 $OA\\le2$。又 $OC\\le OA+AC\\le3$。当 $B$ 滑到 $O$、$OA=2$ 时，依图中三角形取向，$AC$ 与 $OA$ 同向，$C$ 在 $OM$ 的射线上且在 $A$ 外，于是 $OC=3$。\n编校说明：此处允许线段端点到达射线端点 $O$。若要求 $B$ 始终在射线内部，则 $OC<3$，但可以随 $B$ 趋近 $O$ 而趋近 $3$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "动点与边界",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "w05",
+        "c01",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 10 · 印刷第 35 页（PDF 第 37 页）",
+      "image_path": "./assets/images/vol4a/lec03/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 利用等腰底角构造两个三十度比例",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=AC$，$\\angle BAC=120^\\circ$，$EF$ 为线段 $AB$ 的垂直平分线，$E$ 在 $AB$ 上、$F$ 在 $BC$ 上。求证：$FC=2BF$。",
+      "answer": "$FC=2BF$。",
+      "level1_hint": "先求两个底角，再比较 $BF$ 和 $BC$。",
+      "level2_hint": "设 $BE=s$，两个直角三角形可分别求出 $BF$ 和底边半长。",
+      "level3_solution": "等腰底角都是 $30^\\circ$。设 $AB=2s$，垂直平分线给 $BE=s$，在 $\\triangle BEF$ 中 $BF=s/\\cos30^\\circ=2s/\\sqrt3$。设 $G$ 是 $A$ 到 $BC$ 的垂足，则 $G$ 是 $BC$ 中点，$BG=2s\\cos30^\\circ=s\\sqrt3$。因而 $BC=2s\\sqrt3=3BF$，所以 $FC=BC-BF=2BF$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "特殊角与角和",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "w11",
+        "v01",
+        "w10",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4a/lec03/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 等腰直角三角形在三条平行线上的投影",
+      "stem": "如图，已知 $\\triangle ABC$ 中，$\\angle ABC=90^\\circ$，$AB=BC$，三角形的顶点在相互平行的三条直线 $\\ell_1,\\ell_2,\\ell_3$ 上，且 $\\ell_1,\\ell_2$ 之间的距离为 $2$，$\\ell_2,\\ell_3$ 之间的距离为 $3$。图中 $C,A,B$ 分别在 $\\ell_1,\\ell_2,\\ell_3$ 上。则 $AC$ 的长是（　）。A. $2\\sqrt{17}$　B. $2\\sqrt5$　C. $4\\sqrt2$　D. $7$。",
+      "answer": "A，$2\\sqrt{17}$。",
+      "level1_hint": "把三条平行线都画成水平线。",
+      "level2_hint": "两条直角边互相转九十度，竖直分量与水平分量的绝对值互换。",
+      "level3_solution": "取 $B$ 为原点、$\\ell_3$ 为横轴，$A$ 的竖直坐标是 $3$，$C$ 的竖直坐标是 $3+2=5$。由 $BA=BC$ 且 $BA\\perp BC$，向量 $\\overrightarrow{BC}$ 是 $\\overrightarrow{BA}$ 的四分之一周旋转。所以 $BA$ 的水平分量绝对值等于 $BC$ 的竖直分量 $5$，$BA^2=3^2+5^2=34$。$AC$ 是等腰直角三角形的斜边，长 $\\sqrt{68}=2\\sqrt{17}$，选 A。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "坐标与垂直",
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "w14",
+        "w08",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 36 页（PDF 第 38 页）",
+      "image_path": "./assets/images/vol4a/lec03/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 用相似的两个直角三角形消去长度",
+      "stem": "$\\triangle ABC$ 中，$\\angle C=90^\\circ$，$D$ 为 $AB$ 上一点，作 $DE\\perp BC$ 于 $E$。若 $BE=AC$、$BD=\\frac12$、$DE+BC=1$，求证：$\\angle ABC=30^\\circ$。",
+      "answer": "$\\angle ABC=30^\\circ$。",
+      "level1_hint": "两个直角三角形在 $B$ 有公共锐角。",
+      "level2_hint": "用 $BD$ 写出 $BE,DE$，再借 $BE=AC$ 求 $BC$。",
+      "level3_solution": "设 $\\theta=\\angle ABC$，则 $0^\\circ<\\theta<90^\\circ$。在 $\\triangle BDE$ 中，$DE=\\frac12\\sin\\theta$，$BE=\\frac12\\cos\\theta$。又 $AC=BE$ 且 $AC/BC=\\tan\\theta$，所以 $BC=\\frac12\\cos^2\\theta/\\sin\\theta$。相加得 $DE+BC=1/(2\\sin\\theta)$，与题设的 $1$ 相等，故 $\\sin\\theta=1/2$，唯一锐角为 $30^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "w11",
+        "w12",
+        "w13",
+        "w14"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 37 页（PDF 第 39 页）",
+      "image_path": "./assets/images/vol4a/lec03/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 两个不同圆心落在同一垂直平分线上",
+      "stem": "如图，在锐角 $\\triangle ABC$ 中，$AD,CE$ 分别是 $BC,AB$ 边上的高，$AD,CE$ 相交于 $F$，$BF$ 的中点为 $P$，$AC$ 的中点为 $Q$，连接 $PQ,DE$。\n（1）求证：直线 $PQ$ 是线段 $DE$ 的垂直平分线。\n（2）如果 $\\triangle ABC$ 是钝角三角形，$\\angle BAC>90^\\circ$，那么上述结论是否成立？请按钝角三角形改写原题，画出相应的图形，并给予必要的说明。",
+      "answer": "（1）$PQ$ 是 $DE$ 的垂直平分线。（2）成立，钝角图用高的所在直线，$E,F$ 在相应延长线上。",
+      "level1_hint": "分别找出直角三角形共享的斜边是哪条。",
+      "level2_hint": "证明 $P$ 到 $D,E$ 等距，并独立证明 $Q$ 也到这两点等距。",
+      "level3_solution": "（1）$\\angle BDF=\\angle BEF=90^\\circ$，故 $D,E$ 在以 $BF$ 为直径的圆上，$PD=PE$。又 $\\angle ADC=\\angle AEC=90^\\circ$，故 $D,E$ 也在以 $AC$ 为直径的圆上，$QD=QE$。沿 $BC$ 方向投影，$P$ 的投影为 $BD$ 的中点而 $Q$ 的投影为 $DC$ 的中点，二者不同。因此 $PQ$ 就是 $DE$ 的垂直平分线。\n（2）结论仍成立。改写为“在 $\\angle BAC>90^\\circ$ 的 $\\triangle ABC$ 中，$AD\\perp BC$ 于 $D$，$CE\\perp AB$ 所在直线于 $E$，两条高所在直线交于 $F$；取 $P,Q$ 同前”。作图时 $D$ 位于 $BC$ 内，$E$ 在 $BA$ 越过 $A$ 的延长线上，$F$ 在 $DA$ 越过 $A$ 的延长线上。也可用点 $B=(0,0),C=(4,0),A=(2,1),D=(2,0),E=(16/5,8/5),F=(2,4)$ 画图，两处垂直与原定义吻合。上述四个直角依旧成立，两个等距圆心的证明保持有效。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "中点与直径圆",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "e23",
+        "w02",
+        "e21",
+        "e22"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 38 页（PDF 第 40 页）",
+      "image_path": "./assets/images/vol4a/lec03/h14.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4a/lec03/h14-obtuse.png",
+          "caption": "钝角三角形的两条高及等距圆心",
+          "alt": "B、D、C 共线，A 为钝角顶点。高 AD、CE 的延长线交于 F。BF 中点 P 和 AC 中点 Q 确定 DE 的垂直平分线。"
+        }
+      ]
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 先算总面积，再用中点投影",
+      "stem": "如图，在 $\\triangle ABC$ 中，$AB=6$、$BC=AC=5$。\n（1）求 $AB$ 边上的高 $CD$。\n（2）求 $BC$ 边上的高 $AE$。\n（3）若 $DF\\perp BC$，求 $DF$ 的长。",
+      "answer": "（1）$4$。（2）$\\frac{24}{5}$。（3）$\\frac{12}{5}$。",
+      "level1_hint": "先用等腰三角形的底边中点和勾股定理。",
+      "level2_hint": "用同一面积求第二条高；第三问用平行线截得的中点关系。",
+      "level3_solution": "（1）因 $AC=BC$，$AB$ 上的高兼为中线，$AD=BD=3$。由勾股定理，$CD=\\sqrt{5^2-3^2}=4$。\n（2）$\\triangle ABC$ 面积为 $6\\cdot4/2=12$。换 $BC=5$ 为底，有 $AE=2\\cdot12/5=24/5$。\n（3）$DF,AE$ 均垂直于 $BC$，故 $\\triangle BDF\\sim\\triangle BAE$。又 $BD=BA/2$，因此 $DF=AE/2=12/5$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "面积与斜边高",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h01",
+        "h02",
+        "h05",
+        "h06"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 21 页（PDF 第 23 页）",
+      "image_path": "./assets/images/vol4a/lec03/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 平方和抵消纵坐标",
+      "stem": "如图所示，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，$M,N$ 分别在 $AB,AC$ 上，$DM$ 垂直于 $DN$。如果 $BM^2+CN^2=DM^2+DN^2$，求证 $AD^2=\\frac14(AB^2+AC^2)$。",
+      "answer": "$AD^2=\\frac14(AB^2+AC^2)$（按图取 $M,N$ 为内点）。",
+      "level1_hint": "将 $BC$ 横放，$D$ 取为原点。",
+      "level2_hint": "平方和等式先给横坐标关系，再用数量积证明 $AB\\perp AC$。",
+      "level3_solution": "设 $D=(0,0),B=(-d,0),C=(d,0)$，其中 $d>0$；设 $M=(x,y),N=(u,v)$。题设平方差展开等于 $2d(x-u+d)=0$，故 $u=x+d$。又 $DM\\perp DN$ 给 $xu+yv=0$。由 $u=x+d$，$\\overrightarrow{BM}\\cdot\\overrightarrow{CN}=(x+d)(u-d)+yv=xu+yv=0$。按图 $M,N$ 为内点，两方向向量非零，所以 $\\angle BAC=90^\\circ$。斜边中线 $AD=BC/2$，再用勾股定理即得。\n编校说明：若允许 $M=B$ 等端点，结论不一定成立。例如 $B=M=(-1,0),D=(0,0),C=(1,0),N=(0,1),A=(-1,2)$ 满足两条等式条件，却有 $AD^2=5$、$(AB^2+AC^2)/4=3$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与垂直",
+        "中点与直径圆"
+      ],
+      "related_ids": [
+        "h05",
+        "e21",
+        "e22",
+        "h14"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 21 页（PDF 第 23 页）",
+      "image_path": "./assets/images/vol4a/lec03/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 特殊角比例与高的内外情形",
+      "stem": "（1）在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$\\angle A=30^\\circ$，$BC+AB=6\\text{ cm}$，则 $AB=$ ______ $\\text{cm}$。\n（2）若 $AD$ 为 $\\triangle ABC$ 的高，且 $AD=1,BD=1,DC=\\sqrt3$，则 $\\angle BAC=$ ______。",
+      "answer": "（1）$4$。（2）$105^\\circ$（内垂足）或 $15^\\circ$（外垂足）。",
+      "level1_hint": "第一问找 $30^\\circ$ 的对边，第二问先求两个小直角三角形在 $A$ 的角。",
+      "level2_hint": "第二问要检查 $D$ 在线段 $BC$ 上还是同一直线的延长线上。",
+      "level3_solution": "（1）$30^\\circ$ 的对边是 $BC$，所以 $BC=AB/2$。$AB+AB/2=6$，解得 $AB=4\\text{ cm}$。\n（2）两个小直角三角形分别给 $\\angle BAD=45^\\circ$（两直角边相等）、$\\angle DAC=60^\\circ$（直角边比为 $1:\\sqrt3$）。若 $B,C$ 分居 $D$ 两侧，两角相加，结果是 $105^\\circ$；若 $B,C$ 同侧，则取角差 $15^\\circ$。两种情况都可在以 $D$ 为原点的同一横线上按各自距离取点构造。\n编校说明：题面没有说明垂足 $D$ 在线段 $BC$ 内。内部垂足的通常答案是 $105^\\circ$，延长线情形还允许 $15^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "特殊角与角和",
+        "动点与边界"
+      ],
+      "related_ids": [
+        "h04",
+        "h06",
+        "h09",
+        "h10"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 21 页（PDF 第 23 页）",
+      "image_path": "./assets/images/vol4a/lec03/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 两侧小角拼成一个特殊角",
+      "stem": "如图，$AB=BC=CD=1$、$CE=2$，$B,C,E$ 三点依次共线，$BE\\perp AB$、$CD\\perp BE$，$A,D$ 在底线两侧，则 $\\angle AED=$ ______。",
+      "answer": "$45^\\circ$。",
+      "level1_hint": "按图把所求角分成由两条垂线与底边构成的两部分。",
+      "level2_hint": "分别算两小角的正切，再用角和公式。",
+      "level3_solution": "令 $\\angle AEB=\\alpha,\\angle CED=\\beta$，按图 $\\angle AED=\\alpha+\\beta$。$BE=1+2=3$，所以两个正切为 $1/3,1/2$，其和角为锐角，正切等于 $(1/3+1/2)/(1-1/6)=1$。因此和角恰为 $45^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "h04",
+        "h06",
+        "h09",
+        "v01"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol4a/lec03/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 等腰直角动点的向量恒等式",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC$、$\\angle A=90^\\circ$，$D$ 为 $BC$ 上任意一点，且 $DF\\perp AB$ 于 $F$、$DE\\perp AC$ 于 $E$，$M$ 为 $BC$ 的中点。试判断 $\\triangle MEF$ 是什么形状的三角形，并证明你的结论。",
+      "answer": "$\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。",
+      "level1_hint": "沿 $AB,AC$ 选坐标轴，$D$ 的两坐标之和是多少？",
+      "level2_hint": "坐标写出 $E,F,M$，核对 $ME,MF$ 是否等长及垂直。",
+      "level3_solution": "设 $A=(0,0),B=(s,0),C=(0,s)$，其中 $s>0$。若 $D=(s-t,t)$，则 $0\\le t\\le s$，$F=(s-t,0),E=(0,t),M=(s/2,s/2)$。于是 $\\overrightarrow{ME}=(-s/2,t-s/2)$，$\\overrightarrow{MF}=(s/2-t,-s/2)$。两向量长度相同且数量积为零，二者均非零，即使 $D=B$ 或 $C$ 也成立。因此三角形在 $M$ 处为直角且两腰相等。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与垂直",
+        "动点与边界"
+      ],
+      "related_ids": [
+        "h10",
+        "c01",
+        "h02",
+        "h05"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol4a/lec03/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 斜边中线和高共同定面积",
+      "stem": "（1）已知直角三角形的周长为 $3+\\sqrt3$，斜边上的中线长为 $1$，则该直角三角形的面积是 ______。\n（2）直角三角形斜边上的高线与中线的长分别是 $5$ 和 $6$，则它的面积是 ______。",
+      "answer": "（1）$\\frac{\\sqrt3}{2}$。（2）$30$。",
+      "level1_hint": "斜边中的中点性质直接给出斜边全长。",
+      "level2_hint": "第（1）问用两直角边的和及平方和求乘积；第（2）问直接用斜边作底。",
+      "level3_solution": "（1）斜边长 $2$。若两直角边为 $a,b$，由周长知 $a+b=1+\\sqrt3$，由勾股定理知 $a^2+b^2=4$。平方相减得 $2ab=(1+\\sqrt3)^2-4=2\\sqrt3$，所以面积为 $ab/2=\\sqrt3/2$。\n（2）斜边长 $2\\cdot6=12$，对应的高是 $5$，故面积为 $12\\cdot5/2=30$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与直径圆",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "h09",
+        "v01"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 22 页（PDF 第 24 页）",
+      "image_path": "./assets/images/vol4a/lec03/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "复习巩固 · 习题 7 · 中点圆与垂足跨越端点的分支",
+      "stem": "已知：在 $\\triangle ABC$ 中，$\\angle ABC=90^\\circ$，点 $E$ 在直线 $AB$ 上，$ED$ 与直线 $AC$ 垂直，垂足为 $D$，且点 $M$ 为 $EC$ 中点，连接 $BM,DM$。\n（1）如图 1，若点 $E$ 在线段 $AB$ 上，探究线段 $BM$ 与 $DM$ 及 $\\angle BMD$ 与 $\\angle BCD$ 所满足的数量关系，并直接写出你得到的结论。\n（2）如图 2，若点 $E$ 在 $BA$ 延长线上，你（1）中的结论是否发生变化？写出你的猜想并证明。\n（3）若点 $E$ 在 $AB$ 延长线上，请你根据条件画出相应的图形，并直接写出线段 $BM$ 与 $DM$ 及 $\\angle BMD$ 与 $\\angle BCD$ 所满足的数量关系。",
+      "answer": "（1）$BM=DM$，$\\angle BMD=2\\angle BCD$。\n（2）两个结论均不变。\n（3）$BM=DM$；$D$ 在从 $C$ 向 $A$ 的射线内时角为 $2\\angle BCD$，越过 $C$ 时角为 $360^\\circ-2\\angle BCD$；$D=C$ 时 $\\angle BCD$ 不定义。",
+      "level1_hint": "两个直角能否让 $B,D$ 和 $C$ 同时落在以 $M$ 为圆心的圆上？",
+      "level2_hint": "先确定长度不变，再按垂足是否越过 $C$ 处理通常的非反角记法。",
+      "level3_solution": "（1）$E,B,C,D$ 同在以 $EC$ 为直径的圆上，或在 $E=B$ 时由中点关系直接校核。$BM=DM$，且图 1 中 $D$ 在从 $C$ 向 $A$ 的射线上，$\\angle BCD$ 是锐角，因此弧 $BD$ 的通常圆心角为 $2\\angle BCD$。\n（2）都不变。$\\angle EBC=\\angle EDC=90^\\circ$，在两直角三角形中斜边均为 $EC$，故 $BM=DM=EC/2$。虽然图 2 的 $D$ 可能越过 $A$，仍在从 $C$ 向 $A$ 的射线上，弧 $BD$ 仍由锐角 $\\angle BCD$ 所对，所以 $\\angle BMD=2\\angle BCD$。\n（3）取 $B=(0,0),A=(a,0),C=(0,c),E=(-e,0)$，其中 $a,c,e>0$，作 $E$ 到 $AC$ 所在直线的垂足 $D$ 并取 $M$。恒有 $BM=DM$。沿从 $C$ 指向 $A$ 的方向，$D$ 的投影符号由 $(E-C)\\cdot(A-C)=c^2-ae$ 决定。若 $e<c^2/a$，$D$ 仍朝向 $A$，于是 $\\angle BMD=2\\angle BCD$；若 $e>c^2/a$，$D$ 越过 $C$，此时 $\\angle BCD$ 为钝角，通常的（不超过 $180^\\circ$ 的）圆心角为 $360^\\circ-2\\angle BCD$。若恰好 $e=c^2/a$，则 $D=C$，$\\angle BCD$ 不定义，长度关系仍成立。画两种图可取 $a=3,c=4$，分别取 $e=2,e=8$。\n编校说明：第（3）问只指定 $E$ 在延长线上，未限制 $D$ 与 $C$ 的先后，故列出两种图形和临界情形。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与直径圆",
+        "动点与边界"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "h10",
+        "v03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 7 · 印刷第 23 页（PDF 第 25 页）",
+      "image_path": "./assets/images/vol4a/lec03/w07.webp",
+      "answer_figures": [
+        {
+          "image_path": "./assets/images/vol4a/lec03/w07-extensions.png",
+          "caption": "第（3）问的两种垂足位置",
+          "alt": "左图 D 在从 C 到 A 的射线上；右图 D 越过 C，两图均标出 E、C 的中点 M 与连接线。"
+        }
+      ]
+    },
+    {
+      "id": "w08",
+      "title": "复习巩固 · 习题 8 · 两条等距条件确定一处直角",
+      "stem": "如图，$\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$CD$ 平分 $\\angle C$，$E$ 为 $AB$ 中点，$PE\\perp AB$，交 $CD$ 延长线于 $P$，那么 $\\angle PAC+\\angle PBC$ 的大小是 ______。",
+      "answer": "$180^\\circ$（交点唯一时）。",
+      "level1_hint": "同时用上角平分线与垂直平分线。",
+      "level2_hint": "以 $CA,CB$ 为正坐标轴，令 $P$ 两坐标相同，并用 $PA=PB$ 求它。",
+      "level3_solution": "以 $C$ 为原点，设 $A=(0,a),B=(b,0),P=(t,t)$。因 $PE$ 是 $AB$ 的垂直平分线，有 $PA^2=PB^2$，化简为 $(b-a)(2t-a-b)=0$。按图 $a\\ne b$，故 $t=(a+b)/2$。此时 $\\overrightarrow{PA}$ 与 $\\overrightarrow{PB}$ 的数量积为 $0$，所以 $\\angle APB=90^\\circ$。四边形 $APBC$ 的内角和减去 $P,C$ 两个直角，所求为 $180^\\circ$。\n编校说明：若 $a=b$，两条构造线重合，交点 $P$ 不唯一，角度之和也不固定。按“交于 $P$”及原图理解为交点唯一。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "坐标与垂直",
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "h06",
+        "h12",
+        "h02",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 8 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol4a/lec03/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "复习巩固 · 习题 9 · 滑动中点与高的三角上界",
+      "stem": "如图，$\\angle MON=90^\\circ$，正 $\\triangle ABC$ 的边长为 $2$，点 $A,B$ 分别在 $OM,ON$ 上滑动，求 $OC$ 的最大值。",
+      "answer": "$1+\\sqrt3$。",
+      "level1_hint": "取 $AB$ 中点，$O$ 到这点的距离为何不随滑动变化？",
+      "level2_hint": "用等边三角形的高和斜边中线，再给出共线的取等位置。",
+      "level3_solution": "设 $M_0$ 为 $AB$ 中点。因为 $OA\\perp OB$，中线 $OM_0=AB/2=1$。正三角形的高 $CM_0=\\sqrt{2^2-1^2}=\\sqrt3$，故 $OC\\le OM_0+CM_0=1+\\sqrt3$。当 $OA=OB=\\sqrt2$，$AB$ 垂直于直角的平分线；按图 $C$ 位于 $AB$ 背离 $O$ 一侧，$O,M_0,C$ 顺次共线，等号可取。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与直径圆",
+        "动点与边界"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "h10",
+        "v03"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 9 · 印刷第 24 页（PDF 第 26 页）",
+      "image_path": "./assets/images/vol4a/lec03/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 1 · 先判直角再由周长求面积",
+      "stem": "$\\triangle ABC$ 的周长是 $24$，$M$ 是 $AB$ 的中点，$MC=MA=5$，则 $\\triangle ABC$ 的面积是（　）。A. $12$　B. $16$　C. $24$　D. $30$。",
+      "answer": "C，$24$。",
+      "level1_hint": "三顶点到 $M$ 的距离怎样？",
+      "level2_hint": "先求斜边，再用两直角边的和及平方和。",
+      "level3_solution": "由 $MA=MB=MC=5$，$AB=10$ 为三角形外接圆的直径，故 $\\angle ACB=90^\\circ$。设两直角边为 $a,b$，则 $a+b=24-10=14$，且 $a^2+b^2=100$。所以 $2ab=14^2-100=96$，面积 $ab/2=24$，选 C。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与直径圆",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h11",
+        "h14",
+        "e13",
+        "e23"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol4a/lec03/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 2 · 半斜边等于垂距识别直角顶点",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle B=30^\\circ$，$AB=2AC$。求证：$\\triangle ABC$ 为直角三角形。",
+      "answer": "$\\angle ACB=90^\\circ$。",
+      "level1_hint": "从 $A$ 向 $BC$ 所在直线作垂线后，会出现一个已知 $30^\\circ$ 的直角三角形。",
+      "level2_hint": "比较垂线段和 $AC$，由最短距离指出垂足。",
+      "level3_solution": "作 $AH\\perp BC$ 于 $H$。因为 $\\angle B=30^\\circ$，$H$ 在从 $B$ 向 $C$ 的射线上，且 $AH=AB/2$。题设 $AB=2AC$，故 $AH=AC$。在直线 $BC$ 上只有垂足能到 $A$ 取得最小距离 $AH$，也可由 $AC^2=AH^2+HC^2$ 得 $C=H$。所以 $\\angle C=90^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "特殊角与角和",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h11",
+        "h09",
+        "v01",
+        "h12"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol4a/lec03/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 3 · 折叠的固定缩放比例",
+      "stem": "小华将一条直角边长为 $1$ 的一个等腰直角三角形纸片（如图 1），沿它的对称轴折叠 $1$ 次后得到一个等腰直角三角形（如图 2），再将图 2 的等腰直角三角形沿它的对称轴折叠后得到一个等腰直角三角形（如图 3），则图 3 中的等腰直角三角形的一条腰长为 ______；同上操作，若小华连续将图 1 的等腰直角三角形折叠 $n$ 次后所得的等腰直角三角形（如图 $n+1$）的一条腰长为 ______。",
+      "answer": "第一空 $\\frac12$，第二空 $2^{-n/2}$。",
+      "level1_hint": "折起后，上一轮的腰变成新三角形的哪条边？",
+      "level2_hint": "用等腰直角比例求每次的缩放因子，再数图 3 对应的折叠次数。",
+      "level3_solution": "设折前的腰长为 $s$。沿对称轴折起后，新直角三角形的斜边恰是原来的一条腰，故新腰长为 $s/\\sqrt2$。图 3 对应两次折叠，腰长 $1\\cdot(1/\\sqrt2)^2=1/2$。连续折 $n$ 次，每次都乘同一个比例，得到 $1\\cdot(1/\\sqrt2)^n=2^{-n/2}$。两空分别以折叠次数 $2,n$ 代入。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "特殊角与角和",
+        "动点与边界"
+      ],
+      "related_ids": [
+        "h11",
+        "h12",
+        "h13",
+        "h04"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 25 页（PDF 第 27 页）",
+      "image_path": "./assets/images/vol4a/lec03/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "补充练习 · 练习 4 · 用斜边中点把倍长转为等腰",
+      "stem": "如图，已知 $\\triangle ABC$ 中，$\\angle ACB>90^\\circ$、$\\angle B=25^\\circ$，$CD\\perp BC$ 于点 $C$，$BD=2AC$，$E$ 在 $BC$ 的延长线上，图中 $B,D,A$ 依次共线。则 $\\angle ACE$ 的大小是 ______。",
+      "answer": "$75^\\circ$。",
+      "level1_hint": "取 $BD$ 的中点后，哪条中线恰好等于 $AC$？",
+      "level2_hint": "用两个等腰三角形分别找出 $\\angle BPC$ 的补角和 $\\angle BAC$。",
+      "level3_solution": "取 $P$ 为 $BD$ 的中点。在直角三角形 $BCD$ 中，$PC=PB=BD/2=AC$。于是 $\\angle PBC=\\angle PCB=25^\\circ$，故 $\\angle BPC=130^\\circ$。图中 $PB,PA$ 是反向射线，所以 $\\angle APC=50^\\circ$。又 $PC=AC$，得 $\\angle CAP=50^\\circ$，即 $\\angle BAC=50^\\circ$。$\\angle ACE$ 是 $\\triangle ABC$ 在 $C$ 的外角，因此为 $50^\\circ+25^\\circ=75^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "中点与直径圆",
+        "特殊角与角和"
+      ],
+      "related_ids": [
+        "h11",
+        "h12",
+        "h13",
+        "h14"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4a/lec03/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "补充练习 · 练习 5 · 把坡长分解成高和水平距离",
+      "stem": "如图所示，已知电线杆 $AB$ 直立于地面上，它的影子恰好照在土坡的坡面 $CD$ 和地面 $BC$ 上。如果 $CD$ 与地面成 $45^\\circ$，$\\angle A=60^\\circ$，$CD=4\\text{ m}$、$BC=(4\\sqrt6-2\\sqrt2)\\text{ m}$，求电线杆 $AB$ 的长。",
+      "answer": "按常用的上坡图式，$6\\sqrt2\\text{ m}$。",
+      "level1_hint": "将坡顶 $D$ 投影到地面，先算水平方向和竖直方向增加多少。",
+      "level2_hint": "将 $\\angle A$ 理解为电线杆和经过杆顶、影子端点的光线的夹角。",
+      "level3_solution": "按坡面从 $C$ 向远离杆的方向上升、影子端点是 $D$ 来构图。令 $T$ 为 $D$ 在水平地面直线上的投影，则 $CT=DT=4/\\sqrt2=2\\sqrt2\\text{ m}$，所以 $BT=BC+CT=4\\sqrt6\\text{ m}$。过 $D$ 作水平线交电线杆于 $H$，则 $HD=BT$、$BH=DT$。在直角三角形 $AHD$ 中，$HD/AH=\\tan60^\\circ=\\sqrt3$，故 $AH=4\\sqrt2\\text{ m}$，于是 $AB=AH+BH=6\\sqrt2\\text{ m}$。\n编校说明：本页题面写“如图所示”，原页未附本题图。上式采用影子沿地面后上坡的常用布置；若允许坡面从 $C$ 向远处下坡，且其余角的取法不变，竖直差改为减去 $2\\sqrt2$，可得到 $2\\sqrt2\\text{ m}$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "特殊角与角和",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h12",
+        "h06",
+        "h11",
+        "h13"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4a/lec03/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "补充练习 · 练习 6 · 周长面积比限制整数三边",
+      "stem": "满足两条直角边长均为整数，且周长恰好等于面积的整数倍的直角三角形的个数有 ______。A. 1 个　B. 2 个　C. 3 个　D. 无穷多个",
+      "answer": "C，3 个。",
+      "level1_hint": "把周长除以面积后，试用两条直角边之和与斜边的差表示。",
+      "level2_hint": "先说明斜边也是整数，再令 $d=a+b-c$，做一个整因数分解。",
+      "level3_solution": "设直角边为正整数 $a,b$，斜边为 $c$。周长为面积整数倍使 $c$ 为有理数，而 $c^2=a^2+b^2$ 是整数，故 $c$ 本身为整数。令 $d=a+b-c>0$。由 $(a+b-c)(a+b+c)=2ab$，知周长与面积的比为 $4/d$，所以 $d$ 整除 $4$。勾股式模 $2$ 给出 $a+b-c$ 是偶数，故 $d=2$ 或 $4$。\n代入 $c=a+b-d$ 并平方得 $(a-d)(b-d)=d^2/2$。因 $c>a,b$，有 $a,b>d$。$d=2$ 时仅因数对 $1,2$，得 $(3,4,5)$；$d=4$ 时因数对为 $1,8$ 与 $2,4$，得 $(5,12,13),(6,8,10)$。三组都代回满足条件，互换两直角边不另计。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "整数平方差",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h11",
+        "e13",
+        "e33",
+        "h09"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4a/lec03/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "补充练习 · 练习 7 · 平方差枚举所有正因数对",
+      "stem": "$\\triangle ABC$ 满足条件：$AB=AC$，点 $D$ 在 $AC$ 上，且使 $BD\\perp AC$，$AD,CD$ 的长都是整数，$BD^2=57$。在所有这种 $\\triangle ABC$ 中，$AC$ 长的最小可能是 ______。",
+      "answer": "$11$。",
+      "level1_hint": "把 $AB$ 用 $AC$ 改写，勾股关系会成为哪两个整数平方的差？",
+      "level2_hint": "将 $57$ 拆成两项正因数的积，再检查点 $D$ 在边上。",
+      "level3_solution": "设 $a=AC=AB$，$u=AD$，则 $a,u$ 均为非负整数且 $a>u$。直角三角形 $ADB$ 给 $a^2-u^2=57$，所以 $(a-u)(a+u)=57$。正因数对只有 $(1,57),(3,19)$，对应 $(a,u)=(29,28),(11,8)$。后者可取 $A=(0,0),D=(8,0),C=(11,0),B=(8,\\sqrt{57})$，回代所有条件均成立，故最小为 $11$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "整数平方差",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h12",
+        "h14",
+        "e23",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 7 · 印刷第 26 页（PDF 第 28 页）",
+      "image_path": "./assets/images/vol4a/lec03/w16.webp"
+    },
+    {
+      "id": "v01",
+      "title": "短边和斜边夹角",
+      "stem": "直角三角形的斜边长为 $14$，一个锐角是 $30^\\circ$，求面积。",
+      "answer": "$\\frac{49\\sqrt3}2$。",
+      "level1_hint": "把短直角边和斜边联系起来。",
+      "level2_hint": "求出短边后，用勾股定理写出另一条直角边。",
+      "level3_solution": "已知锐角为 $30^\\circ$，其所对直角边等于斜边的一半，为 $7$。另一条直角边由勾股定理求得 $\\sqrt{14^2-7^2}=7\\sqrt3$。两直角边互相垂直，分别作为底与高，所求面积为 $7\\cdot7\\sqrt3/2=49\\sqrt3/2$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "特殊角与角和",
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h09",
+        "h11",
+        "w11",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "两直角边的整数和",
+      "stem": "一个直角三角形的斜边长为 $13$，两直角边长之和为 $17$，求面积。",
+      "answer": "$30$。",
+      "level1_hint": "写出两直角边的平方和。",
+      "level2_hint": "用和的平方减去平方和求乘积。",
+      "level3_solution": "设两直角边长为 $a,b$。由勾股定理知 $a^2+b^2=169$，题设给 $a+b=17$，因此 $2ab=17^2-169=120$。两直角边是互相垂直的底和高，所以面积为 $ab/2=30$。两边取 $5,12$ 即符合条件。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h09",
+        "w01",
+        "w06",
+        "e11"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "斜边中线",
+      "stem": "在三角形 $ABC$ 中，$D$ 是 $AB$ 的中点，$AB=10$，$CD=5$，而 $AC=6$。求 $BC$。",
+      "answer": "$8$。",
+      "level1_hint": "先由中线条件判断三角形形状。",
+      "level2_hint": "说明为什么是 $C$ 处的直角，再用勾股定理。",
+      "level3_solution": "$D$ 为 $AB$ 的中点，所以 $DA=DB=5$。而 $DC=5$，点 $A,B,C$ 均在以 $D$ 为圆心、半径为 $5$ 的圆上。$AB$ 为该圆的直径，故 $\\angle ACB=90^\\circ$。因此 $BC=\\sqrt{AB^2-AC^2}=\\sqrt{100-36}=8$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "中点与直径圆"
+      ],
+      "related_ids": [
+        "h05",
+        "h08",
+        "w02",
+        "w06"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "从斜边分段求高",
+      "stem": "在直角三角形 $ABC$ 中，$\\angle C=90^\\circ$，$CD\\perp AB$ 于 $D$，且 $AD=1,BD=9$。求 $CD$ 与三角形面积。",
+      "answer": "$CD=3$，面积为 $15$。",
+      "level1_hint": "高所分出的两个小三角形相似。",
+      "level2_hint": "先取两投影的几何平均值，再用完整斜边作底。",
+      "level3_solution": "直角三角形 $ACD$ 与 $CBD$ 由两个相等的锐角可知相似，故 $AD/CD=CD/BD$。高为正，所以 $CD=\\sqrt{1\\cdot 9}=3$。完整斜边为 $AB=AD+BD=10$，换其为底，高是 $CD$，面积为 $AB\\cdot CD/2=15$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h09",
+        "w01",
+        "w06",
+        "v01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "从斜边分段求高",
+      "stem": "在直角三角形 $ABC$ 中，$\\angle C=90^\\circ$，$CD\\perp AB$ 于 $D$，且 $AD=2,BD=8$。求 $CD$ 与三角形面积。",
+      "answer": "$CD=4$，面积为 $20$。",
+      "level1_hint": "高所分出的两个小三角形相似。",
+      "level2_hint": "先取两投影的几何平均值，再用完整斜边作底。",
+      "level3_solution": "直角三角形 $ACD$ 与 $CBD$ 由两个相等的锐角可知相似，故 $AD/CD=CD/BD$。高为正，所以 $CD=\\sqrt{2\\cdot 8}=4$。完整斜边为 $AB=AD+BD=10$，换其为底，高是 $CD$，面积为 $AB\\cdot CD/2=20$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h09",
+        "w01",
+        "w06",
+        "v01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "从斜边分段求高",
+      "stem": "在直角三角形 $ABC$ 中，$\\angle C=90^\\circ$，$CD\\perp AB$ 于 $D$，且 $AD=4,BD=25$。求 $CD$ 与三角形面积。",
+      "answer": "$CD=10$，面积为 $145$。",
+      "level1_hint": "高所分出的两个小三角形相似。",
+      "level2_hint": "先取两投影的几何平均值，再用完整斜边作底。",
+      "level3_solution": "直角三角形 $ACD$ 与 $CBD$ 由两个相等的锐角可知相似，故 $AD/CD=CD/BD$。高为正，所以 $CD=\\sqrt{4\\cdot 25}=10$。完整斜边为 $AB=AD+BD=29$，换其为底，高是 $CD$，面积为 $AB\\cdot CD/2=145$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "面积与斜边高"
+      ],
+      "related_ids": [
+        "h11",
+        "w10",
+        "w11",
+        "w15"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "两投影与直径圆",
+      "stem": "点 $O$ 是直角坐标系的原点，$P=(6,8)$，$E,F$ 分别为 $P$ 在横轴、纵轴的投影，$M$ 为 $OP$ 的中点。求 $ME,MF$。",
+      "answer": "$ME=MF=5$。",
+      "level1_hint": "四个点构成一个轴对齐的矩形。",
+      "level2_hint": "把 $OP$ 看成共用的斜边。",
+      "level3_solution": "垂足 $E,F$ 使 $\\angle OEP=\\angle OFP=90^\\circ$，两直角三角形的共同斜边为 $OP$，故 $ME=MF=OP/2$。由两坐标的平方和得 $OP=\\sqrt{6^2+8^2}=10$。代入得两条线段都长 $5$，与两垂足在同一条直径圆上相符。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点与直径圆",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h05",
+        "w02",
+        "h14",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "两投影与直径圆",
+      "stem": "点 $O$ 是直角坐标系的原点，$P=(10,24)$，$E,F$ 分别为 $P$ 在横轴、纵轴的投影，$M$ 为 $OP$ 的中点。求 $ME,MF$。",
+      "answer": "$ME=MF=13$。",
+      "level1_hint": "四个点构成一个轴对齐的矩形。",
+      "level2_hint": "把 $OP$ 看成共用的斜边。",
+      "level3_solution": "垂足 $E,F$ 使 $\\angle OEP=\\angle OFP=90^\\circ$，两直角三角形的共同斜边为 $OP$，故 $ME=MF=OP/2$。由两坐标的平方和得 $OP=\\sqrt{10^2+24^2}=26$。代入得两条线段都长 $13$，与两垂足在同一条直径圆上相符。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点与直径圆",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h05",
+        "w02",
+        "h14",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "两投影与直径圆",
+      "stem": "点 $O$ 是直角坐标系的原点，$P=(16,30)$，$E,F$ 分别为 $P$ 在横轴、纵轴的投影，$M$ 为 $OP$ 的中点。求 $ME,MF$。",
+      "answer": "$ME=MF=17$。",
+      "level1_hint": "四个点构成一个轴对齐的矩形。",
+      "level2_hint": "把 $OP$ 看成共用的斜边。",
+      "level3_solution": "垂足 $E,F$ 使 $\\angle OEP=\\angle OFP=90^\\circ$，两直角三角形的共同斜边为 $OP$，故 $ME=MF=OP/2$。由两坐标的平方和得 $OP=\\sqrt{16^2+30^2}=34$。代入得两条线段都长 $17$，与两垂足在同一条直径圆上相符。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "中点与直径圆",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h14",
+        "h05",
+        "w02",
+        "h12"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "比较平方差因子对",
+      "stem": "在直角三角形中，斜边 $x$ 及一条直角边 $y$ 均为正整数，另一条直角边的平方为 $21$。求 $x$ 最小值。",
+      "answer": "$5$。",
+      "level1_hint": "先对两项整数平方作因式分解。",
+      "level2_hint": "逐一比较同奇偶的正因子对，检查两直角边均为正。",
+      "level3_solution": "勾股定理给 $x^2-y^2=21$，将其写成 $(x-y)(x+y)=21$。正因子对按小因子在前列为 $(1,21),(3,7)$，两因子均奇，均给出正整数 $x,y$。$x$ 是两因子的平均数，后一对和较小，给出 $x=5$。另一条直角边取 $\\sqrt{21}$ 即可构成所需三角形。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "整数平方差"
+      ],
+      "related_ids": [
+        "w15",
+        "w16",
+        "c02",
+        "e32"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "比较平方差因子对",
+      "stem": "在直角三角形中，斜边 $x$ 及一条直角边 $y$ 均为正整数，另一条直角边的平方为 $33$。求 $x$ 最小值。",
+      "answer": "$7$。",
+      "level1_hint": "先对两项整数平方作因式分解。",
+      "level2_hint": "逐一比较同奇偶的正因子对，检查两直角边均为正。",
+      "level3_solution": "勾股定理给 $x^2-y^2=33$，将其写成 $(x-y)(x+y)=33$。正因子对按小因子在前列为 $(1,33),(3,11)$，两因子均奇，均给出正整数 $x,y$。$x$ 是两因子的平均数，后一对和较小，给出 $x=7$。另一条直角边取 $\\sqrt{33}$ 即可构成所需三角形。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "整数平方差"
+      ],
+      "related_ids": [
+        "w15",
+        "w16",
+        "c02",
+        "e31"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "比较平方差因子对",
+      "stem": "在直角三角形中，斜边 $x$ 及一条直角边 $y$ 均为正整数，另一条直角边的平方为 $77$。求 $x$ 最小值。",
+      "answer": "$9$。",
+      "level1_hint": "先对两项整数平方作因式分解。",
+      "level2_hint": "逐一比较同奇偶的正因子对，检查两直角边均为正。",
+      "level3_solution": "勾股定理给 $x^2-y^2=77$，将其写成 $(x-y)(x+y)=77$。正因子对按小因子在前列为 $(1,77),(7,11)$，两因子均奇，均给出正整数 $x,y$。$x$ 是两因子的平均数，后一对和较小，给出 $x=9$。另一条直角边取 $\\sqrt{77}$ 即可构成所需三角形。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "整数平方差"
+      ],
+      "related_ids": [
+        "w15",
+        "w16",
+        "c02",
+        "e31"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "对角投影的最大值",
+      "stem": "在直角坐标系中，$A=(4,0),B=(0,3)$。动点 $P$ 在线段 $AB$ 上，$E,F$ 分别为 $P$ 到横轴、纵轴的垂足。求 $EF$ 的最小值和最大值。",
+      "answer": "最小 $\\frac{12}{5}$，最大 $4$。",
+      "level1_hint": "矩形的两条对角线等长。",
+      "level2_hint": "最近点由垂线给出，最大值从平方距离关于线段参数的二次式得到。",
+      "level3_solution": "原点为 $O$，由矩形 $OEPF$ 的对角线等长，得 $EF=OP$，端点退化时等式仍成立。设 $P=(4(1-t),3t)$，$0\\le t\\le1$。$OP^2=25(t-16/25)^2+144/25$，最小值在 $t=16/25$ 取得，故最小长 $12/5$。区间上离 $16/25$ 最远的是 $t=0$，平方值为 $16$，最大长 $4$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "动点与边界",
+        "坐标与垂直"
+      ],
+      "related_ids": [
+        "h10",
+        "w05",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "整数三边的斜边差",
+      "stem": "在两条直角边 $a,b$ 以及斜边 $c$ 都为正整数的直角三角形中，$a+b-c=6$。求所有三边长（不区分两条直角边的次序）。",
+      "answer": "$(7,24,25),(8,15,17),(9,12,15)$。",
+      "level1_hint": "令 $c=a+b-6$，比较平方。",
+      "level2_hint": "变成两个正整数的乘积后，逐一列举所有因子对。",
+      "level3_solution": "因 $c>a,b$，等式 $c=a+b-6$ 给 $a,b>6$。代入 $a^2+b^2=c^2$，展开整理得 $(a-6)(b-6)=18$。无序的正因子对是 $(1,18),(2,9),(3,6)$，分别给三边 $(7,24,25),(8,15,17),(9,12,15)$。三组三边皆正且逐一满足勾股定理与原差值，故无遗漏。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "整数平方差"
+      ],
+      "related_ids": [
+        "w15",
+        "w16",
+        "e33",
+        "e31"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "面积与斜边高",
+      "when": "给出垂线或要求高与面积。",
+      "content": "同一面积可用两条直角边，或用斜边和斜边高表示。投影两段的乘积还等于高的平方。",
+      "question_ids": [
+        "h01",
+        "h09",
+        "h11",
+        "w01",
+        "w06",
+        "w10",
+        "w11",
+        "w15",
+        "v01",
+        "v02",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "坐标与垂直",
+      "when": "图中含垂直、正方形或平行的方向。",
+      "content": "顺着垂直的方向取坐标轴，用数量积判定垂直，用平方距离比较线段。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h05",
+        "h06",
+        "h10",
+        "h12",
+        "h14",
+        "w01",
+        "w02",
+        "w05",
+        "w08",
+        "w14",
+        "w16",
+        "e21",
+        "e22",
+        "e23",
+        "c01"
+      ]
+    },
+    {
+      "title": "特殊角与角和",
+      "when": "遇到三十度、四十五度或标出若干锐角。",
+      "content": "将角转化为边长比，或用等腰、互余和两角和关系归并。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h06",
+        "h09",
+        "h11",
+        "h12",
+        "h13",
+        "w03",
+        "w04",
+        "w08",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "v01"
+      ]
+    },
+    {
+      "title": "中点与直径圆",
+      "when": "两对垂足对应同一斜边，或出现等于半边长的中线。",
+      "content": "斜边中点到三个顶点等距。反过来，三点若在同一直径圆上，则第三个顶点为直角。",
+      "question_ids": [
+        "h05",
+        "h07",
+        "h08",
+        "h14",
+        "w02",
+        "w06",
+        "w07",
+        "w09",
+        "w10",
+        "w13",
+        "v03",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "动点与边界",
+      "when": "给定动点的运动区间，或作图位置变动。",
+      "content": "先列出合法范围，然后检查端点、临界值和角度分支，最值必须核实可达。",
+      "question_ids": [
+        "h10",
+        "w03",
+        "w05",
+        "w07",
+        "w09",
+        "w12",
+        "c01"
+      ]
+    },
+    {
+      "title": "整数平方差",
+      "when": "某条边或投影为整数，且有固定的平方差。",
+      "content": "把平方差分解为正整数因子对。枚举后回代，核实奇偶与长度条件。",
+      "question_ids": [
+        "w15",
+        "w16",
+        "e31",
+        "e32",
+        "e33",
+        "c02"
+      ]
+    }
+  ]
+}
