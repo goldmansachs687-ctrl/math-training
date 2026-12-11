@@ -646,9 +646,9 @@
       "title": "例 10 · 滑动端点时用三角不等式找上界",
       "stem": "如图，$\\angle MON=90^\\circ$，$\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AB=2$，$AC=1$，$AB$ 在 $\\angle MON$ 上滑动，求 $OC$ 的最大值。点 $A,B$ 分别在 $OM,ON$ 上。",
       "answer": "最大值 $1+\\sqrt2$。",
-      "level1_hint": "取 $AB$ 的中点，用斜边中线性质分别计算它到 $O,C$ 的距离。",
+      "level1_hint": "取 $AB$ 中点 $P$。先用斜边中线求 $OP$，再看看 $\\triangle PAC$ 是什么特殊三角形。",
       "level2_hint": "用三角不等式估计 $OC$。取等号时 $O$、中点、$C$ 要顺次共线，由此反求 $\\angle OAB$。",
-      "level3_solution": "取 $AB$ 的中点 $P$。在直角三角形 $AOB$ 中，斜边中线 $OP=AB/2=1$。又 $PA=1,AC=1$ 且 $PA\\perp AC$，所以 $\\triangle PAC$ 为等腰直角三角形，$PC=\\sqrt2$，且 $\\angle APC=45^\\circ$。由三角不等式，$OC\\le OP+PC=1+\\sqrt2$。\n取 $A,B$ 在两条射线上，使 $AB=2$ 且 $\\angle OAB=22.5^\\circ$。这样的直角三角形可先画出两个锐角再按斜边长度缩放。因为 $OA$ 与 $AP$ 夹角为 $22.5^\\circ$ 且 $OP=AP$，所以 $\\angle OPA=180^\\circ-2\\times22.5^\\circ=135^\\circ$。按图，$O,C$ 在直线 $AB$ 两侧；又 $\\angle OPA+\\angle APC=180^\\circ$，故 $O,P,C$ 顺次共线，$OC=OP+PC=1+\\sqrt2$，上界确能达到。",
+      "level3_solution": "先求上界。取 $AB$ 的中点 $P$。若 $A,B$ 都不与 $O$ 重合，由直角三角形 $AOB$ 的斜边中线，得 $OP=AB/2=1$。若其中一个端点与 $O$ 重合，也可由中点直接得到 $OP=1$。又 $PA=AC=1$ 且 $PA\\perp AC$，所以 $\\triangle PAC$ 是等腰直角三角形，$PC=\\sqrt2$，$\\angle APC=45^\\circ$。由三角不等式，$OC\\le OP+PC=1+\\sqrt2$。\n\n再找取等位置。等号要求 $O,P,C$ 顺次共线。因此 $\\angle OPA$ 应为 $180^\\circ-45^\\circ=135^\\circ$。由于 $OP=AP$，这又要求 $\\angle OAB=\\angle OAP=(180^\\circ-135^\\circ)/2=22.5^\\circ$。\n\n沿两条射线取 $OA,OB>0$，先构造 $\\angle OAB=22.5^\\circ$ 的直角三角形，再等比例缩放使 $AB=2$。此时 $\\angle OPA+\\angle APC=180^\\circ$，且按图 $O,C$ 在 $AB$ 两侧，所以 $O,P,C$ 顺次共线，$OC=OP+PC=1+\\sqrt2$，上界确能达到。",
       "tier": "L2",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -855,7 +855,7 @@
     },
     {
       "id": "w05",
-      "title": "复习巩固 · 习题 5 · 等腰直角动点的向量恒等式",
+      "title": "复习巩固 · 习题 5 · 动点构造等腰直角三角形",
       "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC$、$\\angle A=90^\\circ$，$D$ 为 $BC$ 上任意一点，且 $DF\\perp AB$ 于 $F$、$DE\\perp AC$ 于 $E$，$M$ 为 $BC$ 的中点。试判断 $\\triangle MEF$ 是什么形状的三角形，并证明你的结论。",
       "answer": "$\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。",
       "level1_hint": "沿 $AB,AC$ 选坐标轴，$D$ 的两坐标之和是多少？",

@@ -11,8 +11,8 @@
       "content": "同一弧所对的圆周角相等。切弦角等于对应弧上的圆周角。借助两角判定相似后，按对应点顺序写出比例。"
     },
     {
-      "title": "圆幂、托勒密与反演",
-      "content": "圆幂统一弦、割线和切线的乘积。托勒密定理写作两条对角线的积等于两对对边乘积之和。以切线长为半径从外点反演，交换每一条割线上的两个交点。"
+      "title": "圆幂与托勒密",
+      "content": "从同一点 $P$ 作切线 $PA$ 和割线 $PBC$，有 $PB\\cdot PC=PA^2$。若再从 $A$ 向 $PO$ 作高 $AD$，可用直角三角形相似得到 $PD\\cdot PO=PA^2$。在圆内接四边形中，托勒密定理给出两条对角线的乘积等于两组对边乘积之和。"
     },
     {
       "title": "坐标、三角函数与取值",
@@ -360,10 +360,10 @@
   "extensions": [
     {
       "id": "ext01",
-      "title": "从点幂到反演",
-      "motivation": "一条割线的两个交点往往能互换，切点在这个变换下固定。",
-      "derivation": "从 $P$ 作切线长为 $t$，定义反演 $PX\\cdot PX'=t^2$。切割线定理说明两交点互为反演像。一对点反演后的距离是 $t^2XY/(PX\\cdot PY)$，可用一对共顶角的相似三角形证明。",
-      "example": "若 $PB=4,PC=9$，点幂为 $36$，切线长为 $6$，并且 $B,C$ 关于以 $P$ 为中心、以 $6$ 为半径的反演互为像。",
+      "title": "切割线定理与直角三角形的高",
+      "motivation": "切线的长度既能由割线上两段距离算出来，也能用切点到圆心连线的高联系到垂足。",
+      "derivation": "从圆外一点 $P$ 向圆作切线 $PA$、割线 $PBC$。由切割线定理，$PA^2=PB\\cdot PC$。连接圆心 $O$，从 $A$ 向 $PO$ 作高 $AD$。$\\triangle PDA$ 与 $\\triangle PAO$ 的直角分别在 $D,A$，且共用 $P$ 角，所以相似，得 $PD/PA=PA/PO$。因此 $PD\\cdot PO=PB\\cdot PC$；已知割线两段和圆心距，就可求出垂足位置。",
+      "example": "若 $PB=4,PC=9,PO=8$，则 $PA^2=4\\cdot9=36$，所以 $PA=6$。再用 $PD\\cdot PO=36$，得 $PD=36/8=9/2$。",
       "practice_ids": [
         "e11",
         "e12",
@@ -435,7 +435,7 @@
       "tier": "L3",
       "model_tags": [
         "圆周角、切弦角与相似",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "先化二次式为完全平方，再找以 $C$ 为公共顶点的两对三角形。",
       "level2_hint": "由 $CE=CD$ 先确定 $\\angle ECD$，再减去两边共用的 $\\angle ACD$。",
@@ -456,7 +456,7 @@
       "origin_tag": "讲义原题",
       "tier": "L3",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "弧、弦与全等"
       ],
       "level1_hint": "（1）以 $A$ 为原点，沿两正交边设坐标。（2）圆心是两条弦的中垂线交点。",
@@ -479,7 +479,7 @@
       "tier": "L3",
       "model_tags": [
         "弧、弦与全等",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "沿公共弦 $AB$ 建立坐标，比较 $BM,BN$ 相对 $AB$ 的位置。",
       "level2_hint": "用经过 $B$ 的直线上两点的参数差比较长度，再利用左右对称。",
@@ -522,7 +522,7 @@
       "tier": "L2",
       "model_tags": [
         "圆周角、切弦角与相似",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "（1）连 $CO$，找 $BE$ 的中垂线。（2）在 $F$ 处用相交弦定理。",
       "level2_hint": "（1）等弦端点到 $O,C$ 分别等距。（2）先用切弦角相似得 $CB^2=CA\\cdot CF$。",
@@ -588,7 +588,7 @@
       "tier": "L2",
       "model_tags": [
         "圆周角、切弦角与相似",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "（1）把 $\\angle ACH$ 写成 $\\angle ABC$。（2）结合直角三角形的射影定理。（3）两三角形用同一条直径作为底边所在直线。",
       "level2_hint": "（1）利用 $CH\\perp AB$ 与 $\\angle ACB=90^\\circ$。（2）两边都可以化为 $AC^2$。（3）$CE=DE$，两高相同。",
@@ -631,7 +631,7 @@
       "origin_tag": "讲义原题",
       "tier": "L3",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "设 $CE=4t,DE=3t$ 并求 $EF,FD,FC$。",
@@ -648,17 +648,17 @@
     },
     {
       "id": "h13",
-      "title": "拓展 2 · 切线、反演与圆周角",
+      "title": "拓展 2 · 切线、圆周角与角平分线",
       "stem": "如图，$PA$ 为 $\\odot O$ 的切线，$PBC$ 为 $\\odot O$ 的割线，$AD\\perp OP$ 于点 $D$，$\\triangle ADC$ 的外接圆与 $BC$ 的另一个交点为 $E$。证明 $\\angle BAE=\\angle ACB$。",
       "origin_tag": "讲义原题",
       "tier": "L3",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "过 $A,D$ 先作一条容易写出方程的圆。",
       "level2_hint": "用以 $AO$ 为直径的圆，再用 $AD$ 的一次方程确定过 $A,D,C$ 的圆。",
-      "level3_solution": "取 $P=(0,0),B=(b,0),C=(c,0)$，$0<b<c$。设 $A=(a,h),O=(s,k)$；圆心在弦 $BC$ 的中垂线上，故 $s=(b+c)/2$。切割线定理给出 $a^2+h^2=PA^2=bc=p$。又 $\\angle PAO=90^\\circ$，展开勾股关系 $PO^2=PA^2+AO^2$ 得 $sa+kh=p$。由于 $AD\\perp PO$，直线 $AD$ 的方程就是 $sX+kY=p$。\n以 $AO$ 为直径的圆经过 $A,D$。由圆心是 $AO$ 中点，展开圆方程得 $X^2+Y^2-(a+s)X-(h+k)Y+p=0$。在左边加 $t(sX+kY-p)$，得到的仍是圆方程，且仍经过 $A,D$。代入 $C=(c,0)$ 得 $c(s-a)+tc(s-b)=0$，故 $t=(a-s)/(s-b)$。新圆与横轴交点的横坐标为 $c,e$，由韦达定理 $ce=p(1-t)$，即 $e=2b(c-a)/(c-b)$。\n因为 $a\\le\\sqrt{bc}<(b+c)/2=s$，所以 $e-b=2b(s-a)/(c-b)>0$，即 $B$ 在 $P,E$ 之间。由 $AE^2=p+e^2-2ae$ 及 $e(1-c/b)=2(a-c)$，可得 $AE^2=p(e-b)^2/b^2$。取正根，得 $AE/AP=BE/BP$。角平分线定理的逆命题表明 $AB$ 平分 $\\angle PAE$。由切线与弦 $AB$ 所成的角等于它所对的圆周角，得 $\\angle BAE=\\angle PAB=\\angle ACB$。",
+      "level3_solution": "取 $P=(0,0),B=(b,0),C=(c,0)$，$0<b<c$。设 $A=(a,h),O=(s,k)$；圆心在弦 $BC$ 的中垂线上，故 $s=(b+c)/2$。切割线定理给出 $a^2+h^2=PA^2=bc=p$。又 $\\angle PAO=90^\\circ$，展开勾股关系 $PO^2=PA^2+AO^2$ 得 $sa+kh=p$。对 $AD$ 上任一点 $T=(X,Y)$，在直角三角形 $PDT,ODT$ 中用勾股定理，有 $PT^2-OT^2=PD^2-OD^2$，与 $T$ 的位置无关。展开左边，得到 $2(sX+kY)-s^2-k^2$。把 $T=A$ 时的值 $sa+kh=p$ 代入，便知 $AD$ 的方程为 $sX+kY=p$。\n以 $AO$ 为直径的圆经过 $A,D$。由圆心是 $AO$ 中点，展开圆方程得 $X^2+Y^2-(a+s)X-(h+k)Y+p=0$。在左边加 $t(sX+kY-p)$，得到的仍是圆方程，且仍经过 $A,D$。代入 $C=(c,0)$ 得 $c(s-a)+tc(s-b)=0$，故 $t=(a-s)/(s-b)$。新圆与横轴交点的横坐标为 $c,e$，由韦达定理 $ce=p(1-t)$，即 $e=2b(c-a)/(c-b)$。\n因为 $a\\le\\sqrt{bc}<(b+c)/2=s$，所以 $e-b=2b(s-a)/(c-b)>0$，即 $B$ 在 $P,E$ 之间。由 $e=2b(c-a)/(c-b)$ 得 $2a=2c+e(1-c/b)$。代入距离平方，得到\n$AE^2=p+e^2-2ae=bc+(c/b)e^2-2ce=(c/b)(e-b)^2$。\n取正根，得 $AE/AP=BE/BP$。角平分线定理的逆命题表明 $AB$ 平分 $\\angle PAE$。由切线与弦 $AB$ 所成的角等于它所对的圆周角，得 $\\angle BAE=\\angle PAB=\\angle ACB$。",
       "answer": "$\\angle BAE=\\angle ACB$。",
       "related_ids": [
         "c02",
@@ -670,22 +670,22 @@
     },
     {
       "id": "h14",
-      "title": "拓展 3 · 用反演交换割线的两交点",
+      "title": "拓展 3 · 切线的高与割线距离乘积",
       "stem": "如图，$PA$ 为 $\\odot O$ 的切线，$PBC$ 为 $\\odot O$ 的割线，$AD\\perp OP$ 于点 $D$。证明 $AD^2=BD\\cdot CD$。",
       "origin_tag": "讲义原题",
       "tier": "L3",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "先求出 $PB\\cdot PC$ 和 $PD\\cdot PO$ 共有的值。",
-      "level2_hint": "用一个公共角和两组边比，分别找出含 $BD,CD$ 的相似三角形。",
-      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。",
+      "level2_hint": "若割线不过圆心，用公共角和两组边比判定相似；若过圆心，直接比较直线上的距离。",
+      "level3_solution": "切割线定理给出 $PB\\cdot PC=PA^2$。直角三角形 $\\triangle PDA$ 和 $\\triangle PAO$ 共用 $P$ 角，所以相似，得 $PD\\cdot PO=PA^2$。再用两种底和高计算 $\\triangle PAO$ 的面积，得到 $AD\\cdot PO=PA\\cdot OA$。\n\n若割线不经过 $O$，由 $PB/PO=PD/PC$ 和公共顶角得 $\\triangle PBD\\sim\\triangle POC$，所以 $BD=OC\\cdot PB/PO$。交换 $B,C$ 同理得 $CD=OB\\cdot PC/PO$。相乘并用 $OB=OC=OA$，得 $BD\\cdot CD=(PA\\cdot OA/PO)^2=AD^2$。\n\n若割线经过 $O$，设 $R=OA,L=PO$。此时 $P,B,D,O,C$ 顺次共线，因为 $PB=L-R,\\ PC=L+R$，且 $PD=PA^2/L=L-R^2/L$，介于 $PB$ 和 $L$ 之间。所以 $BD=R-R^2/L,\\ CD=R+R^2/L$，两式相乘为 $R^2(1-R^2/L^2)$。由 $PA^2=L^2-R^2$ 和 $AD=PA\\cdot R/L$，这个乘积就是 $AD^2$。",
       "answer": "$AD^2=BD\\cdot CD$。",
       "related_ids": [
+        "e12",
         "e13",
-        "c01",
-        "e12"
+        "c01"
       ],
       "source_ref": "讲义 · 原书第 10 讲 · 思维拓展 · 拓展 3 · 印刷第 62 页（PDF 第 129 页）",
       "image_path": "./assets/images/vol5/lec10/h14.webp"
@@ -762,7 +762,7 @@
       "tier": "L1",
       "model_tags": [
         "弧、弦与全等",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "在圆内接四边形 $PABC$ 的对角线上添一点，找两对相似三角形。",
       "level2_hint": "对角线 $AC$ 是正方形边长的 $\\sqrt2$ 倍。",
@@ -805,7 +805,7 @@
       "origin_tag": "练习册原题",
       "tier": "L1",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "以底边为横轴，令 $P=(p,0)$。",
@@ -827,7 +827,7 @@
       "origin_tag": "练习册原题",
       "tier": "L1",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "把 $D$ 在割线上的位置写成坐标，再将 $E$ 表示成沿 $AD$ 延长的点。",
@@ -849,7 +849,7 @@
       "origin_tag": "练习册原题",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "（1）比较圆心到两条角边的距离。（2）连小圆在 $BC$ 上的切点与 $O$。（3）先求 $AC$，再由（2）求 $AD$。",
@@ -871,7 +871,7 @@
       "origin_tag": "练习册原题",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "（1）先核对“切线”对应的是圆还是线段。（2）对照原图检查 $E,F,O_1$。",
@@ -893,7 +893,7 @@
       "origin_tag": "练习册原题",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "（1）依据弧相等，找 $BF$ 的中垂线。（2）以 $D$ 为原点，$CD$ 为横轴。",
@@ -915,7 +915,7 @@
       "origin_tag": "练习册原题",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "第（1）问用两次相似求 $PB+PC$，再作垂线。第（2）问用同弧圆周角。",
@@ -937,7 +937,7 @@
       "origin_tag": "练习册原题",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "（1）相交弦定理先把左边改成 $AN\\cdot NC$。（2）用平行性匹配切弦角。",
@@ -960,7 +960,7 @@
       "tier": "L2",
       "model_tags": [
         "弧、弦与全等",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "从 $B$ 向 $AD$ 再作一个垂足 $T$。",
       "level2_hint": "投影保持中点，且 $\\angle ATB=90^\\circ$。",
@@ -1002,7 +1002,7 @@
       "origin_tag": "AI变式补充",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "将同一交点的两对长度相乘。",
       "level2_hint": "由于 $E$ 在两条弦内部，乘积用普通正长度。",
@@ -1024,7 +1024,7 @@
       "tier": "L2",
       "model_tags": [
         "弧、弦与全等",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "取圆内接四边形 $PABC$。",
       "level2_hint": "对角线 $AC$ 长为边长的 $\\sqrt2$ 倍，消去边长。",
@@ -1045,7 +1045,7 @@
       "origin_tag": "拓展专项练",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
       "level1_hint": "计算点 $P$ 对圆的幂。",
       "level2_hint": "切线的两交点可以看成重合。",
@@ -1067,12 +1067,12 @@
       "origin_tag": "拓展专项练",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "先在直角三角形 $PAO$ 中求 $OA,AD$。",
-      "level2_hint": "用两对含公共角 $P$ 的相似三角形，将两段距离化成同一个高的平方。",
-      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。 本题 $OA=\\sqrt{10^2-8^2}=6$，因此 $AD=8\\cdot6/10=24/5$，所求为 $576/25$。",
+      "level2_hint": "不经过圆心的割线用公共角找相似三角形；经过圆心时直接算 $BD$ 和 $CD$。",
+      "level3_solution": "在直角三角形 $PAO$ 中，$OA=\\sqrt{10^2-8^2}=6$。分别以 $PO$ 和 $PA$ 为底算面积，得 $AD=PA\\cdot OA/PO=24/5$。再由切割线定理及直角三角形相似，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。\n\n若割线不经过 $O$，由 $PB/PO=PD/PC$ 和公共顶角得 $\\triangle PBD\\sim\\triangle POC$，所以 $BD=OC\\cdot PB/PO$。交换 $B,C$ 同理得 $CD=OB\\cdot PC/PO$。相乘并用 $OB=OC=OA$，得 $BD\\cdot CD=(PA\\cdot OA/PO)^2=AD^2$。\n\n若割线经过 $O$，则 $PB=10-6=4,\\ PC=10+6=16,\\ PD=64/10=32/5$。因此 $BD=12/5,\\ CD=48/5$，相乘仍等于 $AD^2$。故所求为 $576/25$。",
       "answer": "$\\frac{576}{25}$。",
       "related_ids": [
         "w09",
@@ -1090,12 +1090,12 @@
       "origin_tag": "拓展专项练",
       "tier": "L3",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
       "level1_hint": "切点 $A=(x,y)$ 同时满足圆方程与 $PA\\perp OA$。",
-      "level2_hint": "用 $(x,y)\\cdot(x-3,y)=0$ 消去二次项。",
-      "level3_solution": "若 $A$ 是切点，则 $x^2+y^2-6x+8=0$ 且由垂直关系有 $x^2+y^2-3x=0$。相减得 $x=8/3$，进而 $y^2=8/9$，因此恰有两个候选。两点满足圆方程且半径与过 $P$ 的直线垂直，所以都是切点。$PA^2=x^2+y^2=3x=8$；沿横轴的割线交点横坐标为 $2,4$，点幂也给出 $PA^2=2\\cdot4=8$。",
+      "level2_hint": "在直角三角形 $PAO$ 中用勾股定理先求 $PA^2$，再从圆方程中减去 $x^2+y^2=PA^2$。",
+      "level3_solution": "圆心为 $O=(3,0)$，半径为 $1$，所以 $PO=3$。设切点为 $A=(x,y)$。因为 $PA\\perp OA$，勾股定理给出 $PA^2=PO^2-OA^2=3^2-1^2=8$，即 $x^2+y^2=8$。\n\n$A$ 在原圆上，$(x-3)^2+y^2=1$。展开后把 $x^2+y^2=8$ 代入，得到 $8-6x+9=1$，所以 $x=8/3$，进而 $y^2=8/9$。候选为 $y=\\pm2\\sqrt2/3$。\n\n这两个点都在原圆上，且满足 $PA^2+OA^2=8+1=9=PO^2$。由勾股定理的逆定理，$PA$ 都垂直于 $OA$，所以两个候选都是切点，切线长均为 $2\\sqrt2$。",
       "answer": "切点 $\\left(\\frac83,\\pm\\frac{2\\sqrt2}{3}\\right)$，切线长 $2\\sqrt2$。",
       "related_ids": [
         "h12",
@@ -1136,7 +1136,7 @@
       "origin_tag": "拓展专项练",
       "tier": "L2",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "用两个相似三角形求 $PA$，再从 $C$ 向 $PB$ 作高。",
@@ -1182,17 +1182,17 @@
       "origin_tag": "二试附加挑战",
       "tier": "L4",
       "model_tags": [
-        "圆幂、托勒密与反演",
+        "圆幂与托勒密",
         "坐标、三角函数与取值"
       ],
-      "level1_hint": "先用两对相似三角形把 $BD\\cdot CD$ 与 $AD$ 联系起来。",
+      "level1_hint": "先证明 $BD\\cdot CD=AD^2$。割线不过圆心与经过圆心时，分别怎样算出这两段距离？",
       "level2_hint": "直角三角形中 $AD=PA\\cdot OA/PO$，配合勾股定理反解。",
-      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。 设 $R=OA,L=PO$，那么 $AD=\\sqrt{36}=6$。面积关系给 $6L=10R$，故 $R=3L/5$。勾股关系 $L^2=100+R^2$ 给 $L=25/2$，因长度取正，再得 $R=15/2$。由 $PD\\cdot PO=PA^2$ 得 $PD=8$。反过来以 $15/2$ 为半径，在离圆心 $25/2$ 处选 $P$，勾股得切线长为 $10$；沿 $PO$ 作割线就能得到两交点，乘积确为 $36$。",
+      "level3_solution": "切割线定理给出 $PB\\cdot PC=PA^2$。直角三角形 $\\triangle PDA$ 和 $\\triangle PAO$ 共用 $P$ 角，所以相似，得 $PD\\cdot PO=PA^2$。再用两种底和高计算 $\\triangle PAO$ 的面积，得到 $AD\\cdot PO=PA\\cdot OA$。\n\n若割线不经过 $O$，由 $PB/PO=PD/PC$ 和公共顶角得 $\\triangle PBD\\sim\\triangle POC$，所以 $BD=OC\\cdot PB/PO$。交换 $B,C$ 同理得 $CD=OB\\cdot PC/PO$。相乘并用 $OB=OC=OA$，得 $BD\\cdot CD=(PA\\cdot OA/PO)^2=AD^2$。\n\n若割线经过 $O$，设 $R=OA,L=PO$。此时 $P,B,D,O,C$ 顺次共线，因为 $PB=L-R,\\ PC=L+R$，且 $PD=PA^2/L=L-R^2/L$，介于 $PB$ 和 $L$ 之间。所以 $BD=R-R^2/L,\\ CD=R+R^2/L$，两式相乘为 $R^2(1-R^2/L^2)$。由 $PA^2=L^2-R^2$ 和 $AD=PA\\cdot R/L$，这个乘积就是 $AD^2$。\n\n本题中 $AD=\\sqrt{36}=6$。设 $R=OA,L=PO$，面积关系给出 $6L=10R$，即 $R=3L/5$。再代入勾股关系 $L^2=100+R^2$，取正根得 $L=25/2$，于是 $R=15/2$。由 $PD\\cdot PO=PA^2$ 得 $PD=100/(25/2)=8$。\n\n反过来，取半径为 $15/2$ 的圆，在离圆心 $25/2$ 的位置选 $P$，作切线得 $PA=10$。沿 $PO$ 作割线，有 $PB=5,PC=20$。因为 $PD=8$，所以 $BD=8-5=3,\\ CD=20-8=12$，实际乘积为 $3\\cdot12=36$，图形确能构成。",
       "answer": "$OA=\\frac{15}{2},PO=\\frac{25}{2},PD=8$。",
       "related_ids": [
+        "h14",
         "e13",
-        "h12",
-        "h14"
+        "h12"
       ],
       "source_ref": "本讲原创 · 二试附加挑战",
       "image_path": ""
@@ -1205,11 +1205,11 @@
       "tier": "L4",
       "model_tags": [
         "圆周角、切弦角与相似",
-        "圆幂、托勒密与反演"
+        "圆幂与托勒密"
       ],
-      "level1_hint": "设 $u=PB,v=PC$，先将 $PD$ 化为 $uv$ 的函数。",
-      "level2_hint": "用构造验证每一组满足长度关系的 $PB,PC$ 都能在所给劣弧上实现。",
-      "level3_solution": "在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 将 $(U,V,W,X)$ 取为 $(A,B,P,C)$，便得 $PA\\cdot BC=AB\\cdot PC+AC\\cdot BP$。因三条等边都是 $s>0$，所以 $PA=PB+PC$。 写 $u=PB,v=PC$。在 $\\angle BPC=120^\\circ$ 的三角形中，从 $C$ 向 $PB$ 的延长线作垂线，横段长 $u+v/2$，竖段长 $\\sqrt3v/2$，故 $s^2=u^2+uv+v^2$。同弧圆周角给出 $\\angle BPD=\\angle DPC=60^\\circ$，按 $PD$ 分面积得 $PD(u+v)=uv$。令 $p=uv$，则 $(u+v)^2=s^2+p$，而 $(u-v)^2=s^2-3p$，所以 $0<p\\le s^2/3$，并有 $PD^2=p^2/(s^2+p)$。若 $0<p<q$，则 $q^2(s^2+p)-p^2(s^2+q)=(q-p)[s^2(q+p)+pq]>0$。所以 $PD^2$ 随 $p$ 增大，最大值在 $p=s^2/3$ 取得，即 $PD=s/(2\\sqrt3)$，且此时 $u=v$，$P$ 为弧中点。\n任给 $0<t\\le s/(2\\sqrt3)$，取 $p=(t^2+\\sqrt{t^4+4s^2t^2})/2$，满足 $p^2=t^2(s^2+p)$。由刚证明的严格大小关系，$0<p\\le s^2/3$。取和为 $\\sqrt{s^2+p}$、差为 $\\sqrt{s^2-3p}$ 的两个正数 $u,v$，其积就是 $p$。用这两条边和 $120^\\circ$ 的夹角作三角形 $BPC$，上述勾股计算保证 $BC=s$。把它放到 $A$ 的另一侧，$\\angle BPC+\\angle BAC=180^\\circ$，故 $P$ 在原圆的劣弧上。由此构造了所有 $t$。",
+      "level1_hint": "沿 $PD$ 把 $\\triangle BPC$ 分成两块。以 $PD$ 为底分别作高，看看如何用 $PB,PC$ 表示面积。",
+      "level2_hint": "记 $u=PB,v=PC$。从 $C$ 向 $PB$ 所在直线作垂线，先用勾股定理得到 $u^2+uv+v^2=s^2$。",
+      "level3_solution": "设 $u=PB,v=PC$，它们都为正。因 $P$ 与 $A$ 在弦 $BC$ 的两边，$\\angle BPC=180^\\circ-\\angle BAC=120^\\circ$。从 $C$ 向 $PB$ 所在直线作垂线，垂足比 $P$ 更远离 $B$，到 $P$ 的距离为 $v/2$，高为 $\\sqrt3v/2$。所以 $s^2=(u+v/2)^2+3v^2/4=u^2+uv+v^2$。\n\n由同弧圆周角，$\\angle BPD=\\angle BPA=60^\\circ$、$\\angle DPC=\\angle APC=60^\\circ$。从 $B,C$ 向 $PD$ 所在直线作高，分别为 $\\sqrt3u/2,\\sqrt3v/2$。将 $\\triangle BPC$ 的面积与 $\\triangle BPD,\\triangle CPD$ 的面积和相等，得到 $\\sqrt3uv/4=PD\\cdot\\sqrt3(u+v)/4$，故 $PD=uv/(u+v)$。\n\n记 $p=uv$，则 $(u+v)^2=s^2+p$、$(u-v)^2=s^2-3p$，所以 $0<p\\le s^2/3$，且 $PD^2=p^2/(s^2+p)$。若 $0<p<q$，交叉相乘后的差为 $q^2(s^2+p)-p^2(s^2+q)=(q-p)[s^2(q+p)+pq]>0$，所以 $PD$ 随 $p$ 增大。最大值在 $p=s^2/3$ 时取得，即 $s/(2\\sqrt3)$，此时 $u=v$，$P$ 是弧中点。\n\n任给 $0<t\\le s/(2\\sqrt3)$，取 $p=(t^2+\\sqrt{t^4+4s^2t^2})/2$。它满足 $p^2/(s^2+p)=t^2$，由前面证明的大小关系得 $0<p\\le s^2/3$。取 $u,v$ 的和为 $\\sqrt{s^2+p}$、差为 $\\sqrt{s^2-3p}$。和大于差，所以两数都为正，且积为 $p$。用 $u,v$ 及夹角 $120^\\circ$ 作三角形，前面的勾股计算保证第三边为 $s$。取 $P$ 与 $A$ 分处 $BC$ 两侧的构形；对角互补保证 $A,B,P,C$ 共圆，且 $P$ 在劣弧 $BC$ 上。如此构成的 $PD$ 正好等于 $t$，所以所有这些长度都可以取到。",
       "answer": "$0<PD\\le \\frac{s}{2\\sqrt3}$，当且仅当 $P$ 为劣弧 $BC$ 中点时取最大值。",
       "related_ids": [
         "h03",
@@ -1267,9 +1267,9 @@
       ]
     },
     {
-      "title": "圆幂、托勒密与反演",
+      "title": "圆幂与托勒密",
       "when": "涉及一个点所引切割线、多条弦的乘积或共圆四边形的六条边。",
-      "content": "圆幂统一弦、割线和切线的乘积。托勒密定理写作两条对角线的积等于两对对边乘积之和。以切线长为半径从外点反演，交换每一条割线上的两个交点。",
+      "content": "从同一点 $P$ 作切线 $PA$ 和割线 $PBC$，有 $PB\\cdot PC=PA^2$。若再从 $A$ 向 $PO$ 作高 $AD$，可用直角三角形相似得到 $PD\\cdot PO=PA^2$。在圆内接四边形中，托勒密定理给出两条对角线的乘积等于两组对边乘积之和。",
       "question_ids": [
         "h03",
         "h04",

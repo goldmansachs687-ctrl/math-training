@@ -144,7 +144,7 @@ def check_extensions():
     o,p,r = 6,0j,3
     a = 4.5+sqrt(27-4.5**2)*1j
     d = project(a,p,o)
-    for degrees in (-19, -5, 8, 22):
+    for degrees in (-19, -5, 0, 8, 22):
         unit = rect(1,degrees*pi/180)
         projection = (o/unit).real
         offset = sqrt(r*r-((o/unit).imag)**2)
@@ -152,6 +152,20 @@ def check_extensions():
         e = other_on_circle(c,unit,circumcenter(a,d,c))
         equal(angle(b-a,e-a),angle(a-c,b-c))
         equal(abs(a-d)**2,abs(b-d)*abs(c-d))
+
+    # e12、c01：沿圆心连线作割线也能得到题目要求的乘积。
+    for po, radius, expected in ((10, 6, sp.Rational(576, 25)),
+                                  (sp.Rational(25, 2), sp.Rational(15, 2), 36)):
+        pd = (po**2 - radius**2) / sp.sympify(po)
+        pb, pc = po - radius, po + radius
+        assert pb < pd < po < pc
+        assert (pd - pb) * (pc - pd) == expected
+
+    # e13：原圆与以 PO 为直径的圆相交，两交点都是切点。
+    x, y = sp.symbols('x y', real=True)
+    cut_points = sp.solve(((x - 3)**2 + y**2 - 1, x*x + y*y - 8), (x, y))
+    assert set(cut_points) == {(sp.Rational(8, 3), sign * 2 * sp.sqrt(2) / 3)
+                               for sign in (-1, 1)}
 
     # 拓展 4：从两圆与给定点实际求交、取中垂关系。
     b,o,o1 = 1,0j,.5
