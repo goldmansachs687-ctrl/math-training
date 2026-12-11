@@ -179,7 +179,11 @@ def validate(data, volume, lecture):
         tags = q["model_tags"]
         require(isinstance(tags, list) and tags and all(isinstance(t, str) and t.strip() for t in tags), "缺模型标签")
         require(q["tier"] in TIERS and q["origin_tag"] in ORIGINS, f'{q["id"]} 标签不合法')
-        require(isinstance(q["related_ids"], list) and set(q["related_ids"]) <= (ids - {q["id"]}), "同模型关联不合法")
+        related = q["related_ids"]
+        require(isinstance(related, list) and related and set(related) <= (ids - {q["id"]}),
+                f'{q["id"]} 同模型关联缺失或题号不合法')
+        require(set(tags).intersection(index[related[0]]["model_tags"]),
+                f'{q["id"]} 与首条关联题 {related[0]} 没有共同模型标签')
         require((q["tier"] == "L4") == (q["origin_tag"] == "二试附加挑战"), "二试附加的来源和层级须一致")
         if q["tier"] == "L1":
             require(q["origin_tag"] in ORIGINS[:2], f'{q["id"]} 原版筑基只收原题')

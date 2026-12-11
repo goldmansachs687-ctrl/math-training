@@ -1,0 +1,1760 @@
+{
+  "id": "lec05",
+  "title": "三角函数",
+  "knowledge_guide": [
+    {
+      "id": "handout-guide",
+      "book": "handout",
+      "title": "思维探究训练 · 知识导航",
+      "sections": [
+        {
+          "id": "guide059a",
+          "title": "板块一 · 一、角的定义",
+          "blocks": [
+            {
+              "page": 59,
+              "text": "1. 角的概念。角可以看做平面内一条射线 $Ox$ 绕着端点 $O$ 从旋转到 $Ox'$ 所形成的图形，记作 $\\angle xOx'$，其中射线 $Ox,Ox'$ 分别为 $\\angle xOx'$ 的始边和终边。\n2. 任意角的分类。（1）正角、负角和零角。按逆时针方向旋转形成的角叫做正角；按顺时针方向旋转形成的角叫做负角。如果一条射线没有作任何旋转，我们称它形成了一个零角。\n（2）象限角、轴线角。今后我们常在直角坐标系内讨论角。为了讨论问题的方便，我们使角的顶点与原点重合，角的始边与 $x$ 轴的非负半轴重合。那么角的终边在第几象限，我们就说这个角是第几象限角。如果角的终边在坐标轴上，就认为这个角不属于任何一个象限，也称这个角为轴线角。\n3. 角的弧度制。规定周角的 $1/360$ 为 1 度的角，记作 $1^\\circ$。这种用度作单位来度量角的单位制叫角度制。把长度等于半径长的弧所对的圆心角叫 1 弧度的角，用符号 $\\mathrm{rad}$ 表示，读作弧度。$360^\\circ=2\\pi\\,\\mathrm{rad}$，$180^\\circ=\\pi\\,\\mathrm{rad}$，$90^\\circ=\\frac\\pi2\\,\\mathrm{rad}$，$1^\\circ=\\frac\\pi{180}\\,\\mathrm{rad}$。用弧度制表示角时，“弧度”二字或符号“rad”可以省略不写。但用角度制表示角时，“度”即“°”不能省去。弧度制表示角时，常常把弧度数写成多少 $\\pi$ 时，不必写成小数。"
+            },
+            {
+              "page": 59,
+              "image_path": "./assets/images/vol6a/lec05/guide059a.webp",
+              "caption": "板块一 · 一、角的定义"
+            }
+          ]
+        },
+        {
+          "id": "guide059b",
+          "title": "二、三角函数",
+          "blocks": [
+            {
+              "page": 59,
+              "text": "我们利用平面直角坐标系来定义任意角的三角函数。设角 $\\alpha$ 的终边上任意一点的坐标为 $P(x,y)$，它与原点的距离为 $r$，则角 $\\alpha$ 的三角函数为：正弦 $\\sin\\alpha=y/r$；余弦 $\\cos\\alpha=x/r$；正切 $\\tan\\alpha=y/x$（$x\\ne0$）；余切 $\\cot\\alpha=x/y$（$y\\ne0$）。原图标明始边为 $x$ 轴正半轴，逆时针到终边形成 $\\alpha$，终边射线上取 $P(x,y)$，$OP=r$。"
+            },
+            {
+              "page": 59,
+              "image_path": "./assets/images/vol6a/lec05/guide059b.webp",
+              "caption": "二、三角函数"
+            },
+            {
+              "page": 59,
+              "note": "编校说明：终边上的取点须异于原点，保证 $r>0$。"
+            }
+          ]
+        },
+        {
+          "id": "guide060",
+          "title": "三、特殊角的三角函数；四、同角关系",
+          "blocks": [
+            {
+              "page": 60,
+              "text": "表头（按顺序）：角度 $0^\\circ,30^\\circ,45^\\circ,60^\\circ,90^\\circ,120^\\circ,135^\\circ,150^\\circ,180^\\circ,270^\\circ,360^\\circ$。\n弧度：$0,\\pi/6,\\pi/4,\\pi/3,\\pi/2,2\\pi/3,3\\pi/4,5\\pi/6,\\pi,3\\pi/2,2\\pi$。\n$\\sin A$：$0,1/2,\\sqrt2/2,\\sqrt3/2,1,\\sqrt3/2,\\sqrt2/2,1/2,0,-1,0$。\n$\\cos A$：$1,\\sqrt3/2,\\sqrt2/2,1/2,0,-1/2,-\\sqrt2/2,-\\sqrt3/2,-1,0,1$。\n$\\tan A$：$0,\\sqrt3/3,1,\\sqrt3$，无定义，$-\\sqrt3,-1,-\\sqrt3/3,0$，无定义，$0$。\n$\\cot A$：无定义，$\\sqrt3,1,\\sqrt3/3,0,-\\sqrt3/3,-1,-\\sqrt3$，无定义，$0$，无定义。\n四、同角的三角函数之间的关系。1. 平方关系：$\\sin^2\\alpha+\\cos^2\\alpha=1$。2. 倒数关系：$\\tan\\alpha\\cdot\\cot\\alpha=1$。3. 商数关系：$\\tan\\alpha=\\sin\\alpha/\\cos\\alpha$。"
+            },
+            {
+              "page": 60,
+              "image_path": "./assets/images/vol6a/lec05/guide060.webp",
+              "caption": "三、特殊角的三角函数；四、同角关系"
+            },
+            {
+              "page": 60,
+              "note": "编校说明：倒数关系要求正弦、余弦都不为零；商数关系要求余弦不为零。"
+            }
+          ]
+        },
+        {
+          "id": "guide064",
+          "title": "板块二 · 三角函数之间的关系",
+          "blocks": [
+            {
+              "page": 64,
+              "text": "一、诱导公式。\n1. 终边相同的角的同一三角函数的值相等（$k\\in\\mathbb Z$）：$\\sin(\\alpha+2k\\pi)=\\sin\\alpha$，$\\cos(\\alpha+2k\\pi)=\\cos\\alpha$，$\\tan(\\alpha+2k\\pi)=\\tan\\alpha$。原印度数行：$\\sin(\\alpha+k\\cdot180^\\circ)=\\sin\\alpha$，$\\cos(\\alpha+k\\cdot180^\\circ)=\\cos\\alpha$，$\\tan(\\alpha+k\\cdot180^\\circ)=\\tan\\alpha$。\n2. 终边反向的角的三角函数：$\\sin(\\pi+\\alpha)=-\\sin\\alpha$，$\\cos(\\pi+\\alpha)=-\\cos\\alpha$，$\\tan(\\pi+\\alpha)=\\tan\\alpha$。度数行：$\\sin(180^\\circ+\\alpha)=-\\sin\\alpha$，$\\cos(180^\\circ+\\alpha)=-\\cos\\alpha$，$\\tan(180^\\circ+\\alpha)=\\tan\\alpha$。\n3. 互为相反数的角的三角函数：$\\sin(-\\alpha)=-\\sin\\alpha$，$\\cos(-\\alpha)=\\cos\\alpha$，$\\tan(-\\alpha)=-\\tan\\alpha$。\n4. 互补的角的三角函数：$\\sin(\\pi-\\alpha)=\\sin\\alpha$，$\\cos(\\pi-\\alpha)=-\\cos\\alpha$，$\\tan(\\pi-\\alpha)=-\\tan\\alpha$。度数行：$\\sin(180^\\circ-\\alpha)=\\sin\\alpha$，$\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$，$\\tan(180^\\circ-\\alpha)=-\\tan\\alpha$。\n5. 互余的角的三角函数：$\\sin(\\pi/2-\\alpha)=\\cos\\alpha$，$\\cos(\\pi/2-\\alpha)=\\sin\\alpha$，$\\tan(\\pi/2-\\alpha)=\\cot\\alpha$。度数行：$\\sin(90^\\circ-\\alpha)=\\cos\\alpha$，$\\cos(90^\\circ-\\alpha)=\\sin\\alpha$，$\\tan(90^\\circ-\\alpha)=\\cot\\alpha$。\n6. 逆时针旋转 $90^\\circ$ 角的三角函数：$\\sin(\\pi/2+\\alpha)=\\cos\\alpha$，$\\cos(\\pi/2+\\alpha)=-\\sin\\alpha$，$\\tan(\\pi/2+\\alpha)=-\\cot\\alpha$。度数行：$\\sin(90^\\circ+\\alpha)=\\cos\\alpha$，$\\cos(90^\\circ+\\alpha)=-\\sin\\alpha$，$\\tan(90^\\circ+\\alpha)=-\\cot\\alpha$。\n利用公式一至四，可把任意角的三角函数转化为锐角三角函数。利用公式五至六，可实现正弦函数与余弦函数的相互转化。"
+            },
+            {
+              "page": 64,
+              "image_path": "./assets/images/vol6a/lec05/guide064.webp",
+              "caption": "板块二 · 三角函数之间的关系"
+            },
+            {
+              "page": 64,
+              "note": "编校说明：第 1 条的度数行误印 $k\\cdot180^\\circ$，与 $2k\\pi$ 对应的应为 $k\\cdot360^\\circ$。正弦、余弦增加奇数个 $180^\\circ$ 时变号；正切本身仍以 $180^\\circ$ 为周期。涉及正切、余切的式子均在原式有定义时使用；坐标轴上的角可直接查表。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "original_readings": [
+    {
+      "id": "chapter057",
+      "title": "第十七章　三角函数篇章",
+      "blocks": [
+        {
+          "page": 57,
+          "text": "Trigonometric Function。第十七章　三角函数篇章。第 05 讲　三角函数；第 06 讲　利用三角函数解几何题。"
+        },
+        {
+          "page": 57,
+          "image_path": "./assets/images/vol6a/lec05/chapter057.webp",
+          "caption": "第十七章　三角函数篇章"
+        }
+      ],
+      "book": "handout",
+      "kind": "map"
+    },
+    {
+      "id": "map058",
+      "title": "三角函数 · 知识互联网",
+      "blocks": [
+        {
+          "page": 58,
+          "text": "第 5 讲　三角函数。知识互联网：三角函数，分为三角函数的定义、三角函数之间的关系。"
+        },
+        {
+          "page": 58,
+          "image_path": "./assets/images/vol6a/lec05/map058.webp",
+          "caption": "三角函数 · 知识互联网"
+        }
+      ],
+      "book": "handout",
+      "kind": "map"
+    },
+    {
+      "id": "reading-h072",
+      "book": "handout",
+      "kind": "reading",
+      "title": "纳什均衡",
+      "blocks": [
+        {
+          "page": 72,
+          "text": "相信不少同学早已通过各式各样的信息平台获知，奥斯卡电影《美丽心灵》中男主角在现实中的原型——约翰·纳什及其爱妻于 2015 年 5 月 24 日遭遇车祸，不幸去世。相较其四处碰壁、跌宕起伏的一生，约翰·纳什的科研成果——纳什均衡显然更值得人们在他逝世后缅怀。让我们一起重温纳什均衡这一改变经济学发展轨迹的伟大发现。\n纳什均衡拓展了博弈论这一学科，使其从理论走向现实，如今被广泛应用到经济学研究、国际贸易、外交博弈甚至哲学理论的研究上，它早已不仅仅局限于经济学范畴。纳什均衡属于非合作均衡，即博弈各方不可以互相沟通（因此存在信息不对称的情况），在此条件下，达到纳什均衡时，对于博弈各方来说，每个人都以为自己获得了最高利益。简单来说，就是你好，我好，大家好，然而局外人并不这么认为。\n例如经典的“囚徒困境”，假如两个同伙抢劫犯 A、B 被抓，隔离审判（两人没有任何信息交流），警察给出的条件是：若两人都保持沉默，则两人皆被判刑 1 年；若一人沉默，另一人揭发他，则沉默者被判刑 20 年，而揭发者无罪释放；若两人互相揭发对方，则两人都被判刑 5 年。这时，A、B 囚犯的心理活动如下：\n1. 若对方选择沉默，而我选择揭发，那么我会被无罪释放；\n2. 若对方选择揭发，而我也选择揭发，那么我只被判 5 年（较低刑期）；\n3. 若我选择沉默，对方很大可能揭发，我会被判 20 年。\n所以，我方选择揭发。双方通过博弈，达到纳什均衡的结果是互相揭发对方，所以都被判 5 年。\n这一简单例子其实是“贸易壁垒与自由”、“中日钓鱼岛之争”的缩影。例如后者，达到纳什均衡时，中日双方都选择开战。然而事实并非如此，由于双方都展开外交行动，在谈判桌上表明立场（信息交流），所以打破了纳什均衡，改变了博弈的结果。\n值得一提的是，纳什均衡表面上否定了亚当·斯密的“看不见的手”理论。因为纳什均衡理论认为：在非合作博弈中，每个人所选择的最优策略并不能导致这些人在总体上的策略最优。而“看不见的手”理论则认为：由于每个人都基于个人利益最大化进行理性的选择，所以社会利益能达到最大化。显然，这两个理论相悖。\n然而，事实并非如此简单。对于“囚徒困境”，虽然 A、B 都招供对于他俩不是最佳选择，但是对于另一方（即警方，虽然没参与博弈）却获得了最大成绩（成功使俩人招供）。另外，在现实中，博弈双方可以共享信息，两个囚犯有权聘请律师，通过律师传递双方的意向，最终结果必然是两人都保持沉默。总而言之，纳什均衡考虑的是博弈各方的利益，适用于非合作博弈，而“看不见的手”理论考虑的是社会总体利益（博弈各方与非博弈各方都考虑）。"
+        },
+        {
+          "page": 72,
+          "image_path": "./assets/images/vol6a/lec05/reading-h072.webp",
+          "caption": "纳什均衡"
+        },
+        {
+          "page": 72,
+          "note": "编校说明：纳什均衡的数学条件是：给定其他参与者的策略，每个参与者都无法通过单方面改换策略提高自己的收益。在原文的判刑表中，对方沉默时揭发可把刑期从 1 年降为 0 年，对方揭发时也可从 20 年降为 5 年，所以不需要猜测对方揭发的概率。沟通、信息结构和均衡是不同概念；如果刑期和一次博弈的规则保持原样，仅交流意向也无法消除单方改变策略的收益。现实案例须先定义参与者、策略和收益，原文的类比不能推出必然结果。"
+        }
+      ]
+    },
+    {
+      "id": "cover043",
+      "title": "练习册第 5 讲",
+      "blocks": [
+        {
+          "page": 43,
+          "text": "第 5 讲　三角函数。"
+        },
+        {
+          "page": 43,
+          "image_path": "./assets/images/vol6a/lec05/cover043.webp",
+          "caption": "练习册第 5 讲"
+        }
+      ],
+      "book": "workbook",
+      "kind": "map"
+    },
+    {
+      "id": "reading-w053",
+      "book": "workbook",
+      "kind": "reading",
+      "title": "创造力的价值",
+      "blocks": [
+        {
+          "page": 53,
+          "text": "前几年，有人卖一块铜，喊价竟然高达 28 万美元。一些记者很好奇，后来得知，原来出价的这个人是个艺术家。不过，不管怎样，对于一块只值 9 美元的破铜块，他的要价无疑是个天价。为此，他被请进了电视台，向人们讲述了他的道理。\n他认为：一块铜，价值 9 美元；如果做成门柄，价值就增加为 21 美元；如果制成纪念碑，价值就应该增加为 28 万美元。他的创意打动了华尔街的一位金融家，结果那块只值 9 美元的铜，被制成了一尊优美的铜像，成为一位成功人士的纪念碑，最后的价值增加为 30 万美元。\n从 9 美元到 30 万美元之间的差距，可以归结为思考的结晶、创造力的体现，或者说这中间的差价，就是思维的价值、创造力的价值。由此，我们不难看出，思维对我们的工作、生活和学习有多么重要。在现实生活中，善于思考问题，善于改变思路的人，总能给自己赢得让人们发现自己才华的机遇，在成功无望的时候创造出柳暗花明的奇迹。"
+        },
+        {
+          "page": 53,
+          "image_path": "./assets/images/vol6a/lec05/reading-w053.webp",
+          "caption": "创造力的价值"
+        }
+      ]
+    }
+  ],
+  "handout_summary": [
+    {
+      "title": "终边、周期和诱导公式",
+      "content": "先统一单位，再按整周或正切的半周周期归约。判断终边和符号，遇轴线或分母为零时检查定义，半角须考虑整周项的奇偶。"
+    },
+    {
+      "title": "直角三角形、特殊角与余角",
+      "content": "认清相对于指定角的对边、邻边与斜边。将互余函数化成同一函数比较，或从单位圆读精确的特殊角函数值。"
+    },
+    {
+      "title": "同角平方、乘积和高次对称式",
+      "content": "用 $s^2+c^2=1$ 把高次表达归结为 $s+c,sc$，或以 $s/c$ 化为正切。平方后用象限筛根，约分前单列可能的零分支。"
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "终边、周期和诱导公式",
+      "when": "同终边角、象限、度弧互化、多倍角归约。",
+      "content": "先统一单位，再按整周或正切的半周周期归约。判断终边和符号，遇轴线或分母为零时检查定义，半角须考虑整周项的奇偶。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h08",
+        "h17",
+        "w01",
+        "w08",
+        "w09",
+        "w17",
+        "w18",
+        "v01",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "直角三角形、特殊角与余角",
+      "when": "勾股组、网格、正余弦换算、互余配对求值。",
+      "content": "认清相对于指定角的对边、邻边与斜边。将互余函数化成同一函数比较，或从单位圆读精确的特殊角函数值。",
+      "question_ids": [
+        "h03",
+        "h04",
+        "h06",
+        "h07",
+        "w02",
+        "w03",
+        "w04",
+        "w07",
+        "w10",
+        "w11",
+        "v02",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "同角平方、乘积和高次对称式",
+      "when": "已知正切或正余弦和积，化简、求最值和建立方程。",
+      "content": "用 $s^2+c^2=1$ 把高次表达归结为 $s+c,sc$，或以 $s/c$ 化为正切。平方后用象限筛根，约分前单列可能的零分支。",
+      "question_ids": [
+        "h05",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "h13",
+        "h14",
+        "h15",
+        "h16",
+        "h18",
+        "w05",
+        "w06",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "v03",
+        "e31",
+        "e32",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "同终边、倍角与半角",
+      "motivation": "区分角本身、单位圆终边及不同函数的周期。",
+      "derivation": "同终边角形如 $\\beta+2k\\pi$。倍角保留全部整圈项；除以 2 后的 $k\\pi$ 根据奇偶决定终边是否反向。弧长和角的换算使用 $180^\\circ=\\pi$ 弧度。",
+      "example": "$\\alpha=30^\\circ+360^\\circ k$，则半角的代表终边为 $15^\\circ$ 或 $195^\\circ$，分别对应偶数和奇数 $k$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "直角三角形与特殊角配对",
+      "motivation": "把几何边长和特殊角运算统一到三角比。",
+      "derivation": "在直角三角形中，正弦、余弦分母同为斜边；两个锐角对、邻边互换。互余角的两个正切相乘为 1，平方正弦的和也为 1。",
+      "example": "$\\sin^2 20^\\circ+\\sin^2 70^\\circ=\\sin^2 20^\\circ+\\cos^2 20^\\circ=1$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "同角乘积和取等条件",
+      "motivation": "用一个乘积表达高次和式，再检查推出的值是否能达到。",
+      "derivation": "设 $s=\\sin x,c=\\cos x,p=sc$，有 $(s\\pm c)^2=1\\pm2p$ 与 $-1/2\\le p\\le1/2$。可结合象限唯一确定平方根的符号。",
+      "example": "已知 $s-c=1/2$ 且 $x$ 为锐角，则 $(s+c)^2=2-1/4=7/4$，取正根得 $s+c=\\sqrt7/2$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 同终边角和倍角、半角的象限",
+      "stem": "（1）在 $0^\\circ\\sim360^\\circ$ 范围内，找出与 $-1028^\\circ32'$ 终边相同的角，并判定它是第几象限角。\n（2）若角 $\\alpha$ 是第三象限角，问 $2\\alpha$ 是哪个象限的角？$\\alpha/2$ 是哪个象限的角？",
+      "answer": "（1）$51^\\circ28'$，第一象限角。\n（2）$2\\alpha$ 可在第一、第二象限，也可落在 $y$ 轴正半轴；$\\alpha/2$ 为第二或第四象限角。",
+      "level3_solution": "（1）加 $3\\cdot360^\\circ=1080^\\circ$，得 $1080^\\circ-1028^\\circ32'=51^\\circ28'$，处于 $0^\\circ$ 与 $90^\\circ$ 之间。\n（2）写成 $\\alpha=360^\\circ k+\\beta$，其中 $k\\in\\mathbb Z,180^\\circ<\\beta<270^\\circ$。$2\\alpha$ 同终边代表角为 $2\\beta-360^\\circ\\in(0^\\circ,180^\\circ)$，当 $\\beta=225^\\circ$ 落在正 $y$ 轴，其余分别在第一、第二象限。$\\alpha/2=180^\\circ k+\\beta/2$，且 $90^\\circ<\\beta/2<135^\\circ$，故 $k$ 偶时在第二象限，$k$ 奇时在第四象限。",
+      "level1_hint": "同终边的角相差整圈。",
+      "level2_hint": "对半角先保留整圈项，除以 2 后还要分整圈项的奇偶。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "w01",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 1 · 印刷第 57 页（PDF 第 60 页）",
+      "image_path": "./assets/images/vol6a/lec05/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 度与弧度以及时钟转角",
+      "stem": "（1）把 $2\\pi/3$ 化成角度是______；把 $-315^\\circ$ 化成弧度是______。\n（2）时间经过 4 小时 20 分，时针、分针各转了多少度，各等于多少弧度？",
+      "answer": "（1）$120^\\circ$；$-7\\pi/4$。\n（2）时针转 $130^\\circ=13\\pi/18$，分针转 $1560^\\circ=26\\pi/3$。按逆时针为正记有向角，则二者均取负号。",
+      "level3_solution": "（1）将弧度数乘 $180^\\circ/\\pi$，得到 $120^\\circ$；将度数乘 $\\pi/180^\\circ$，得到 $-315\\pi/180=-7\\pi/4$。\n（2）总时长为 260 分。时针每分钟转 $1/2^\\circ$，分针每分钟转 $6^\\circ$，分别得到 $130^\\circ$ 与 $1560^\\circ$。再乘弧度换算因子，分别为 $13\\pi/18$ 和 $26\\pi/3$。实际均顺时针，故带方向时角度为相反数。",
+      "level1_hint": "$180^\\circ=\\pi$ 弧度。",
+      "level2_hint": "时针和分针每分钟转角不同，区分大小与带方向的角。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "w01",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 2 · 印刷第 58 页（PDF 第 61 页）",
+      "image_path": "./assets/images/vol6a/lec05/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 特殊角、互余角的混合运算",
+      "stem": "求下列各式的值：\n（1）$2\\cos^2 30^\\circ-2\\sin60^\\circ\\cos45^\\circ$。\n（2）$\\cos^2 45^\\circ-\\frac1{\\cos60^\\circ}+\\frac1{\\sin90^\\circ}+\\cos^2 30^\\circ+\\sin^2 45^\\circ$。\n（3）$\\cot30^\\circ+\\tan45^\\circ+\\cos90^\\circ+2\\sin60^\\circ$。\n（4）$\\sin^2 62^\\circ+\\tan54^\\circ\\tan45^\\circ\\tan36^\\circ+\\sin^2 28^\\circ$。\n（5）$3\\tan30^\\circ+\\cot45^\\circ+\\cos30^\\circ+2\\sin60^\\circ-2\\tan45^\\circ$。",
+      "answer": "（1）$\\frac{3-\\sqrt6}{2}$。\n（2）$\\frac34$。\n（3）$1+2\\sqrt3$。\n（4）2。\n（5）$\\frac{5\\sqrt3}{2}-1$。",
+      "level3_solution": "（1）代入 $\\cos30^\\circ=\\sin60^\\circ=\\sqrt3/2$ 与 $\\cos45^\\circ=\\sqrt2/2$，得 $3/2-\\sqrt6/2$。\n（2）首末平方项和为 1，两个倒数分别为 2 和 1，中间还加 $\\cos^2 30^\\circ=3/4$，合为 $1-2+1+3/4=3/4$。\n（3）四项依次是 $\\sqrt3,1,0,\\sqrt3$，和为 $1+2\\sqrt3$。\n（4）$62^\\circ$ 与 $28^\\circ$ 互余，故两平方项和为 1。$54^\\circ$ 与 $36^\\circ$ 互余，正切互为倒数，乘 $\\tan45^\\circ=1$ 后仍为 1，总和为 2。\n（5）五项依次是 $\\sqrt3,1,\\sqrt3/2,\\sqrt3,-2$，相加得 $5\\sqrt3/2-1$。",
+      "level1_hint": "先找互余的一对，再计算特殊角。",
+      "level2_hint": "平方项可用平方关系配成 1；互余两角正切的积也是 1。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "w02",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 3 · 印刷第 58、59 页（PDF 第 61、62 页）",
+      "image_path": "./assets/images/vol6a/lec05/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 用单调区间从三角函数反求角",
+      "stem": "求适合下列条件的锐角 $\\alpha$：\n（1）$\\sin\\frac{\\alpha}{2}=\\frac12$。\n（2）$2\\cos(\\alpha+10^\\circ)=\\sqrt3$。",
+      "answer": "（1）$60^\\circ$。\n（2）$20^\\circ$。",
+      "level3_solution": "（1）$0^\\circ<\\alpha/2<45^\\circ$。正弦在此区间严格递增，$\\sin30^\\circ=1/2$，故 $\\alpha/2=30^\\circ$。\n（2）$10^\\circ<\\alpha+10^\\circ<100^\\circ$，余弦在这个区间严格递减。它等于 $\\sqrt3/2$ 只能在 $30^\\circ$，故 $\\alpha=20^\\circ$，两答案都为锐角。",
+      "level1_hint": "先确定代入三角函数的实际角的范围。",
+      "level2_hint": "在相应的单调区间内用特殊角匹配。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "w02",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 4 · 印刷第 59 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol6a/lec05/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 平方关系和同角代换",
+      "stem": "（1）已知 $\\alpha$ 为锐角，$\\sin\\alpha-\\cos\\alpha=\\sqrt2/2$，求 $\\sin\\alpha+\\cos\\alpha$ 的值。\n（2）若锐角 $A$ 满足 $\\tan A+\\frac1{\\tan A}=3$，求 $\\tan^2 A+\\frac1{\\tan^2 A}$ 的值。\n（3）$\\alpha$ 为锐角，且 $\\sin\\alpha=3\\cos\\alpha$，求 $\\sin\\alpha\\cos\\alpha$ 的值。\n（4）若 $0^\\circ<\\alpha<45^\\circ$，且 $\\sin\\alpha\\cos\\alpha=3\\sqrt7/16$，求 $\\sin\\alpha$ 的值。",
+      "answer": "（1）$\\frac{\\sqrt6}{2}$。\n（2）7。\n（3）$\\frac3{10}$。\n（4）$\\frac{\\sqrt7}{4}$。",
+      "level3_solution": "（1）记 $s=\\sin\\alpha,c=\\cos\\alpha$。有 $s^2+c^2=1$，故 $(s+c)^2=2-(s-c)^2=3/2$；锐角使 $s+c>0$，取正根。\n（2）记 $u=\\tan A>0$，平方得 $u^2+2+u^{-2}=9$，所求为 7。\n（3）在本问记 $s=\\sin\\alpha,c=\\cos\\alpha$。$s=3c$ 时 $10c^2=1$，故 $sc=3c^2=3/10$。\n（4）置 $v=\\sin^2\\alpha$，则 $v(1-v)=63/256$，解得 $v=7/16$ 或 $9/16$。因 $0^\\circ<\\alpha<45^\\circ$，有 $0<v<1/2$，只留 $7/16$；正弦取正，故 $\\sin\\alpha=\\sqrt7/4$。",
+      "level1_hint": "把同角正弦、余弦记成两个数。",
+      "level2_hint": "平方后检查正负，利用指定角域区分两候选值。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 5 · 印刷第 60 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol6a/lec05/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 周期化简与由正切反推正弦",
+      "stem": "（1）求下列三角函数值：① $\\sin390^\\circ$；② $\\cos225^\\circ$；③ $\\sin\\frac{25\\pi}{6}$；④ $\\sin(-\\frac{17\\pi}{3})$。\n（2）$\\sin\\frac{4\\pi}{3}\\cdot\\cos\\frac{25\\pi}{6}\\cdot\\tan\\frac{5\\pi}{4}$ 的值是（　）。A. $-3/4$。B. $3/4$。C. $-\\sqrt3/4$。D. $\\sqrt3/4$。\n（3）已知 $\\tan(-\\frac{14\\pi}{15})=a$，则 $\\sin1992^\\circ=$（　）。A. $\\frac{|a|}{\\sqrt{1+a^2}}$。B. $\\frac{a}{\\sqrt{1+a^2}}$。C. $-\\frac{a}{\\sqrt{1+a^2}}$。D. $-\\frac1{\\sqrt{1+a^2}}$。",
+      "answer": "（1）① $\\frac12$；② $-\\frac{\\sqrt2}{2}$；③ $\\frac12$；④ $\\frac{\\sqrt3}{2}$。\n（2）A，$-\\frac34$。\n（3）C，$-\\frac{a}{\\sqrt{1+a^2}}$。",
+      "level3_solution": "（1）① $390^\\circ-360^\\circ=30^\\circ$。② $225^\\circ=180^\\circ+45^\\circ$，余弦是负的。③ $25\\pi/6-4\\pi=\\pi/6$。④ $-17\\pi/3+6\\pi=\\pi/3$。分别代入即得四值。\n（2）三因子依次为 $-\\sqrt3/2,\\sqrt3/2,1$，积为 $-3/4$。\n（3）原正切的角加 $\\pi$ 得 $\\pi/15=12^\\circ$，所以 $a=\\tan12^\\circ>0$。由同角平方关系得 $\\cos12^\\circ=1/\\sqrt{1+a^2}$（第一象限）；故 $\\sin12^\\circ=a/\\sqrt{1+a^2}$。$1992^\\circ-5\\cdot360^\\circ=192^\\circ$，其正弦为 $-\\sin12^\\circ$，选 C。",
+      "level1_hint": "正弦和余弦减去整圈，正切可减去半圈。",
+      "level2_hint": "由正切反解正弦时，要根据象限判断平方根的正负。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "w02",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 6 · 印刷第 61、62 页（PDF 第 64、65 页）",
+      "image_path": "./assets/images/vol6a/lec05/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 归约角和检查分式定义域",
+      "stem": "化简求值：\n（1）$\\sin420^\\circ-\\cos750^\\circ+\\tan(-315^\\circ)+\\sin540^\\circ$。\n（2）$\\cos(-\\frac{11\\pi}{3})+2\\sin\\frac{19\\pi}{3}-3\\tan\\frac{13\\pi}{6}+\\cot\\frac{17\\pi}{4}$。\n（3）$\\frac{1-\\sin^6\\alpha-\\cos^6\\alpha}{1-\\sin^4\\alpha-\\cos^4\\alpha}$。\n（4）$\\frac{\\sin[(k+1)\\pi+\\theta]\\cos[(k+1)\\pi-\\theta]}{\\sin(k\\pi-\\theta)\\cos(k\\pi+\\theta)}$（$k\\in\\mathbb Z$）。",
+      "answer": "（1）1。\n（2）$\\frac32$。\n（3）$\\frac32$（$\\sin\\alpha\\cos\\alpha\\ne0$）。\n（4）$-1$（$\\sin\\theta\\cos\\theta\\ne0$）。",
+      "level3_solution": "（1）四项对应 $\\sin60^\\circ,\\cos30^\\circ,\\tan45^\\circ,\\sin180^\\circ$，前两值相同抵消，余 1。\n（2）将各角加减相应周期，得到 $\\cos(\\pi/3)=1/2$、$\\sin(\\pi/3)=\\sqrt3/2$、$\\tan(\\pi/6)=\\sqrt3/3$、$\\cot(\\pi/4)=1$，按系数相加为 $3/2$。\n（3）令 $u=\\sin^2\\alpha,v=\\cos^2\\alpha$，$u+v=1$。分子为 $(u+v)^3-u^3-v^3=3uv$，分母为 $(u+v)^2-u^2-v^2=2uv$。要求 $uv\\ne0$ 才可约成 $3/2$。\n（4）当 $k$ 加 1 时，共同的半周因子改变符号；利用 $\\sin(k\\pi+w)=(-1)^k\\sin w,\\cos(k\\pi+w)=(-1)^k\\cos w$，分子为 $\\sin\\theta\\cos\\theta$，分母为 $-\\sin\\theta\\cos\\theta$。分母不为零时比为 $-1$。",
+      "level1_hint": "先用周期和奇偶把角规约到特殊角。",
+      "level2_hint": "高次幂用和积公式；化分式前保留原分母非零条件。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "w02",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 7 · 印刷第 62、63 页（PDF 第 65、66 页）",
+      "image_path": "./assets/images/vol6a/lec05/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 整数倍半周乘积与分母条件",
+      "stem": "设 $k\\in\\mathbb Z$，求 $\\frac{\\sin(k\\pi-\\alpha)\\cos(k\\pi+\\alpha)}{\\sin[(k+1)\\pi+\\alpha]\\cos[(k+1)\\pi-\\alpha]}$ 的值。",
+      "answer": "$-1$，前提为 $\\sin\\alpha\\cos\\alpha\\ne0$。",
+      "level3_solution": "对任意实角 $w$，加上整数个半周可统一写成符号因子。利用 $\\sin(k\\pi+w)=(-1)^k\\sin w$ 和 $\\cos(k\\pi+w)=(-1)^k\\cos w$，分子变为 $-\\sin\\alpha\\cos\\alpha$，分母变为 $\\sin\\alpha\\cos\\alpha$。当 $\\sin\\alpha\\cos\\alpha\\ne0$ 时可以约去该因子，值是 $-1$；否则原式无定义。",
+      "level1_hint": "每个 $k\\pi$ 可提出共同的 $(-1)^k$。",
+      "level2_hint": "先写出分母非零条件，再把奇偶因子配对消除。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "w01",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 经典例题 · 例 8 · 印刷第 63 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol6a/lec05/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "拓展 1 · 锐角二次代换与根筛选",
+      "stem": "已知 $\\alpha$ 为锐角，且 $2\\sin^2\\alpha-5\\cos\\alpha+1=0$，求 $\\alpha$ 的度数。",
+      "answer": "$60^\\circ$。",
+      "level3_solution": "令 $c=\\cos\\alpha$，由平方关系得 $2(1-c^2)-5c+1=0$。整理为 $(2c-1)(c+3)=0$，故 $c=1/2$ 或 $-3$。锐角的余弦在 $(0,1)$，只能取 $1/2$。在锐角区间余弦严格递减且 $\\cos60^\\circ=1/2$，所以 $\\alpha=60^\\circ$。",
+      "level1_hint": "把 $\\sin^2\\alpha$ 写为余弦的平方。",
+      "level2_hint": "所得两个代数根需落在 $(0,1)$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 1 · 印刷第 64 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol6a/lec05/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 2 · 用正切统一齐次比式",
+      "stem": "已知 $\\tan\\alpha=2$，求：\n（1）$\\frac{\\sin\\alpha-\\cos\\alpha}{\\sin\\alpha+\\cos\\alpha}$。\n（2）$2\\sin^2\\alpha-\\sin\\alpha\\cos\\alpha+\\cos^2\\alpha$。",
+      "answer": "（1）$\\frac13$。\n（2）$\\frac75$。",
+      "level3_solution": "（1）正切为 2，故 $c=\\cos\\alpha\\ne0$、$\\sin\\alpha=2c$。分母为 $3c\\ne0$，所以原式等于 $c/(3c)=1/3$。\n（2）由 $4c^2+c^2=1$，得 $c^2=1/5$。将两三角函数代入，原式为 $8c^2-2c^2+c^2=7c^2=7/5$。",
+      "level1_hint": "既然正切有定义，就可用 $\\sin\\alpha=2\\cos\\alpha$。",
+      "level2_hint": "平方关系会确定 $\\cos^2\\alpha$，无需决定正负。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 2 · 印刷第 64 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol6a/lec05/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 3 · 积换元与精确取等条件",
+      "stem": "求证：$\\left(\\sin^2\\alpha+\\frac1{\\sin^2\\alpha}\\right)\\left(\\cos^2\\alpha+\\frac1{\\cos^2\\alpha}\\right)\\ge\\frac{25}{4}$。",
+      "answer": "在原式有定义时成立，等号当且仅当 $\\sin^2\\alpha=\\cos^2\\alpha=1/2$。",
+      "level3_solution": "原式要求 $\\sin\\alpha\\cos\\alpha\\ne0$。令 $u=\\sin^2\\alpha,v=\\cos^2\\alpha$，则 $u,v>0,u+v=1$。记 $p=uv$，由 $(u-v)^2\\ge0$ 得 $0<p\\le1/4$。原左式展开为 $p+(u^2+v^2+1)/p=p+2/p-2$。减去 $25/4$ 得 $\\frac{(1-4p)(8-p)}{4p}\\ge0$。由于 $8-p>0$，等号只在 $p=1/4$，亦即 $u=v=1/2$。",
+      "level1_hint": "令 $u=\\sin^2\\alpha,v=\\cos^2\\alpha$。",
+      "level2_hint": "用 $u+v=1$ 和 $0<uv\\le1/4$，直接证明差非负。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 3 · 印刷第 64 页（PDF 第 67 页）",
+      "image_path": "./assets/images/vol6a/lec05/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 4 · 根式同分母并注意锐角符号",
+      "stem": "化简：$\\left(\\sqrt{\\frac{1-\\sin\\alpha}{1+\\sin\\alpha}}-\\sqrt{\\frac{1+\\sin\\alpha}{1-\\sin\\alpha}}\\right)\\left(\\sqrt{\\frac{1-\\cos\\alpha}{1+\\cos\\alpha}}-\\sqrt{\\frac{1+\\cos\\alpha}{1-\\cos\\alpha}}\\right)$，其中 $0^\\circ<\\alpha<90^\\circ$。",
+      "answer": "4。",
+      "level3_solution": "设 $s=\\sin\\alpha,c=\\cos\\alpha$，则 $0<s,c<1$。第一括号用共同的根式分母 $\\sqrt{1-s^2}=c>0$，化成 $[(1-s)-(1+s)]/c=-2s/c$。第二括号同理用 $\\sqrt{1-c^2}=s>0$，化成 $-2c/s$。两括号相乘，约去非零的 $s,c$，所得为 4。",
+      "level1_hint": "每一括号先化成同一个正的根式分母。",
+      "level2_hint": "$0<\\sin\\alpha,\\cos\\alpha<1$，开方后两值仍为正。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 4 · 印刷第 65 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol6a/lec05/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 5 · 锐角平方和、乘积及等号",
+      "stem": "（1）设 $\\theta$ 为锐角，满足 $\\frac4{\\sin^2\\theta}+\\frac9{\\cos^2\\theta}=25$，求 $\\frac8{\\sin^4\\theta}+\\frac{27}{\\cos^4\\theta}$ 的值。\n（2）已知 $P\\sin\\theta\\cos^2\\theta=a$，$P\\cos\\theta\\sin^2\\theta=b$，且 $\\theta$ 为锐角、$P>0$，求证 $P=\\frac{(a^2+b^2)^{3/2}}{ab}$。",
+      "answer": "（1）125。\n（2）$P=\\frac{(a^2+b^2)^{3/2}}{ab}$。",
+      "level3_solution": "（1）令 $u=\\sin^2\\theta,v=\\cos^2\\theta$，有 $u,v>0,u+v=1$。通分得 $4/u+9/v-25=(2v-3u)^2/(uv)$，故 $2v=3u$，即 $u=2/5,v=3/5$。代入所求式得 $8/(4/25)+27/(9/25)=125$。\n（2）记 $s=\\sin\\theta,c=\\cos\\theta$。$a^2+b^2=P^2s^2c^2(c^2+s^2)=P^2s^2c^2$，而 $ab=P^2s^3c^3>0$。因为 $P,s,c$ 均正，$(a^2+b^2)^{3/2}=P^3s^3c^3$，除以 $ab$ 即得 $P$。",
+      "level1_hint": "第一问令 $u=\\sin^2\\theta,v=\\cos^2\\theta$。",
+      "level2_hint": "第二问找到 $a^2+b^2$ 与 $ab$ 共同含有的三角函数因子。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 5 · 印刷第 65 页（PDF 第 68 页）",
+      "image_path": "./assets/images/vol6a/lec05/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 6 · 直角三角形的两根与取等条件",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$。若 $\\sin A,\\sin B$ 是方程 $x^2-\\sqrt2x-k=0$ 的两根，求 $\\angle A,\\angle B$ 的大小及 $k$ 的值。",
+      "answer": "$\\angle A=\\angle B=45^\\circ$，$k=-\\frac12$。",
+      "level3_solution": "设 $u=\\sin A,v=\\sin B$，由余角关系 $u^2+v^2=1$，韦达定理给 $u+v=\\sqrt2$、$uv=-k$。于是 $2=(u+v)^2=1+2uv$，故 $uv=1/2$。从 $(u-v)^2=1-2uv=0$ 得 $u=v=\\sqrt2/2$。两角均为锐角，故均为 $45^\\circ$，$k=-1/2$；原方程此时确有对应的二重根。",
+      "level1_hint": "$A+B=90^\\circ$，两个正弦的平方和已知。",
+      "level2_hint": "用根和求根积，再判断两根是否相等。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 6 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol6a/lec05/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 7 · 立方和符号决定线性组合值域",
+      "stem": "如果 $\\sin^3\\theta+\\cos^3\\theta<0$，那么 $\\sin\\theta+\\cos\\theta$ 的取值范围为（　）。A. $[-\\sqrt2,0)$。B. $[-\\sqrt2,1)$。C. $(0,\\sqrt2]$。D. $(0,\\sqrt2)$。",
+      "answer": "A，$[-\\sqrt2,0)$。",
+      "level3_solution": "设 $s=\\sin\\theta,c=\\cos\\theta$。$s^3+c^3=(s+c)(1-sc)$，其中 $sc\\le1/2$，所以后因子恒正。条件等价于 $s+c<0$。又 $s+c=\\sqrt2\\sin(\\theta+\\pi/4)$，可以取遍 $[-\\sqrt2,\\sqrt2]$。选其负值部分，包含最小端点 $-\\sqrt2$，排除 0，故选 A。",
+      "level1_hint": "先分解立方和，判断另一因子。",
+      "level2_hint": "$\\sin\\theta+\\cos\\theta$ 可写为正弦的相位平移。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 7 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol6a/lec05/h15.webp"
+    },
+    {
+      "id": "h16",
+      "title": "拓展 8 · 高次幂的对称代换与锐角筛根",
+      "stem": "$\\sin^8x+\\cos^8x=\\frac{41}{128}$，$x\\in(0,\\frac\\pi2)$，则 $x=$______。",
+      "answer": "$x=\\frac\\pi6$ 或 $\\frac\\pi3$。",
+      "level3_solution": "令 $u=\\sin^2x,v=\\cos^2x,p=uv$。有 $u+v=1$，$0<p\\le1/4$，且 $u^4+v^4=(1-2p)^2-2p^2=1-4p+2p^2$。令它等于 $41/128$ 得 $p=3/16$ 或 $29/16$，后者超出范围。于是 $u,v$ 为 $z^2-z+3/16=0$ 的两根 $1/4,3/4$。在给定锐角区间，$\\sin x$ 依次为 $1/2,\\sqrt3/2$ 时得 $x=\\pi/6,\\pi/3$，两值代回均成立。",
+      "level1_hint": "把正弦、余弦的平方当作和为 1 的两数。",
+      "level2_hint": "先解出这两数的乘积，再解各自可能值。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 8 · 印刷第 66 页（PDF 第 69 页）",
+      "image_path": "./assets/images/vol6a/lec05/h16.webp"
+    },
+    {
+      "id": "h17",
+      "title": "拓展 9 · 正弦取 1 时的正切相消",
+      "stem": "已知 $\\sin(\\alpha+\\beta)=1$，求证 $\\tan(2\\alpha+\\beta)+\\tan\\beta=0$。\n编校说明：等式仍要求两项正切都定义。原题未明示这一条件。",
+      "answer": "当 $\\cos\\beta\\ne0$ 时成立；$\\cos\\beta=0$ 时原式无定义。",
+      "level3_solution": "由 $\\sin(\\alpha+\\beta)=1$ 得 $\\alpha+\\beta=\\pi/2+2k\\pi$，$k\\in\\mathbb Z$。所以 $2\\alpha+\\beta=\\pi-\\beta+4k\\pi$，且其余弦为 $-\\cos\\beta$，两项正切同时有定义或同时无定义。当 $\\cos\\beta\\ne0$，正切的周期与奇函数性质给 $\\tan(2\\alpha+\\beta)=\\tan(-\\beta)=-\\tan\\beta$，故所证等式成立。",
+      "level1_hint": "$\\sin u=1$ 时，$u$ 只能取一族角。",
+      "level2_hint": "把 $2\\alpha+\\beta$ 写成 $2(\\alpha+\\beta)-\\beta$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "w01",
+        "w08"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 9 · 印刷第 67 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol6a/lec05/h17.webp"
+    },
+    {
+      "id": "h18",
+      "title": "拓展 9（同页第二题） · 重根条件转成二倍角方程",
+      "stem": "设锐角 $\\theta$ 使关于 $x$ 的方程 $x^2+4x\\cos\\theta+\\cot\\theta=0$ 有重根，则 $\\theta$ 的弧度数为（　）。A. $\\pi/6$。B. $\\pi/12$ 或 $5\\pi/12$。C. $\\pi/6$ 或 $5\\pi/12$。D. $\\pi/12$。\n编校说明：原版此题与同页上一题均编号“拓展 9”，两题分别保留。",
+      "answer": "B，$\\theta=\\frac\\pi{12}$ 或 $\\frac{5\\pi}{12}$。",
+      "level3_solution": "首项系数为 1，重根等价于判别式 $16\\cos^2\\theta-4\\cot\\theta=0$。代入 $\\cot\\theta=\\cos\\theta/\\sin\\theta$，因锐角下两者非零，化为 $4\\sin\\theta\\cos\\theta=1$，即 $\\sin2\\theta=1/2$。在 $0<2\\theta<\\pi$ 中，$2\\theta=\\pi/6$ 或 $5\\pi/6$，分别给所列两角，代回判别式均为零。",
+      "level1_hint": "重根的判别式为零。",
+      "level2_hint": "锐角的正弦、余弦均正，约分后使用二倍角。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "w05",
+        "w06"
+      ],
+      "source_ref": "讲义 · 原书第 5 讲 · 思维拓展 · 拓展 9（同页第二题） · 印刷第 67 页（PDF 第 70 页）",
+      "image_path": "./assets/images/vol6a/lec05/h18.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 终边纵轴反射后的两个代表角",
+      "stem": "设角 $\\alpha$ 的终边与 $2\\pi/3$ 的终边关于 $y$ 轴对称，且 $-2\\pi<\\alpha<2\\pi$，则 $\\alpha=$______。",
+      "answer": "$\\alpha=\\pi/3$ 或 $-5\\pi/3$。",
+      "level3_solution": "$2\\pi/3$ 的终边关于 $y$ 轴对称后，代表角为 $\\pi-2\\pi/3=\\pi/3$。所有代表是 $\\pi/3+2k\\pi$（$k\\in\\mathbb Z$），题设区间只允许 $k=0,-1$，故得两角。",
+      "level1_hint": "纵轴反射把第二象限射线映到第一象限。",
+      "level2_hint": "所得射线包含正角和负角的代表。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 1 · 印刷第 40 页（PDF 第 44 页）",
+      "image_path": "./assets/images/vol6a/lec05/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 读三边、网格和锐角方程",
+      "stem": "（1）在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$\\angle A,\\angle B,\\angle C$ 所对边分别为 $a,b,c$。若 $a=3,b=4$，求 $c,\\sin A,\\cos A,\\tan A,\\sin B,\\cos B,\\tan B$，按顺序填空。\n（2）在 $\\triangle ABC$ 中，$\\angle C=90^\\circ,\\cos A=3/5$，则 $\\sin A=$（　）。A. $3/5$。B. $4/5$。C. $3/4$。D. $4/3$。\n（3）如图，正方形网格中 $\\angle AOB$ 按图放置，$OB$ 向右，$OA$ 向右一格时向上两格，则 $\\cos\\angle AOB=$（　）。A. $2\\sqrt5/5$。B. 2。C. $1/2$。D. $\\sqrt5/5$。\n（4）如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，斜边 $AB$ 的长为 $m$、$\\angle B=40^\\circ$，则 $BC=$（　）。A. $m\\sin40^\\circ$。B. $m\\cos40^\\circ$。C. $m\\tan40^\\circ$。D. $m/\\tan40^\\circ$。\n（5）若 $6\\cos(\\alpha-16^\\circ)=3\\sqrt3$，则锐角 $\\alpha$ 的度数为______。",
+      "answer": "（1）$5,\\frac35,\\frac45,\\frac34,\\frac45,\\frac35,\\frac43$。\n（2）B，$4/5$。\n（3）D，$\\sqrt5/5$。\n（4）B，$m\\cos40^\\circ$。\n（5）$46^\\circ$。",
+      "level3_solution": "（1）$c=\\sqrt{3^2+4^2}=5$。对 $A$，对边 3、邻边 4，故三角比分别是 $3/5,4/5,3/4$；对 $B$，对边 4、邻边 3，依次为 $4/5,3/5,4/3$。\n（2）$A$ 是锐角，取正平方根，$\\sin A=\\sqrt{1-(3/5)^2}=4/5$。\n（3）以 $O$ 为起点，沿 $OA$ 取横向位移 1、纵向位移 2 的点。水平投影与斜线段之比为 $1/\\sqrt5$，即 D。\n（4）$BC$ 是角 $B$ 的邻直角边，$\\cos40^\\circ=BC/m$，所以选 B。\n（5）余弦为 $\\sqrt3/2$，令 $u=\\alpha-16^\\circ$，则 $-16^\\circ<u<74^\\circ$。该范围只包含 $30^\\circ$，不包含余弦相同的 $-30^\\circ$，故 $\\alpha=46^\\circ$。",
+      "level1_hint": "三角比要针对所问的那个角判断邻边、对边。",
+      "level2_hint": "最后一问的余弦角可能为负，先用原角域排除不合的解。",
+      "tier": "L1",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 2 · 印刷第 40、41 页（PDF 第 44、45 页）",
+      "image_path": "./assets/images/vol6a/lec05/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 余角归约和商关系比较大小",
+      "stem": "比较大小：\n（1）$\\sin53^\\circ$ 和 $\\cos53^\\circ$。\n（2）当 $\\angle A$ 是锐角时，$\\sin A$ 和 $\\tan A$。",
+      "answer": "（1）$\\sin53^\\circ>\\cos53^\\circ$。\n（2）$\\sin A<\\tan A$。",
+      "level3_solution": "（1）由互余关系，$\\cos53^\\circ=\\sin37^\\circ$。这两个角均为锐角，且 $53^\\circ>37^\\circ$，故严格递增的正弦给出前者较大。\n（2）锐角有 $\\sin A>0$、$0<\\cos A<1$，所以 $\\tan A=\\sin A/\\cos A>\\sin A$。",
+      "level1_hint": "把第一问改成相同函数比较。",
+      "level2_hint": "第二问将正切写成正弦除以余弦。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 3 · 印刷第 41 页（PDF 第 45 页）",
+      "image_path": "./assets/images/vol6a/lec05/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 特殊角精算与互余正切积",
+      "stem": "计算：\n（1）$\\frac{2\\sin30^\\circ}{4\\cos60^\\circ-1}+\\frac1{\\sin45^\\circ\\cos30^\\circ}-\\frac{\\sqrt3}{2}\\cos45^\\circ+\\tan15^\\circ\\tan75^\\circ$。\n（2）$2\\sin30^\\circ-3\\tan45^\\circ\\cot45^\\circ+4\\cos60^\\circ$。",
+      "answer": "（1）$2+\\frac{5\\sqrt6}{12}$。\n（2）0。",
+      "level3_solution": "（1）首分母 $4\\cdot(1/2)-1=1$，故第一项是 1。第二项为 $4/\\sqrt6=2\\sqrt6/3$，第三项是 $-\\sqrt6/4$，末项由互余关系得 1。相加得 $2+5\\sqrt6/12$。\n（2）首项为 1，中项为 $-3\\cdot1\\cdot1=-3$，末项为 2，所以和为 0。",
+      "level1_hint": "相加前逐项换成根式或整数。",
+      "level2_hint": "互余角的正切乘积为 1。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 4 · 印刷第 42 页（PDF 第 46 页）",
+      "image_path": "./assets/images/vol6a/lec05/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 互余配对、平方和、正切倒数",
+      "stem": "（1）计算 $\\sin^2 1^\\circ+\\sin^2 2^\\circ+\\cdots+\\sin^2 88^\\circ+\\sin^2 89^\\circ$。\n（2）已知 $\\alpha$ 为锐角，$\\sin\\alpha-\\cos\\alpha=\\frac{\\sqrt2}{2}$，则 $\\sin\\alpha+\\cos\\alpha=$______。\n（3）化简 $\\sqrt{\\tan^2 50^\\circ+\\cot^2 50^\\circ+2}$，结果是______。\n（4）若锐角 $A$ 满足 $\\tan A+\\cot A=3$，则 $\\tan^2 A+\\cot^2 A=$______。",
+      "answer": "（1）$\\frac{89}{2}$。\n（2）$\\frac{\\sqrt6}{2}$。\n（3）$\\tan50^\\circ+\\cot50^\\circ$。\n（4）7。",
+      "level3_solution": "（1）除 $45^\\circ$ 外，共有 44 对余角。每对给 $\\sin^2 u+\\cos^2 u=1$，再加 $\\sin^2 45^\\circ=1/2$，总和是 $89/2$。\n（2）和与差的平方之和为 $2(\\sin^2\\alpha+\\cos^2\\alpha)=2$。故和的平方为 $3/2$，锐角时取正平方根。\n（3）$\\tan50^\\circ\\cot50^\\circ=1$，根号下是两者和的平方。两者都正，因此开方直接得到和。\n（4）平方已知等式得到 $\\tan^2A+2\\tan A\\cot A+\\cot^2 A=9$，交叉项是 2，所求为 7。",
+      "level1_hint": "第一问把角度和为 $90^\\circ$ 的项成对。",
+      "level2_hint": "平方和涉及正切与余切时，乘积为 1。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 5 · 印刷第 42、43 页（PDF 第 46、47 页）",
+      "image_path": "./assets/images/vol6a/lec05/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 商关系化简且保留原式限制",
+      "stem": "化简：\n（1）$\\frac{\\sin\\alpha+\\cos\\alpha}{1-\\tan^2\\alpha}+\\frac{\\sin^2\\alpha}{\\sin\\alpha-\\cos\\alpha}$。\n（2）$\\sin^2\\theta\\tan\\theta+\\cos^2\\theta\\cot\\theta+2\\sin\\theta\\cos\\theta-\\cot\\theta$。",
+      "answer": "（1）$\\sin\\alpha+\\cos\\alpha$，原式要求 $\\cos\\alpha\\ne0,\\sin\\alpha\\ne\\pm\\cos\\alpha$。\n（2）$\\tan\\theta$，原式要求 $\\sin\\theta\\cos\\theta\\ne0$。",
+      "level3_solution": "（1）令 $s=\\sin\\alpha,c=\\cos\\alpha$。在原式定义域 $c\\ne0,s\\ne\\pm c$ 内，$1-(s/c)^2=(c-s)(c+s)/c^2$。所以第一分式是 $c^2/(c-s)$，加上 $s^2/(s-c)$ 得 $(s^2-c^2)/(s-c)=s+c$。\n（2）此处令 $s=\\sin\\theta,c=\\cos\\theta$，且 $sc\\ne0$。余切项合成 $(c^2-1)c/s=-sc$，于是原式等于 $s^3/c+sc=s(s^2+c^2)/c=s/c$。",
+      "level1_hint": "全部转成正弦、余弦。",
+      "level2_hint": "第一问因式分解平方差；第二问的两个余切项先合并。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 6 · 印刷第 43 页（PDF 第 47 页）",
+      "image_path": "./assets/images/vol6a/lec05/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "习题 7 · 同终边和象限判断精算",
+      "stem": "（1）求下列三角函数值：① $\\sin390^\\circ$；② $\\cos225^\\circ$；③ $\\sin\\frac{25\\pi}{6}$；④ $\\sin(-\\frac{17\\pi}{3})$。\n（2）$\\sin\\frac{4\\pi}{3}\\cdot\\cos\\frac{25\\pi}{6}\\cdot\\tan\\frac{5\\pi}{4}$ 的值是（　）。A. $-3/4$。B. $3/4$。C. $-\\sqrt3/4$。D. $\\sqrt3/4$。",
+      "answer": "（1）① $\\frac12$；② $-\\frac{\\sqrt2}{2}$；③ $\\frac12$；④ $\\frac{\\sqrt3}{2}$。\n（2）A，$-\\frac34$。",
+      "level3_solution": "（1）① $390^\\circ$ 对应 $30^\\circ$，正弦是 $1/2$。② $225^\\circ$ 在第三象限，参考角 $45^\\circ$，余弦取负。③ $25\\pi/6$ 减去两整圈等于 $\\pi/6$。④ $-17\\pi/3$ 加三整圈等于 $\\pi/3$，分别得 $1/2$ 和 $\\sqrt3/2$。\n（2）$4\\pi/3$ 的正弦为 $-\\sqrt3/2$，$25\\pi/6$ 的余弦为 $\\sqrt3/2$，$5\\pi/4$ 的正切为 1，积为 $-3/4$。",
+      "level1_hint": "先还原角在单位圆上的终边。",
+      "level2_hint": "第二问先判各因子的符号，然后代入绝对值。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 7 · 印刷第 44 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol6a/lec05/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "习题 8 · 频繁半周平移中的正负号",
+      "stem": "化简 $\\frac{\\cos(\\pi-\\alpha)\\cot(\\frac32\\pi+\\alpha)\\cot(-\\pi-\\alpha)}{\\sin(-\\frac32\\pi+\\alpha)\\cot(\\pi+\\alpha)\\tan(-\\pi-\\alpha)}$。",
+      "answer": "1（$\\sin\\alpha\\cos\\alpha\\ne0$）。",
+      "level3_solution": "设 $s=\\sin\\alpha,c=\\cos\\alpha$，原式定义域是 $sc\\ne0$。正切与余切均以半周为周期；相差四分之一周时互换，并按象限确定符号。分子三因子化为 $-c,-\\tan\\alpha,-\\cot\\alpha$，积为 $-c$。分母三因子依次为 $c,\\cot\\alpha,-\\tan\\alpha$，积也为 $-c$，故比值为 1。",
+      "level1_hint": "正切和余切可以减去任意整数倍半周。",
+      "level2_hint": "在开始约分前检查正弦、余弦是否为零。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 8 · 印刷第 44 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol6a/lec05/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "习题 9 · 补角将两个函数都化到一个角",
+      "stem": "已知 $\\cos(\\frac\\pi6-\\alpha)=\\frac{\\sqrt3}{3}$，求 $\\cos(\\frac{5\\pi}{6}+\\alpha)-\\sin^2(\\alpha-\\frac\\pi6)$ 的值。",
+      "answer": "$-\\frac{\\sqrt3+2}{3}$。",
+      "level3_solution": "令 $u=\\pi/6-\\alpha$，则第一角 $5\\pi/6+\\alpha=\\pi-u$，第二角是 $-u$。互补角的余弦互为相反数，角变号后正弦的平方保持不变。于是所求为 $-\\cos u-\\sin^2u$。用 $\\cos u=\\sqrt3/3$ 得 $\\sin^2u=1-1/3=2/3$，故结果为 $-(\\sqrt3+2)/3$。",
+      "level1_hint": "识别一对和为 $\\pi$ 的角。",
+      "level2_hint": "另一个正弦角和已知角互为相反数，平方不变。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 复习巩固 · 习题 9 · 印刷第 44 页（PDF 第 48 页）",
+      "image_path": "./assets/images/vol6a/lec05/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 1 · 逐项判断锐角函数值和互余关系",
+      "stem": "判断：\n（1）若 $\\angle A$ 为锐角，则 $\\sin A$ 是一个任意正数。\n（2）$\\cos29^\\circ<\\sin63^\\circ$。\n（3）$\\cos^2 75^\\circ+\\cos^2 15^\\circ=1$。\n（4）若 $\\angle A$ 为锐角，则 $0<\\tan A<1$。\n（5）$\\tan12^\\circ\\tan78^\\circ=1$。",
+      "answer": "（1）错。\n（2）对。\n（3）对。\n（4）错。\n（5）对。",
+      "level3_solution": "（1）锐角的正弦只能落在 $(0,1)$ 内，不能取任意正数。\n（2）$\\sin63^\\circ=\\cos27^\\circ$，锐角区间余弦严格递减，$29^\\circ>27^\\circ$，因此不等式正确。\n（3）因 $75^\\circ$ 与 $15^\\circ$ 互余，将第一项替换成 $\\sin^2 15^\\circ$ 后两项和为 1。\n（4）$\\tan60^\\circ=\\sqrt3>1$，可作反例。\n（5）两角互余，$\\tan78^\\circ=\\cot12^\\circ$，二者相乘为 1。",
+      "level1_hint": "把函数值范围和具体等式分开考虑。",
+      "level2_hint": "取 $45^\\circ$ 或 $60^\\circ$ 可检验关于正切范围的断言。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 1 · 印刷第 45 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol6a/lec05/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 2 · 用勾股组三角形求余角的四值",
+      "stem": "已知 $\\mathrm{Rt}\\triangle ABC$ 中 $\\angle C=90^\\circ,\\tan A=5/12$，求 $\\angle B$ 的四个三角函数值。",
+      "answer": "$\\sin B=\\frac{12}{13},\\cos B=\\frac5{13},\\tan B=\\frac{12}{5},\\cot B=\\frac5{12}$。",
+      "level3_solution": "对 $A$ 可以把对边、邻边的比例写为 $5:12$，由勾股定理得斜边对应 13。换成余角 $B$ 后，对边为原邻边 12、邻直角边为原对边 5，因此与斜边比得正弦 $12/13$、余弦 $5/13$；两直角边按次序比得正切 $12/5$、余切 $5/12$。",
+      "level1_hint": "先从正切读出两条直角边的比。",
+      "level2_hint": "对另一个锐角，原来的对边与邻边互换。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 2 · 印刷第 45 页（PDF 第 49 页）",
+      "image_path": "./assets/images/vol6a/lec05/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 3 · 互余配对和根号下完全平方",
+      "stem": "解答：\n（1）求 $\\tan1^\\circ\\tan2^\\circ\\tan3^\\circ\\cdots\\tan89^\\circ$。\n（2）若锐角 $A$ 满足 $\\tan A-\\cot A=2$，求 $\\tan^2 A+\\cot^2 A$。\n（3）化简 $\\sqrt{\\tan^2 40^\\circ+\\cot^2 40^\\circ-2}$。",
+      "answer": "（1）1。\n（2）6。\n（3）$\\cot40^\\circ-\\tan40^\\circ$。",
+      "level3_solution": "（1）从 $1^\\circ$ 到 $44^\\circ$ 的每项与互余角的正切配对，每对积为 1。只剩 $45^\\circ$ 一项也等于 1，故总积为 1。\n（2）平方得 $\\tan^2 A+\\cot^2 A-2\\tan A\\cot A=4$，其中乘积是 1，故所求为 6。\n（3）根号内等于 $(\\tan40^\\circ-\\cot40^\\circ)^2$。因 $0<\\tan40^\\circ<1$，有 $\\cot40^\\circ>1$，所以开方等于 $\\cot40^\\circ-\\tan40^\\circ$。",
+      "level1_hint": "第一问找角度和为 $90^\\circ$ 的项。",
+      "level2_hint": "第三问开方得到绝对值，再比较两项大小。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 3 · 印刷第 45、46 页（PDF 第 49、50 页）",
+      "image_path": "./assets/images/vol6a/lec05/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 4 · 高次式消成常数",
+      "stem": "化简 $3(\\sin\\alpha+\\cos\\alpha)^4+6(\\sin\\alpha-\\cos\\alpha)^2+4(\\sin^6\\alpha+\\cos^6\\alpha)$。",
+      "answer": "13。",
+      "level3_solution": "设 $s=\\sin\\alpha,c=\\cos\\alpha,p=sc$。因 $s^2+c^2=1$，有 $(s+c)^2=1+2p,(s-c)^2=1-2p$，以及 $s^6+c^6=(s^2+c^2)^3-3s^2c^2(s^2+c^2)=1-3p^2$。代入为 $3(1+2p)^2+6(1-2p)+4(1-3p^2)$，展开抵消非常数项，得到 13。",
+      "level1_hint": "设一个乘积 $p=\\sin\\alpha\\cos\\alpha$。",
+      "level2_hint": "三大项都用 $p$ 表示，观察一次项和二次项能否抵消。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 4 · 印刷第 46 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol6a/lec05/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "练习 5 · 用角域从两组乘积筛选正弦",
+      "stem": "若 $45^\\circ<\\alpha<90^\\circ$ 且 $\\sin\\alpha\\cos\\alpha=60/169$，求 $\\sin\\alpha$。",
+      "answer": "$\\sin\\alpha=\\frac{12}{13}$。",
+      "level3_solution": "设 $u=\\sin^2\\alpha,v=\\cos^2\\alpha$。两者和为 1、积为 $(60/169)^2$，是方程 $z^2-z+(60/169)^2=0$ 的两根。因为 $144/169+25/169=1$ 且两数之积满足条件，所以 $\\{u,v\\}=\\{144/169,25/169\\}$。角大于 $45^\\circ$ 时 $\\sin\\alpha>\\cos\\alpha>0$，故 $u=144/169$，开方取正，得 $12/13$。",
+      "level1_hint": "正弦、余弦的平方和已知。",
+      "level2_hint": "因角大于 $45^\\circ$，正弦应选两候选中的较大者。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 5 · 印刷第 46 页（PDF 第 50 页）",
+      "image_path": "./assets/images/vol6a/lec05/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "练习 6 · 先判等号再构造有重根方程",
+      "stem": "已知 $\\sin\\alpha+\\cos\\alpha=\\sqrt2$（$\\alpha$ 为锐角），求作以 $1/\\sin\\alpha$ 和 $1/\\cos\\alpha$ 为两根的一元二次方程。",
+      "answer": "例如 $(x-\\sqrt2)^2=0$，即 $x^2-2\\sqrt2x+2=0$。",
+      "level3_solution": "用 $s=\\sin\\alpha,c=\\cos\\alpha$，有 $s^2+c^2=1$。平方给 $2=1+2sc$，故 $sc=1/2$，而 $(s-c)^2=1-2sc=0$。两者同为 $\\sqrt2/2>0$，其倒数均为 $\\sqrt2$，所求方程可取 $(x-\\sqrt2)^2=0$，确有指定的二重根。",
+      "level1_hint": "题给的和达到两数平方和为 1 时的上界。",
+      "level2_hint": "达到上界要求两数相等，构造方程时重根保留两次。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 6 · 印刷第 47 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol6a/lec05/w15.webp"
+    },
+    {
+      "id": "w16",
+      "title": "练习 7 · 先因式分解再保留零分支",
+      "stem": "如果 $\\sin\\alpha+\\cos\\alpha=a$ ①，$\\sin\\alpha-\\cos\\alpha=b$ ②，$\\sin^2\\alpha-\\cos^2\\alpha-\\sin\\alpha=-b^2$ ③，求 $a,b$ 的值。",
+      "answer": "$(a,b)=(1,-1),(-1,1),(\\frac{\\sqrt7}{2},\\frac12),(-\\frac{\\sqrt7}{2},\\frac12)$。",
+      "level3_solution": "记 $s=\\sin\\alpha,c=\\cos\\alpha$。把第三式移项得 $s^2-c^2-s+(s-c)^2=s[2(s-c)-1]=0$。若 $s=0$，有 $c=\\pm1$，于是 $(a,b)=(1,-1)$ 或 $(-1,1)$。另一分支给 $b=1/2$，由 $a^2+b^2=2(s^2+c^2)=2$ 得 $a=\\pm\\sqrt7/2$。反过来两个候选给 $s=(a+b)/2,c=(a-b)/2$，满足 $s^2+c^2=1$，因此对应实际角，且满足原式。",
+      "level1_hint": "把 ③ 的右边换成 $-(\\sin\\alpha-\\cos\\alpha)^2$，再移项。",
+      "level2_hint": "不能直接约掉 $\\sin\\alpha$，因它可能为 0。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 7 · 印刷第 47 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol6a/lec05/w16.webp"
+    },
+    {
+      "id": "w17",
+      "title": "练习 8 · 用诱导公式判象限和根号符号",
+      "stem": "（1）若 $\\cos\\alpha=2/3$，$\\alpha$ 是第四象限角，求 $\\frac{\\sin(\\alpha-2\\pi)+\\sin(-\\alpha-3\\pi)\\cos(\\alpha-3\\pi)}{\\cos(\\pi-\\alpha)-\\cos(-\\pi-\\alpha)\\cos(\\alpha-4\\pi)}$。\n（2）$\\sqrt{1-2\\sin(\\pi+2)\\cos(\\pi+2)}$ 等于（　）。A. $\\sin2-\\cos2$。B. $\\cos2-\\sin2$。C. $\\pm(\\sin2-\\cos2)$。D. $\\sin2+\\cos2$。",
+      "answer": "（1）$\\frac{\\sqrt5}{2}$。\n（2）A，$\\sin2-\\cos2$。",
+      "level3_solution": "（1）设 $s=\\sin\\alpha,c=\\cos\\alpha$。用周期和奇偶性化简，分子为 $s+s(-c)=s(1-c)$，分母是 $-c-(-c)c=-c(1-c)$。由于 $c=2/3$ 非零且不为 1，可约成 $-s/c$。第四象限取 $s=-\\sqrt{1-c^2}=-\\sqrt5/3$，故比值为 $\\sqrt5/2$。\n（2）平移 $\\pi$ 使正弦、余弦同时变号，乘积不变。故原根号是 $\\sqrt{(\\sin2-\\cos2)^2}$。$\\pi/2<2<\\pi$，正弦正而余弦负，绝对值取正差，选 A。",
+      "level1_hint": "先将所有角化到同一参考角。",
+      "level2_hint": "数字 2 没有度数符号，需按弧度判断象限。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 8 · 印刷第 47 页（PDF 第 51 页）",
+      "image_path": "./assets/images/vol6a/lec05/w17.webp"
+    },
+    {
+      "id": "w18",
+      "title": "练习 9 · 利用象限确定余弦的负根",
+      "stem": "若 $\\cos(\\frac\\pi2-\\alpha)=3/5$，$\\alpha\\in(\\frac\\pi2,\\pi)$，求 $\\sin(\\frac{5\\pi}{2}+\\alpha)$。",
+      "answer": "$-\\frac45$。",
+      "level3_solution": "$\\cos(\\pi/2-\\alpha)=\\sin\\alpha=3/5$。$\\alpha$ 在第二象限，余弦为负，所以由平方关系得到 $\\cos\\alpha=-\\sqrt{1-(3/5)^2}=-4/5$。最后减去一个完整周期，再将正弦转为相同原角的余弦：$\\sin(5\\pi/2+\\alpha)=\\sin(\\pi/2+\\alpha)=\\cos\\alpha$，故值为 $-4/5$。",
+      "level1_hint": "从余角公式读出 $\\sin\\alpha$。",
+      "level2_hint": "所求式去掉整圈后，能化为 $\\cos\\alpha$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 5 讲 · 补充练习 · 练习 9 · 印刷第 48 页（PDF 第 52 页）",
+      "image_path": "./assets/images/vol6a/lec05/w18.webp"
+    },
+    {
+      "id": "v01",
+      "title": "负角换算并找到终边",
+      "stem": "把 $-745^\\circ$ 化为弧度，找出它在 $[0^\\circ,360^\\circ)$ 内的同终边角并判断象限。",
+      "answer": "$-149\\pi/36$，同终边角为 $335^\\circ$，第四象限。",
+      "level3_solution": "由 $180^\\circ=\\pi$ 弧度，原角为 $-745\\pi/180=-149\\pi/36$。加上三整圈得到 $-745^\\circ+1080^\\circ=335^\\circ$，落在 $270^\\circ$ 与 $360^\\circ$ 之间，所以是第四象限角。",
+      "level1_hint": "度数乘 $\\pi/180^\\circ$ 可换算成弧度。",
+      "level2_hint": "给原角加适当整数个 $360^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "归约三个三角函数的周期",
+      "stem": "求 $\\sin510^\\circ+\\cos(-420^\\circ)+\\tan225^\\circ$ 的值。",
+      "answer": "2。",
+      "level3_solution": "$510^\\circ$ 减去一整圈为 $150^\\circ$，其正弦和 $30^\\circ$ 的正弦相同，等于 $1/2$。余弦为偶函数，$\\cos(-420^\\circ)=\\cos60^\\circ=1/2$。$225^\\circ$ 减去半圈为 $45^\\circ$，正切为 1。相加得到 2。",
+      "level1_hint": "正弦、余弦可按整周归约。",
+      "level2_hint": "正切按半周归约，再找三个特殊角。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "正切条件决定平方与乘积",
+      "stem": "若 $\\tan\\alpha=3$，求 $\\sin^2\\alpha$ 和 $\\sin\\alpha\\cos\\alpha$。",
+      "answer": "$\\sin^2\\alpha=9/10$，$\\sin\\alpha\\cos\\alpha=3/10$。",
+      "level3_solution": "记 $c=\\cos\\alpha$，正切有定义使 $c\\ne0$，且 $\\sin\\alpha=3c$。由 $9c^2+c^2=1$ 得 $c^2=1/10$。所以正弦平方为 $9c^2=9/10$，正余弦的乘积为 $3c^2=3/10$，无需确定 $c$ 的符号。",
+      "level1_hint": "正切有定义，因此可用正弦等于 3 倍余弦。",
+      "level2_hint": "不必先确定角的象限，只要算平方和乘积。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "第二象限角的倍角和半角",
+      "stem": "若 $\\alpha$ 是第二象限角，求 $2\\alpha$ 和 $\\alpha/2$ 各自可能落入的象限或坐标轴。",
+      "answer": "$2\\alpha$ 可在第三、第四象限或 $y$ 轴负半轴。$\\alpha/2$ 在第一或第三象限。",
+      "level3_solution": "写作 $\\alpha=\\beta+360^\\circ k$，其中 $90^\\circ<\\beta<180^\\circ$。倍角代表 $2\\beta$ 位于 $180^\\circ$ 与 $360^\\circ$ 之间，从第三象限经过 $270^\\circ$ 的负 $y$ 轴进入第四象限。半角为 $\\beta/2+180^\\circ k$，$\\beta/2$ 位于第一象限，$k$ 为偶数不改终边，为奇数使之反向到第三象限。",
+      "level1_hint": "用 $\\alpha=\\beta+360^\\circ k$ 且保留 $k$。",
+      "level2_hint": "半角的整周项减半后，要判断它是否使终边反向。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "开区间内枚举同终边角",
+      "stem": "求所有与 $7\\pi/6$ 同终边且满足 $-3\\pi<\\alpha<\\pi$ 的角，并求其正弦。",
+      "answer": "$\\alpha=-17\\pi/6$ 或 $-5\\pi/6$，正弦均为 $-1/2$。",
+      "level3_solution": "写 $\\alpha=7\\pi/6+2k\\pi$，由给定区间得 $-25/12<k<-1/12$，仅有 $k=-2,-1$。所得两个角同终边，都落在第三象限，参考角为 $\\pi/6$，故正弦为 $-\\sin(\\pi/6)=-1/2$。",
+      "level1_hint": "所有角相差整数个 $2\\pi$。",
+      "level2_hint": "把限定区间写成整数 $k$ 的不等式。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "倍角条件先解再筛原角终边",
+      "stem": "已知 $0\\le\\alpha<4\\pi$，其终边在第三象限，且 $\\cos2\\alpha=0$。求全部 $\\alpha$，并判断每个 $\\alpha/2$ 所在的象限。",
+      "answer": "$\\alpha=5\\pi/4$ 时半角在第二象限；$\\alpha=13\\pi/4$ 时半角在第四象限。",
+      "level3_solution": "第三象限要求 $\\alpha\\in(\\pi,3\\pi/2)\\cup(3\\pi,7\\pi/2)$，故倍角分别在 $(2\\pi,3\\pi)$ 和 $(6\\pi,7\\pi)$。各区间内余弦只有一个零点，分别为 $5\\pi/2,13\\pi/2$。除以 2 得两原角，半角依次为 $5\\pi/8$ 和 $13\\pi/8$，据两轴之间的位置判断为第二、第四象限。",
+      "level1_hint": "第三象限给出两个分开的允许区间。",
+      "level2_hint": "只保留余弦为零且反推原角仍在这两个区间的候选。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "终边、周期和诱导公式"
+      ],
+      "related_ids": [
+        "h01",
+        "h02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "从对邻边比写全同角函数值",
+      "stem": "直角三角形的一个锐角 $A$ 满足 $\\tan A=7/24$，求 $\\sin A,\\cos A,\\cot A$。",
+      "answer": "$\\sin A=7/25,\\cos A=24/25,\\cot A=24/7$。",
+      "level3_solution": "设 $A$ 的对边、邻直角边分别为 $7k,24k$，其中 $k>0$。斜边由勾股定理得 $\\sqrt{49+576}\\,k=25k$。因此正弦、余弦分别为 $7k/(25k),24k/(25k)$，余切为邻边除以对边，等于 $24/7$。",
+      "level1_hint": "对边与邻边可按 7 比 24 计算。",
+      "level2_hint": "由勾股定理得到斜边比例。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "包含坐标轴角的互余配对",
+      "stem": "求 $\\sin^2 0^\\circ+\\sin^2 3^\\circ+\\cdots+\\sin^2 90^\\circ$ 的值，角度每次增加 $3^\\circ$。",
+      "answer": "$31/2$。",
+      "level3_solution": "共有 $90/3+1=31$ 项。除 $45^\\circ$ 外，任一项和它的余角是不同项，合计 15 对，包含 $0^\\circ$、$90^\\circ$ 这一对。由平方关系每对和为 1，中间单项为 $\\sin^245^\\circ=1/2$，总和 $15+1/2=31/2$。",
+      "level1_hint": "将 $3j^\\circ$ 与 $90^\\circ-3j^\\circ$ 配在一起。",
+      "level2_hint": "存在唯一不能和不同项配对的角。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "互余正切的和用倍角求值",
+      "stem": "求 $\\tan15^\\circ+\\cot15^\\circ+\\tan75^\\circ+\\cot75^\\circ$。",
+      "answer": "8。",
+      "level3_solution": "互余公式给 $\\tan75^\\circ=\\cot15^\\circ$ 与 $\\cot75^\\circ=\\tan15^\\circ$。于是总和为 $2(\\tan15^\\circ+\\cot15^\\circ)$。设 $s=\\sin15^\\circ,c=\\cos15^\\circ$，均非零。括号为 $(s^2+c^2)/(sc)=1/(sc)$，又 $2sc=\\sin30^\\circ=1/2$，故括号为 4，总和 8。",
+      "level1_hint": "$15^\\circ$ 与 $75^\\circ$ 互余，先把四项变成两项的两倍。",
+      "level2_hint": "用商关系通分，分母与 $\\sin30^\\circ$ 有关。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形、特殊角与余角"
+      ],
+      "related_ids": [
+        "h03",
+        "h04"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "已知正弦余弦的和求乘积与差",
+      "stem": "若 $45^\\circ<\\alpha<90^\\circ$ 且 $\\sin\\alpha+\\cos\\alpha=6/5$，求 $\\sin\\alpha\\cos\\alpha$ 和 $\\sin\\alpha-\\cos\\alpha$。",
+      "answer": "$\\sin\\alpha\\cos\\alpha=11/50$，$\\sin\\alpha-\\cos\\alpha=\\sqrt{14}/5$。",
+      "level3_solution": "写 $s=\\sin\\alpha,c=\\cos\\alpha$。平方已有和得 $36/25=1+2sc$，解得 $sc=11/50$。于是差的平方是 $1-2sc=14/25$。角处于 $45^\\circ$ 到 $90^\\circ$ 之间，满足 $s>c>0$，应取正根 $\\sqrt{14}/5$。",
+      "level1_hint": "分别平方和、差。",
+      "level2_hint": "给定角域可排除差的负平方根。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "正切负号与象限筛选",
+      "stem": "若 $\\alpha$ 是第二象限角，且 $\\tan\\alpha=-2$，求 $\\sin\\alpha,\\cos\\alpha$ 以及 $\\sin^2\\alpha-\\cos^2\\alpha$。",
+      "answer": "$\\sin\\alpha=2/\\sqrt5,\\cos\\alpha=-1/\\sqrt5$，平方差为 $3/5$。",
+      "level3_solution": "设 $s=\\sin\\alpha,c=\\cos\\alpha$，有 $s=-2c$，故 $5c^2=1$。第二象限要求 $c<0,s>0$，因此 $c=-1/\\sqrt5,s=2/\\sqrt5$。代入得平方差 $(4-1)/5=3/5$，两值也满足原正切。",
+      "level1_hint": "第二象限的正弦为正、余弦为负。",
+      "level2_hint": "将正切条件写成正弦相对于余弦的倍数。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "正弦余弦平方倒数和的最小值",
+      "stem": "设 $x$ 为锐角，求 $\\frac9{\\sin^2x}+\\frac{16}{\\cos^2x}$ 的最小值与取等条件。",
+      "answer": "最小值 49，在 $\\sin^2x=3/7,\\cos^2x=4/7$ 时取得。",
+      "level3_solution": "因 $x$ 为锐角，$u=\\sin^2x,v=\\cos^2x$ 均正，且 $u+v=1$。通分得 $9/u+16/v-49=(3v-4u)^2/(uv)\\ge0$。等号要求 $3v=4u$，与 $u+v=1$ 联立得 $u=3/7,v=4/7$。锐角正弦平方取遍 $(0,1)$，故此条件可实现。",
+      "level1_hint": "置 $u=\\sin^2x,v=\\cos^2x$，于是 $u+v=1$。",
+      "level2_hint": "减去一个能让通分后成为完全平方的常数。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "高次对称等式和象限联合筛角",
+      "stem": "求所有 $0\\le x<2\\pi$，满足 $\\sin^6x+\\cos^6x=13/16$ 且 $\\sin x+\\cos x>0$。",
+      "answer": "$x=\\pi/12,5\\pi/12,7\\pi/12,23\\pi/12$。",
+      "level3_solution": "用 $s=\\sin x,c=\\cos x$，$s^6+c^6=1-3s^2c^2$，所以 $s^2c^2=1/16$，即 $\\sin2x=\\pm1/2$。在 $0\\le2x<4\\pi$ 内求两周的全部解再除以 2，得到 $x$ 是 $1,5,7,11,13,17,19,23$ 倍的 $\\pi/12$。另有 $s+c=\\sqrt2\\sin(x+\\pi/4)$，所以 $s+c>0$ 当且仅当 $x\\in[0,3\\pi/4)\\cup(7\\pi/4,2\\pi)$。从上述八个候选中只留下 $1,5,7,23$ 倍的 $\\pi/12$，四角都符合原等式。",
+      "level1_hint": "先把六次式写成正弦、余弦的共同乘积。",
+      "level2_hint": "使用 $\\sin2x=2\\sin x\\cos x$ 求候选，再由正弦相位平移筛选。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "比式的等号与三角方程根数",
+      "stem": "设 $x\\in[0,2\\pi)$ 且 $\\sin x\\cos x\\ne0$。求 $F(x)=\\frac1{\\sin^2x}+\\frac4{\\cos^2x}$ 的最小值，并按实参数 $r$ 分类，求 $F(x)=r$ 在该范围内的不同实根个数。",
+      "answer": "最小值为 9，在 $\\sin^2x=1/3$ 时取得。$r<9$ 时 0 根，$r=9$ 时 4 根，$r>9$ 时 8 根。",
+      "level3_solution": "置 $u=\\sin^2x$，$0<u<1$。通分有 $F-9=\\frac{(1-3u)^2}{u(1-u)}\\ge0$，等号仅在 $u=1/3$。所以 $r<9$ 无根，$r=9$ 只对应一个 $u$。若 $r>9$，联立得 $r u^2+(3-r)u+1=0$。此二次式在 $u=0,1$ 的值分别为 1 和 4，均正，在 $u=1/3$ 的值为 $2-2r/9<0$。故在 $(0,1/3)$ 与 $(1/3,1)$ 各恰有一根。对每个 $u\\in(0,1)$，水平高度 $\\pm\\sqrt u$ 在单位圆上各有两个点，故恰有四个允许的角。不同 $u$ 的角互不重合，得三种根数。",
+      "level1_hint": "令 $u=\\sin^2x$，它落在开区间 $(0,1)$。",
+      "level2_hint": "求 $u$ 的可行根数后，一个 $u$ 在单位圆上对应几个角？",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "同角平方、乘积和高次对称式"
+      ],
+      "related_ids": [
+        "h05",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "source_inventory": {
+    "books": {
+      "handout": {
+        "first_page": 56,
+        "last_page": 73,
+        "pages": [
+          {
+            "page": 56,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "章间分隔页"
+            ],
+            "description": "第十七章之前的深色分隔页，无正文、题目或图表。"
+          },
+          {
+            "page": 57,
+            "question_ids": [],
+            "content_ids": [
+              "chapter057"
+            ],
+            "kinds": [
+              "章扉"
+            ],
+            "description": "第十七章　三角函数篇章。"
+          },
+          {
+            "page": 58,
+            "question_ids": [],
+            "content_ids": [
+              "map058"
+            ],
+            "kinds": [
+              "知识互联网"
+            ],
+            "description": "三角函数 · 知识互联网。"
+          },
+          {
+            "page": 59,
+            "question_ids": [],
+            "content_ids": [
+              "guide059a",
+              "guide059b"
+            ],
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "板块一 · 一、角的定义。二、三角函数。"
+          },
+          {
+            "page": 60,
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": [
+              "guide060"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "三、特殊角的三角函数；四、同角关系。同页收录经典例题及对应图。"
+          },
+          {
+            "page": 61,
+            "question_ids": [
+              "h02",
+              "h03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 62,
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 63,
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 64,
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": [
+              "guide064"
+            ],
+            "kinds": [
+              "知识导航",
+              "例题"
+            ],
+            "description": "板块二 · 三角函数之间的关系。同页收录经典例题及对应图。"
+          },
+          {
+            "page": 65,
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 66,
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "例题"
+            ],
+            "description": "原书经典例题，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 67,
+            "question_ids": [
+              "h09",
+              "h10",
+              "h11"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 68,
+            "question_ids": [
+              "h12",
+              "h13"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 69,
+            "question_ids": [
+              "h14",
+              "h15",
+              "h16"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 70,
+            "question_ids": [
+              "h17",
+              "h18"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书思维拓展，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 71,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "留白"
+            ],
+            "description": "本页仅有第 5 讲页脚，正文留白。"
+          },
+          {
+            "page": 72,
+            "question_ids": [],
+            "content_ids": [
+              "reading-h072"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "纳什均衡。"
+          },
+          {
+            "page": 73,
+            "question_ids": [],
+            "content_ids": [],
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "学习笔记留白，无原题。"
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 43,
+        "last_page": 53,
+        "pages": [
+          {
+            "page": 43,
+            "question_ids": [],
+            "content_ids": [
+              "cover043"
+            ],
+            "kinds": [
+              "讲次封面"
+            ],
+            "description": "练习册第 5 讲。"
+          },
+          {
+            "page": 44,
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 45,
+            "question_ids": [
+              "w02",
+              "w03"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 46,
+            "question_ids": [
+              "w04",
+              "w05"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 47,
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 48,
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "习题"
+            ],
+            "description": "原书复习巩固，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 49,
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 50,
+            "question_ids": [
+              "w12",
+              "w13",
+              "w14"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 51,
+            "question_ids": [
+              "w15",
+              "w16",
+              "w17"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 52,
+            "question_ids": [
+              "w18"
+            ],
+            "content_ids": [],
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书补充练习，含对应题干、小问、选项及配图。"
+          },
+          {
+            "page": 53,
+            "question_ids": [],
+            "content_ids": [
+              "reading-w053"
+            ],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "创造力的价值。"
+          }
+        ]
+      }
+    },
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "PDF 60–66",
+        "count": 8,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "PDF 67–70",
+        "count": 10,
+        "question_ids": [
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17",
+          "h18"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 44–45",
+        "tier": "L1",
+        "count": 2,
+        "question_ids": [
+          "w01",
+          "w02"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "PDF 45–48",
+        "tier": "L2",
+        "count": 7,
+        "question_ids": [
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 49–49",
+        "tier": "L2",
+        "count": 2,
+        "question_ids": [
+          "w10",
+          "w11"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "PDF 49–52",
+        "tier": "L3",
+        "count": 7,
+        "question_ids": [
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18"
+        ]
+      }
+    ]
+  }
+}

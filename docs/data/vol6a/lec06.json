@@ -1,0 +1,1716 @@
+{
+  "id": "lec06",
+  "title": "利用三角函数解几何题",
+  "handout_summary": [
+    {
+      "title": "直角三角形边角",
+      "content": "确定斜边与角的对、邻边，使用勾股定理和锐角的正弦、余弦或正切，结合余角还原所求。"
+    },
+    {
+      "title": "正弦定理",
+      "content": "各边与其对角正弦之比相同，等于外接圆的直径。反求角时检查互补双值。"
+    },
+    {
+      "title": "余弦定理",
+      "content": "使用两边平方和减两边乘积的两倍再乘夹角余弦。由最长边所对角判断三角形类型。"
+    },
+    {
+      "title": "三角形面积",
+      "content": "可用底乘高的一半、两边乘夹角正弦的一半或半周长乘内切半径；选与已知量匹配的一式。"
+    },
+    {
+      "title": "角度转换与三角恒等式",
+      "content": "先明确角度范围，选择合适的和差或倍角关系，约去的三角函数必须非零。"
+    },
+    {
+      "title": "三边条件与取值",
+      "content": "核对边长为正、严格三边关系以及角所在的范围。代回候选并分别检查端点。"
+    },
+    {
+      "title": "投影与中线",
+      "content": "用有向投影处理垂足在延长线的情形；斯台沃特定理可用两个相邻三角形的余弦式消项。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "overview74",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网",
+      "blocks": [
+        {
+          "page": 74,
+          "image_path": "./assets/images/vol6a/lec06/overview74.webp",
+          "caption": "知识互联网"
+        },
+        {
+          "page": 74,
+          "text": "利用三角函数解几何题 → 解直角三角形；正弦定理和余弦定理。"
+        }
+      ]
+    },
+    {
+      "id": "guide75",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 解直角三角形",
+      "blocks": [
+        {
+          "page": 75,
+          "image_path": "./assets/images/vol6a/lec06/guide75.webp",
+          "caption": "板块一 · 解直角三角形"
+        },
+        {
+          "page": 75,
+          "text": "一、解直角三角形的概念\n直角以外共有三个边长和两个锐角五个元素。用直角以外的已知元素求未知元素，就是解直角三角形。\n二、直角三角形的边角关系\n在 $\\mathrm{Rt}\\triangle ABC$ 中，令 $C=90^\\circ$，边 $a,b,c$ 对应角 $A,B,C$。有 $a^2+b^2=c^2$，$A+B=90^\\circ$，以及 $\\sin A=a/c,\\cos A=b/c,\\tan A=a/b$。\n三、基本类型（按原书表格四行）\n1．已知斜边 $c$ 与锐角 $A$：$B=90^\\circ-A,a=c\\sin A,b=c\\cos A$。\n2．已知直角边 $a$ 与锐角 $A$：$B=90^\\circ-A,b=a/\\tan A,c=a/\\sin A$。\n3．已知直角边 $a,b$：$c=\\sqrt{a^2+b^2}$，从 $\\tan A=a/b$ 求 $A$，再取余角 $B$。\n4．已知斜边 $c$ 和直角边 $a$：$b=\\sqrt{c^2-a^2}$，从 $\\sin A=a/c$ 求 $A$，再取余角 $B$。\n四、利用三角函数求三角形面积\n在一般三角形中，$S_{\\triangle ABC}=\\frac12ab\\sin C=\\frac12ac\\sin B=\\frac12bc\\sin A$。作 $CH\\perp AB$，则高 $CH=b\\sin A$，从而 $S_{\\triangle ABC}=AB\\cdot CH/2=bc\\sin A/2$。当垂足在边的延长线上，使用互补角有相同的正弦，面积公式仍成立。"
+        }
+      ]
+    },
+    {
+      "id": "guide79",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 正弦定理和余弦定理",
+      "blocks": [
+        {
+          "page": 79,
+          "image_path": "./assets/images/vol6a/lec06/guide79.webp",
+          "caption": "板块二 · 正弦定理和余弦定理"
+        },
+        {
+          "page": 79,
+          "text": "两条定理揭示了三角形边与角的数量关系。它们可以用来解斜三角形、判断形状，并求几何定值或最值。令 $a,b,c$ 是 $A,B,C$ 的对边，$R$ 为外接圆半径。\n一、正弦定理\n$a/\\sin A=b/\\sin B=c/\\sin C=2R$。\n证法一：在外接圆上取过 $B$ 的直径 $BP$，圆周角 $\\angle BPC$ 与 $\\angle BAC$ 对应同弦。由直角 $\\triangle BCP$ 得 $\\sin A=BC/(2R)$，轮换可证其余两比。\n证法二：从 $A$ 作高 $AD$，有 $c\\sin B=AD=b\\sin C$（$C$ 为钝角时用 $\\sin(180^\\circ-C)=\\sin C$），因此 $b/\\sin B=c/\\sin C$；同理 $a/\\sin A=c/\\sin C$。又由面积公式可得 $S_{\\triangle ABC}=abc/(4R)$。\n二、余弦定理\n由两边及夹角求第三边：$a^2=b^2+c^2-2bc\\cos A$，$b^2=a^2+c^2-2ac\\cos B$，$c^2=a^2+b^2-2ab\\cos C$。\n由三边求内角：$\\cos A=(b^2+c^2-a^2)/(2bc)$，$\\cos B=(a^2+c^2-b^2)/(2ac)$，$\\cos C=(a^2+b^2-c^2)/(2ab)$。\n证明：将 $AB$ 放在横轴上，$C$ 在横向、竖向的分量分别为 $b\\cos A,b\\sin A$。由距离公式，$a^2=(c-b\\cos A)^2+(b\\sin A)^2=b^2+c^2-2bc\\cos A$。\n若 $A$ 是最大角，则直角、锐角、钝角三角形分别对应 $a^2=b^2+c^2,a^2<b^2+c^2,a^2>b^2+c^2$。"
+        },
+        {
+          "page": 79,
+          "note": "编校说明：原书证法一写 $\\angle P=\\angle A$，同弦的两个圆周角在弦两侧时互补，此时改用两角正弦相等即可。若 $BC$ 本身就是直径，则 $A=90^\\circ$，结论直接成立。余弦定理证明中的 $b\\cos A$ 表示有向投影，钝角情形可以为负。"
+        }
+      ]
+    },
+    {
+      "id": "workbook54",
+      "book": "workbook",
+      "kind": "guide",
+      "title": "练习册本讲首页",
+      "blocks": [
+        {
+          "page": 54,
+          "image_path": "./assets/images/vol6a/lec06/workbook54.webp",
+          "caption": "练习册本讲首页"
+        },
+        {
+          "page": 54,
+          "text": "6　利用三角函数解几何题。"
+        }
+      ]
+    },
+    {
+      "id": "reading-h088",
+      "book": "handout",
+      "kind": "reading",
+      "title": "十三",
+      "blocks": [
+        {
+          "page": 88,
+          "text": "大家普遍认为 13 在西方是非常被人讨厌的数字，究其原因就是《最后的晚餐》中，第 13 个弟子——叛徒犹大出卖导师耶稣而遭受众人的唾弃。另外，还有北欧神话中第 13 位神仙——邪神洛基，同样不受人欢迎。还有《13 号星期五》这一系列影片，连拍 30 年，堪称是最长寿的系列恐怖电影之一，主角杀人狂杰森简直是两代人心中挥之不去的噩梦。因此，我们脑中就形成一个根深蒂固的概念：西方人极端讨厌 13。\n其实，这个观点并不准确。目前引领西方娱乐文化潮流的美国人，就对 13 这个数字相当着迷。我们可以拿出一张一美元钞票来看看。正面左半部是一个 13 层的金字塔，塔上方有两个单词（可以翻译为“上帝帮助了我们的事业”），共 13 个字母。而右边的那只老鹰，一边爪子握着 13 支利箭，另一边握着橄榄枝，枝上有 13 片叶子和 13 个果子。老鹰身上盾牌的条纹、头顶的星星、缎带上的字母（意味“合众为一”）数，都是 13。\n究其原因，由于美国最早是由 13 块殖民地开始起家的，大有清太祖 13 副铠甲起兵之势。所以，说西方人讨厌 13 并不准确，至少美国人提起这个数字还是挺骄傲的。\n在欧洲，最讨厌十三的是英国人和荷兰人，他们甚至都不用带有 13 的门牌号。对于其他欧洲国家，占卜中出现 13 意味着好运。他们的神话中有 13 眼天泉、13 座天门、信奉上帝的人希望得到 13 种神药等等。另外，基督教的源头以色列也不是在所有时候都讨厌十三，因为以色列曾经分为十三个部落，救世主也是在 13 日降临的。所以我们只能说，西方人只是在某些情况下讨厌 13。除了英国和荷兰这俩个比较严肃的国家的人之外，其他国际友人还是对此很包容的。\n在东方，13 一直是很吉利的数字，佛教中认为 13 是大吉大利的象征，因此宝塔都是 13 层（佛教十三宗）。《周易》中也认为 13 是个好数字。数字本身固然不会带来多大幸运，然而，13 号产生厄运也只是人们主观认为的谣言。虽然历史上很多不幸事件都是在 13 号星期五发生的，但是这只是随机抽取的概率问题，经过统计可以发现，其他日子发生坏事的概率也基本相同。"
+        },
+        {
+          "page": 88,
+          "image_path": "./assets/images/vol6a/lec06/reading-h088.webp",
+          "caption": "十三"
+        },
+        {
+          "page": 88,
+          "note": "编校说明：原文以民俗说法和例子介绍数字 13；文中对国家、宗教或人群的概括不宜据此当作普遍事实。要比较日期与事件发生率，须先说明事件定义、统计区间和各类日期的总天数。"
+        }
+      ]
+    },
+    {
+      "id": "reading-w060",
+      "book": "workbook",
+      "kind": "reading",
+      "title": "因地制宜",
+      "blocks": [
+        {
+          "page": 60,
+          "text": "日本有一支探险队，历尽千辛万苦来到南极。在队长的指挥下，大家齐心协力把一根根铁管连接起，准备铺设一条输油管道，然后把船上的汽油输到基地。\n眼看管道就要接通了，这时，大家突然发现输油管不够！\n于是队员们四处寻找，可他们翻遍基地每个角落，都找不到一根管子。看着尚未接完的管道，大家不知所措。这时，有个聪明的队员突然灵机一动：“为什么我们不可以用冰来做管子呢？”\n只见他从基地仓库里翻出很多医用绷带，然后把它们缠绕在一根铁管上，用水淋湿。待水微微结冰时，他把绷带“冰管”轻轻地从铁管上抽出来，然后再浇上些水。不久，一根绷带加冰做的管道就出现了。\n队员们如法炮制，最终成功地解决了这个难题。成功实现了汽油的运输。\n因地制宜会让许多事物有意想不到的用途。因为，对于创新来说，方法就是新的世界，最重要的不是知识，而是思路。"
+        },
+        {
+          "page": 60,
+          "image_path": "./assets/images/vol6a/lec06/reading-w060.webp",
+          "caption": "因地制宜"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "76–83",
+        "count": 10,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09",
+          "h10"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "84–86",
+        "count": 8,
+        "question_ids": [
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17",
+          "h18"
+        ],
+        "tier": "L3"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "55–57",
+        "count": 6,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06"
+        ],
+        "tier": "L2"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "58–59",
+        "count": 6,
+        "question_ids": [
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12"
+        ],
+        "tier": "L3"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 74,
+        "last_page": 89,
+        "pages": [
+          {
+            "page": 74,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲知识互联网。",
+            "question_ids": [],
+            "content_ids": [
+              "overview74"
+            ]
+          },
+          {
+            "page": 75,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "直角三角形的五元素、边角关系、四行解法表与面积证明。",
+            "question_ids": [],
+            "content_ids": [
+              "guide75"
+            ]
+          },
+          {
+            "page": 76,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 1 的五个小问。",
+            "question_ids": [
+              "h01"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 77,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 2 的三个小问及两幅配图。",
+            "question_ids": [
+              "h02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 78,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 3 和角关系及三角板面积，原图 1、2。",
+            "question_ids": [
+              "h03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 79,
+            "kinds": [
+              "知识导航"
+            ],
+            "description": "正弦、余弦定理及证明与三角形类型。",
+            "question_ids": [],
+            "content_ids": [
+              "guide79"
+            ]
+          },
+          {
+            "page": 80,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 4、5。",
+            "question_ids": [
+              "h04",
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 81,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 6、7。",
+            "question_ids": [
+              "h06",
+              "h07"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 82,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 8、9。",
+            "question_ids": [
+              "h08",
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 83,
+            "kinds": [
+              "例题"
+            ],
+            "description": "例 10 斯台沃特定理及原图。",
+            "question_ids": [
+              "h10"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 84,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 1、2。",
+            "question_ids": [
+              "h11",
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 85,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 3–5。",
+            "question_ids": [
+              "h13",
+              "h14",
+              "h15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 86,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "拓展 6–8。",
+            "question_ids": [
+              "h16",
+              "h17",
+              "h18"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 87,
+            "kinds": [
+              "空白"
+            ],
+            "description": "只有印刷页脚，无题或正文。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 88,
+            "question_ids": [],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "十三。",
+            "content_ids": [
+              "reading-h088"
+            ]
+          },
+          {
+            "page": 89,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "本讲之后的学习笔记页，无题或正文；原书页脚已印下一讲。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 54,
+        "last_page": 60,
+        "pages": [
+          {
+            "page": 54,
+            "kinds": [
+              "篇章首页"
+            ],
+            "description": "本讲标题。",
+            "question_ids": [],
+            "content_ids": [
+              "workbook54"
+            ]
+          },
+          {
+            "page": 55,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固。",
+            "question_ids": [
+              "w01",
+              "w02"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 56,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固。",
+            "question_ids": [
+              "w03",
+              "w04"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 57,
+            "kinds": [
+              "习题"
+            ],
+            "description": "复习巩固。",
+            "question_ids": [
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 58,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习。",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 59,
+            "kinds": [
+              "习题"
+            ],
+            "description": "补充练习。",
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 60,
+            "question_ids": [],
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "因地制宜。",
+            "content_ids": [
+              "reading-w060"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "直角三角形的两个投影",
+      "motivation": "给出直角边或斜边时，通过勾股与边角比互相转换。",
+      "derivation": "先定位斜边 $c$，求出其余边。对锐角 $A$，按相对位置得到 $\\sin A=a/c,\\cos A=b/c$。",
+      "example": "若 $a=3,b=4$，则 $c=5,\\cos A=4/5$。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "都有夹角时怎样求第三边",
+      "motivation": "已知两边及其夹角，不能用任意另一个角代入。",
+      "derivation": "当夹角 $C=60^\\circ$ 时，$c^2=a^2+b^2-ab$。开平方得到为正的第三边。",
+      "example": "若 $a=3,b=5$，则 $c=\\sqrt{19}$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "id": "ext03",
+      "title": "指定钝角的边长范围",
+      "motivation": "两边已知、指定其夹角是钝角时，求对边的严格范围。",
+      "derivation": "对角 $C>90^\\circ$ 等价于 $c^2>a^2+b^2$；还须满足 $\\lvert a-b\\rvert<c<a+b$。因为 $\\sqrt{a^2+b^2}>\\lvert a-b\\rvert$，得到 $\\sqrt{a^2+b^2}<c<a+b$。",
+      "example": "两条邻边为 $3,4$ 时，钝角对边长度为 $5<c<7$。",
+      "practice_ids": [
+        "e31",
+        "e32",
+        "e33"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 直角三角形的五种已知量组合",
+      "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$a,b,c$ 为相应角的对边。\n（1）已知：$a=1,c=\\sqrt2$，求 $\\angle A,\\angle B,b$。\n（2）已知：$a=\\sqrt3,b=1$，求 $\\angle A,\\angle B,c$。\n（3）已知：$\\sin A=\\frac23,c=6$，求 $a,b$。\n（4）已知：$\\tan B=\\frac32,b=3$，求 $a,c$。\n（5）已知：$\\angle A=60^\\circ,S_{\\triangle ABC}=12\\sqrt3$，求 $a,b,c$ 及 $\\angle B$。",
+      "answer": "（1）$A=45^\\circ,B=45^\\circ,b=1$。（2）$A=60^\\circ,B=30^\\circ,c=2$。\n（3）$a=4,b=2\\sqrt5$。（4）$a=2,c=\\sqrt{13}$。（5）$a=6\\sqrt2,b=2\\sqrt6,c=4\\sqrt6,B=30^\\circ$。",
+      "level1_hint": "先写清 $a,b,c$ 各在哪一个角的对面。",
+      "level2_hint": "角与角互余，两直角边和斜边之间可反复使用勾股关系。",
+      "level3_solution": "（1）$b=\\sqrt{c^2-a^2}=1$，两直角边相等，所以 $A=B=45^\\circ$。\n（2）$\\tan A=a/b=\\sqrt3$，$A$ 是锐角，故 $A=60^\\circ,B=30^\\circ$；$c=\\sqrt{a^2+b^2}=2$。\n（3）$a=c\\sin A=4$，再用勾股得 $b=\\sqrt{36-16}=2\\sqrt5$。\n（4）$\\tan B=b/a$，故 $a=3/(3/2)=2$，再得 $c=\\sqrt{2^2+3^2}=\\sqrt{13}$。\n（5）$B=30^\\circ$。因为 $\\tan60^\\circ=a/b=\\sqrt3$，由面积 $ab/2=12\\sqrt3$ 得 $b^2=24$，取正根 $b=2\\sqrt6$。于是 $a=\\sqrt3b=6\\sqrt2$，$c=2b=4\\sqrt6$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形边角",
+        "三角形面积"
+      ],
+      "related_ids": [
+        "w07",
+        "w01",
+        "w02",
+        "w05"
+      ],
+      "source_ref": "讲义 · 例 1 · 印刷第 73 页（PDF 第 76 页）",
+      "image_path": "./assets/images/vol6a/lec06/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 辅助垂线的两支与四边形投影",
+      "stem": "（1）已知：如图，$\\triangle ABC$ 中，$\\angle B=45^\\circ,AB=\\frac{5\\sqrt6}{2}$，$D$ 是 $BC$ 上一点，$AD=5,CD=3$，求 $\\angle ADC$ 的度数及 $AC$ 的长。\n（2）已知：在 $\\triangle ABC$ 中，$\\angle B$ 为锐角，$\\sin B=\\frac45,AB=15,AC=13$，求 $BC$ 的长。\n（3）如图，在四边形 $ABCD$ 中，$AB=2\\sqrt2,CD=4\\sqrt3,AD=8-2\\sqrt3,\\angle A=135^\\circ,\\angle D=120^\\circ$，求 $BC$。",
+      "answer": "（1）按原图 $60^\\circ,\\sqrt{19}$；仅按文字另有 $120^\\circ,7$。\n（2）$BC=4$ 或 $14$。（3）$BC=2\\sqrt{29}$。",
+      "level1_hint": "作一条到已知底边的垂线，画出可能的两种点序。",
+      "level2_hint": "第三问将 $AD$ 放到横轴上，将长度分成横、纵投影。",
+      "level3_solution": "（1）设 $H$ 为 $A$ 到 $BC$ 的垂足。因 $\\angle B=45^\\circ$，$BH=AH=AB/\\sqrt2=5\\sqrt3/2$。由 $AD=5$ 得 $DH=\\sqrt{25-75/4}=5/2$。按图 $B,D,H,C$ 依次共线，且 $CH=CD-DH=1/2$。所以 $\\sin\\angle ADC=AH/AD=\\sqrt3/2$，该角为锐角 $60^\\circ$；$AC=\\sqrt{AH^2+CH^2}=\\sqrt{19}$。\n编校说明：原文字未指定 $D$ 在垂足哪侧。如果 $D$ 位于 $H$ 右侧，仍能保持 $D$ 在线段 $BC$ 内；此时 $\\angle ADC=120^\\circ,CH=11/2,AC=7$。两种都符合文字，原图取前一种。\n（2）设 $H$ 为 $A$ 在直线 $BC$ 上的垂足。由 $B$ 为锐角得 $\\cos B=3/5$，故 $AH=12,BH=9$。又 $CH=\\sqrt{13^2-12^2}=5$。点 $C$ 可在 $H$ 两侧，因 $9>5$，两种都在 $B$ 的同一正向射线上，得到 $BC=9-5=4$ 或 $9+5=14$。\n（3）令 $A=(0,0),D=(8-2\\sqrt3,0)$，按图 $B,C$ 在横轴下方。由 $AB$ 与横轴正向夹角 $135^\\circ$，得 $B=(-2,-2)$。$DC$ 与横轴正向夹角 $60^\\circ$，得 $C=(8-2\\sqrt3+4\\sqrt3\\cos60^\\circ,-4\\sqrt3\\sin60^\\circ)=(8,-6)$。所以 $BC=\\sqrt{10^2+4^2}=2\\sqrt{29}$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形边角",
+        "投影与中线",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "v02",
+        "w01",
+        "w07",
+        "c02"
+      ],
+      "source_ref": "讲义 · 例 2 · 印刷第 74 页（PDF 第 77 页）",
+      "image_path": "./assets/images/vol6a/lec06/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 用三角形证明和角公式并求面积",
+      "stem": "（1）当 $0^\\circ<\\alpha<60^\\circ$ 时，下列关系式中有且仅有一个正确。A．$2\\sin(\\alpha+30^\\circ)=\\sin\\alpha+\\sqrt3$；B．$2\\sin(\\alpha+30^\\circ)=2\\sin\\alpha+\\sqrt3$；C．$2\\sin(\\alpha+30^\\circ)=\\sqrt3\\sin\\alpha+\\cos\\alpha$。正确的选项是 ______。\n（2）如图 1，$\\triangle ABC$ 中，$AC=1,\\angle B=30^\\circ,\\angle A=\\alpha$，请利用此图证明（1）中的结论。\n（3）两块分别含 $45^\\circ$ 和 $30^\\circ$ 的直角三角板如图 2 方式放置在同一平面内，$BD=8\\sqrt2$，求 $S_{\\triangle ADC}$。图中 $BD$ 为两板共用斜边，$CD$ 是含 $30^\\circ$ 三角板的短直角边。",
+      "answer": "（1）C。（2）$2\\sin(\\alpha+30^\\circ)=\\sqrt3\\sin\\alpha+\\cos\\alpha$。（3）$8(\\sqrt3+1)$。",
+      "level1_hint": "图 1 先把 $AB$ 联系到点 $A$ 离 $BC$ 的高度。",
+      "level2_hint": "图 2 在共用斜边两侧的角相加得到三角形所需的夹角。",
+      "level3_solution": "（1）正弦加法公式给 $2\\sin(\\alpha+30^\\circ)=\\sqrt3\\sin\\alpha+\\cos\\alpha$，即 C。它减去 A 的右端是 $(\\sqrt3-1)\\sin\\alpha+\\cos\\alpha-\\sqrt3<0$，因为 $\\sin\\alpha,\\cos\\alpha<1$；B 的右端比 A 还大，故 A、B 都错误。\n（2）把 $BC$ 作为水平线，点 $A$ 到它的高为 $AB\\sin30^\\circ=AB/2$，也为 $AC\\sin\\angle ACB=\\sin(\\alpha+30^\\circ)$。从 $C$ 向 $AB$ 作垂足 $H$，由于 $A,B$ 都为锐角，$H$ 在线段 $AB$ 上。直角 $\\triangle AHC$ 给 $AH=\\cos\\alpha,CH=\\sin\\alpha$；直角 $\\triangle BHC$ 给 $BH=CH/\\tan30^\\circ=\\sqrt3\\sin\\alpha$。因此 $2\\sin(\\alpha+30^\\circ)=AB=AH+BH=\\cos\\alpha+\\sqrt3\\sin\\alpha$。\n（3）$AD=BD/\\sqrt2=8$，$CD=BD/2=4\\sqrt2$。由图两块板在 $BD$ 两侧，$\\angle ADC=45^\\circ+60^\\circ=105^\\circ$。先用（1）的正弦公式在 $\\alpha=45^\\circ$ 时得到 $\\sin75^\\circ=\\sqrt2(\\sqrt3+1)/4$，再用 $\\sin105^\\circ=\\sin75^\\circ$。面积为 $\\frac12\\cdot8\\cdot4\\sqrt2\\sin105^\\circ=8(\\sqrt3+1)$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "角度转换与三角恒等式",
+        "直角三角形边角",
+        "三角形面积"
+      ],
+      "related_ids": [
+        "w02",
+        "w07",
+        "w01",
+        "w03"
+      ],
+      "source_ref": "讲义 · 例 3 · 印刷第 75 页（PDF 第 78 页）",
+      "image_path": "./assets/images/vol6a/lec06/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 正弦双值筛选与两次余弦运算",
+      "stem": "（1）在 $\\triangle ABC$ 中，$\\sin A=\\frac23,BC=6,AB=4.5$，那么 $\\angle C=$ ______。\n（2）在 $\\triangle ABC$ 中，$\\angle A=60^\\circ,AB=4,AC=6,BC=$ ______。\n（3）在 $\\triangle ABC$ 中，$a,b,c$ 分别是 $\\angle A,\\angle B,\\angle C$ 的对边，且 $b^2+c^2-a^2=bc$，求 $\\angle A$ 的大小。",
+      "answer": "（1）$30^\\circ$。（2）$2\\sqrt7$。（3）$60^\\circ$。",
+      "level1_hint": "正弦相同的内角可能互补。",
+      "level2_hint": "余弦定理中使用已知两边的夹角。",
+      "level3_solution": "（1）由正弦定理 $\\sin C=(AB/BC)\\sin A=(4.5/6)(2/3)=1/2$，候选为 $30^\\circ,150^\\circ$。又 $BC>AB$，故 $A>C$；若 $C=150^\\circ$，则 $A+C>180^\\circ$，不可能。因此 $C=30^\\circ$。\n（2）由余弦定理 $BC^2=4^2+6^2-2\\cdot4\\cdot6\\cos60^\\circ=28$，边长取正根 $2\\sqrt7$。\n（3）$\\cos A=(b^2+c^2-a^2)/(2bc)=1/2$。余弦在 $(0^\\circ,180^\\circ)$ 内一一对应，因此 $A=60^\\circ$。",
+      "tier": "L1",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w04",
+        "w05",
+        "w06",
+        "e31"
+      ],
+      "source_ref": "讲义 · 例 4 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol6a/lec06/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 两段有向投影的和",
+      "stem": "在 $\\triangle ABC$ 中，求证：$a=b\\cos C+c\\cos B,b=a\\cos C+c\\cos A,c=a\\cos B+b\\cos A$。",
+      "answer": "$a=b\\cos C+c\\cos B$，$b=a\\cos C+c\\cos A$，$c=a\\cos B+b\\cos A$。",
+      "level1_hint": "先将待求的边摆在一条水平线上。",
+      "level2_hint": "若出现钝角，投影可以是负数。",
+      "level3_solution": "记 $a=BC,b=CA,c=AB$。以 $BC$ 的正向为横轴，设 $B=(0,0),C=(a,0),A=(u,v)$。向量 $\\overrightarrow{BA}$ 在 $BC$ 正方向的投影为 $u=c\\cos B$；从 $C$ 沿 $CB$ 正方向看，$\\overrightarrow{CA}$ 的投影为 $a-u=b\\cos C$。两式相加得到 $a=b\\cos C+c\\cos B$，即使某个垂足落在线段外也成立，因为相应投影可为负。轮换 $A,B,C$ 得后两式。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "投影与中线",
+        "余弦定理"
+      ],
+      "related_ids": [
+        "c02",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "讲义 · 例 5 · 印刷第 77 页（PDF 第 80 页）",
+      "image_path": "./assets/images/vol6a/lec06/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 已知夹角和边比求边比与余切和",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A,\\angle B,\\angle C$ 所对的边分别为 $a,b,c$，且 $\\angle A=60^\\circ,c=3b$，求：\n（1）$\\frac ac$ 的值。\n（2）$\\cot B+\\cot C$ 的值。",
+      "answer": "（1）$\\frac{\\sqrt7}{3}$。（2）$\\frac{14\\sqrt3}{9}$。",
+      "level1_hint": "先用余弦定理把三条边写成同一尺度。",
+      "level2_hint": "余切相加通分后，分子可以用和角正弦表示。",
+      "level3_solution": "（1）由余弦定理 $a^2=b^2+(3b)^2-2b\\cdot3b\\cos60^\\circ=7b^2$，正边长 $a=\\sqrt7b$，故 $a/c=\\sqrt7/3$。\n（2）通分得到 $\\cot B+\\cot C=\\sin(B+C)/(\\sin B\\sin C)=\\sin A/(\\sin B\\sin C)$。正弦定理给 $\\sin B=b\\sin A/a,\\sin C=c\\sin A/a$，所以余切和为 $a^2/(bc\\sin A)=7b^2/(3b^2\\cdot\\sqrt3/2)=14\\sqrt3/9$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦定理",
+        "正弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 6 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol6a/lec06/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 按最长边分类求钝角三角形",
+      "stem": "若钝角三角形的三边分别为 $\\sqrt3,2,x$，试求 $x$ 的取值范围。",
+      "answer": "$x\\in(2-\\sqrt3,1)\\cup(\\sqrt7,2+\\sqrt3)$。",
+      "level1_hint": "先判断哪个角有可能是钝角。",
+      "level2_hint": "依据最长边分别比较它的平方和其余两边平方之和。",
+      "level3_solution": "严格三边关系给 $2-\\sqrt3<x<2+\\sqrt3$。若 $x\\le2$，最长边是 $2$，钝角条件为 $2^2>3+x^2$，即 $x<1$。若 $x>2$，最长边改为 $x$，条件为 $x^2>3+2^2$，即 $x>\\sqrt7$。将两支范围分别与三边关系取交集。等于 $1$ 或 $\\sqrt7$ 时为直角，区间最外端退化为直线，均不取。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w06",
+        "e31",
+        "e32",
+        "w08"
+      ],
+      "source_ref": "讲义 · 例 7 · 印刷第 78 页（PDF 第 81 页）",
+      "image_path": "./assets/images/vol6a/lec06/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 从正弦比转成相邻边的比值",
+      "stem": "在 $\\triangle ABC$ 中，$\\sin A:\\sin B=\\sqrt2:1$，且 $c^2=b^2+\\sqrt2bc$，求 $\\angle ABC$ 的度数。",
+      "answer": "$30^\\circ$。",
+      "level1_hint": "先把正弦比换成对边比。",
+      "level2_hint": "由已知关系化出边比与倒数的差，再求它们的和。",
+      "level3_solution": "正弦定理给 $a=\\sqrt2b$。设 $t=c/b>0$，题式为 $t-1/t=\\sqrt2$，所以 $t+1/t=\\sqrt{2+4}=\\sqrt6$，这里取正根。余弦定理给 $\\cos B=(a^2+c^2-b^2)/(2ac)=(t+1/t)/(2\\sqrt2)=\\sqrt3/2$。内角 $B$ 由其余弦唯一确定，故 $B=30^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "w03",
+        "w04",
+        "w05",
+        "w02"
+      ],
+      "source_ref": "讲义 · 例 8 · 印刷第 79 页（PDF 第 82 页）",
+      "image_path": "./assets/images/vol6a/lec06/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 相等的布罗卡角与正弦倒数和",
+      "stem": "$P$ 为在 $\\triangle ABC$ 内的一点，且 $\\angle PAB=\\angle PBC=\\angle PCA=\\alpha$，求证：$\\frac1{\\sin^2\\alpha}=\\frac1{\\sin^2 A}+\\frac1{\\sin^2 B}+\\frac1{\\sin^2 C}$。",
+      "answer": "$\\csc^2\\alpha=\\csc^2 A+\\csc^2 B+\\csc^2 C$。",
+      "level1_hint": "分别在以 $P$ 为顶点的三个小三角形内写正弦定理。",
+      "level2_hint": "消去三条内部线段以后，用乘积的单调性确定余切和。",
+      "level3_solution": "对 $\\triangle ABP,\\triangle BCP,\\triangle CAP$ 连续用正弦定理，再将 $AP/BP,BP/CP,CP/AP$ 相乘，得到 $\\sin(A-\\alpha)\\sin(B-\\alpha)\\sin(C-\\alpha)=\\sin^3\\alpha$。令 $t=\\cot\\alpha$，除以正数 $\\sin^3\\alpha$ 后，左边三个因子依次为 $t\\sin A-\\cos A,t\\sin B-\\cos B,t\\sin C-\\cos C$，均为正。令 $s=\\cot A+\\cot B+\\cot C$，代 $s$ 时第一个因子为 $\\sin A(\\cot B+\\cot C)=\\sin^2 A/(\\sin B\\sin C)$，其余两个轮换可得，三个因子乘积也为 $1$。因为各因子在其同为正数的公共区间随参数严格递增，乘积也严格递增，故 $t=s$。又由 $A+B+C=180^\\circ$ 和余切和角关系，$\\cot A\\cot B+\\cot B\\cot C+\\cot C\\cot A=1$。因此 $1+\\cot^2\\alpha=3+\\cot^2 A+\\cot^2 B+\\cot^2 C$，利用 $\\csc^2 X=1+\\cot^2 X$ 即得原式。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "讲义 · 例 9 · 印刷第 79 页（PDF 第 82 页）",
+      "image_path": "./assets/images/vol6a/lec06/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "例 10 · 斯台沃特定理及中线公式",
+      "stem": "斯台沃特（Stewart）定理。\n（1）证明：若 $D$ 是在 $\\triangle ABC$ 的边 $BC$ 上的一点，则 $AD^2\\cdot BC+BD\\cdot CD\\cdot BC=AB^2\\cdot CD+AC^2\\cdot BD$。\n（2）若 $\\triangle ABC$ 的内角 $\\angle A,\\angle B,\\angle C$ 所对的边的长度分别为 $a,b,c$，试用 $a,b,c$ 表示 $BC$ 边上的中线 $AD_0$ 的长。",
+      "answer": "（1）$AD^2BC+BD\\cdot CD\\cdot BC=AB^2CD+AC^2BD$。（2）$AD_0=\\frac12\\sqrt{2b^2+2c^2-a^2}$。",
+      "level1_hint": "在以 $D$ 为顶点的两个三角形中分别写余弦定理。",
+      "level2_hint": "相邻角互补，适当给两个等式加权能消去余弦。",
+      "level3_solution": "（1）若 $D=B$ 或 $D=C$，直接代入可验证等式。对内点，记 $m=BD,n=DC,d=AD,\\theta=\\angle ADB$。由余弦定理 $AB^2=d^2+m^2-2dm\\cos\\theta$，$AC^2=d^2+n^2+2dn\\cos\\theta$，因为 $\\angle ADB+\\angle ADC=180^\\circ$。两式分别乘 $n,m$ 后相加，含余弦的项抵消，得 $nAB^2+mAC^2=(m+n)d^2+mn(m+n)$，即所证。\n（2）代入 $m=n=a/2,d=AD_0$，有 $ad^2+a^3/4=a(b^2+c^2)/2$。约去正数 $a$ 得 $d^2=(2b^2+2c^2-a^2)/4$，取正根就是中线长。",
+      "tier": "L2",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦定理",
+        "投影与中线"
+      ],
+      "related_ids": [
+        "c02",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "讲义 · 例 10 · 印刷第 80 页（PDF 第 83 页）",
+      "image_path": "./assets/images/vol6a/lec06/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 1 · 等长斜段和垂段的直角投影",
+      "stem": "如图，在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle ACB=90^\\circ,\\sin B=\\frac35$，$D$ 是 $BC$ 上一点，$DE\\perp AB$，垂足为 $E$，$CD=DE,AC+CD=9$。求：\n（1）$BC$ 的长。\n（2）$CE$ 的长。",
+      "answer": "（1）$BC=8$。（2）$CE=\\frac{12\\sqrt5}{5}$。",
+      "level1_hint": "从 $B$ 看大、小两个直角三角形有共同的锐角。",
+      "level2_hint": "第二问的夹角与一个已知锐角的余角互补。",
+      "level3_solution": "（1）$\\sin B=3/5$ 给 $\\cos B=4/5,\\tan B=3/4$，因此 $AC=3BC/4$。在 $\\triangle BDE$ 中 $DE=BD\\sin B=3(BC-CD)/5$，与 $CD=DE$ 联立得 $CD=3BC/8$。故 $AC+CD=9BC/8=9$，得到 $BC=8,CD=3,DE=3$。\n（2）直角 $\\triangle BDE$ 有 $\\angle BDE=90^\\circ-B$。由于 $DB,DC$ 是反向射线，$\\angle CDE=90^\\circ+B$，余弦为 $-\\sin B=-3/5$。因此 $CE^2=3^2+3^2-2\\cdot3\\cdot3(-3/5)=144/5$，取正根得 $CE=12\\sqrt5/5$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "直角三角形边角",
+        "余弦定理",
+        "投影与中线"
+      ],
+      "related_ids": [
+        "w07",
+        "v02",
+        "c02",
+        "w08"
+      ],
+      "source_ref": "讲义 · 拓展 1 · 印刷第 81 页（PDF 第 84 页）",
+      "image_path": "./assets/images/vol6a/lec06/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 2 · 把正弦比例化为最大边余弦",
+      "stem": "在 $\\triangle ABC$ 中，若 $\\sin A:\\sin B:\\sin C=(\\sqrt3-1):(\\sqrt3+1):\\sqrt{10}$，求 $\\triangle ABC$ 中的最大内角。",
+      "answer": "$120^\\circ$。",
+      "level1_hint": "边长与对应内角的正弦成比例。",
+      "level2_hint": "先找最大边，再只对它所对的角使用余弦定理。",
+      "level3_solution": "正弦定理允许取三边 $a=\\sqrt3-1,b=\\sqrt3+1,c=\\sqrt{10}$，且三边确实满足 $a+b=2\\sqrt3>\\sqrt{10}$。最大的边是 $c$，因为 $c^2=10>b^2=4+2\\sqrt3>a^2$。又 $a^2+b^2=8,ab=2$，所以 $\\cos C=(8-10)/(2\\cdot2)=-1/2$，最大内角为 $120^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w08",
+        "w10",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 2 · 印刷第 81 页（PDF 第 84 页）",
+      "image_path": "./assets/images/vol6a/lec06/h12.webp"
+    },
+    {
+      "id": "h13",
+      "title": "拓展 3 · 六十度夹在两角之间与最大角",
+      "stem": "在 $\\triangle ABC$ 中，已知 $\\angle B=60^\\circ$，最大边与最小边的比为 $\\frac{\\sqrt3+1}{2}$，求 $\\triangle ABC$ 的最大角。",
+      "answer": "$75^\\circ$。",
+      "level1_hint": "固定一个角为六十度，另两个角的平均值也是六十度。",
+      "level2_hint": "边比确定两角正弦的比，再说明角差的唯一性。",
+      "level3_solution": "另两角和为 $120^\\circ$，而题给边比大于 $1$，所以它们不都等于 $60^\\circ$。设最大、最小角分别为 $60^\\circ+\\theta,60^\\circ-\\theta$，其中 $0^\\circ<\\theta<60^\\circ$。正弦定理给最大、最小边的比为 $\\sin(60^\\circ+\\theta)/\\sin(60^\\circ-\\theta)=(\\sqrt3+\\tan\\theta)/(\\sqrt3-\\tan\\theta)$。该式随 $\\tan\\theta$ 严格递增，且 $\\tan\\theta$ 在上述范围严格递增。试算 $\\theta=15^\\circ$ 时，比例为 $\\sin75^\\circ/\\sin45^\\circ=(\\sqrt3+1)/2$，满足题设。由唯一性，最大角是 $75^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "角度转换与三角恒等式",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w08",
+        "w09",
+        "w10",
+        "w11"
+      ],
+      "source_ref": "讲义 · 拓展 3 · 印刷第 82 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol6a/lec06/h13.webp"
+    },
+    {
+      "id": "h14",
+      "title": "拓展 4 · 调和平均数与中间角上界",
+      "stem": "已知 $\\triangle ABC$ 的三边长的倒数 $\\frac1a,\\frac1b,\\frac1c$ 成等差数列，求证：$\\angle B\\le60^\\circ$。",
+      "answer": "$\\angle B\\le60^\\circ$，等号仅在等边三角形中成立。",
+      "level1_hint": "把三个倒数的等差关系改写成关于 $b$ 的式子。",
+      "level2_hint": "将 $b^2$ 和 $a^2+c^2$ 都与 $ac$ 比较。",
+      "level3_solution": "等差条件给 $2/b=1/a+1/c$，从而 $b=2ac/(a+c)\\le\\sqrt{ac}$，等号当且仅当 $a=c$。因为 $a^2+c^2\\ge2ac$，所以 $\\cos B=(a^2+c^2-b^2)/(2ac)\\ge(2ac-ac)/(2ac)=1/2$。角 $B$ 在 $(0^\\circ,180^\\circ)$ 内，余弦递减，故 $B\\le60^\\circ$。同时取等要求 $a=c$，这时等差关系还给 $b=a=c$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w08",
+        "w10",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 4 · 印刷第 82 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol6a/lec06/h14.webp"
+    },
+    {
+      "id": "h15",
+      "title": "拓展 5 · 边乘角余弦转成二倍角",
+      "stem": "在 $\\triangle ABC$ 中，若 $a\\cos A+b\\cos B=c\\cos C$，试判断此三角形的形状。",
+      "answer": "直角三角形，直角可以是 $\\angle A$ 或 $\\angle B$。",
+      "level1_hint": "先把三条边都换成同一倍数的正弦。",
+      "level2_hint": "将两个二倍角的正弦和换成乘积，观察哪个因子能约去。",
+      "level3_solution": "令 $R$ 为外接圆半径。正弦定理给 $a=2R\\sin A,b=2R\\sin B,c=2R\\sin C$。代入并用二倍角公式可写成 $\\sin2A+\\sin2B=\\sin2C$。左边等于 $2\\sin(A+B)\\cos(A-B)=2\\sin C\\cos(A-B)$，约去正数 $2\\sin C$ 得 $\\cos(A-B)=\\cos C$。由 $\\lvert A-B\\rvert,C\\in[0^\\circ,180^\\circ)$，得 $\\lvert A-B\\rvert=C$。和 $A+B+C=180^\\circ$ 联立，若 $A\\ge B$ 则 $2A=180^\\circ$，反之 $2B=180^\\circ$。两种直角位置顺推均满足原等式。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "w02",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "source_ref": "讲义 · 拓展 5 · 印刷第 82 页（PDF 第 85 页）",
+      "image_path": "./assets/images/vol6a/lec06/h15.webp"
+    },
+    {
+      "id": "h16",
+      "title": "拓展 6 · 先由边长定六十度，再以正弦积定另外两角",
+      "stem": "在 $\\triangle ABC$ 中，已知 $(a+b+c)(a+b-c)=3ab,\\sin A\\sin B=\\frac34$，判断此三角形的形状。",
+      "answer": "等边三角形。",
+      "level1_hint": "先展开两个因子并对照余弦定理。",
+      "level2_hint": "角和确定以后，再用积化和式固定角差。",
+      "level3_solution": "第一式左边为 $(a+b)^2-c^2$。按余弦定理 $c^2=a^2+b^2-2ab\\cos C$，因此 $2ab(1+\\cos C)=3ab$。因 $a,b>0$，得 $\\cos C=1/2,C=60^\\circ$，故 $A+B=120^\\circ$。再由 $2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)$，得到 $3/2=\\cos(A-B)+1/2$，即 $A=B$。三角形三角均为 $60^\\circ$，所以等边。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "余弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "w03",
+        "w08",
+        "w10",
+        "w11"
+      ],
+      "source_ref": "讲义 · 拓展 6 · 印刷第 83 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol6a/lec06/h16.webp"
+    },
+    {
+      "id": "h17",
+      "title": "拓展 7 · 用面积把外接半径与内切半径连在一起",
+      "stem": "在 $\\triangle ABC$ 中，求证：$\\frac1{ab}+\\frac1{bc}+\\frac1{ca}=\\frac1{2Rr}$（$R,r$ 分别为 $\\triangle ABC$ 外接圆、内切圆半径）。",
+      "answer": "$\\frac1{ab}+\\frac1{bc}+\\frac1{ca}=\\frac1{2Rr}$。",
+      "level1_hint": "分别利用内心和外接圆表示同一个面积。",
+      "level2_hint": "左式先通分，分母变成三边的乘积。",
+      "level3_solution": "设半周长为 $s=(a+b+c)/2$，面积为 $S$。连接内心与三个顶点得到三个以 $r$ 为高的小三角形，因此 $S=rs$。另一方面 $S=bc\\sin A/2$，而正弦定理给 $\\sin A=a/(2R)$，故 $S=abc/(4R)$。于是 $(a+b+c)/(abc)=2s/(4Rrs)=1/(2Rr)$，左边通分前正是要求的三个倒数之和。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "三角形面积",
+        "正弦定理"
+      ],
+      "related_ids": [
+        "w05",
+        "w07",
+        "w09",
+        "w10"
+      ],
+      "source_ref": "讲义 · 拓展 7 · 印刷第 83 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol6a/lec06/h17.webp"
+    },
+    {
+      "id": "h18",
+      "title": "拓展 8 · 连续整数三边与二倍角",
+      "stem": "在 $\\triangle ABC$ 中，已知最大内角 $A$ 是最小内角 $C$ 的二倍，且三边长 $a,b,c$ 是三个连续自然数，求各边的长。",
+      "answer": "$a=6,b=5,c=4$。",
+      "level1_hint": "用最短边表示其余两个连续整数边。",
+      "level2_hint": "把二倍角的正弦和最小角的余弦分别换成三边。",
+      "level3_solution": "大角对大边，故 $a=c+2,b=c+1$，且三边为正。正弦定理与 $A=2C$ 给 $a/c=\\sin2C/\\sin C=2\\cos C$。代入余弦公式 $2\\cos C=(a^2+b^2-c^2)/(ab)$，得 $a^2(b-c)=c(b^2-c^2)$。因 $b-c=1>0$，约去得到 $a^2=c(b+c)$。代入连续整数关系，得 $(c+2)^2=c(2c+1)$，解得 $c=4$ 或 $-1$，仅 $4$ 合法。此时三边满足严格三边关系，$\\cos C=3/4,\\cos A=1/8=\\cos2C$，并且 $C<90^\\circ$，故确有 $A=2C$。",
+      "tier": "L3",
+      "origin_tag": "讲义原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理",
+        "角度转换与三角恒等式",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w08",
+        "w10",
+        "w11",
+        "w12"
+      ],
+      "source_ref": "讲义 · 拓展 8 · 印刷第 83 页（PDF 第 86 页）",
+      "image_path": "./assets/images/vol6a/lec06/h18.webp"
+    },
+    {
+      "id": "w01",
+      "title": "复习巩固 · 习题 1 · 缺失的直角边条件与勾股关系",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle B=90^\\circ,\\ BA,CD=4\\sqrt6,\\angle BDC=45^\\circ$，求 $AC$。",
+      "answer": "若原意为 $BA=CD=4\\sqrt6$，则 $AC=12$；按印出的条件不能唯一确定。",
+      "level1_hint": "先用标出的四十五度求 $BC$。",
+      "level2_hint": "辨别待求斜边还依赖哪一条未定的直角边。",
+      "level3_solution": "按图 $D$ 在 $BA$ 上，$\\triangle BDC$ 是等腰直角三角形，所以 $BC=BD=CD/\\sqrt2=4\\sqrt3$。若按 $BA=CD=4\\sqrt6$ 计算，勾股定理给 $AC=\\sqrt{(4\\sqrt6)^2+(4\\sqrt3)^2}=12$。\n编校说明：原书写「$BA,CD=4\\sqrt6$」，逗号没有给出 $BA$ 的数值。若仅知 $CD=4\\sqrt6$，可取任意 $BA>BD=4\\sqrt3$，都能保持原图点序；这时 $AC=\\sqrt{BA^2+48}$ 随 $BA$ 改变。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形边角",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h02",
+        "v02",
+        "h03",
+        "h07"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 1 · 印刷第 51 页（PDF 第 55 页）",
+      "image_path": "./assets/images/vol6a/lec06/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "复习巩固 · 习题 2 · 用锐角差求边上的分段",
+      "stem": "如图，在等腰 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ,AC=6$，$D$ 是 $AC$ 边上一点，若 $\\tan\\angle ABD=\\frac15$，求 $AD$ 的长。",
+      "answer": "$2$。",
+      "level1_hint": "先求 $BD$ 与 $BC$ 的夹角。",
+      "level2_hint": "使用正切差角公式后在直角三角形中换成边比。",
+      "level3_solution": "等腰直角条件给 $BC=AC=6,\\angle ABC=45^\\circ$。令 $\\theta=\\angle ABD$，则 $\\angle DBC=45^\\circ-\\theta$，所以 $\\tan\\angle DBC=(1-1/5)/(1+1/5)=2/3$。在直角 $\\triangle BCD$ 中，$CD=BC\\tan\\angle DBC=6\\cdot2/3=4$。图中 $D$ 位于 $AC$ 内部，所以 $AD=6-4=2$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形边角",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "h03",
+        "h02",
+        "h06",
+        "h08"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 2 · 印刷第 51 页（PDF 第 55 页）",
+      "image_path": "./assets/images/vol6a/lec06/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "复习巩固 · 习题 3 · 由特殊角计算第三边和反求角",
+      "stem": "（1）在 $\\triangle ABC$ 中，已知 $a=2,b=2\\sqrt2,\\angle C=15^\\circ$，则边 $c=$ ______。\n（2）在 $\\triangle ABC$ 中，$a,b,c$ 分别是 $\\angle A,\\angle B,\\angle C$ 的对边，且 $b^2+c^2+bc=a^2$，求 $\\angle A$ 的大小。",
+      "answer": "（1）$\\sqrt6-\\sqrt2$。（2）$120^\\circ$。",
+      "level1_hint": "十五度可由四十五度减三十度得到。",
+      "level2_hint": "反求内角时，用余弦值在内角范围的唯一性。",
+      "level3_solution": "（1）由 $15^\\circ=45^\\circ-30^\\circ$ 得 $\\cos15^\\circ=(\\sqrt6+\\sqrt2)/4$。余弦定理给 $c^2=4+8-8\\sqrt2\\cos15^\\circ=8-4\\sqrt3=(\\sqrt6-\\sqrt2)^2$。两根中只取正的长度。\n（2）由余弦公式 $\\cos A=(b^2+c^2-a^2)/(2bc)=-bc/(2bc)=-1/2$，在三角形内角的范围内唯一对应 $120^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "余弦定理",
+        "角度转换与三角恒等式"
+      ],
+      "related_ids": [
+        "h06",
+        "h08",
+        "h16",
+        "h18"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 52 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol6a/lec06/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "复习巩固 · 习题 4 · 用边比的平方消去余弦分子的两项",
+      "stem": "在 $\\triangle ABC$ 中，$\\sin A:\\sin B=\\sqrt2:1$，且 $c^2=b^2+\\sqrt2bc$，求 $\\angle ABC$ 的度数。",
+      "answer": "$30^\\circ$。",
+      "level1_hint": "由正弦定理先找 $a^2$ 和 $b^2$ 的关系。",
+      "level2_hint": "把余弦的分子除以 $c$ 后，用已知条件求和式。",
+      "level3_solution": "正弦定理给 $a^2=2b^2$。从题设平方关系可得 $c-b^2/c=\\sqrt2b$；平方并加 $4b^2$ 得 $c+b^2/c=\\sqrt6b$，取正号是因为两边长均正。于是 $\\cos B=(a^2+c^2-b^2)/(2ac)=(c+b^2/c)/(2\\sqrt2b)=\\sqrt3/2$，所以 $\\angle ABC=30^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理"
+      ],
+      "related_ids": [
+        "h06",
+        "h08",
+        "h04",
+        "h12"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 52 页（PDF 第 56 页）",
+      "image_path": "./assets/images/vol6a/lec06/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "复习巩固 · 习题 5 · 由周长和面积反求边与夹角",
+      "stem": "在 $\\triangle ABC$ 中，$a,b,c$ 分别是 $\\angle A,\\angle B,\\angle C$ 的对边，$\\triangle ABC$ 的周长为 $p=\\sqrt2+1$，且 $\\sin A+\\sin B=\\sqrt2\\sin C$。\n（1）求边 $c$ 的长。\n（2）若 $\\triangle ABC$ 的面积为 $\\frac16\\sin C$，求 $\\angle C$ 的度数。",
+      "answer": "（1）$c=1$。（2）$60^\\circ$。",
+      "level1_hint": "正弦和可以直接转换为两边之和。",
+      "level2_hint": "面积给两边的积，余弦公式中可以用和、积来表示平方和。",
+      "level3_solution": "（1）正弦定理中三条边与对应正弦有相同的正倍数，故 $a+b=\\sqrt2c$。周长 $p=(\\sqrt2+1)c=\\sqrt2+1$，得到 $c=1$。\n（2）面积 $ab\\sin C/2=\\sin C/6$。约去正数 $\\sin C$，得 $ab=1/3$。已知 $a+b=\\sqrt2$，故 $a^2+b^2=2-2/3=4/3$。于是 $\\cos C=((4/3)-1)/(2/3)=1/2$，在内角范围取 $C=60^\\circ$。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "正弦定理",
+        "余弦定理",
+        "三角形面积"
+      ],
+      "related_ids": [
+        "h06",
+        "h08",
+        "v03",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 5 · 印刷第 53 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol6a/lec06/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "复习巩固 · 习题 6 · 连续三边的钝角参数范围",
+      "stem": "设 $t,t+1,t+2$ 为钝角三角形的三边，求 $t$ 的取值范围。",
+      "answer": "$1<t<3$。",
+      "level1_hint": "两短边之和必须严格大于最长边。",
+      "level2_hint": "钝角条件比较最长边的平方与另外两个平方。",
+      "level3_solution": "由三边关系 $t+(t+1)>t+2$ 得 $t>1$，三条边均为正。最长边是 $t+2$，其对角为钝角当且仅当 $(t+2)^2>t^2+(t+1)^2$。整理为 $(t-3)(t+1)<0$，得到 $-1<t<3$；与 $t>1$ 合起来即 $1<t<3$。等于 $1$ 退化，等于 $3$ 为直角。",
+      "tier": "L2",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h07",
+        "e31",
+        "e32",
+        "h04"
+      ],
+      "source_ref": "练习册 · 复习巩固 · 习题 6 · 印刷第 53 页（PDF 第 57 页）",
+      "image_path": "./assets/images/vol6a/lec06/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "补充练习 · 练习 1 · 垂直高度的两个水平投影",
+      "stem": "如图，在 $\\triangle ABC$ 中，$\\angle B=45^\\circ,\\angle C=60^\\circ,BC=2\\sqrt3+2$，求 $\\triangle ABC$ 的面积。",
+      "answer": "$6+2\\sqrt3$。",
+      "level1_hint": "从顶点 $A$ 作高后，两个直角三角形共用这条高。",
+      "level2_hint": "同一条底边等于两个水平投影的和。",
+      "level3_solution": "设 $A$ 向 $BC$ 作高 $AH=h$。因为两个底角都是锐角，垂足 $H$ 在边内。由正切关系 $BH=h/\\tan45^\\circ=h,CH=h/\\tan60^\\circ=h/\\sqrt3$。于是 $h(1+1/\\sqrt3)=2\\sqrt3+2$，解得 $h=2\\sqrt3$。所以面积为 $BC\\cdot AH/2=(\\sqrt3+1)2\\sqrt3=6+2\\sqrt3$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "直角三角形边角",
+        "三角形面积",
+        "投影与中线"
+      ],
+      "related_ids": [
+        "h11",
+        "h02",
+        "h03",
+        "v02"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 1 · 印刷第 54 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol6a/lec06/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "补充练习 · 练习 2 · 从最长边求最大内角",
+      "stem": "在 $\\triangle ABC$ 中，$a=3,b=5,c=7$，求 $\\triangle ABC$ 中的最大内角。",
+      "answer": "$120^\\circ$。",
+      "level1_hint": "找最大边，不必先求任意一个小角。",
+      "level2_hint": "余弦为负的内角在九十度以上。",
+      "level3_solution": "三边满足 $3+5>7$，最大内角是最长边 $c$ 所对的 $\\angle C$。用余弦定理计算 $\\cos C=(3^2+5^2-7^2)/(2\\cdot3\\cdot5)=-15/30=-1/2$。因为余弦在 $(0^\\circ,180^\\circ)$ 内严格递减，最大角便为 $120^\\circ$。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h12",
+        "h14",
+        "h18",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 2 · 印刷第 54 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol6a/lec06/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "补充练习 · 练习 3 · 两边和与积强制两边相等",
+      "stem": "已知三角形两边之和是 $10$，这两边夹角为 $30^\\circ$，面积为 $\\frac{25}4$，求证：此三角形为等腰三角形。",
+      "answer": "两条已知夹角的边都为 $5$，故是等腰三角形。",
+      "level1_hint": "用夹角的正弦把面积换成两边的积。",
+      "level2_hint": "由两边的和与积直接求差的平方。",
+      "level3_solution": "设夹角两边为 $x,y$。由面积公式 $S=xy\\sin30^\\circ/2=xy/4$，得到 $xy=25$。又 $x+y=10$，故 $(x-y)^2=(x+y)^2-4xy=100-100=0$，即 $x=y=5$。因此夹住三十度角的两边相等，三角形为等腰。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "三角形面积",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "c01",
+        "c02",
+        "h12",
+        "h13"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 54 页（PDF 第 58 页）",
+      "image_path": "./assets/images/vol6a/lec06/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "补充练习 · 练习 4 · 由夹角和面积构造根为边长的方程",
+      "stem": "在 $\\triangle ABC$ 中，已知 $c^2=a^2+b^2+ab,\\ S_{\\triangle ABC}=15\\sqrt3,c=14$，求作一个一元二次方程，使它的两根分别为 $a,b$。",
+      "answer": "例如 $t^2-16t+60=0$，两根为 $6,10$。",
+      "level1_hint": "先用边的平方关系求夹角，再以面积确定乘积。",
+      "level2_hint": "将两根的和与积转成一次项系数和常数项。",
+      "level3_solution": "与余弦定理比较，得 $\\cos C=-1/2$，故 $C=120^\\circ$，于是 $15\\sqrt3=ab\\sin120^\\circ/2=ab\\sqrt3/4$，即 $ab=60$。再由 $(a+b)^2=c^2+ab=196+60=256$，得正的和 $a+b=16$。根据韦达定理，方程可取 $t^2-16t+60=0$，其根为 $6,10$，且 $6+10>14$，对应非退化三角形。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "余弦定理",
+        "三角形面积",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "c01",
+        "c02",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 55 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol6a/lec06/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "补充练习 · 练习 5 · 同一取等条件控制周长和面积",
+      "stem": "已知三角形两边之和为 $4$，这两边的夹角为 $60^\\circ$，试求出周长的最小值和面积的最大值。",
+      "answer": "周长最小值为 $6$；面积最大值为 $\\sqrt3$；都在等边三角形时取得。",
+      "level1_hint": "令两个已知夹角的边为两个正数。",
+      "level2_hint": "先求这两条边乘积的上界，分别代入周长和面积。",
+      "level3_solution": "设夹角两边 $a,b>0,a+b=4$，则 $ab\\le4$，等号当且仅当 $a=b=2$。余弦定理给第三边 $c^2=a^2+b^2-ab=16-3ab\\ge4$，故 $c\\ge2$，周长最小为 $4+2=6$。面积 $S=ab\\sin60^\\circ/2=ab\\sqrt3/4\\le\\sqrt3$。两处等号都由 $a=b=2$ 取得，此时 $c=2$，确为等边三角形。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "三角形面积",
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "c01",
+        "c02",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 55 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol6a/lec06/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "补充练习 · 练习 6 · 三边限制与指定钝角",
+      "stem": "已知在钝角 $\\triangle ABC$ 中，$\\angle B>90^\\circ,a=2x-5,b=x+1,c=4$，求 $x$ 的取值范围。",
+      "answer": "$\\frac{10}{3}<x<4$。",
+      "level1_hint": "指定哪个角是钝角，就比较它所对的边。",
+      "level2_hint": "余弦符号给出的区间还需与能组成三角形的范围相交。",
+      "level3_solution": "先检查正边长和严格三边关系。由 $a+b>c,a+c>b,b+c>a$ 分别得 $x>8/3,x>2,x<10$，合起来 $8/3<x<10$，此时三边为正。又钝角在 $B$，故 $b^2>a^2+c^2$。代入并整理得 $-3x^2+22x-40>0$，即 $(3x-10)(x-4)<0$。故 $10/3<x<4$，该范围整个落在三边关系的范围内，端点使 $B=90^\\circ$，均不取。",
+      "tier": "L3",
+      "origin_tag": "练习册原题",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h12",
+        "h14",
+        "h18",
+        "e33"
+      ],
+      "source_ref": "练习册 · 补充练习 · 练习 6 · 印刷第 55 页（PDF 第 59 页）",
+      "image_path": "./assets/images/vol6a/lec06/w12.webp"
+    },
+    {
+      "id": "v01",
+      "title": "从斜边与三十度求两直角边",
+      "stem": "在 $\\triangle ABC$ 中，$C=90^\\circ,A=30^\\circ,AB=10$。求 $AC,BC$。",
+      "answer": "$AC=5\\sqrt3,BC=5$。",
+      "level1_hint": "用直角的位置找斜边。",
+      "level2_hint": "从给定的三十度观察哪条边是对边。",
+      "level3_solution": "点 $C$ 是直角顶点，所以 $AB=10$ 是斜边。对 $A=30^\\circ$，对边为 $BC$，邻直角边为 $AC$，于是 $BC=10\\sin30^\\circ=5$，$AC=10\\cos30^\\circ=5\\sqrt3$。两所得边的平方和为 $25+75=100$，与斜边平方一致。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "直角三角形边角"
+      ],
+      "related_ids": [
+        "h02",
+        "h03",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "同一个斜边长度产生两个底边长",
+      "stem": "在 $\\triangle ABC$ 中，$B$ 是锐角，$\\sin B=3/5,AB=10,AC=2\\sqrt{10}$，求 $BC$ 的全部可能。",
+      "answer": "$BC=6$ 或 $10$。",
+      "level1_hint": "先求点 $A$ 到边 $BC$ 的高。",
+      "level2_hint": "垂足两侧的候选点都要检验是否在合适的射线上。",
+      "level3_solution": "从 $A$ 向直线 $BC$ 作垂足 $H$。因为 $B$ 是锐角，$\\cos B=4/5$，所以 $AH=6,BH=8$。再用 $AC^2=AH^2+HC^2$ 得 $HC=\\sqrt{40-36}=2$。点 $C$ 在 $H$ 两侧的候选距离是 $8-2=6$ 与 $8+2=10$，都在从 $B$ 出发的正向射线上，故均可取得。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "直角三角形边角",
+        "投影与中线",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h02",
+        "w01",
+        "h11",
+        "w07"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "用同一个夹角同时求边和面积",
+      "stem": "已知 $\\triangle ABC$ 中，$a=5,b=7,C=120^\\circ$，求 $c$ 和面积。",
+      "answer": "$c=\\sqrt{109}$，面积为 $35\\sqrt3/4$。",
+      "level1_hint": "同一个内角的正弦和余弦符号可以不同。",
+      "level2_hint": "求第三边用余弦，求面积用正弦。",
+      "level3_solution": "边 $a,b$ 的夹角是 $C$。余弦定理给 $c^2=25+49-70\\cos120^\\circ=109$，所以 $c=\\sqrt{109}$。另一方面 $\\sin120^\\circ=\\sqrt3/2$，因此面积 $S=ab\\sin C/2=35\\sqrt3/4$。钝角的余弦为负、正弦为正，两个公式分别保留这样的符号。",
+      "tier": "L2",
+      "origin_tag": "AI变式补充",
+      "model_tags": [
+        "余弦定理",
+        "三角形面积"
+      ],
+      "related_ids": [
+        "w05",
+        "w10",
+        "w11",
+        "c01"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "由两个直角边反推斜边和余弦",
+      "stem": "在直角 $\\triangle ABC$ 中，$C=90^\\circ,a=3,b=4$。求斜边 $c$ 与 $\\cos A$。",
+      "answer": "$c=5,\\cos A=\\frac{4}{5}$。",
+      "level1_hint": "直角的对边是斜边。",
+      "level2_hint": "相对一个锐角，余弦采用邻直角边。",
+      "level3_solution": "因为角 $C$ 是直角，它的对边 $c$ 是斜边。由勾股定理 $c^2=3^2+4^2=5^2$，取长度的正根 $c=5$。相对锐角 $A$，相邻直角边为 $b=4$，所以 $\\cos A=b/c=4/5$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形边角"
+      ],
+      "related_ids": [
+        "h02",
+        "h03",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "由两个直角边反推斜边和余弦",
+      "stem": "在直角 $\\triangle ABC$ 中，$C=90^\\circ,a=5,b=12$。求斜边 $c$ 与 $\\cos A$。",
+      "answer": "$c=13,\\cos A=\\frac{12}{13}$。",
+      "level1_hint": "直角的对边是斜边。",
+      "level2_hint": "相对一个锐角，余弦采用邻直角边。",
+      "level3_solution": "因为角 $C$ 是直角，它的对边 $c$ 是斜边。由勾股定理 $c^2=5^2+12^2=13^2$，取长度的正根 $c=13$。相对锐角 $A$，相邻直角边为 $b=12$，所以 $\\cos A=b/c=12/13$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形边角"
+      ],
+      "related_ids": [
+        "h02",
+        "h03",
+        "w01",
+        "w02"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "由两个直角边反推斜边和余弦",
+      "stem": "在直角 $\\triangle ABC$ 中，$C=90^\\circ,a=8,b=15$。求斜边 $c$ 与 $\\cos A$。",
+      "answer": "$c=17,\\cos A=\\frac{15}{17}$。",
+      "level1_hint": "直角的对边是斜边。",
+      "level2_hint": "相对一个锐角，余弦采用邻直角边。",
+      "level3_solution": "因为角 $C$ 是直角，它的对边 $c$ 是斜边。由勾股定理 $c^2=8^2+15^2=17^2$，取长度的正根 $c=17$。相对锐角 $A$，相邻直角边为 $b=15$，所以 $\\cos A=b/c=15/17$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "直角三角形边角"
+      ],
+      "related_ids": [
+        "h11",
+        "w07",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "六十度夹角对应的第三边",
+      "stem": "在 $\\triangle ABC$ 中，已知 $a=3,b=5,C=60^\\circ$，求 $c$。",
+      "answer": "$\\sqrt{19}$。",
+      "level1_hint": "把给出的六十度放到两边的夹角位置。",
+      "level2_hint": "用余弦定理先求平方，然后取正根。",
+      "level3_solution": "因为给出的角 $C$ 恰为两条已知边的夹角，余弦定理给 $c^2=3^2+5^2-2\\cdot3\\cdot5\\cos60^\\circ=3^2+5^2-3\\cdot5=19$。边长必须为正，所以取 $c=\\sqrt{19}$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "六十度夹角对应的第三边",
+      "stem": "在 $\\triangle ABC$ 中，已知 $a=5,b=7,C=60^\\circ$，求 $c$。",
+      "answer": "$\\sqrt{39}$。",
+      "level1_hint": "把给出的六十度放到两边的夹角位置。",
+      "level2_hint": "用余弦定理先求平方，然后取正根。",
+      "level3_solution": "因为给出的角 $C$ 恰为两条已知边的夹角，余弦定理给 $c^2=5^2+7^2-2\\cdot5\\cdot7\\cos60^\\circ=5^2+7^2-5\\cdot7=39$。边长必须为正，所以取 $c=\\sqrt{39}$。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理"
+      ],
+      "related_ids": [
+        "h05",
+        "h06",
+        "h07",
+        "h08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "六十度夹角对应的第三边",
+      "stem": "在 $\\triangle ABC$ 中，已知 $a=7,b=8,C=60^\\circ$，求 $c$。",
+      "answer": "$\\sqrt{57}$。",
+      "level1_hint": "把给出的六十度放到两边的夹角位置。",
+      "level2_hint": "用余弦定理先求平方，然后取正根。",
+      "level3_solution": "因为给出的角 $C$ 恰为两条已知边的夹角，余弦定理给 $c^2=7^2+8^2-2\\cdot7\\cdot8\\cos60^\\circ=7^2+8^2-7\\cdot8=57$。边长必须为正，所以取 $c=\\sqrt{57}$。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理"
+      ],
+      "related_ids": [
+        "h11",
+        "h12",
+        "h14",
+        "h16"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e31",
+      "title": "钝角对边的两个严格边界",
+      "stem": "在 $\\triangle ABC$ 中，$a=3,b=4$ 且 $C$ 为钝角，求 $c$ 的取值范围。",
+      "answer": "$5<c<7$。",
+      "level1_hint": "下界来自余弦的符号，上界来自三边关系。",
+      "level2_hint": "逐一检验两个端点是否仍为钝角非退化三角形。",
+      "level3_solution": "余弦定理把 $C>90^\\circ$ 写成 $c^2>3^2+4^2=5^2$，即 $c>5$。又由严格三边关系，$c<3+4=7$ 且 $c>\\lvert 3-4\\rvert$；后一个下界已经由 $c>5$ 保证。两端等号分别对应直角和退化三角形，因此都不取。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h07",
+        "w06",
+        "h04",
+        "h12"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e32",
+      "title": "钝角对边的两个严格边界",
+      "stem": "在 $\\triangle ABC$ 中，$a=5,b=12$ 且 $C$ 为钝角，求 $c$ 的取值范围。",
+      "answer": "$13<c<17$。",
+      "level1_hint": "下界来自余弦的符号，上界来自三边关系。",
+      "level2_hint": "逐一检验两个端点是否仍为钝角非退化三角形。",
+      "level3_solution": "余弦定理把 $C>90^\\circ$ 写成 $c^2>5^2+12^2=13^2$，即 $c>13$。又由严格三边关系，$c<5+12=17$ 且 $c>\\lvert 5-12\\rvert$；后一个下界已经由 $c>13$ 保证。两端等号分别对应直角和退化三角形，因此都不取。",
+      "tier": "L2",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h07",
+        "w06",
+        "h04",
+        "h12"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "e33",
+      "title": "钝角对边的两个严格边界",
+      "stem": "在 $\\triangle ABC$ 中，$a=8,b=15$ 且 $C$ 为钝角，求 $c$ 的取值范围。",
+      "answer": "$17<c<23$。",
+      "level1_hint": "下界来自余弦的符号，上界来自三边关系。",
+      "level2_hint": "逐一检验两个端点是否仍为钝角非退化三角形。",
+      "level3_solution": "余弦定理把 $C>90^\\circ$ 写成 $c^2>8^2+15^2=17^2$，即 $c>17$。又由严格三边关系，$c<8+15=23$ 且 $c>\\lvert 8-15\\rvert$；后一个下界已经由 $c>17$ 保证。两端等号分别对应直角和退化三角形，因此都不取。",
+      "tier": "L3",
+      "origin_tag": "拓展专项练",
+      "model_tags": [
+        "余弦定理",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "h12",
+        "h14",
+        "h18",
+        "w08"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext03"
+    },
+    {
+      "id": "c01",
+      "title": "两种斜三角形的面积和钝角位置",
+      "stem": "在 $\\triangle ABC$ 中，已知 $A=30^\\circ,a=7,b=8$。\n（1）求第三边 $c$ 和三角形面积的全部可能。\n（2）分别指出各个三角形中的钝角。",
+      "answer": "（1）$c=4\\sqrt3\\pm\\sqrt{33}$，对应面积为 $8\\sqrt3\\pm2\\sqrt{33}$。（2）取加号时 $C$ 为钝角，取减号时 $B$ 为钝角。",
+      "level1_hint": "固定两边和一个对角时，可能出现两个三角形。",
+      "level2_hint": "每一组先回验几何可行性，再由边的平方识别钝角。",
+      "level3_solution": "（1）由 $a^2=b^2+c^2-2bc\\cos A$，得 $c^2-8\\sqrt3c+15=0$。其两根为 $4\\sqrt3\\pm\\sqrt{33}$，都为正。分别用 $b=8$、该根 $c$ 及夹角 $30^\\circ$ 作三角形，余弦定理校验第三边都等于 $7$。面积为 $bc\\sin A/2=2c$，因此两面积如上。\n（2）记较大根、较小根为 $c_+,c_-$。因 $c_+^2=81+8\\sqrt{99}>113=a^2+b^2$，取加号时 $C$ 为钝角。又 $c_+c_-=15$，且 $c_+>\\sqrt{15}$，所以 $c_-^2<15$，即 $a^2+c_-^2<64=b^2$，取减号时 $B$ 为钝角。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "余弦定理",
+        "三角形面积",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w10",
+        "w11",
+        "h12",
+        "h14"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "同一条底边下的中线与面积",
+      "stem": "在 $\\triangle ABC$ 中，$BC=10,AB+AC=18$，$D$ 是 $BC$ 的中点。\n（1）分别求 $AD$ 的最小值和三角形面积的最大值。\n（2）若 $AD=\\sqrt{65}$，求 $AB,AC$ 的全部可能及三角形面积。",
+      "answer": "（1）$AD$ 最小为 $2\\sqrt{14}$，面积最大为 $10\\sqrt{14}$。（2）$(AB,AC)=(6,12)$ 或 $(12,6)$，面积为 $8\\sqrt{14}$。",
+      "level1_hint": "先将中线平方写成两边的和与积。",
+      "level2_hint": "求面积极值时，使用余弦定理消去夹角并对平方作因式分解。",
+      "level3_solution": "写 $b=AC,c=AB,S=S_{\\triangle ABC}$。中线公式给 $AD^2=(2b^2+2c^2-10^2)/4=137-bc$。又由 $S=bc\\sin A/2$ 和余弦定理，\n$16S^2=4b^2c^2-(b^2+c^2-10^2)^2=((b+c)^2-10^2)(10^2-(b-c)^2)=224(100-(b-c)^2)$。\n（1）$bc\\le (18/2)^2=81$，故 $AD^2\\ge56$，而 $16S^2\\le22400$，即 $S\\le10\\sqrt{14}$。两处等号均在 $b=c=9$ 时成立，$9,9,10$ 能组成三角形。\n（2）$AD^2=65$ 得 $bc=72$。把 $b,c$ 当作方程 $t^2-18t+72=0$ 的两根，得到 $6,12$，可交换。$6+10>12$，符合严格三边关系。因 $(b-c)^2=36$，代入面积式得 $S^2=224\\cdot64/16=896$，取正根 $S=8\\sqrt{14}$。",
+      "tier": "L4",
+      "origin_tag": "二试附加挑战",
+      "model_tags": [
+        "余弦定理",
+        "三角形面积",
+        "投影与中线",
+        "三边条件与取值"
+      ],
+      "related_ids": [
+        "w10",
+        "w11",
+        "h11",
+        "h12"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "直角三角形边角",
+      "when": "已有直角，或可通过作高形成直角三角形。",
+      "content": "确定斜边与角的对、邻边，使用勾股定理和锐角的正弦、余弦或正切，结合余角还原所求。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h11",
+        "w01",
+        "w02",
+        "w07",
+        "v01",
+        "v02",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "title": "正弦定理",
+      "when": "已知一组边角对应关系，或须在正弦比与边长比之间往返。",
+      "content": "各边与其对角正弦之比相同，等于外接圆的直径。反求角时检查互补双值。",
+      "question_ids": [
+        "h04",
+        "h06",
+        "h08",
+        "h09",
+        "h12",
+        "h13",
+        "h15",
+        "h17",
+        "h18",
+        "w04",
+        "w05"
+      ]
+    },
+    {
+      "title": "余弦定理",
+      "when": "知道两边夹角，或需要由三边反求内角。",
+      "content": "使用两边平方和减两边乘积的两倍再乘夹角余弦。由最长边所对角判断三角形类型。",
+      "question_ids": [
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h10",
+        "h11",
+        "h12",
+        "h14",
+        "h16",
+        "h18",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w08",
+        "w10",
+        "w11",
+        "w12",
+        "v03",
+        "e21",
+        "e22",
+        "e23",
+        "e31",
+        "e32",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "三角形面积",
+      "when": "给出或要求面积，且出现两边、夹角、内切圆或外接圆。",
+      "content": "可用底乘高的一半、两边乘夹角正弦的一半或半周长乘内切半径；选与已知量匹配的一式。",
+      "question_ids": [
+        "h01",
+        "h03",
+        "h17",
+        "w05",
+        "w07",
+        "w09",
+        "w10",
+        "w11",
+        "v03",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "角度转换与三角恒等式",
+      "when": "出现互补、和角、差角、倍角或多个三角函数式。",
+      "content": "先明确角度范围，选择合适的和差或倍角关系，约去的三角函数必须非零。",
+      "question_ids": [
+        "h03",
+        "h06",
+        "h08",
+        "h09",
+        "h13",
+        "h15",
+        "h16",
+        "h18",
+        "w02",
+        "w03"
+      ]
+    },
+    {
+      "title": "三边条件与取值",
+      "when": "边长含参数、需要判断解的个数或排除退化。",
+      "content": "核对边长为正、严格三边关系以及角所在的范围。代回候选并分别检查端点。",
+      "question_ids": [
+        "h02",
+        "h04",
+        "h07",
+        "h12",
+        "h13",
+        "h14",
+        "h18",
+        "w01",
+        "w06",
+        "w08",
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "v02",
+        "e31",
+        "e32",
+        "e33",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "投影与中线",
+      "when": "出现作高、中线、外部垂足或共线分段。",
+      "content": "用有向投影处理垂足在延长线的情形；斯台沃特定理可用两个相邻三角形的余弦式消项。",
+      "question_ids": [
+        "h02",
+        "h05",
+        "h10",
+        "h11",
+        "w07",
+        "v02",
+        "c02"
+      ]
+    }
+  ]
+}

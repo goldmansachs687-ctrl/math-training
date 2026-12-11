@@ -1,0 +1,1453 @@
+{
+  "id": "lec07",
+  "title": "四点共圆的判定",
+  "handout_summary": [
+    {
+      "title": "等距、垂足与直径圆",
+      "content": "相等距离指向共同圆心。若两个点看同一线段都成直角，它们与线段两端同在以此线段为直径的圆上。"
+    },
+    {
+      "title": "同弦角、切弦角与对角互补",
+      "content": "先明确角所对的弦和顶点所在一侧。使用模 $180^\\circ$ 的有向角时，延长线反向不改变直线方向角，可统一处理跨边构型。"
+    },
+    {
+      "title": "圆幂与带方向的乘积",
+      "content": "同一外点的两条割线给出相同的距离乘积，切线给出距离平方。比较不同点序时需用有向长度，割线两交点分居交点两侧时乘积为负。"
+    },
+    {
+      "title": "变换、相似与坐标",
+      "content": "用对称和相似显出隐藏的平行、等长。坐标应沿对称轴、公共弦或题设垂线建立，求得候选点后核查同侧关系、共线和所对的圆弧。"
+    }
+  ],
+  "knowledge_guide": [],
+  "original_readings": [
+    {
+      "id": "chapter091",
+      "book": "handout",
+      "kind": "map",
+      "title": "第十八章 · 圆综合篇章",
+      "blocks": [
+        {
+          "page": 91,
+          "text": "原书章扉列出第 07 讲「四点共圆的判定」。英文副题 Comprehensive Circle。"
+        },
+        {
+          "page": 91,
+          "image_path": "./assets/images/vol6a/lec07/chapter091.webp",
+          "caption": "第十八章 · 圆综合篇章"
+        }
+      ]
+    },
+    {
+      "id": "map092",
+      "book": "handout",
+      "kind": "map",
+      "title": "知识互联网 · 四点共圆的判定",
+      "blocks": [
+        {
+          "page": 92,
+          "text": "本讲的知识互联网分两支：辅助圆思想、四点共圆的基本判定方法。"
+        },
+        {
+          "page": 92,
+          "image_path": "./assets/images/vol6a/lec07/map092.webp",
+          "caption": "知识互联网 · 四点共圆的判定"
+        }
+      ]
+    },
+    {
+      "id": "cover061",
+      "book": "workbook",
+      "kind": "map",
+      "title": "练习册第 7 讲 · 四点共圆的判定",
+      "blocks": [
+        {
+          "page": 61,
+          "text": "练习册题扉印“四点共圆的判定”。"
+        },
+        {
+          "page": 61,
+          "image_path": "./assets/images/vol6a/lec07/cover061.webp",
+          "caption": "练习册第 7 讲 · 四点共圆的判定"
+        }
+      ]
+    },
+    {
+      "id": "guide093",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块一 · 辅助圆思想",
+      "blocks": [
+        {
+          "page": 93,
+          "text": "许多平面几何题的题面没有圆。适当地添加辅助圆，可以使解题简明，并得到进一步的结论。构造辅助圆的三种思路为：出现共顶点的等长线段时用圆的定义；利用不共线三点确定一个圆，作三角形外接圆；利用四点共圆的判定作辅助圆。"
+        },
+        {
+          "page": 93,
+          "image_path": "./assets/images/vol6a/lec07/guide093.webp",
+          "caption": "板块一 · 辅助圆思想"
+        }
+      ]
+    },
+    {
+      "id": "guide094",
+      "book": "handout",
+      "kind": "guide",
+      "title": "板块二 · 四点共圆的基本判定方法",
+      "blocks": [
+        {
+          "page": 94,
+          "text": "1. 到一点距离相等的四个点共圆，可用圆的定义判定。\n2. 同斜边的直角三角形的顶点共圆，其本质也是圆的定义。\n3. 同底且同侧顶角相等的两个三角形的顶点共圆。\n4. 对角互补或有一个外角等于其内对角的四边形，顶点共圆。几何题中应灵活转移圆周角，寻找上述关系。"
+        },
+        {
+          "page": 94,
+          "image_path": "./assets/images/vol6a/lec07/guide094.webp",
+          "caption": "板块二 · 四点共圆的基本判定方法"
+        }
+      ]
+    },
+    {
+      "id": "reading-h102",
+      "book": "handout",
+      "kind": "reading",
+      "title": "能否用科学测算你的寿命",
+      "blocks": [
+        {
+          "page": 102,
+          "text": "探索长生不老之秘密，仿佛是从古至今，从王侯到平民的永恒话题。随着科学技术的飞速发展，长生不老的愿望能否通过科学得以实现？你的生命有多长，能否用科学测算？那么，我们就从端粒（人体细胞的染色体的 DNA 序列）说起。\n什么是端粒？端粒的本质和染色体一样，都是 DNA 序列。打个比方说，端粒就像“鞋带两头的塑料封套”，保证鞋带不会松开。当细胞正常分裂时，细胞中的染色体会跟着复制，形成新的配对，端粒起到保护染色体的作用，使染色体不会在复制过程中丢失基因片段。但端粒自身也有寿命。它被科学家称作“生命时钟”，细胞每分裂一次，端粒就缩短一次，当端粒不能再缩短时，细胞就无法继续分裂而死亡。可以说，端粒的长度决定着生物的寿命。\n在 02 年的经典动画《Gundam Seed》中，头号反派人物劳·鲁·克鲁泽便因为是克隆人，基因端粒天然短，所剩寿命不多，故而对人类充满了仇恨，计划毁灭世界。\n端粒就像 DNA 最外端的“保护伞”，保护 DNA 的重要信息不丢失。染色体每次进行复制的时候，末端的 DNA 总会发生丢失。为了防止重要遗传信息的遗失，端粒会“牺牲”自我，贡献出自己的片段。长期下来，端粒就会越来越短。很多科学家相信，端粒的长短与细胞的寿命有着重要的联系。很多癌细胞之所以能够长久生存，就是因为它们能够维持较长的端粒。\n随着医学的发展，通过血液检查测量端粒的长度已成为可能，这意味着人们可以知道自己的生物学年龄，并有可能“预测”生物学寿命。2003 年，科学家在对 143 份血样进行研究后发现，端粒的长短能够较好地指示年满 60 岁后寿命的长短；2007 年，苏格兰的一项研究发现那些具备长端粒的人发生心脏病的几率更低。非常短的端粒可能意味着健康问题。一些研究表明，不仅仅是年龄，我们的习惯和行动也会影响端粒长度。抽烟、酗酒和肥胖等不良生活方式会缩短端粒的长度，长期处于压力之中也会使端粒的长度缩短，而对于定期运动的人们，端粒往往更加缓慢地缩短。\n端粒酶则是目前被发现的可以补充端粒的一种酶。在一些细胞中，它能够重新合成端粒缺失的部分；而在另一些细胞中，端粒则会持续缩短。当它促进端粒生长时，人体内的细胞就能够保持生长状态，从而减缓衰老，维持寿命。另一方面，端粒酶也会帮助那些无用细胞的增长，引发癌症。如何令端粒酶达到适合人体寿命的数值，正是目前科学家们努力探索的领域。"
+        },
+        {
+          "page": 102,
+          "image_path": "./assets/images/vol6a/lec07/reading-h102.webp",
+          "caption": "能否用科学测算你的寿命"
+        },
+        {
+          "page": 102,
+          "note": "编校说明：原文保留其时代语境及研究举例。研究样本中的统计关联不能单独决定个体寿命，动画情节也不构成论证。文中的“决定寿命”及促生长的描述不能直接当作个体预测或治疗结论。"
+        }
+      ]
+    },
+    {
+      "id": "reading-w067",
+      "book": "workbook",
+      "kind": "reading",
+      "title": "成功往往就藏在你没注意的地方",
+      "blocks": [
+        {
+          "page": 67,
+          "text": "有一家电台请来了一位商业奇才做嘉宾主持。很多人想听听他成功的方法。他却淡淡一笑，说：“还是我出道题考考你们吧！”\n“某处发现了金矿，人们一窝蜂地涌了过去，然而一条河挡住了他们的去路。这时，如果是你，你将怎么办？”\n有人说绕道走，也有人说游过去。嘉宾只笑不说话，过了很久他才说：“为什么非要去淘金呢？不如买船从事运送淘金者的营生。”\n众人愕然。是啊，那种情形下，即便你将那些淘金者宰得身无分文，他们也心甘情愿呀——因为过去就是金矿！\n成功往往就隐藏在别人没有注意的地方，假如你能发现它，抓住它，利用它，那么，你就会有机会获得成功。\n敢于创新，变换思维去想问题，会得到意想不到的惊喜。"
+        },
+        {
+          "page": 67,
+          "image_path": "./assets/images/vol6a/lec07/reading-w067.webp",
+          "caption": "成功往往就藏在你没注意的地方"
+        }
+      ]
+    }
+  ],
+  "source_inventory": {
+    "question_groups": [
+      {
+        "origin_tag": "讲义原题",
+        "section": "经典例题",
+        "pages": "93–99",
+        "count": 9,
+        "question_ids": [
+          "h01",
+          "h02",
+          "h03",
+          "h04",
+          "h05",
+          "h06",
+          "h07",
+          "h08",
+          "h09"
+        ]
+      },
+      {
+        "origin_tag": "讲义原题",
+        "section": "思维拓展",
+        "pages": "100–101",
+        "count": 3,
+        "question_ids": [
+          "h10",
+          "h11",
+          "h12"
+        ]
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "复习巩固",
+        "pages": "62–64",
+        "count": 9,
+        "question_ids": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09"
+        ],
+        "tier": "L1"
+      },
+      {
+        "origin_tag": "练习册原题",
+        "section": "补充练习",
+        "pages": "65–66",
+        "count": 6,
+        "question_ids": [
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15"
+        ],
+        "tier": "L2"
+      }
+    ],
+    "books": {
+      "handout": {
+        "first_page": 90,
+        "last_page": 103,
+        "pages": [
+          {
+            "page": 90,
+            "kinds": [
+              "章前空白页"
+            ],
+            "description": "圆综合篇章分隔空白，无实质内容。",
+            "question_ids": [],
+            "content_ids": []
+          },
+          {
+            "page": 91,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "第十八章 · 圆综合篇章。",
+            "question_ids": [],
+            "content_ids": [
+              "chapter091"
+            ]
+          },
+          {
+            "page": 92,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "知识互联网 · 四点共圆的判定。",
+            "question_ids": [],
+            "content_ids": [
+              "map092"
+            ]
+          },
+          {
+            "page": 93,
+            "kinds": [
+              "知识导航",
+              "经典例题"
+            ],
+            "description": "板块一 · 辅助圆思想。",
+            "question_ids": [
+              "h01",
+              "h02"
+            ],
+            "content_ids": [
+              "guide093"
+            ]
+          },
+          {
+            "page": 94,
+            "kinds": [
+              "知识导航",
+              "经典例题"
+            ],
+            "description": "板块二 · 四点共圆的基本判定方法。",
+            "question_ids": [
+              "h03",
+              "h04"
+            ],
+            "content_ids": [
+              "guide094"
+            ]
+          },
+          {
+            "page": 95,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 5。",
+            "question_ids": [
+              "h05"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 96,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 6。",
+            "question_ids": [
+              "h06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 97,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 7、例 8。",
+            "question_ids": [
+              "h07",
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 98,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 8。",
+            "question_ids": [
+              "h08"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 99,
+            "kinds": [
+              "经典例题"
+            ],
+            "description": "原书本页为例 9。",
+            "question_ids": [
+              "h09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 100,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为拓展 1、拓展 2。",
+            "question_ids": [
+              "h10",
+              "h11"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 101,
+            "kinds": [
+              "思维拓展"
+            ],
+            "description": "原书本页为拓展 3。",
+            "question_ids": [
+              "h12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 102,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "能否用科学测算你的寿命。",
+            "question_ids": [],
+            "content_ids": [
+              "reading-h102"
+            ]
+          },
+          {
+            "page": 103,
+            "kinds": [
+              "学习笔记"
+            ],
+            "description": "供学生书写的学习笔记页，原页没有题目。",
+            "question_ids": [],
+            "content_ids": []
+          }
+        ]
+      },
+      "workbook": {
+        "first_page": 61,
+        "last_page": 67,
+        "pages": [
+          {
+            "page": 61,
+            "kinds": [
+              "题扉"
+            ],
+            "description": "练习册第 7 讲 · 四点共圆的判定。",
+            "question_ids": [],
+            "content_ids": [
+              "cover061"
+            ]
+          },
+          {
+            "page": 62,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为习题 1、习题 2、习题 3。",
+            "question_ids": [
+              "w01",
+              "w02",
+              "w03"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 63,
+            "kinds": [
+              "版式勘误",
+              "复习巩固"
+            ],
+            "description": "习题 4 配图与题干不符，正确的平行弦图印在习题 5 旁。习题 5 与习题 6 的文字重复，习题 6 的四圆图与文字相符。两道重复题均照原编号保留。",
+            "question_ids": [
+              "w04",
+              "w05",
+              "w06"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 64,
+            "kinds": [
+              "复习巩固"
+            ],
+            "description": "原书本页为习题 7、习题 8、习题 9。",
+            "question_ids": [
+              "w07",
+              "w08",
+              "w09"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 65,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为练习 1、练习 2、练习 3。",
+            "question_ids": [
+              "w10",
+              "w11",
+              "w12"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 66,
+            "kinds": [
+              "补充练习"
+            ],
+            "description": "原书本页为练习 4、练习 5、练习 6。",
+            "question_ids": [
+              "w13",
+              "w14",
+              "w15"
+            ],
+            "content_ids": []
+          },
+          {
+            "page": 67,
+            "kinds": [
+              "趣味阅读"
+            ],
+            "description": "成功往往就藏在你没注意的地方。",
+            "question_ids": [],
+            "content_ids": [
+              "reading-w067"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext01",
+      "title": "把垂足归到同一直径圆",
+      "motivation": "高线、投影和垂足常把题目转换成寻找同斜边的两个直角三角形。",
+      "derivation": "若 $UD\\perp DV$，则 $D$ 在以 $UV$ 为直径的圆上。由 $UD\\perp DV$ 和 $UE\\perp EV$ 可同时判定 $U,D,V,E$ 共圆。两组不同的公共直径可构成共弦的两个圆。",
+      "example": "高线 $BD,CE$ 交于 $H$ 时，$A,D,H,E$ 在以 $AH$ 为直径的圆上，$B,D,C,E$ 在以 $BC$ 为直径的圆上。两圆的圆心都在公共弦 $DE$ 的垂直平分线上。",
+      "practice_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "id": "ext02",
+      "title": "从圆幂正推长度与逆判共圆",
+      "motivation": "弦的交点既可能在圆内，也可能在圆外。两种点序可用同一个有向乘积处理。",
+      "derivation": "若直线 $TAB$ 和 $TCD$ 与同一圆相交，则 $\\overline{TA}\\cdot\\overline{TB}=\\overline{TC}\\cdot\\overline{TD}$。若两线既不同也有四个互异的非交点，乘积相等反过来保证四点共圆。切线是两个交点重合时的情形，圆幂等于切线段平方。",
+      "example": "例如圆内弦 $AB,CD$ 交于 $T$，$TA=3,TB=8$，则第一弦的有向乘积为 $-24$。若 $TC=4$，另一个交点必在 $T$ 的异侧且 $TD=6$。",
+      "practice_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "h01",
+      "title": "例 1 · 用圆上等长与对称求余弦",
+      "stem": "已知四边形 $ABCD$，$AB\\parallel CD$，且 $AB=AC=AD=a,BC=b$，且 $2a>b$。求 $\\cos\\angle DBA$ 的值。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "$B,C,D$ 同在一个已知圆心的圆上。",
+      "level2_hint": "把 $B$ 关于过 $A$ 且垂直于 $AB$ 的直线对称，得到辅助直径。",
+      "level3_solution": "以 $A$ 为圆心、$a$ 为半径，$B,C,D$ 在该圆上。过 $A$ 作 $AB$ 的垂线。因 $CD\\parallel AB$，该垂线平分弦 $CD$，所以 $C,D$ 关于它对称。设 $B'$ 是 $B$ 关于该垂线的对应点，则 $BB'$ 是长为 $2a$ 的直径，且 $B'C=BD$。圆周角 $\\angle BCB'=90^\\circ$，得 $BD=B'C=\\sqrt{(2a)^2-b^2}$。在等腰三角形 $ABD$ 中，过 $A$ 作 $BD$ 的垂线，垂足平分 $BD$，故 $\\cos\\angle DBA=(BD/2)/a=\\dfrac{\\sqrt{4a^2-b^2}}{2a}$。",
+      "answer": "$\\cos\\angle DBA=\\dfrac{\\sqrt{4a^2-b^2}}{2a}$。",
+      "related_ids": [
+        "w01",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 1 · 印刷第 90 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol6a/lec07/h01.webp"
+    },
+    {
+      "id": "h02",
+      "title": "例 2 · 外心方向与高线方向的余角",
+      "stem": "如图，$O$ 是 $\\triangle ABC$ 的外心，$AD\\perp BC$ 于 $D$，求证：$\\angle BAD=\\angle OAC$。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "两角都可用 $\\angle ABC$ 表示。",
+      "level2_hint": "直角关系确定左边，用弦 $AC$ 的圆周角与圆心角确定右边。",
+      "level3_solution": "设 $\\beta=\\angle ABC$。若 $D$ 在从 $B$ 指向 $C$ 的射线上，则 $\\angle BAD=90^\\circ-\\beta$。若 $D$ 在反向延长线上，则直角三角形 $ABD$ 给出 $\\angle BAD=90^\\circ-(180^\\circ-\\beta)=\\beta-90^\\circ$。$D=B$ 时两者都为 $0^\\circ$。另一方面，弦 $AC$ 所对的小圆心角为 $2\\min(\\beta,180^\\circ-\\beta)$。由 $OA=OC$ 知 $\\angle OAC=90^\\circ-\\min(\\beta,180^\\circ-\\beta)=|90^\\circ-\\beta|$。当 $\\beta=90^\\circ$，$AC$ 为直径，$AO$ 与 $AC$ 同向，右边也为 $0^\\circ$。",
+      "answer": "$\\angle BAD=\\angle OAC=\\left|90^\\circ-\\angle ABC\\right|$。",
+      "related_ids": [
+        "w01",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 2 · 印刷第 90 页（PDF 第 93 页）",
+      "image_path": "./assets/images/vol6a/lec07/h02.webp"
+    },
+    {
+      "id": "h03",
+      "title": "例 3 · 定角轨迹与直线的全部交点",
+      "stem": "如图，$E,B,A,F$ 四点共线，点 $D$ 是正三角形 $ABC$ 的边 $AC$ 的中点，点 $P$ 是直线 $AB$ 上异于 $A,B$ 的一个动点，且满足 $\\angle CPD=30^\\circ$，则（　）。\nA. 点 $P$ 一定在射线 $BE$ 上。B. 点 $P$ 一定在线段 $AB$ 上。C. 点 $P$ 可以在射线 $AF$ 上，也可以在线段 $AB$ 上。D. 点 $P$ 可以在射线 $BE$ 上，也可以在线段 $AB$ 上。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "不要预设 $P$ 在线段上，需检查整条直线。",
+      "level2_hint": "以 $AB$ 为横轴，用向量点积与行列式的比值表示 $\\tan\\angle CPD$。",
+      "level3_solution": "将正三角形相似放缩，设 $B=(0,0),A=(2,0),C=(1,\\sqrt3),D=(\\frac32,\\frac{\\sqrt3}2),P=(t,0)$。两向量 $PC,PD$ 的点积为 $t^2-\\frac52t+3=(t-\\frac54)^2+\\frac{23}{16}>0$，故夹角是锐角或零角。两向量行列式的绝对值是 $\\frac{\\sqrt3}2|t-2|$，除以点积即夹角正切。令此比值等于 $1/\\sqrt3$，得 $t^2-\\frac52t+3=\\frac32|t-2|$。若 $t\\le2$，得到 $t(t-1)=0$。$t=0$ 对应被排除的 $B$，$t=1$ 合条件。若 $t\\ge2$，得到 $(t-2)^2+2=0$，无解。只有 $AB$ 的中点满足题意。",
+      "answer": "B，点 $P$ 是线段 $AB$ 的中点。",
+      "related_ids": [
+        "w08",
+        "w09",
+        "w14"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 3 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol6a/lec07/h03.webp"
+    },
+    {
+      "id": "h04",
+      "title": "例 4 · 用两直角找公共直径",
+      "stem": "如图，$AB$ 是 $\\odot O$ 的直径，$CD$ 是弦，且 $CD\\perp AB$ 于 $K$。$E$ 为劣弧 $AC$ 上的一点，连接 $AE$ 交 $DC$ 延长线于 $F$。求证：$E,F,B,K$ 四点共圆。",
+      "origin_tag": "讲义原题",
+      "tier": "L1",
+      "model_tags": [
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "找两条线段都张成直角的公共弦。",
+      "level2_hint": "由直径先推出 $BE\\perp AE$，再看 $K$ 点。",
+      "level3_solution": "$AB$ 是原圆直径，圆周角 $\\angle AEB=90^\\circ$。$A,E,F$ 共线，所以 $BE\\perp EF$。又 $BK$ 在 $AB$ 上，$KF$ 在 $CD$ 的直线上，由题设 $BK\\perp KF$。因此从 $E$ 和 $K$ 看线段 $BF$ 都是直角，两点同在以 $BF$ 为直径的圆上。",
+      "answer": "$E,F,B,K$ 同在以 $BF$ 为直径的圆上。",
+      "related_ids": [
+        "w01",
+        "w02",
+        "w04"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 4 · 印刷第 91 页（PDF 第 94 页）",
+      "image_path": "./assets/images/vol6a/lec07/h04.webp"
+    },
+    {
+      "id": "h05",
+      "title": "例 5 · 中位线转移圆周角与辅助直径",
+      "stem": "（1）如图，四边形 $ABCD$ 内接于 $\\odot O$，$P,Q,R$ 分别是 $AB,BC,AD$ 的中点。连接 $PQ$ 与 $DA$ 的延长线交于 $S$，连接 $PR$ 与 $CB$ 延长线交于 $T$。求证：$S,T,Q,R$ 四点共圆。\n（2）如图，$\\triangle ABC$ 中，以 $AB$ 为直径作圆，交 $BC$ 于 $H$，交 $\\angle BAC$ 的平分线于 $D$，作 $CK\\perp AD$ 于 $K$，$M$ 为 $BC$ 中点。求证：$D,M,K,H$ 四点共圆。\n编校说明：第（2）问按四点互异的通常构型理解。若 $AB=AC$，则 $D=M=K=H$，退化为同一点。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "（1）找 $PQ,PR$ 各自平行的弦。（2）把 $B$ 关于 $AD$ 对称。",
+      "level2_hint": "（1）比较从 $S,T$ 所看到的弦 $RQ$。（2）证明 $DM\\parallel AC$，再用 $A,C,K,H$ 所在的圆。",
+      "level3_solution": "（1）由中位线定理，$PQ\\parallel AC$、$PR\\parallel BD$。以下有向角均按模 $180^\\circ$ 计算。因为 $S,R$ 在 $AD$ 上而 $S,Q$ 在 $PQ$ 上，$\\angle RSQ$ 等于直线 $AD$ 到 $AC$ 的有向角，即 $\\angle DAC$。同理 $\\angle RTQ=\\angle DBC$，因为 $TR$ 在 $PR$ 上，$TQ$ 在 $BC$ 上。又 $A,B,C,D$ 在同一圆上，$\\angle DAC=\\angle DBC$，故 $S,T,Q,R$ 共圆。\n（2）由 $AB$ 是直径可得 $BD\\perp AD$、$AH\\perp BC$。令 $U$ 为 $B$ 关于 $AD$ 的对称点，则 $U$ 在射线 $AC$ 上且 $D$ 为 $BU$ 中点。$M$ 为 $BC$ 中点，所以 $DM\\parallel UC$，即 $DM\\parallel AC$。此外 $AH\\perp HC$、$AK\\perp KC$，使 $A,C,K,H$ 同在以 $AC$ 为直径的圆上。因此 $\\angle KHM\\equiv\\angle KHC\\equiv\\angle KAC\\equiv\\angle KDM\\pmod{180^\\circ}$，第一处用了 $H,M,C$ 共线，末处用了 $A,K,D$ 共线和 $DM\\parallel AC$。所以 $D,M,K,H$ 共圆。 若 $AB=AC$，则角平分线也是底边 $BC$ 的中垂线，此时 $D=K$ 为 $B,C$ 在 $AD$ 上的共同垂足，$H=M$ 为 $A$ 在 $BC$ 上的垂足，且这两个垂足同为 $AD$ 与 $BC$ 的交点。",
+      "answer": "（1）$S,T,Q,R$ 四点共圆。\n（2）$D,M,K,H$ 四点共圆。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "v01"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 5 · 印刷第 92 页（PDF 第 95 页）",
+      "image_path": "./assets/images/vol6a/lec07/h05.webp"
+    },
+    {
+      "id": "h06",
+      "title": "例 6 · 相交弦乘积与两圆角的传递",
+      "stem": "（1）如图，$BC\\perp AE,ED\\perp AB$，且 $BC,DE$ 相交于 $G$。$H$ 为 $AE$ 延长线上的一点，$CH=AC$。求证：$B,G,E,H$ 四点共圆。\n（2）如图，$P$ 为 $\\triangle ABC$ 内一点，$D,E,F$ 分别在 $BC,CA,AB$ 边上，已知 $P,D,C,E$ 四点共圆，$P,E,A,F$ 四点共圆，求证：$B,D,P,F$ 也四点共圆。\n编校说明：按四点互异的通常构型理解。图中 $E$ 在 $C,H$ 之间；若 $E$ 在 $A,C$ 之间，也可用有向长度统一证明。 第（2）问的四点证明按 $D,E,F$ 位于对应边的内部进行。若取到顶点，须先检查点是否重合。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "（1）从两条相交直线的交点 $C$ 比较有向距离乘积。（2）将 $\\angle DPF$ 沿 $PE$ 拆开。",
+      "level2_hint": "（1）用 $AB\\perp EG$ 写出 $G$ 的纵坐标。（2）结合 $\\angle DPE=\\angle DCE$ 与 $\\angle EPF=\\angle EAF$ 的有向角关系。",
+      "level3_solution": "（1）取 $A=(0,0)$，令 $AE$ 为横轴，定 $C=(c,0)$、$H=(2c,0)$、$E=(e,0)$，其中 $c>0$。由 $BC\\perp AE$ 可设 $B=(c,b)$，其中 $b\\ne0$。直线 $EG\\perp AB$，所以其方程为 $y=-\\frac cb(x-e)$。取 $x=c$ 得 $G$ 的纵坐标为 $c(e-c)/b$。因此沿 $BC$ 取纵向，$\\overline{CB}\\cdot\\overline{CG}=b\\cdot c(e-c)/b=c(e-c)$。沿 $AE$ 取横向，$\\overline{CE}\\cdot\\overline{CH}=(e-c)c$。两乘积相等，由圆幂判定的逆命题，$B,G,E,H$ 共圆，且这一步对 $e-c$ 的正负均成立。\n（2）用模 $180^\\circ$ 的有向角。由 $P,D,C,E$ 共圆得 $\\angle DPE=\\angle DCE=\\angle(BC,CA)$。由 $P,E,A,F$ 共圆得 $\\angle EPF=\\angle EAF=\\angle(CA,AB)$。相加得到 $\\angle DPF=\\angle(BC,AB)=\\angle DBF$，这里用到 $B,D,C$ 共线及 $B,F,A$ 共线。两角同对 $DF$，故 $B,D,P,F$ 共圆。 例如若 $F=B$，待证集合只有 $B,D,P$ 三个不同点。",
+      "answer": "（1）$B,G,E,H$ 四点共圆。\n（2）$B,D,P,F$ 四点共圆。",
+      "related_ids": [
+        "e21",
+        "v03",
+        "w03"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 6 · 印刷第 93 页（PDF 第 96 页）",
+      "image_path": "./assets/images/vol6a/lec07/h06.webp"
+    },
+    {
+      "id": "h07",
+      "title": "例 7 · 三圆的圆心与共同交点",
+      "stem": "两圆 $O,O'$ 相交于 $A,B$，设过点 $B$ 的割线 $CBD$ 和圆相交于 $C,D$，$\\triangle ACD$ 的外接圆的圆心为 $P$，求证：四边形 $AOPO'$ 是圆内接四边形。",
+      "origin_tag": "讲义原题",
+      "tier": "L2",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "$OP$ 与 $O'P$ 分别垂直于哪条公共弦？",
+      "level2_hint": "找原来两个圆过 $A$ 的两条切线，将它们的夹角转为弦间夹角。",
+      "level3_solution": "用有向角按模 $180^\\circ$ 比较。因为 $O,P$ 分别是经过 $A,C$ 的两圆圆心，所以 $OP\\perp AC$。同理 $O'P\\perp AD$。从而 $\\angle OPO'=\\angle(AC,AD)$。设圆 $O,O'$ 在 $A$ 点的切线为 $t,t'$。由切线与弦所成角等于相应圆周角，$\\angle(t,AC)=\\angle ABC$，$\\angle(t',AD)=\\angle ABD$。又 $B,C,D$ 共线，右边两角相等，于是 $\\angle(t,t')=\\angle(AC,AD)$。由于 $AO\\perp t$、$AO'\\perp t'$，可得 $\\angle OAO'=\\angle(t,t')=\\angle OPO'$。两角同对 $OO'$，故四点共圆。",
+      "answer": "$A,O,P,O'$ 四点共圆。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "v01"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 7 · 印刷第 94 页（PDF 第 97 页）",
+      "image_path": "./assets/images/vol6a/lec07/h07.webp"
+    },
+    {
+      "id": "h08",
+      "title": "例 8 · 使用辅助圆处理三个角度结论",
+      "stem": "（1）$C,D$ 是以 $AB$ 为直径的半圆上的两点，$\\angle AOC=40^\\circ$，$P$ 在直径 $AB$ 上，且 $\\angle OCP=\\angle ODP=10^\\circ$，求 $\\angle BOD$。\n（2）在五边形 $ABCDE$ 中，$\\angle ABC=\\angle ADE,\\ \\angle AEC=\\angle ADB$。求证：$\\angle BAC=\\angle DAE$。\n（3）如图，锐角 $\\triangle ABC$ 中，$BD,CE$ 分别是边 $AC,AB$ 上的高线，$DG\\perp CE$ 于 $G$，$EF\\perp BD$ 于 $F$。求证：$FG\\parallel BC$。\n编校说明：第（1）问图中 $O$ 是半圆的圆心，$P$ 在 $OB$ 内，题面只写在 $AB$ 上。解析同时核算 $P$ 在 $OA$ 内时的结果。第（2）问题面没有写明凸性。按原图中的凸五边形，结论成立。若允许凹五边形，可取 $A=(0,0),B=(1,0),C=(-1,-2),D=(-1,1),E=(0,1)$，结论不成立。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "（1）比较两个等腰边长对应的角，核查 $P$ 在圆心哪一侧。（2）以 $A$ 为中心构造两次旋转与伸缩，寻找两条确定 $C$ 的射线。（3）找出两组共同直径。",
+      "level2_hint": "（1）两三角形的 $OC,OD$ 相同，$OP$ 共用。（2）把 $D$ 旋转伸缩到 $B$ 并变换 $E$，等价于先把 $D$ 变换到 $E$ 再变换 $B$。（3）分别找以 $ED$、$BC$ 为直径的圆。",
+      "level3_solution": "（1）记半径为 $R$，两三角形 $OCP,ODP$ 的正弦定理给出 $\\sin\\angle OPC=\\sin\\angle OPD=R\\sin10^\\circ/OP$。当 $P$ 在 $OB$ 内，$\\angle COP=140^\\circ$，故 $\\angle OPC=30^\\circ$。$\\angle OPD$ 应为 $30^\\circ$ 或 $150^\\circ$，前者使 $D=C$，后者使 $\\angle DOP=20^\\circ$，即 $\\angle BOD=20^\\circ$。当 $P$ 在 $OA$ 内，$\\angle COP=40^\\circ$，故 $\\angle OPC=130^\\circ$。此时 $\\angle OPD$ 可以是 $50^\\circ$ 或 $130^\\circ$，其中只有 $50^\\circ$ 给出异于 $C$ 的点，得 $\\angle DOP=120^\\circ$，所以 $\\angle BOD=60^\\circ$。两构型给出的 $OP/R=2\\sin10^\\circ$ 或 $\\sin10^\\circ/\\sin50^\\circ$ 都在 $(0,1)$ 内，且顶点不能取 $O$。\n（2）取以 $A$ 为中心的两次直接相似变换 $S,T$：$S$ 将 $D$ 变到 $B$，$T$ 将 $D$ 变到 $E$。每种变换都由绕 $A$ 旋转和按正比例伸缩组成。二者复合时，转过的角度相加，伸缩倍数相乘，交换先后顺序结果相同。令 $C'=S(E)$，于是 $C'=S(T(D))=T(S(D))=T(B)$。由 $S$ 保持有向角，$\\angle ABC'=\\angle ADE$ 且转向相同。由 $T$ 同理得 $\\angle AEC'=\\angle ADB$ 且转向相同。原图的凸顶点顺序保证 $\\angle ABC$ 和 $\\angle ADE$ 的转向一致，也保证 $\\angle AEC$ 和 $\\angle ADB$ 的转向一致。因此 $C'$ 分别落在射线 $BC,EC$ 上，只能是 $C$。第一项变换保角并固定 $A$，所以 $\\angle BAC=\\angle DAE$。在编校说明的凹五边形反例中，按普通角计算，$\\angle ABC=\\angle ADE=45^\\circ$，$\\angle AEC,\\angle ADB$ 都是锐角且正切同为 $1/3$。但 $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-1<0$，故 $\\angle BAC$ 是钝角，而 $\\angle DAE=45^\\circ$。上述证明 中的转向条件在凹五边形中可能失效。\n（3）由 $EF\\perp BD$、$DG\\perp CE$，得 $E,F,G,D$ 同在以 $ED$ 为直径的圆上。由 $BD\\perp DC$、$CE\\perp BE$，得 $B,D,E,C$ 同在以 $BC$ 为直径的圆上。比较有向角，$\\angle FGE=\\angle FDE=\\angle BDE=\\angle BCE$，用到 $F,D,B$ 共线。又 $G,E,C$ 共线，两角相等推出 $FG\\parallel BC$。",
+      "answer": "（1）按图为 $20^\\circ$；若允许 $P$ 在 $OA$ 内，另有 $60^\\circ$。\n（2）原图的凸五边形中，$\\angle BAC=\\angle DAE$。若允许凹五边形，则结论一般不成立。\n（3）$FG\\parallel BC$。",
+      "related_ids": [
+        "w08",
+        "e13",
+        "c01"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 8 · 印刷第 94、95 页（PDF 第 97、98 页）",
+      "image_path": "./assets/images/vol6a/lec07/h08.webp"
+    },
+    {
+      "id": "h09",
+      "title": "例 9 · 对角线交点与中点的两圆关系",
+      "stem": "设圆内接四边形 $ABCD$，$AB,DC$ 延长交于 $E$，$AD,BC$ 延长交于 $F$，$EF$ 中点为 $G$，$AG$ 与圆交于 $K$，求证：$C,E,F,K$ 四点共圆。\n编校说明：$K$ 是直线 $AG$ 与原圆除 $A$ 外的交点，可能与 $C$ 重合。若按四个不同点的常规定义，应补上 $K\\ne C$。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "变换、相似与坐标",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "以 $G$ 为原点和 $EF$ 为横轴，比较原圆与过 $E,F,C$ 的圆。",
+      "level2_hint": "找出原圆方程的常数项，再用有向角证明过 $E,F,C$ 的圆包含 $A$ 关于 $EF$ 的对称点。",
+      "level3_solution": "取 $G=(0,0),E=(-1,0),F=(1,0)$，设 $A=(u,v)$。原圆坐标方程记为 $x^2+y^2+\\alpha x+\\beta y+w=0$。为简洁处理直线交点，用三元组 $(X,Y,Z)$ 表示平面点 $(X/Z,Y/Z)$，同乘非零常数表示同一点。取 $\\mathbf E=(-1,0,1),\\mathbf F=(1,0,1),\\mathbf A=(u,v,1)$。因 $B$ 在 $EA$、$D$ 在 $FA$，可分别写成 $\\mathbf A+s\\mathbf E,\\ \\mathbf A+t\\mathbf F$，其中 $s,t$ 都非零。$C$ 同时位于 $BF,DE$ 上，故由 $\\mathbf A+s\\mathbf E+t\\mathbf F$ 表示。把它们代入原圆的三元二次式 $Q(X,Y,Z)=X^2+Y^2+\\alpha XZ+\\beta YZ+wZ^2$。有 $Q(\\mathbf A+s\\mathbf E+t\\mathbf F)-Q(\\mathbf A+s\\mathbf E)-Q(\\mathbf A+t\\mathbf F)+Q(\\mathbf A)=2st(w-1)$，左边四项均为零，所以 $w=1$。将点 $(\\lambda u,\\lambda v)$ 代入原圆，关于 $\\lambda$ 的两根乘积为 $1/(u^2+v^2)$。一根是 $1$，故 $K=(u,v)/(u^2+v^2)$。再以模 $180^\\circ$ 的有向角比较，$\\angle ECF=\\angle DCB=\\angle DAB=\\angle FAE$，所以 $E,F,C$ 与 $A$ 关于 $EF$ 的对称点 $A'=(u,-v)$ 共圆。这个圆因经过 $E,F$，方程可写作 $x^2+y^2+ky=1$。代入 $A'$ 得 $u^2+v^2-kv=1$，所以在 $K$ 处左端为 $(1+kv)/(u^2+v^2)=1$，结论成立。 若 $K=C$，结论是三个不同点共圆。例如取 $A=(0,2),B=(-\\frac35,\\frac15),C=(0,0),D=(\\frac35,\\frac15)$，都在圆 $x^2+(y-1)^2=1$ 上。边的延长线相交于 $E=(-\\frac34,-\\frac14),F=(\\frac34,-\\frac14)$，故 $AG$ 就是 $AC$ 所在直线，$K=C$。",
+      "answer": "当 $K\\ne C$ 时，$C,E,F,K$ 四点共圆。若 $K=C$，则只有三个不同点 $C,E,F$，仍同在外接圆上。",
+      "related_ids": [
+        "c01",
+        "e21",
+        "v03"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 经典例题 · 例 9 · 印刷第 96 页（PDF 第 99 页）",
+      "image_path": "./assets/images/vol6a/lec07/h09.webp"
+    },
+    {
+      "id": "h10",
+      "title": "拓展 1 · 因式分解识别隐藏的圆心",
+      "stem": "如图，$PA,PB$ 分别切 $\\odot O$ 于 $A,B$ 两点，$PC$ 满足 $AB\\cdot PB-AC\\cdot PC=AB\\cdot PC-AC\\cdot PB$，且 $AP\\perp PC,\\ \\angle PAB=2\\angle BPC$，求 $\\angle ACB$ 的度数。\n编校说明：按图 $PB$ 在直角 $\\angle APC$ 内，题面单独使用时也允许 $PC$ 落在 $\\angle APB$ 内，对应另一答案。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "把等式整理成两个因式的乘积。",
+      "level2_hint": "得到 $PA=PB=PC$ 后，用等腰三角形求中心角，再检查 $C$ 在哪一段圆弧。",
+      "level3_solution": "移项得 $(AB+AC)(PB-PC)=0$。因 $AB+AC>0$，有 $PB=PC$。又同一点引圆的切线段等长，$PA=PB$，所以 $A,B,C$ 共圆且圆心为 $P$。设 $\\beta=\\angle BPC$，由 $\\angle PAB=2\\beta$ 及 $PA=PB$ 得 $\\angle APB=180^\\circ-4\\beta$，且 $0<\\beta<45^\\circ$。把 $PA$ 方向定为 $0^\\circ$，$PC$ 定为 $90^\\circ$，$PB$ 必在 $90^\\circ$ 两侧的 $\\beta$ 处。按原图 $\\angle APB=90^\\circ-\\beta$，解得 $\\beta=30^\\circ$，从而 $\\angle APB=60^\\circ$，$C$ 在弦 $AB$ 所对的优弧上，故 $\\angle ACB=30^\\circ$。若 $PB$ 在 $PC$ 的另一侧，则 $\\angle APB=90^\\circ+\\beta$，解得 $\\beta=18^\\circ$，此时 $C$ 在弦 $AB$ 所对的劣弧上，故 $\\angle ACB=(360^\\circ-108^\\circ)/2=126^\\circ$。",
+      "answer": "按原图为 $30^\\circ$。若不采用图中的射线顺序，还可为 $126^\\circ$。",
+      "related_ids": [
+        "w07",
+        "w08",
+        "e13"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 思维拓展 · 拓展 1 · 印刷第 97 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol6a/lec07/h10.webp"
+    },
+    {
+      "id": "h11",
+      "title": "拓展 2 · 双圆割线导出五点共圆",
+      "stem": "$\\odot O,\\odot O'$ 相交于 $A,B$，过 $A$ 作两圆间的割线 $CAD$，若 $CO,DO'$ 的交点为 $E$，由 $E$ 作 $CD$ 的垂线 $EF$ 与 $BA$ 的延长线相交于点 $F$，求证：$C,E,B,D,F$ 五点共圆。\n编校说明：文字条件允许 $E$ 与 $C$ 或 $D$ 重合。按五个不同点的通常构型，要求这些点互异；重合时各标记对应的点仍在同一圆上。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "圆幂与带方向的乘积",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "先写出过 $B,C,D$ 的圆方程，把 $EF$ 代成同一个横坐标。",
+      "level2_hint": "用 $A$ 的圆幂验证 $F$。再用圆方程在固定 $x$ 处关于 $y$ 的两根之和验证 $E$。",
+      "level3_solution": "设 $A=(0,0),C=(c,0),D=(d,0),B=(u,v)$，其中 $v\\ne0$，$c,d$ 非零且不同。记 $L=u^2+v^2$。原两圆的方程分别是 $x^2+y^2-cx+\\frac{cu-L}{v}y=0$ 和 $x^2+y^2-dx+\\frac{du-L}{v}y=0$。从圆心坐标可得直线 $CO,DO'$ 的方程分别为 $vy=(u-L/c)(x-c)$ 和 $vy=(u-L/d)(x-d)$。联立得 $E$ 的横坐标 $x_E=ucd/L$。由于 $F$ 在直线 $AB$ 上，与 $E$ 的横坐标相同，且此交点唯一，所以 $u\\ne0$，有 $F=(cd/L)B$。过 $B,C,D$ 的圆 $\\Omega$ 的方程为 $x^2+y^2-(c+d)x+ky+cd=0$，代入 $B$ 得 $vk=u(c+d)-cd-L$。沿直线 $AB$，有向乘积 $\\overline{AB}\\cdot\\overline{AF}=L(cd/L)=cd$，等于 $\\overline{AC}\\cdot\\overline{AD}$，即 $A$ 对 $\\Omega$ 的幂，所以 $F$ 在 $\\Omega$ 上。再把 $x_E=ucd/L$ 代入 $CO$ 的方程，得 $vy_E=u^2cd/L-u(c+d)+L$。又 $vy_F=v^2cd/L$，相加得到 $v(y_E+y_F)=cd-u(c+d)+L=-vk$。圆 $\\Omega$ 的方程取固定横坐标 $x_E$ 后，关于 $y$ 的两根之和为 $-k$。既然一根是 $y_F$，另一根便是 $y_E$，所以 $E$ 也在 $\\Omega$ 上。这一论证不依赖 $E$ 与 $C,D$ 互异。例如 $C=(-1,0),D=(2,0),B=(1,1)$ 时有 $E=C$，而 $F=(-1,-1)$ 仍在同一圆上。",
+      "answer": "$C,E,B,D,F$ 同在过 $B,C,D$ 的圆上。",
+      "related_ids": [
+        "c01",
+        "e21",
+        "v03"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 思维拓展 · 拓展 2 · 印刷第 97 页（PDF 第 100 页）",
+      "image_path": "./assets/images/vol6a/lec07/h11.webp"
+    },
+    {
+      "id": "h12",
+      "title": "拓展 3 · 两个同向正方形的三线共点",
+      "stem": "如图，四边形 $ABCD$ 和 $A_1B_1C_1D_1$ 都是正方形，$A$ 与 $A_1$ 重合，证明：直线 $BB_1,CC_1,DD_1$ 共点。\n编校说明：按原图两正方形的顶点标号绕行方向相同，直线均已确定。若把其中一组的标号改成反向，结论一般不成立。",
+      "origin_tag": "讲义原题",
+      "tier": "L3",
+      "model_tags": [
+        "变换、相似与坐标",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "从共同顶点出发，比较对应边向量的九十度旋转。",
+      "level2_hint": "坐标轴沿 $BB_1$ 和其旋转方向建立。",
+      "level3_solution": "以 $A$ 为原点，横轴方向平行于 $BB_1$，纵轴方向取为正方形中 $\\overrightarrow{AB}$ 转到 $\\overrightarrow{AD}$ 的旋转方向。设 $B=(u,v),B_1=(u+d,v)$，其中 $d\\ne0$。因为两正方形同向编号，这个旋转在坐标中把 $(x,y)$ 变为 $(-y,x)$，故 $D=(-v,u),D_1=(-v,u+d)$。平行四边形法则给 $C=(u-v,u+v)$，$C_1=(u+d-v,u+d+v)$。直线 $BB_1,DD_1$ 分别为 $y=v$ 与 $x=-v$，交于 $T=(-v,v)$。$\\overrightarrow{TC}=(u,u)$，$\\overrightarrow{CC_1}=(d,d)$，两者平行或 $T=C$，所以 $T$ 也在 $CC_1$ 上。",
+      "answer": "$BB_1,CC_1,DD_1$ 交于同一点。",
+      "related_ids": [
+        "w07",
+        "w08",
+        "e13"
+      ],
+      "source_ref": "讲义 · 原书第 7 讲 · 思维拓展 · 拓展 3 · 印刷第 98 页（PDF 第 101 页）",
+      "image_path": "./assets/images/vol6a/lec07/h12.webp"
+    },
+    {
+      "id": "w01",
+      "title": "习题 1 · 由圆周角确定圆心处的角",
+      "stem": "如图，在四边形 $ABCD$ 中，$AB=AC=AD,\\angle BCD=150^\\circ$，求 $\\angle BAD$ 的度数。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "以 $A$ 为圆心补画圆。",
+      "level2_hint": "区分 $\\angle BCD$ 所对的弧和 $\\angle BAD$ 所对的较小圆心角。",
+      "level3_solution": "由等长条件，$B,C,D$ 在以 $A$ 为圆心、$AB$ 为半径的圆上。圆周角 $\\angle BCD=150^\\circ$，所以不含 $C$ 的弧 $BD$ 的度数为 $300^\\circ$。另一段弧 $BD$ 为 $60^\\circ$，故题求的较小圆心角 $\\angle BAD=60^\\circ$。",
+      "answer": "$60^\\circ$。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "e11"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 1 · 印刷第 58 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol6a/lec07/w01.webp"
+    },
+    {
+      "id": "w02",
+      "title": "习题 2 · 等腰底角导出对角互补",
+      "stem": "如图，$\\triangle ABC$ 中，$AB=AC$，$D$ 为 $BC$ 上一点，$CD=DE$，证明：$A,B,D,E$ 四点共圆。\n编校说明：原图给出 $E$ 位于边 $AC$ 上，文字未单独列明这一位置。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "两个等腰三角形提供相等的底角。",
+      "level2_hint": "看 $E$ 点的外角与 $B$ 点的内角。",
+      "level3_solution": "由 $AB=AC$ 得 $\\angle ABD=\\angle ABC=\\angle BCA$。由 $CD=DE$，得 $\\angle DEC=\\angle DCE$。按题图 $E$ 在 $AC$ 上、$D$ 在 $BC$ 上，所以 $\\angle DCE=\\angle BCA$。而从 $E$ 指向 $A,C$ 的两射线相反，故 $\\angle AED=180^\\circ-\\angle DEC$。从而 $\\angle ABD+\\angle AED=180^\\circ$，四边形 $ABDE$ 的一组对角互补，四点共圆。",
+      "answer": "$A,B,D,E$ 四点共圆。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "e11"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 2 · 印刷第 58 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol6a/lec07/w02.webp"
+    },
+    {
+      "id": "w03",
+      "title": "习题 3 · 用有向角统一梯形内外两图",
+      "stem": "如图（a）、（b），梯形 $ABCD$ 中，$AB\\parallel CD$，过 $A,B$ 两点作一圆，与 $AD,BC$（或它们的延长线）分别相交于 $E$ 和 $F$，求证：$CDEF$ 是圆内接四边形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "圆幂与带方向的乘积"
+      ],
+      "level1_hint": "从原圆找 $\\angle AEF$ 与 $\\angle ABF$ 的关系。",
+      "level2_hint": "有向角可以统一 $E,F$ 在梯形边内或边外的图形。",
+      "level3_solution": "用模 $180^\\circ$ 的有向角同时处理两图。因 $A,B,E,F$ 共圆，$\\angle AEF=\\angle ABF$。直线 $DE$ 和 $AE$ 为同一直线，故 $\\angle DEF=\\angle AEF$。又 $CD\\parallel AB$ 且 $CF$ 与 $BF$ 共线，故 $\\angle DCF=\\angle ABF$。于是 $\\angle DEF=\\angle DCF$，这两个角都对 $DF$，所以 $C,D,E,F$ 共圆。",
+      "answer": "$C,D,E,F$ 四点共圆。",
+      "related_ids": [
+        "e21",
+        "h06",
+        "v03"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 3 · 印刷第 58 页（PDF 第 62 页）",
+      "image_path": "./assets/images/vol6a/lec07/w03.webp"
+    },
+    {
+      "id": "w04",
+      "title": "习题 4 · 平行弦的中垂线与切弦角",
+      "stem": "如图，$AB,CD$ 为 $\\odot O$ 中的两平行弦，$M$ 为 $AB$ 的中点，$DM$ 交 $\\odot O$ 于 $E$。求证：$O,M,E,C$ 四点共圆。\n编校说明：本题文字旁误配两圆图。与本题文字相符的平行弦图印在同页习题 5 旁。这里保留本题印刷位置的原图，按文字关系解题。 若 $AB$ 是直径，则 $M=O$，两个标记重合；题图按四个不同点的情形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "中点 $M$ 与圆心 $O$ 的连线垂直于哪两条弦？",
+      "level2_hint": "用圆在 $C$ 处的切线转写 $\\angle DEC$，再比较 $\\angle MOC$。",
+      "level3_solution": "设圆在 $C$ 处的切线为 $t$。$M$ 为弦 $AB$ 中点，所以 $OM\\perp AB$。两弦平行，故 $OM\\perp CD$，且 $OC\\perp t$。用模 $180^\\circ$ 的有向角，因 $D,M,E$ 共线，由切弦定理得 $\\angle MEC=\\angle DEC=\\angle(CD,t)$。两边分别转 $90^\\circ$，得 $\\angle(CD,t)=\\angle(OM,OC)=\\angle MOC$。两角同对 $MC$，所以 $O,M,E,C$ 共圆。",
+      "answer": "$O,M,E,C$ 四点共圆。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "e11"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 4 · 印刷第 59 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol6a/lec07/w04.webp"
+    },
+    {
+      "id": "w05",
+      "title": "习题 5 · 原版重印的四边圆交点证明",
+      "stem": "若以圆内接四边形 $ABCD$ 的各边为弦作任意圆，求证：这些圆相交的四点共圆。\n编校说明：本题与原书习题 6 的文字相同，仍独立收录。本题旁误排了习题 4 的平行弦图。按习题 6 旁的四圆图理解，待证四点是相邻两圆在原四边形顶点以外的交点。 当四个新交点存在且彼此不同，较一般的结论是共圆或共线。原图为不共线的情形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "按相邻两边给四个新交点命名。",
+      "level2_hint": "各借两个原来小圆的圆周角，将待证的新圆上的两个角转回 $ABCD$。",
+      "level3_solution": "令 $P,Q,R,S$ 分别为沿 $AB,BC$，$BC,CD$，$CD,DA$，$DA,AB$ 作出的相邻圆的另一交点。用模 $180^\\circ$ 的有向角，$\\angle SPQ=\\angle SPB+\\angle BPQ=\\angle SAB+\\angle BCQ$。同理，$\\angle SRQ=\\angle SRD+\\angle DRQ=\\angle SAD+\\angle DCQ$。两式相差 $\\angle DAB+\\angle BCD$，它因 $ABCD$ 共圆而为 $0$（模 $180^\\circ$）。因此 $\\angle SPQ=\\angle SRQ$，两角同对 $SQ$，在非共线构型中，故 $P,Q,R,S$ 共圆。 这里两角相等还允许四点共线：若 $P,R$ 都在直线 $SQ$ 上，两角均为 $0$（模 $180^\\circ$）。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次选圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆另一交点依次为 $(2,0),(3,0),(-3,0),(-2,0)$，恰好共线。",
+      "answer": "$P,Q,R,S$ 共圆或共线。按原题图示的非共线构型，四点共圆。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 5 · 印刷第 59 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol6a/lec07/w05.webp"
+    },
+    {
+      "id": "w06",
+      "title": "习题 6 · 以四边为弦作圆的角传递",
+      "stem": "若以圆内接四边形 $ABCD$ 的各边为弦作任意圆，求证：这些圆相交的四点共圆。\n编校说明：题干为原书与习题 5 重复印刷的版本。本题所附图正确，待证的四点是图中标作 $P,Q,R,S$ 的相邻圆的另一交点。 当四个新交点存在且彼此不同，较一般的结论是共圆或共线。原图为不共线的情形。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "给相邻的两对圆各找一个可用于分角的顶点。",
+      "level2_hint": "从 $P$ 点和 $R$ 点比较弦 $SQ$ 所张有向角。",
+      "level3_solution": "图中 $P$ 在过 $AB,BC$ 的两圆上，$Q$ 在过 $BC,CD$ 的两圆上，$R$ 在过 $CD,DA$ 的两圆上，$S$ 在过 $DA,AB$ 的两圆上。比较有向角：在 $S,A,B,P$ 的圆中 $\\angle SPB=\\angle SAB$，在 $P,B,C,Q$ 的圆中 $\\angle BPQ=\\angle BCQ$，所以 $\\angle SPQ=\\angle SAB+\\angle BCQ$。在另两圆中同理有 $\\angle SRQ=\\angle SAD+\\angle DCQ$。相减得到 $\\angle DAB+\\angle BCD\\equiv0\\pmod{180^\\circ}$，因为 $ABCD$ 内接。因此 $\\angle SPQ\\equiv\\angle SRQ\\pmod{180^\\circ}$，故图中的四点共圆。这里两角相等还允许四点共线：若 $P,R$ 都在直线 $SQ$ 上，两角均为 $0$（模 $180^\\circ$）。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次选圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆另一交点依次为 $(2,0),(3,0),(-3,0),(-2,0)$，恰好共线。",
+      "answer": "$P,Q,R,S$ 共圆或共线。按原题图示的非共线构型，四点共圆。",
+      "related_ids": [
+        "h01",
+        "h02",
+        "h03"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 6 · 印刷第 59 页（PDF 第 63 页）",
+      "image_path": "./assets/images/vol6a/lec07/w06.webp"
+    },
+    {
+      "id": "w07",
+      "title": "习题 7 · 角平分线坐标下的两圆交点",
+      "stem": "在 $\\triangle ABC$ 中，$BC>AB$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于点 $D$，$CP\\perp BD$ 于 $P$，$AQ\\perp BP$ 于 $Q$，$M$ 是边 $AC$ 的中点，$E$ 是边 $BC$ 的中点。若 $\\triangle PQM$ 的外接圆 $\\odot O$ 与 $AC$ 的另一个交点为 $H$，求证：$O,H,E,M$ 四点共圆。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "变换、相似与坐标",
+        "圆幂与带方向的乘积",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "以角平分线为横轴，$O$ 的横坐标可直接由 $P,Q$ 得出。",
+      "level2_hint": "以 $M$ 为平移后的原点，分别计算两圆沿直线 $AC$ 的第二个交点参数。",
+      "level3_solution": "以 $B$ 为坐标原点、$BD$ 为横轴。设 $AB=a,BC=b$，半角的余弦、正弦为 $c,s$，取 $A=(ac,as),C=(bc,-bs)$。令 $d=b-a>0,\\ k=a+b$。把原点平移到 $M=((a+b)c/2,-ds/2)$ 后，$P,Q$ 等高且横坐标相反，故圆心 $O=(0,\\ell)$。此时 $Q=(-dc/2,ds/2)$，由 $OQ=OM$ 得 $d^2/4=ds\\ell$，即 $\\ell=d/(4s)$。用 $\\mathbf v=(dc,-ks)$ 表示直线 $AC$ 的方向，原圆在新坐标 $\\mathbf u=(x,y)$ 下为 $|\\mathbf u|^2-2\\ell y=0$。沿 $\\mathbf u=t\\mathbf v$ 代入，除去 $t=0$ 的 $M$，另一根为 $t_H=-2\\ell ks/|\\mathbf v|^2=-dk/(2|\\mathbf v|^2)$。再看过 $M,O,E$ 的圆，写成 $x^2+y^2-Lx-\\ell y=0$。相对 $M$，$E=(-ac/2,-as/2)$，代入得 $Lc=-a/2-\\ell s$。这一圆在 $\\mathbf u=t\\mathbf v$ 上除 $t=0$ 外的根为 $(dLc-\\ell ks)/|\\mathbf v|^2$。利用 $\\ell s=d/4$ 和 $d+k=2b$，分子为 $-ad/2-(d+k)d/4=-dk/2$。因此另一交点恰为 $H$，命题成立。",
+      "answer": "$O,H,E,M$ 四点共圆。",
+      "related_ids": [
+        "e22",
+        "e23",
+        "h08"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 7 · 印刷第 60 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol6a/lec07/w07.webp"
+    },
+    {
+      "id": "w08",
+      "title": "习题 8 · 用双定角圆筛选距离比",
+      "stem": "如图，正方形 $ABCD$ 的中心为 $O$，面积为 $1989\\mathrm{cm}^2$，$P$ 为正方形内一点，且 $\\angle OPB=45^\\circ$，$PA:PB=5:14$，求 $PB$ 的长。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "在 $OB$ 两侧各找一个也看见 $45^\\circ$ 的顶点。",
+      "level2_hint": "用以 $AB$、$BC$ 为直径的两圆区分两侧；距离比可淘汰其中一侧。",
+      "level3_solution": "设边长 $L=\\sqrt{1989}\\mathrm{cm}$，坐标取 $A=(0,0),B=(L,0),C=(L,L),O=(L/2,L/2),P=(x,y)$。$\\angle OAB=\\angle OCB=45^\\circ$，$A,C$ 在直线 $OB$ 的两侧。由同弦同侧定角，$P$ 在圆 $OAB$ 或圆 $OBC$ 上，两圆的直径分别为 $AB$、$BC$。若在圆 $OBC$ 上，则 $x\\ge L/2$，故 $PA^2-PB^2=2Lx-L^2\\ge0$，与 $PA<PB$ 矛盾。圆 $OAB$ 的方程是 $x^2+y^2=Lx$。于是 $PA^2=Lx,PB^2=L(L-x)$，从 $\\frac{x}{L-x}=\\frac{25}{196}$ 得 $x=\\frac{25}{221}L$，$PB=\\frac{14L}{\\sqrt{221}}=42\\mathrm{cm}$。取 $y=\\sqrt{Lx-x^2}$，该点在正方形内部且 $x+y<L$，与 $A$ 在 $OB$ 同侧，确有 $\\angle OPB=45^\\circ$。",
+      "answer": "$PB=42\\mathrm{cm}$。",
+      "related_ids": [
+        "h08",
+        "h01",
+        "h02"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 8 · 印刷第 60 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol6a/lec07/w08.webp"
+    },
+    {
+      "id": "w09",
+      "title": "习题 9 · 切线距离的乘积等于弦距离平方",
+      "stem": "如图，直线 $AB$ 和 $AC$ 与 $\\odot O$ 分别相切于 $B,C$，$P$ 为圆上一点，$P$ 点到 $AB,AC$ 的距离分别为 $4$ 和 $9$，求 $P$ 点到 $BC$ 的距离。",
+      "origin_tag": "练习册原题",
+      "tier": "L1",
+      "model_tags": [
+        "变换、相似与坐标",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "以圆心为原点，并使弦 $BC$ 竖直。",
+      "level2_hint": "两个切线距离式相乘，利用 $P$ 在圆上消去 $y^2$。",
+      "level3_solution": "取 $O$ 为原点，设 $B=(u,v),C=(u,-v),P=(x,y)$，半径为 $R$，有 $u^2+v^2=x^2+y^2=R^2$。两切线方程分别为 $ux+vy=R^2$ 与 $ux-vy=R^2$。因 $P$ 与圆心位于每条切线的同侧或在切线上，两距离为 $(R^2-ux-vy)/R$ 与 $(R^2-ux+vy)/R$。它们的乘积等于 $\\bigl((R^2-ux)^2-v^2y^2\\bigr)/R^2$。代入 $v^2=R^2-u^2$、$y^2=R^2-x^2$ 并展开，得到 $(x-u)^2$。直线 $BC$ 的方程是 $x=u$，故所求距离为 $\\sqrt{4\\cdot9}=6$。",
+      "answer": "$6$。",
+      "related_ids": [
+        "h03",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 复习巩固 · 习题 9 · 印刷第 60 页（PDF 第 64 页）",
+      "image_path": "./assets/images/vol6a/lec07/w09.webp"
+    },
+    {
+      "id": "w10",
+      "title": "练习 1 · 等腰三角形底弦上的圆幂",
+      "stem": "如图，$D$ 是等腰 $\\triangle ABC$ 底边 $BC$ 上一点。若 $AB=AC=\\sqrt3,AD=1$，求 $BD\\cdot CD$ 的值。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "以 $A$ 为圆心作过 $B,C$ 的圆。",
+      "level2_hint": "$D$ 在弦内，圆幂的绝对值由半径和 $AD$ 决定。",
+      "level3_solution": "以 $A$ 为圆心、$\\sqrt3$ 为半径作辅助圆，则 $B,C$ 为直线 $BC$ 与圆的交点。$D$ 在弦 $BC$ 的内部，故 $DB,DC$ 方向相反，相乘的无符号长度等于 $D$ 的圆幂绝对值。于是 $BD\\cdot CD=R^2-AD^2=3-1=2$。用过 $A,D$ 的直径也可复核，$D$ 到两端的距离是 $\\sqrt3-1,\\sqrt3+1$，乘积为 $2$。",
+      "answer": "$2$。",
+      "related_ids": [
+        "e22",
+        "e23",
+        "e11"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 1 · 印刷第 61 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol6a/lec07/w10.webp"
+    },
+    {
+      "id": "w11",
+      "title": "练习 2 · 对角线垂直推出中点矩形",
+      "stem": "如图，在四边形 $ABCD$ 中，$E,F,G,H$ 分别是 $AB,BC,CD,DA$ 的中点，$AC\\perp BD$。求证：$E,F,G,H$ 四点共圆。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "找四个中位线分别平行的对角线。",
+      "level2_hint": "两组对边平行且相邻边垂直，因此中点四边形为矩形。",
+      "level3_solution": "在 $\\triangle ABC,\\triangle ADC$ 中，中位线定理给出 $EF\\parallel AC,\\ HG\\parallel AC$。在 $\\triangle BCD,\\triangle BAD$ 中，同理得 $FG\\parallel BD,\\ EH\\parallel BD$。所以 $EFGH$ 是平行四边形。因为 $AC\\perp BD$，有 $EF\\perp FG$，它是矩形。$\\angle EFG=\\angle EHG=90^\\circ$，故四个顶点在以 $EG$ 为直径的圆上。",
+      "answer": "$E,F,G,H$ 四点共圆。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h05"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 2 · 印刷第 61 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol6a/lec07/w11.webp"
+    },
+    {
+      "id": "w12",
+      "title": "练习 3 · 两次射影乘积给出同一个圆幂",
+      "stem": "如图，$AB$ 为 $\\odot O$ 的直径，$BF\\perp AB$，$E$ 为 $BF$ 上一点，$AE$ 和 $AF$ 交 $\\odot O$ 于 $C$ 和 $D$。求证：$C,D,F,E$ 四点共圆。\n编校说明：按原图 $E$ 位于线段 $BF$ 内部。若 $E=B$ 或 $E=F$，部分点重合。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "分别考察直角三角形 $ABE,ABF$。",
+      "level2_hint": "$BC,BD$ 分别是斜边上的高，由相似写出两组乘积。",
+      "level3_solution": "由 $AB$ 是原圆直径，得到 $BC\\perp AC,\\ BD\\perp AD$。因 $AB\\perp BE$ 且 $C$ 在 $AE$ 上，$\\triangle ACB$ 与 $\\triangle ABE$ 相似，从而 $AC\\cdot AE=AB^2$。同理 $\\triangle ADB$ 与 $\\triangle ABF$ 相似，得 $AD\\cdot AF=AB^2$。因此沿过 $A$ 的两条割线，$AC\\cdot AE=AD\\cdot AF$，由圆幂判定的逆命题，$C,D,F,E$ 共圆。",
+      "answer": "$C,D,F,E$ 四点共圆。",
+      "related_ids": [
+        "e22",
+        "e23",
+        "e11"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 3 · 印刷第 61 页（PDF 第 65 页）",
+      "image_path": "./assets/images/vol6a/lec07/w12.webp"
+    },
+    {
+      "id": "w13",
+      "title": "练习 4 · 两圆交点与截线的同弦角",
+      "stem": "过两圆交点 $A,B$ 之一的点 $A$，引两条直线 $CAD,PAQ$，分别与两圆交于 $C,D,P,Q$，设 $CP$ 与 $DQ$ 的交点为 $R$，求证：$B,C,R,D$ 四点共圆。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "比较 $\\angle BCR$ 和 $\\angle BDR$。",
+      "level2_hint": "传递到点 $A$，利用 $P,A,Q$ 共线。",
+      "level3_solution": "以下用模 $180^\\circ$ 的有向角。由于 $R,C,P$ 共线且 $A,B,C,P$ 在第一圆上，$\\angle BCR=\\angle BCP=\\angle BAP$。由于 $R,D,Q$ 共线且 $A,B,D,Q$ 在第二圆上，$\\angle BDR=\\angle BDQ=\\angle BAQ$。直线 $AP$、$AQ$ 重合，所以 $\\angle BAP=\\angle BAQ$，从而 $\\angle BCR=\\angle BDR$。两角都对弦 $BR$，即得结论。",
+      "answer": "$B,C,R,D$ 四点共圆。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "e21"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 4 · 印刷第 62 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol6a/lec07/w13.webp"
+    },
+    {
+      "id": "w14",
+      "title": "练习 5 · 把弦方向与公共角的两边配对",
+      "stem": "作两圆和 $\\angle XOY$ 的两边相交，若 $OX$ 和两圆的交点为 $A,B,C,D$，$OY$ 和两圆的交点为 $E,F,G,H$，求证：弦 $AE,FB$ 的延长线和弦 $CG,DH$ 所在直线相交的四点 $K,L,M,N$ 共圆。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "用第一圆的同弦角表达 $AE$ 和 $FB$ 的方向关系。",
+      "level2_hint": "两圆共享相同的两条射线，角度等式的右侧可消去射线方向。",
+      "level3_solution": "按图 $K=FB\\cap CG,\\ L=AE\\cap CG,\\ M=AE\\cap DH,\\ N=FB\\cap DH$。以下比较模 $180^\\circ$ 的有向角。第一圆中 $\\angle EAB=\\angle EFB$，即 $\\angle(AE,OX)=\\angle(OY,FB)$。第二圆中 $\\angle GCD=\\angle GHD$，即 $\\angle(CG,OX)=\\angle(OY,DH)$。把等式按直线方向角写开，两者都说明两条弦所在直线的方向角之和等于 $OX,OY$ 的方向角之和。所以 $\\angle(CG,AE)=\\angle(FB,DH)$，也就是 $\\angle KLM=\\angle KNM$。两角同对 $KM$，因此四点共圆。",
+      "answer": "$K,L,M,N$ 四点共圆。",
+      "related_ids": [
+        "h03",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 5 · 印刷第 62 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol6a/lec07/w14.webp"
+    },
+    {
+      "id": "w15",
+      "title": "练习 6 · 梯形两腰交点引出两次相似",
+      "stem": "在梯形 $ABCD$ 中，$AB\\parallel DC,AB>CD$，$K,M$ 分别在 $AD,BC$ 上，$\\angle DAM=\\angle CBK$。求证：$\\angle DMA=\\angle CKB$。",
+      "origin_tag": "练习册原题",
+      "tier": "L2",
+      "model_tags": [
+        "变换、相似与坐标",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "延长两腰交于一点。",
+      "level2_hint": "先由角相等得一组相似，再用两底平行把边长比搬到另一组相似。",
+      "level3_solution": "延长 $AD,BC$ 相交于 $T$，由于 $AB>CD$，$T$ 在较短底 $CD$ 的一侧。$\\angle TAM=\\angle TBK$，且由 $TA,TK$ 共线、$TB,TM$ 共线，$\\angle ATM=\\angle BTK$，所以 $\\triangle TAM\\sim\\triangle TBK$。因此 $TM/TK=TA/TB$，且 $\\angle TMA=\\angle TKB$。又 $\\triangle TAB\\sim\\triangle TDC$，得 $TA/TB=TD/TC$。于是 $TM/TK=TD/TC$，夹角 $\\angle DTM=\\angle CTK$，故 $\\triangle TDM\\sim\\triangle TCK$，得到 $\\angle TMD=\\angle TKC$。在凸梯形中，射线 $MD$ 处于 $\\angle TMA$ 内、$KC$ 处于 $\\angle TKB$ 内，两组角分别相减便得 $\\angle DMA=\\angle CKB$。",
+      "answer": "$\\angle DMA=\\angle CKB$。",
+      "related_ids": [
+        "h03",
+        "h08",
+        "h09"
+      ],
+      "source_ref": "练习册 · 原书第 7 讲 · 补充练习 · 练习 6 · 印刷第 62 页（PDF 第 66 页）",
+      "image_path": "./assets/images/vol6a/lec07/w15.webp"
+    },
+    {
+      "id": "v01",
+      "title": "两个垂足的共同直径与圆半径",
+      "stem": "在直角三角形 $ABC$ 中，$\\angle BAC=90^\\circ,\\ AB=6,\\ AC=8$。取 $BC$ 中点 $M$，从 $M$ 向 $AB,AC$ 分别作垂线，垂足为 $D,E$。证明 $A,D,M,E$ 共圆，并求其外接圆半径。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "观察 $\\angle ADM$ 与 $\\angle AEM$。",
+      "level2_hint": "公共的斜边是 $AM$；用斜边中点定理求它的长度。",
+      "level3_solution": "$\\angle ADM=\\angle AEM=90^\\circ$，所以 $D,E$ 在以 $AM$ 为直径的圆上，$A,M$ 是直径端点。又 $ABC$ 在 $A$ 处直角，$BC=\\sqrt{6^2+8^2}=10$，斜边中点 $M$ 到 $A,B,C$ 的距离相等，故 $AM=5$，待求圆的半径是 $AM/2=\\frac52$。",
+      "answer": "四点共圆，半径为 $\\frac52$。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v02",
+      "title": "两切线与同弦角的弧选择",
+      "stem": "从圆外点 $P$ 向 $\\odot O$ 引切线 $PA,PB$，切点为 $A,B$，且 $\\angle PAB=56^\\circ$。点 $C$ 在原圆上，且与 $P$ 分居直线 $AB$ 两侧。求 $\\angle ACB$。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "把切线角转成弦 $AB$ 所对的角。",
+      "level2_hint": "$\\angle AOB$ 的较小角加上 $\\angle APB$ 等于 $180^\\circ$。",
+      "level3_solution": "切线段 $PA=PB$，所以 $\\angle PAB=\\angle PBA=56^\\circ$，$\\angle APB=68^\\circ$。半径 $OA,OB$ 分别垂直于 $PA,PB$，故 $\\angle AOB=180^\\circ-68^\\circ=112^\\circ$。较小弧 $AB$ 与 $P$ 在直线 $AB$ 同侧，而 $C$ 在另一侧，所以所对的是这段 $112^\\circ$ 的弧。圆周角等于所对弧的一半，故 $\\angle ACB=56^\\circ$。",
+      "answer": "$56^\\circ$。",
+      "related_ids": [
+        "e11",
+        "e12",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "v03",
+      "title": "独立检验两条外割线的长度",
+      "stem": "圆外一点 $P$ 引出两条割线，依次经过 $A,B$ 和 $C,D$，其中 $PA=3,PB=12,PC=4$。求 $PD$，并说明 $C,D$ 的先后位置与结果相容。",
+      "origin_tag": "AI变式补充",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "等式应使用从同一外点量起的四段长度。",
+      "level2_hint": "用 $PA\\cdot PB=PC\\cdot PD$，再检查 $PD>PC$。",
+      "level3_solution": "两条割线均从圆外同一点 $P$ 引出，故 $PA\\cdot PB=PC\\cdot PD$。代入得 $3\\cdot12=4PD$，解得 $PD=9$。由于 $9>4=PC$，且 $C,D$ 位于同一射线上，$D$ 确在 $C$ 之后，和题设先后次序一致。",
+      "answer": "$PD=9$，所以 $C$ 在 $P,D$ 之间。",
+      "related_ids": [
+        "e21",
+        "h06",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · AI变式补充",
+      "image_path": ""
+    },
+    {
+      "id": "e11",
+      "title": "用公共斜边判定两个高足共圆",
+      "stem": "在锐角三角形 $ABC$ 中，$BD\\perp AC$ 于 $D$，$CE\\perp AB$ 于 $E$。求证：$B,C,D,E$ 共圆，并指出圆心。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "从 $D,E$ 看哪条线段都是直角？",
+      "level2_hint": "同一直角三角形的斜边中点到三个顶点等距。",
+      "level3_solution": "由于 $D$ 在 $AC$ 上，$\\angle BDC=90^\\circ$。又 $E$ 在 $AB$ 上，$\\angle BEC=90^\\circ$。设 $M$ 为 $BC$ 中点，直角三角形斜边中点定理分别给出 $MD=MB=MC$ 和 $ME=MB=MC$。于是四点到 $M$ 距离相同，所求圆为以 $BC$ 为直径的圆。",
+      "answer": "四点共圆，圆心为 $BC$ 中点。",
+      "related_ids": [
+        "h05",
+        "h07",
+        "v01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e12",
+      "title": "在高足所在的圆上读半径和弦长",
+      "stem": "在锐角三角形 $ABC$ 中，$BD\\perp AC$ 于 $D$，$CE\\perp AB$ 于 $E$，且 $BC=10,\\ \\angle ABC=45^\\circ$。求四点 $B,C,D,E$ 所在圆的半径及弦 $CE$ 的长度。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "先确认圆的直径。",
+      "level2_hint": "$\\triangle BCE$ 是含 $45^\\circ$ 角的直角三角形。",
+      "level3_solution": "$\\angle BDC=\\angle BEC=90^\\circ$，所以 $BC$ 是四点所在圆的直径，半径为 $10/2=5$。在直角三角形 $BCE$ 中，由 $BE$ 与 $BA$ 共线且同向，$\\angle CBE=45^\\circ$。两条直角边等长，故 $CE=BC/\\sqrt2=5\\sqrt2$。",
+      "answer": "半径 $5$，弦长 $CE=5\\sqrt2$。",
+      "related_ids": [
+        "h05",
+        "h07",
+        "v01"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e13",
+      "title": "两个直径圆的公共弦与高线夹角",
+      "stem": "在锐角三角形 $ABC$ 中，两条高 $BD,CE$ 交于 $H$，其中 $D\\in AC,E\\in AB$，且 $\\angle BAC=60^\\circ$。\n（1）证明 $A,D,H,E$ 与 $B,D,C,E$ 分别共圆，并证明两圆圆心的连线垂直于 $DE$。\n（2）求 $\\angle DHE$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "（1）两个圆各对应一条斜边。（2）分清 $HD$ 和 $HB$ 的方向。",
+      "level2_hint": "（1）$D,E$ 是公共弦的两个端点。（2）垂线夹角与 $\\angle BAC$ 互补或相等，需用圆周角判定哪一个。",
+      "level3_solution": "（1）由 $DH\\perp AD$、$EH\\perp AE$，得 $A,D,H,E$ 在以 $AH$ 为直径的圆上。由 $DB\\perp DC$、$EC\\perp EB$，得 $B,D,C,E$ 在以 $BC$ 为直径的圆上。两个圆心均与 $D,E$ 等距，所以其连线为 $DE$ 的垂直平分线。\n（2）锐角三角形的垂心 $H$ 位于高线段 $BD,CE$ 内部，所以 $HD$ 与 $HB$ 反向，$HE$ 与 $HC$ 反向，$\\angle DHE=\\angle BHC$。在 $\\triangle BHC$ 中，$\\angle HBC=90^\\circ-\\angle ACB$，$\\angle HCB=90^\\circ-\\angle ABC$。由三角形内角和，$\\angle BHC=\\angle ACB+\\angle ABC=180^\\circ-\\angle BAC=120^\\circ$。",
+      "answer": "（1）分别在以 $AH,BC$ 为直径的圆上，两圆圆心连线垂直于 $DE$。\n（2）$120^\\circ$。",
+      "related_ids": [
+        "h08",
+        "c02",
+        "h05"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext01"
+    },
+    {
+      "id": "e21",
+      "title": "由切线长度求第二交点",
+      "stem": "从圆外点 $T$ 引切线 $TU$ 和割线 $TAB$，其中 $U$ 是切点，$A$ 在 $T,B$ 之间。若 $TU=12,TA=8$，求 $AB$。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "切线的圆幂是切线段的平方。",
+      "level2_hint": "先由 $TA\\cdot TB=TU^2$ 求 $TB$，再减去 $TA$。",
+      "level3_solution": "由切割线定理，$TA\\cdot TB=TU^2$，即 $8TB=144$，所以 $TB=18$。由于 $A$ 位于 $T,B$ 之间，所求弦长是 $AB=TB-TA=18-8=10$。所得 $TB>TA$，符合割线上的点序。",
+      "answer": "$AB=10$。",
+      "related_ids": [
+        "h06",
+        "v03",
+        "h09"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e22",
+      "title": "交弦共有的距离乘积",
+      "stem": "圆内的两弦 $AB,CD$ 相交于 $P$。已知 $PA=2,PB=9,PC=3$。求 $PD$，并判断哪一组交弦被 $P$ 分得更均匀（即两段长度的差较小）。",
+      "origin_tag": "拓展专项练",
+      "tier": "L2",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "先用相交弦定理求未知长度。",
+      "level2_hint": "比较 $|PA-PB|$ 和 $|PC-PD|$。",
+      "level3_solution": "由相交弦定理，$PA\\cdot PB=PC\\cdot PD$，所以 $2\\cdot9=3PD$，得 $PD=6$。两弦被分成的两段长度差分别为 $|2-9|=7$ 和 $|3-6|=3$。按题设以差衡量均匀程度，因此弦 $CD$ 的划分更均匀。",
+      "answer": "$PD=6$，弦 $CD$ 被分得更均匀。",
+      "related_ids": [
+        "w10",
+        "w12",
+        "w07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "e23",
+      "title": "由两条割线反判共圆并检验内交",
+      "stem": "过点 $T$ 的两条不同直线分别含有 $A,B$ 与 $C,D$。在第一条直线上，$A,B$ 分居 $T$ 两侧，且 $TA=3,TB=8$；在第二条直线上 $TC=4,TD=6$。问 $D$ 应与 $C$ 位于 $T$ 同侧还是异侧，才能使四点共圆？",
+      "origin_tag": "拓展专项练",
+      "tier": "L3",
+      "model_tags": [
+        "圆幂与带方向的乘积",
+        "等距、垂足与直径圆"
+      ],
+      "level1_hint": "必须比较有向的圆幂。",
+      "level2_hint": "第一条直线上的两段乘积为负；第二条必须同号且绝对值相等。",
+      "level3_solution": "任选第一条直线的正向，则 $\\overline{TA}\\,\\overline{TB}=-3\\cdot8=-24$。沿第二条直线任取正向，因 $TC\\cdot TD=24$，乘积有可能为 $24$ 或 $-24$。若同侧，乘积为 $24$，不能与第一条相等；若异侧，乘积为 $-24$。由圆幂判定的逆命题，同为 $-24$ 时过 $A,B,C$ 的圆在第二直线上的另一交点就是 $D$，故这也是充分条件。",
+      "answer": "$C,D$ 必须分居 $T$ 两侧。",
+      "related_ids": [
+        "w10",
+        "w12",
+        "w07"
+      ],
+      "source_ref": "本讲原创 · 拓展专项练",
+      "image_path": "",
+      "extension_id": "ext02"
+    },
+    {
+      "id": "c01",
+      "title": "四圆交点定理的逆判定",
+      "stem": "在凸四边形 $ABCD$ 的四条边 $AB,BC,CD,DA$ 上各任取一个以该边为弦的圆。设相邻两圆除顶点外的交点依次为 $P,Q,R,S$，四点互异且不全共线，用于作角的线段均非零。证明：$P,Q,R,S$ 共圆当且仅当 $A,B,C,D$ 共圆。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "同弦角、切弦角与对角互补",
+        "变换、相似与坐标"
+      ],
+      "level1_hint": "把 $\\angle SPQ$、$\\angle SRQ$ 拆开，并分别在对应的圆中换角。",
+      "level2_hint": "求这两角的差，将它写为原四边形的一组对角和。",
+      "level3_solution": "用模 $180^\\circ$ 的有向角。由过 $AB$ 的圆，$\\angle SPB=\\angle SAB$；由过 $BC$ 的圆，$\\angle BPQ=\\angle BCQ$，所以 $\\angle SPQ=\\angle SAB+\\angle BCQ$。由过 $DA,CD$ 的两圆，同理得 $\\angle SRQ=\\angle SAD+\\angle DCQ$。两式相减得到 $\\angle SPQ-\\angle SRQ=\\angle DAB+\\angle BCD$。左边为零，当且仅当 $P,R$ 看同一线段 $SQ$ 的有向角相等，即 $P,Q,R,S$ 共圆。右边为零，当且仅当 $ABCD$ 的一组对角互补，即 $A,B,C,D$ 共圆。故正逆两向都成立。",
+      "answer": "两种共圆条件等价。",
+      "related_ids": [
+        "h08",
+        "h09",
+        "h11"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    },
+    {
+      "id": "c02",
+      "title": "三垂足共线的充分与必要条件",
+      "stem": "对不共线的 $A,B,C$，从点 $P$ 向直线 $BC,CA,AB$ 分别作垂线，垂足为 $D,E,F$。假定 $D,E,F$ 互异，各垂足与顶点均不重合，且 $P$ 不在三条边所在直线上。证明：$D,E,F$ 共线当且仅当 $P$ 在 $\\triangle ABC$ 的外接圆上。",
+      "origin_tag": "二试附加挑战",
+      "tier": "L4",
+      "model_tags": [
+        "等距、垂足与直径圆",
+        "同弦角、切弦角与对角互补"
+      ],
+      "level1_hint": "两个直角圆共享线段 $PE$。",
+      "level2_hint": "把有向角 $\\angle DEF$ 拆成 $\\angle DEP+\\angle PEF$，分别换到顶点 $C,A$。",
+      "level3_solution": "因为 $\\angle PDC=\\angle PEC=90^\\circ$，$C,D,P,E$ 在以 $PC$ 为直径的圆上。同理 $A,E,P,F$ 在以 $PA$ 为直径的圆上。用模 $180^\\circ$ 的有向角，$\\angle DEF=\\angle DEP+\\angle PEF=\\angle DCP+\\angle PAF$。其中 $CD$ 与 $BC$ 共线，$AF$ 与 $AB$ 共线，所以右边等于 $\\angle(BC,CP)+\\angle(AP,AB)=\\angle APC-\\angle ABC$。因而三垂足共线等价于 $\\angle APC=\\angle ABC$，而后者恰是 $A,B,C,P$ 共圆的同弦角判定。全程使用有向角，故垂足在边的延长线上时也适用。",
+      "answer": "$D,E,F$ 共线与 $A,B,C,P$ 共圆等价。",
+      "related_ids": [
+        "e13",
+        "h08",
+        "e11"
+      ],
+      "source_ref": "本讲原创 · 二试附加挑战",
+      "image_path": ""
+    }
+  ],
+  "method_summary": [
+    {
+      "title": "等距、垂足与直径圆",
+      "when": "题目给出等长、垂直或中点，希望发现辅助圆。",
+      "content": "相等距离指向共同圆心。若两个点看同一线段都成直角，它们与线段两端同在以此线段为直径的圆上。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h04",
+        "h05",
+        "h07",
+        "h08",
+        "h10",
+        "h12",
+        "w01",
+        "w02",
+        "w04",
+        "w07",
+        "w08",
+        "w10",
+        "w11",
+        "w12",
+        "v01",
+        "v02",
+        "e11",
+        "e12",
+        "e13",
+        "e22",
+        "e23",
+        "c02"
+      ]
+    },
+    {
+      "title": "同弦角、切弦角与对角互补",
+      "when": "已知圆、切线、相等角或互补角，或需要在多个圆之间传递角。",
+      "content": "先明确角所对的弦和顶点所在一侧。使用模 $180^\\circ$ 的有向角时，延长线反向不改变直线方向角，可统一处理跨边构型。",
+      "question_ids": [
+        "h01",
+        "h02",
+        "h03",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h11",
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05",
+        "w06",
+        "w08",
+        "w09",
+        "w11",
+        "w13",
+        "w14",
+        "w15",
+        "v01",
+        "v02",
+        "v03",
+        "e11",
+        "e12",
+        "e13",
+        "e21",
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "title": "圆幂与带方向的乘积",
+      "when": "两割线相交，有等积、切线长度或多个圆的公共弦。",
+      "content": "同一外点的两条割线给出相同的距离乘积，切线给出距离平方。比较不同点序时需用有向长度，割线两交点分居交点两侧时乘积为负。",
+      "question_ids": [
+        "h06",
+        "h09",
+        "h11",
+        "w03",
+        "w07",
+        "w10",
+        "w12",
+        "v03",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "title": "变换、相似与坐标",
+      "when": "有角平分线、对称或垂直坐标，或需要求出所有可能的角度。",
+      "content": "用对称和相似显出隐藏的平行、等长。坐标应沿对称轴、公共弦或题设垂线建立，求得候选点后核查同侧关系、共线和所对的圆弧。",
+      "question_ids": [
+        "h03",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12",
+        "w07",
+        "w08",
+        "w09",
+        "w14",
+        "w15",
+        "c01"
+      ]
+    }
+  ]
+}

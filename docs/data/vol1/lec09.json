@@ -793,7 +793,9 @@
       "level2_hint": "展开 $(x+y+z)(xy+yz+zx)$，注意 $xyz$ 出现的次数。",
       "level3_solution": "九个乘积中有六项正是所求，剩下 $x(yz),y(zx),z(xy)$ 都等于 $xyz$。所以用 $ab$ 减去 $3c$。",
       "answer": "$ab-3c$。",
-      "related_ids": [],
+      "related_ids": [
+        "e01"
+      ],
       "source_ref": "练习册 · 思维拓展 2 · 印刷第 46 页（PDF 第 48 页）",
       "image_path": "./assets/images/vol1/lec09/w02.webp"
     },
@@ -982,7 +984,8 @@
       "origin_tag": "拓展专项练",
       "tier": "L2",
       "model_tags": [
-        "幂和"
+        "幂和",
+        "对称展开"
       ],
       "level1_hint": "从 $S_0,S_1$ 起算。",
       "level2_hint": "$S_2=4S_1-3S_0$。",
