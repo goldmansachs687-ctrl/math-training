@@ -5,6 +5,7 @@ import re
 import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
+from xml.etree import ElementTree
 
 from PIL import Image
 
@@ -36,10 +37,10 @@ def nonempty(row, *keys):
         require(isinstance(row.get(k), str) and row[k].strip(), f'{row.get("id", "")} 缺少 {k}')
 
 
-def check_picture(q, volume, lecture):
+def check_picture(q, volume, lecture, image_sizes):
     image = q.get("image_path")
     if image:
-        check_image_file(image, volume, lecture)
+        check_image_file(image, volume, lecture, image_sizes)
     else:
         require(q["origin_tag"] not in ORIGINS[:2], f'{q["id"]} 缺原题图')
     figures = q.get("answer_figures", [])
@@ -47,18 +48,36 @@ def check_picture(q, volume, lecture):
     for figure in figures:
         require(isinstance(figure, dict), f'{q["id"]} 解析图格式不合法')
         nonempty(figure, "image_path", "caption", "alt")
-        check_image_file(figure["image_path"], volume, lecture)
+        check_image_file(figure["image_path"], volume, lecture, image_sizes)
 
 
-def check_image_file(image, volume, lecture):
+def svg_size(path):
+    attrs = ElementTree.parse(path).getroot().attrib
+    lengths = [attrs.get(key, "").removesuffix("px") for key in ("width", "height")]
+    if all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", value) for value in lengths):
+        return tuple(float(value) for value in lengths)
+    if "viewBox" in attrs:
+        _, _, width, height = map(float, attrs["viewBox"].replace(",", " ").split())
+        return width, height
+    return 300, 150
+
+
+def check_image_file(image, volume, lecture, image_sizes):
     base = f"./assets/images/{volume}/{lecture}/"
     require(image.startswith(base) and re.fullmatch(r"[a-zA-Z0-9_-]+\.(webp|png|jpg|svg)", image[len(base):]),
             f"图片路径不合法：{image}")
     path = DOCS / image[2:]
+    if path.name in image_sizes:
+        return
     require(path.is_file() and 0 < path.stat().st_size <= 150_000, f"图片缺失或超过 150 KB：{path}")
-    if path.suffix != ".svg":
+    if path.suffix == ".svg":
+        width, height = svg_size(path)
+    else:
         with Image.open(path) as im:
+            width, height = im.size
             im.verify()
+    require(width > 0 and height > 0, f"图片尺寸不合法：{path}")
+    image_sizes[path.name] = f"{max(1, round(width))}x{max(1, round(height))}"
 
 
 def check_inventory(data, index):
@@ -88,7 +107,7 @@ def check_inventory(data, index):
     require(seen == expected, f"原书清点表与题库不一致：{sorted(seen ^ expected)}")
 
 
-def check_page_inventory(data, index, volume, lecture, ext_ids):
+def check_page_inventory(data, index, volume, lecture, ext_ids, image_sizes):
     books = data["source_inventory"]["books"]
     require(set(books) == {"handout", "workbook"}, "逐页台账须分别记录讲义与练习册")
     groups = data["knowledge_guide"]
@@ -122,7 +141,7 @@ def check_page_inventory(data, index, volume, lecture, ext_ids):
             nonempty(block, fields[0])
             if fields[0] == "image_path":
                 nonempty(block, "caption")
-                check_image_file(block["image_path"], volume, lecture)
+                check_image_file(block["image_path"], volume, lecture, image_sizes)
     for book, record in books.items():
         pages = record["pages"]
         first, last = record["first_page"], record["last_page"]
@@ -142,7 +161,7 @@ def check_page_inventory(data, index, volume, lecture, ext_ids):
             if set(row["kinds"]) & {"例题", "习题", "基础练习", "思维拓展"}:
                 require(row["question_ids"], f'{book} 第 {row["page"]} 页缺少原题')
             if "facsimile" in row:
-                check_image_file(row["facsimile"], volume, lecture)
+                check_image_file(row["facsimile"], volume, lecture, image_sizes)
         require(seen == book_ids, f"{book} 有原题未登记在对应页面")
     print(f"原书内容：{len(groups)} 个知识板块、{len(sections) - len(articles)} 节、"
           f"{len(articles)} 个讲读条目；已核对 {sum(len(b['pages']) for b in books.values())} 页。")
@@ -171,8 +190,9 @@ def validate(data, volume, lecture):
         require(covered == ids, f"方法总结尚未关联这些题目：{', '.join(sorted(ids - covered))}")
     ext_ids = unique_ids(data["extensions"], "拓展点")
     index = {q["id"]: q for q in questions}
+    image_sizes = {}
     check_inventory(data, index)
-    check_page_inventory(data, index, volume, lecture["id"], ext_ids)
+    check_page_inventory(data, index, volume, lecture["id"], ext_ids, image_sizes)
     assigned = []
     for q in questions:
         nonempty(q, "title", "stem", "level1_hint", "level2_hint", "level3_solution", "answer")
@@ -182,8 +202,9 @@ def validate(data, volume, lecture):
         related = q["related_ids"]
         require(isinstance(related, list) and related and set(related) <= (ids - {q["id"]}),
                 f'{q["id"]} 同模型关联缺失或题号不合法')
-        require(set(tags).intersection(index[related[0]]["model_tags"]),
-                f'{q["id"]} 与首条关联题 {related[0]} 没有共同模型标签')
+        for target in related:
+            require(set(tags).intersection(index[target]["model_tags"]),
+                    f'{q["id"]} 与关联题 {target} 没有共同模型标签')
         require((q["tier"] == "L4") == (q["origin_tag"] == "二试附加挑战"), "二试附加的来源和层级须一致")
         if q["tier"] == "L1":
             require(q["origin_tag"] in ORIGINS[:2], f'{q["id"]} 原版筑基只收原题')
@@ -192,7 +213,7 @@ def validate(data, volume, lecture):
             require(q.get("image_path", "").endswith(".webp"), f'{q["id"]} 缺原题 WebP')
         if q["origin_tag"] == ORIGINS[3]:
             require(q.get("extension_id") in ext_ids, "专项练缺拓展归属")
-        check_picture(q, volume, lecture["id"])
+        check_picture(q, volume, lecture["id"], image_sizes)
     for e in data["extensions"]:
         nonempty(e, "title", "motivation", "derivation", "example")
         practice = e["practice_ids"]
@@ -210,7 +231,8 @@ def validate(data, volume, lecture):
                 regular_ids=[q["id"] for q in questions if q["tier"] != "L4"],
                 optional_ids=[q["id"] for q in questions if q["tier"] == "L4"],
                 tiers={k: tiers[k] for k in TIERS},
-                origins={k: origins[k] for k in ORIGINS}, extensions=len(ext_ids))
+                origins={k: origins[k] for k in ORIGINS}, extensions=len(ext_ids),
+                image_sizes=image_sizes)
 
 
 def write_atomic(path, text):

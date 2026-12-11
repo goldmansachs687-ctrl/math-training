@@ -972,8 +972,7 @@
       "level3_solution": "（1）（2）（4）都由数、字母与运算符组成。（3）（9）是单独的数。其余四个都包含关系符号，其中（5）（7）（8）是等式，（6）是不等式。",
       "answer": "（1）（2）（3）（4）（9）。",
       "related_ids": [
-        "w02",
-        "w03"
+        "w02"
       ],
       "source_ref": "练习册 · 基础练习 1 · 印刷第 34 页（PDF 第 36 页）",
       "image_path": "./assets/images/vol1/lec05/w01.webp"
@@ -992,8 +991,7 @@
       "level3_solution": "按原书分组口径，$x,-\\frac13,-\\frac15xy^2$ 是三个单项式。\n$\\frac{a+b}{9}=\\frac a9+\\frac b9$，与 $\\frac12x^2+\\frac x3+1$、$t^2-\\frac19$ 同为多项式。\n$\\frac{2xy}{x+y}$、$2ab+\\frac1c$、$\\frac2t$ 含未约去的字母分母，不是整式。",
       "answer": "单项式 $3$ 个，多项式 $3$ 个。",
       "related_ids": [
-        "w01",
-        "w03"
+        "w01"
       ],
       "source_ref": "练习册 · 基础练习 2 · 印刷第 34 页（PDF 第 36 页）",
       "image_path": "./assets/images/vol1/lec05/w02.webp"
@@ -1013,7 +1011,7 @@
       "answer": "按表序，系数为 $-\\frac15,-3^4,-0.9,2\\pi,-1,1$；次数为 $5,3,2,2,4,3$。",
       "related_ids": [
         "w05",
-        "w02"
+        "v02"
       ],
       "source_ref": "练习册 · 基础练习 3 · 印刷第 34 页（PDF 第 36 页）",
       "image_path": "./assets/images/vol1/lec05/w03.webp"
@@ -1210,7 +1208,8 @@
       "tier": "L3",
       "model_tags": [
         "综合除法",
-        "余式定理"
+        "余式定理",
+        "多项式除法"
       ],
       "level1_hint": "找使除式为零的点。第二问的首项系数为 2，完成系数递推后商还要怎样转换？",
       "level2_hint": "对 $x-a$，从最高系数开始，每次把上一结果乘 $a$ 后加上下一原系数。第二问先除以 $x+\\frac12$，最后将所得商除以 $2$。",
@@ -1506,7 +1505,7 @@
       "answer": "$37x-33$。",
       "related_ids": [
         "c02",
-        "h07"
+        "e31"
       ],
       "extension_id": "ext03"
     },

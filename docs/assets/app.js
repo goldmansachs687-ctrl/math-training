@@ -41,8 +41,32 @@ function rich(text) {
     const bracket = part.startsWith('\\');
     const display = part.startsWith('$$') || part.startsWith('\\[');
     const cut = bracket || display ? 2 : 1;
-    return '<span class="formula">'+katex.renderToString(part.slice(cut,-cut),{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'})+'</span>';
+    return '<span class="formula"><span class="formula-scroll">' +
+      katex.renderToString(part.slice(cut,-cut),{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'}) +
+      '</span><span class="formula-cue" aria-hidden="true">↔ 横滑查看完整公式</span></span>';
   }).join('');
+}
+let formulaFrame = 0;
+function updateFormulaOverflow() {
+  if (formulaFrame) return;
+  formulaFrame = requestAnimationFrame(() => {
+    formulaFrame = 0;
+    const measurements = Array.from(main.querySelectorAll('.formula-scroll'), box =>
+      [box, box.clientWidth > 0 && box.scrollWidth > box.clientWidth + 1]);
+    for (const [box, wide] of measurements) {
+      if (box.parentElement.classList.contains('formula-wide') === wide) continue;
+      box.parentElement.classList.toggle('formula-wide', wide);
+      if (wide) {
+        box.tabIndex = 0;
+        box.setAttribute('role', 'group');
+        box.setAttribute('aria-label', '公式，可横向滚动');
+      } else {
+        box.removeAttribute('tabindex');
+        box.removeAttribute('role');
+        box.removeAttribute('aria-label');
+      }
+    }
+  });
 }
 async function readLocalFile(path) {
   if (!/^\.\/data\/(?:manifest|[a-z][a-z0-9_-]*\/[a-z][a-z0-9_-]*)\.json$/.test(path)) {
@@ -225,9 +249,12 @@ function studyLink(view, read) {
 }
 
 function pictureButton(src, alt, caption, reading = false) {
+  const size = current.lecture.stats.image_sizes?.[src.split('/').pop()];
+  const [width, height] = size?.split('x') || [];
+  const dimensions = width && height ? ' width="' + esc(width) + '" height="' + esc(height) + '"' : '';
   return '<button class="photo' + (reading ? ' book-photo' : '') + '" data-act="' +
     (reading ? 'book-zoom' : 'zoom') + '">' +
-    '<img loading="lazy" src="' + esc(src) + '" alt="' + esc(alt) + '">' +
+    '<img loading="lazy" src="' + esc(src) + '" alt="' + esc(alt) + '"' + dimensions + '>' +
     '<span>' + esc(caption) + ' · 点击放大 ↗</span></button>';
 }
 
@@ -574,7 +601,7 @@ function toggleRelated(q, trigger) {
   panel.hidden = false;
   const title = panel.querySelector('.related-header h4');
   title.focus({preventScroll:true});
-  title.scrollIntoView({block:'nearest'});
+  title.scrollIntoView({block:'start'});
 }
 
 document.addEventListener('click',event=>{
@@ -588,9 +615,12 @@ document.addEventListener('click',event=>{
   if(action==='close') return hideOverlay();
   if(action==='image-size') {
     const view = overlay.querySelector('.zoom');
+    const image = view.querySelector('img');
+    const height = image.getBoundingClientRect().height;
+    const readingPosition = height ? view.scrollTop / height : 0;
     const originalSize = view.classList.toggle('original-size');
     button.textContent = originalSize ? '适应宽度' : '原图大小';
-    if (!originalSize) view.scrollTo(0, 0);
+    view.scrollTo(0, readingPosition * image.getBoundingClientRect().height);
     return;
   }
   if(!current) return;
@@ -663,5 +693,9 @@ document.addEventListener('keydown',event=>{
     if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}
   }
 });
+new MutationObserver(updateFormulaOverflow).observe(main, {childList:true, subtree:true});
+main.addEventListener('toggle', updateFormulaOverflow, true);
+window.addEventListener('resize', updateFormulaOverflow);
+document.fonts?.addEventListener('loadingdone', updateFormulaOverflow);
 window.addEventListener('hashchange',renderRoute);
 renderRoute();

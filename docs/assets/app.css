@@ -593,6 +593,7 @@ main {
   margin: 0;
   color: var(--green);
   font-size: 15px;
+  scroll-margin-top: 12px;
 }
 
 .related-panel > .qcard {
@@ -685,9 +686,34 @@ main {
   display: inline-block;
   vertical-align: middle;
   max-width: 100%;
+  white-space: normal;
+}
+
+.formula-scroll {
+  display: block;
   overflow: auto hidden;
   padding: 3px 1px;
-  white-space: normal;
+}
+
+.formula-scroll .katex-display {
+  width: max-content;
+  min-width: 100%;
+}
+
+.formula-scroll:focus-visible {
+  outline: 2px solid #bf7b17;
+  outline-offset: -2px;
+}
+
+.formula-cue {
+  display: none;
+}
+
+.formula-wide .formula-cue {
+  display: block;
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 .formula .katex {
@@ -713,6 +739,7 @@ main {
 .photo img {
   display: block;
   max-width: 100%;
+  height: auto;
   max-height: 180px;
   object-fit: contain;
   margin: auto;
@@ -1048,7 +1075,8 @@ main {
     width: 100%;
     height: auto;
     max-height: 55vh;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: center top;
   }
   .bar-head {
     font-size: 14px;
