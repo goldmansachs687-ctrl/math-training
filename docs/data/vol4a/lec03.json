@@ -446,7 +446,7 @@
       "answer": "（1）$2$。（2）$\\frac{12}{5}$。（3）① 倒数平方和为 $1/h^2$；② $a+b<c+h$。",
       "level1_hint": "先找能表示同一面积的两组底和高。",
       "level2_hint": "第（2）问先检查两线的方向是否垂直，再用两种方式表示 $\\triangle ABE$ 的面积。",
-      "level3_solution": "（1）$\\overrightarrow{CA}=(-2,4)$、$\\overrightarrow{CB}=(2,1)$，数量积为 $0$。所以 $CA=2\\sqrt5,CB=\\sqrt5$ 为直角边，$AB=5$ 为斜边。设所求距离为 $h$，由 $AB\\cdot h=CA\\cdot CB=10$ 得 $h=2$。\n（2）取 $D=(0,0),A=(0,4),B=(4,4),C=(4,0)$，则 $E=(4,1),F=(1,0)$。$\\overrightarrow{AE}=(4,-3)$ 与 $\\overrightarrow{BF}=(-3,-4)$ 数量积为 $0$，所以 $BM$ 是 $\\triangle ABE$ 在 $AE$ 上的高。$AE=5$，两种算法给 $AE\\cdot BM=AB\\cdot BE=12$，于是 $BM=12/5$。\n（3）① 由面积等式 $ab=ch$ 和勾股定理 $a^2+b^2=c^2$，得 $1/a^2+1/b^2=c^2/(a^2b^2)=1/h^2$。② 代入 $h=ab/c$，差 $c+h-(a+b)=(c-a)(c-b)/c>0$，因为斜边严格比两条直角边长。",
+      "level3_solution": "（1）由勾股定理，$CA^2=2^2+4^2=20$，$CB^2=2^2+1^2=5$，$AB^2=4^2+3^2=25$。因 $CA^2+CB^2=AB^2$，$\\angle ACB=90^\\circ$。设所求距离为 $h$，由两种面积表示得到 $AB\\cdot h=CA\\cdot CB=10$，所以 $h=2$。\n（2）取 $D=(0,0),A=(0,4),B=(4,4),C=(4,0)$，则 $E=(4,1),F=(1,0)$。直线 $AE,BF$ 的斜率分别为 $-3/4,4/3$，乘积为 $-1$，故 $BM$ 是 $\\triangle ABE$ 在 $AE$ 上的高。由勾股定理 $AE=5$，两种面积算法给出 $AE\\cdot BM=AB\\cdot BE=12$，于是 $BM=12/5$。\n（3）① 由面积等式 $ab=ch$ 和勾股定理 $a^2+b^2=c^2$，得 $1/a^2+1/b^2=c^2/(a^2b^2)=1/h^2$。② 代入 $h=ab/c$，差 $c+h-(a+b)=(c-a)(c-b)/c>0$，因为斜边严格比两条直角边长。",
       "tier": "L1",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -468,8 +468,8 @@
       "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle A=90^\\circ$，点 $D$ 为 $BC$ 的中点，点 $E,F$ 分别为 $AB,AC$ 上的点，且 $ED\\perp FD$。以线段 $BE,EF,FC$ 为边能否构成一个三角形？若能，请判断该三角形的形状。",
       "answer": "能，为以 $BE,FC$ 为直角边、$EF$ 为斜边的直角三角形（按图示内点）。",
       "level1_hint": "把两条互相垂直的边放在两坐标轴上。",
-      "level2_hint": "将 $\\overrightarrow{DE}\\cdot\\overrightarrow{DF}=0$ 与目标边的平方和联系起来。",
-      "level3_solution": "取 $A=(0,0),B=(b,0),C=(0,c)$，设 $E=(e,0),F=(0,f)$，则 $D=(b/2,c/2)$。$DE\\perp DF$ 等价于 $be+cf=(b^2+c^2)/2$。因此 $BE^2+FC^2=(b-e)^2+(c-f)^2=e^2+f^2=EF^2$。图中 $E,F$ 为内点，$BE,FC$ 皆正，能作一个以其为直角边的三角形，斜边恰为 $EF$。\n编校说明：若将“边上的点”理解为可取使 $BE$ 或 $FC$ 为零的端点，不能组成非退化三角形。图示按内点处理。",
+      "level2_hint": "先在 $\\triangle DEF$ 中写出勾股关系，再从坐标差比较 $BE^2+FC^2$ 与 $EF^2$。",
+      "level3_solution": "取 $A=(0,0),B=(b,0),C=(0,c)$，设 $E=(e,0),F=(0,f)$，则 $D=(b/2,c/2)$。因 $DE\\perp DF$，由勾股定理 $DE^2+DF^2=EF^2$。用坐标差展开左式，得到 $(e-b/2)^2+c^2/4+b^2/4+(f-c/2)^2=e^2+f^2$，整理得 $be+cf=(b^2+c^2)/2$。因此 $BE^2+FC^2=(b-e)^2+(c-f)^2=e^2+f^2=EF^2$。图中 $E,F$ 为内点，$BE,FC$ 皆正，因此可作以这两段为直角边的直角三角形，其斜边恰为 $EF$。\n编校说明：若将“边上的点”理解为可取使 $BE$ 或 $FC$ 为零的端点，不能组成非退化三角形。图示按内点处理。",
       "tier": "L2",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -535,7 +535,7 @@
       "answer": "按图，$\\triangle EMC$ 是以 $M$ 为直角顶点的等腰直角三角形。",
       "level1_hint": "把 $EC$ 当作横轴，写出 $B,D$ 的坐标。",
       "level2_hint": "比较 $M$ 的高度与 $EC$ 的半长。",
-      "level3_solution": "按图令较短直角边为 $s$、较长直角边为 $t$，则 $ED=AC=s$、$EA=CB=t$。取 $E=(0,0),C=(s+t,0)$，得 $D=(0,s),B=(s+t,t)$。中点 $M=((s+t)/2,(s+t)/2)$，所以 $ME=MC$，且 $\\overrightarrow{ME}\\cdot\\overrightarrow{MC}=0$，即 $\\triangle EMC$ 为直角在 $M$ 的等腰直角三角形。\n编校说明：结论用到原图把长、短直角边交错摆放。若两块都把同样长的直角边放在底线上，仍为等腰，但一般不在 $M$ 成直角。",
+      "level3_solution": "按图令较短直角边为 $s$、较长直角边为 $t$，则 $ED=AC=s$、$EA=CB=t$。取 $E=(0,0),C=(s+t,0)$，得 $D=(0,s),B=(s+t,t)$。中点 $M=((s+t)/2,(s+t)/2)$，所以 $M$ 到 $EC$ 中点的距离和 $EC$ 的半长同为 $(s+t)/2$。从 $M$ 向 $EC$ 作高，得到两个全等的等腰直角三角形，所以 $ME=MC$，且 $\\angle EMC=45^\\circ+45^\\circ=90^\\circ$，即 $\\triangle EMC$ 为直角在 $M$ 的等腰直角三角形。\n编校说明：结论用到原图把长、短直角边交错摆放。若两块都把同样长的直角边放在底线上，仍为等腰，但一般不在 $M$ 成直角。",
       "tier": "L2",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -645,10 +645,10 @@
       "id": "h10",
       "title": "例 10 · 滑动端点时用三角不等式找上界",
       "stem": "如图，$\\angle MON=90^\\circ$，$\\triangle ABC$ 中，$\\angle BAC=90^\\circ$，$AB=2$，$AC=1$，$AB$ 在 $\\angle MON$ 上滑动，求 $OC$ 的最大值。点 $A,B$ 分别在 $OM,ON$ 上。",
-      "answer": "最大值 $3$（允许 $B=O$）。",
-      "level1_hint": "可以先用 $OA+AC$ 估计 $OC$。",
-      "level2_hint": "找出 $OA=2$ 的端点配置，再检查是否能同时达到三角不等式取等。",
-      "level3_solution": "由两条垂直射线上 $OA^2+OB^2=AB^2=4$，知 $OA\\le2$。又 $OC\\le OA+AC\\le3$。当 $B$ 滑到 $O$、$OA=2$ 时，依图中三角形取向，$AC$ 与 $OA$ 同向，$C$ 在 $OM$ 的射线上且在 $A$ 外，于是 $OC=3$。\n编校说明：此处允许线段端点到达射线端点 $O$。若要求 $B$ 始终在射线内部，则 $OC<3$，但可以随 $B$ 趋近 $O$ 而趋近 $3$。",
+      "answer": "最大值 $1+\\sqrt2$。",
+      "level1_hint": "取 $AB$ 的中点，用斜边中线性质分别计算它到 $O,C$ 的距离。",
+      "level2_hint": "用三角不等式估计 $OC$。取等号时 $O$、中点、$C$ 要顺次共线，由此反求 $\\angle OAB$。",
+      "level3_solution": "取 $AB$ 的中点 $P$。在直角三角形 $AOB$ 中，斜边中线 $OP=AB/2=1$。又 $PA=1,AC=1$ 且 $PA\\perp AC$，所以 $\\triangle PAC$ 为等腰直角三角形，$PC=\\sqrt2$，且 $\\angle APC=45^\\circ$。由三角不等式，$OC\\le OP+PC=1+\\sqrt2$。\n取 $A,B$ 在两条射线上，使 $AB=2$ 且 $\\angle OAB=22.5^\\circ$。这样的直角三角形可先画出两个锐角再按斜边长度缩放。因为 $OA$ 与 $AP$ 夹角为 $22.5^\\circ$ 且 $OP=AP$，所以 $\\angle OPA=180^\\circ-2\\times22.5^\\circ=135^\\circ$。按图，$O,C$ 在直线 $AB$ 两侧；又 $\\angle OPA+\\angle APC=180^\\circ$，故 $O,P,C$ 顺次共线，$OC=OP+PC=1+\\sqrt2$，上界确能达到。",
       "tier": "L2",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -694,7 +694,7 @@
       "answer": "A，$2\\sqrt{17}$。",
       "level1_hint": "把三条平行线都画成水平线。",
       "level2_hint": "两条直角边互相转九十度，竖直分量与水平分量的绝对值互换。",
-      "level3_solution": "取 $B$ 为原点、$\\ell_3$ 为横轴，$A$ 的竖直坐标是 $3$，$C$ 的竖直坐标是 $3+2=5$。由 $BA=BC$ 且 $BA\\perp BC$，向量 $\\overrightarrow{BC}$ 是 $\\overrightarrow{BA}$ 的四分之一周旋转。所以 $BA$ 的水平分量绝对值等于 $BC$ 的竖直分量 $5$，$BA^2=3^2+5^2=34$。$AC$ 是等腰直角三角形的斜边，长 $\\sqrt{68}=2\\sqrt{17}$，选 A。",
+      "level3_solution": "取 $B$ 为原点、$\\ell_3$ 为横轴，$A,C$ 的竖直坐标分别为 $3,3+2=5$。分别从 $A,C$ 向 $\\ell_3$ 作垂线，得到的两个直角三角形斜边 $BA,BC$ 相等。而 $BA\\perp BC$，故一条斜边与水平线的锐角，等于另一条与竖直线的锐角。两小三角形全等，横、竖两条直角边互换，所以 $BA$ 的横向跨度是 $5$，$BA^2=3^2+5^2=34$。再由 $AC^2=AB^2+BC^2=68$，得 $AC=2\\sqrt{17}$，选 A。",
       "tier": "L3",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -791,8 +791,8 @@
       "stem": "如图所示，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，$M,N$ 分别在 $AB,AC$ 上，$DM$ 垂直于 $DN$。如果 $BM^2+CN^2=DM^2+DN^2$，求证 $AD^2=\\frac14(AB^2+AC^2)$。",
       "answer": "$AD^2=\\frac14(AB^2+AC^2)$（按图取 $M,N$ 为内点）。",
       "level1_hint": "将 $BC$ 横放，$D$ 取为原点。",
-      "level2_hint": "平方和等式先给横坐标关系，再用数量积证明 $AB\\perp AC$。",
-      "level3_solution": "设 $D=(0,0),B=(-d,0),C=(d,0)$，其中 $d>0$；设 $M=(x,y),N=(u,v)$。题设平方差展开等于 $2d(x-u+d)=0$，故 $u=x+d$。又 $DM\\perp DN$ 给 $xu+yv=0$。由 $u=x+d$，$\\overrightarrow{BM}\\cdot\\overrightarrow{CN}=(x+d)(u-d)+yv=xu+yv=0$。按图 $M,N$ 为内点，两方向向量非零，所以 $\\angle BAC=90^\\circ$。斜边中线 $AD=BC/2$，再用勾股定理即得。\n编校说明：若允许 $M=B$ 等端点，结论不一定成立。例如 $B=M=(-1,0),D=(0,0),C=(1,0),N=(0,1),A=(-1,2)$ 满足两条等式条件，却有 $AD^2=5$、$(AB^2+AC^2)/4=3$。",
+      "level2_hint": "平方和等式先给横坐标关系，再比较 $DM,DN$ 与 $BM,CN$ 的斜率乘积。",
+      "level3_solution": "设 $D=(0,0),B=(-d,0),C=(d,0)$，其中 $d>0$；设 $M=(x,y),N=(u,v)$。用勾股定理展开题设的平方和之差，得到 $2d(x-u+d)=0$，故 $u=x+d$。若 $x,u$ 均非零，直线 $DM,DN$ 的斜率分别为 $y/x,v/u$，因两线垂直，其乘积为 $-1$。而 $BM,CN$ 的斜率分别为 $y/(x+d)=y/u$、$v/(u-d)=v/x$，乘积仍为 $-1$。若 $x=0$，则 $DM$ 竖直、$DN$ 水平，所以 $v=0$，连同 $u=d$ 得 $N=C$，与内点假设矛盾。若 $u=0$，同理得到 $M=B$，也矛盾。于是 $AB\\perp AC$。由斜边中线 $AD=BC/2$ 和勾股定理 $BC^2=AB^2+AC^2$ 得结论。\n编校说明：若允许 $M=B$ 等端点，结论不一定成立。例如 $B=M=(-1,0),D=(0,0),C=(1,0),N=(0,1),A=(-1,2)$ 满足两条等式条件，却有 $AD^2=5$、$(AB^2+AC^2)/4=3$。",
       "tier": "L2",
       "origin_tag": "练习册原题",
       "model_tags": [
@@ -860,7 +860,7 @@
       "answer": "$\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。",
       "level1_hint": "沿 $AB,AC$ 选坐标轴，$D$ 的两坐标之和是多少？",
       "level2_hint": "坐标写出 $E,F,M$，核对 $ME,MF$ 是否等长及垂直。",
-      "level3_solution": "设 $A=(0,0),B=(s,0),C=(0,s)$，其中 $s>0$。若 $D=(s-t,t)$，则 $0\\le t\\le s$，$F=(s-t,0),E=(0,t),M=(s/2,s/2)$。于是 $\\overrightarrow{ME}=(-s/2,t-s/2)$，$\\overrightarrow{MF}=(s/2-t,-s/2)$。两向量长度相同且数量积为零，二者均非零，即使 $D=B$ 或 $C$ 也成立。因此三角形在 $M$ 处为直角且两腰相等。",
+      "level3_solution": "设 $A=(0,0),B=(s,0),C=(0,s)$，其中 $s>0$。若 $D=(s-t,t)$，则 $0\\le t\\le s$，$F=(s-t,0)$，$E=(0,t)$，$M=(s/2,s/2)$。由勾股定理 $ME^2=MF^2=s^2/4+(t-s/2)^2>0$，而 $EF^2=t^2+(s-t)^2=s^2/2+2(t-s/2)^2$，等于 $ME^2+MF^2$。由勾股定理的逆定理 $\\angle EMF=90^\\circ$，故 $\\triangle MEF$ 是以 $M$ 为直角顶点的等腰直角三角形。这些等式在 $D=B$ 或 $D=C$ 时仍成立。",
       "tier": "L2",
       "origin_tag": "练习册原题",
       "model_tags": [
@@ -906,7 +906,7 @@
       "answer": "（1）$BM=DM$，$\\angle BMD=2\\angle BCD$。\n（2）两个结论均不变。\n（3）$BM=DM$；$D$ 在从 $C$ 向 $A$ 的射线内时角为 $2\\angle BCD$，越过 $C$ 时角为 $360^\\circ-2\\angle BCD$；$D=C$ 时 $\\angle BCD$ 不定义。",
       "level1_hint": "两个直角能否让 $B,D$ 和 $C$ 同时落在以 $M$ 为圆心的圆上？",
       "level2_hint": "先确定长度不变，再按垂足是否越过 $C$ 处理通常的非反角记法。",
-      "level3_solution": "（1）$E,B,C,D$ 同在以 $EC$ 为直径的圆上，或在 $E=B$ 时由中点关系直接校核。$BM=DM$，且图 1 中 $D$ 在从 $C$ 向 $A$ 的射线上，$\\angle BCD$ 是锐角，因此弧 $BD$ 的通常圆心角为 $2\\angle BCD$。\n（2）都不变。$\\angle EBC=\\angle EDC=90^\\circ$，在两直角三角形中斜边均为 $EC$，故 $BM=DM=EC/2$。虽然图 2 的 $D$ 可能越过 $A$，仍在从 $C$ 向 $A$ 的射线上，弧 $BD$ 仍由锐角 $\\angle BCD$ 所对，所以 $\\angle BMD=2\\angle BCD$。\n（3）取 $B=(0,0),A=(a,0),C=(0,c),E=(-e,0)$，其中 $a,c,e>0$，作 $E$ 到 $AC$ 所在直线的垂足 $D$ 并取 $M$。恒有 $BM=DM$。沿从 $C$ 指向 $A$ 的方向，$D$ 的投影符号由 $(E-C)\\cdot(A-C)=c^2-ae$ 决定。若 $e<c^2/a$，$D$ 仍朝向 $A$，于是 $\\angle BMD=2\\angle BCD$；若 $e>c^2/a$，$D$ 越过 $C$，此时 $\\angle BCD$ 为钝角，通常的（不超过 $180^\\circ$ 的）圆心角为 $360^\\circ-2\\angle BCD$。若恰好 $e=c^2/a$，则 $D=C$，$\\angle BCD$ 不定义，长度关系仍成立。画两种图可取 $a=3,c=4$，分别取 $e=2,e=8$。\n编校说明：第（3）问只指定 $E$ 在延长线上，未限制 $D$ 与 $C$ 的先后，故列出两种图形和临界情形。",
+      "level3_solution": "（1）$E,B,C,D$ 同在以 $EC$ 为直径的圆上，或在 $E=B$ 时由中点关系直接校核。$BM=DM$，且图 1 中 $D$ 在从 $C$ 向 $A$ 的射线上，$\\angle BCD$ 是锐角，因此弧 $BD$ 的通常圆心角为 $2\\angle BCD$。\n（2）都不变。$\\angle EBC=\\angle EDC=90^\\circ$，在两直角三角形中斜边均为 $EC$，故 $BM=DM=EC/2$。虽然图 2 的 $D$ 可能越过 $A$，仍在从 $C$ 向 $A$ 的射线上，弧 $BD$ 仍由锐角 $\\angle BCD$ 所对，所以 $\\angle BMD=2\\angle BCD$。\n（3）取 $B=(0,0),A=(a,0),C=(0,c),E=(-e,0)$，其中 $a,c,e>0$，作 $E$ 到 $AC$ 所在直线的垂足 $D$ 并取 $M$。恒有 $BM=DM$。直线 $AC$ 的方程为 $y=c-(c/a)x$；过 $E$ 的垂线 $ED$ 的方程为 $y=(a/c)(x+e)$。联立得到 $D$ 的横坐标 $a(c^2-ae)/(a^2+c^2)$。这坐标为正时，$D$ 在从 $C$ 向 $A$ 的射线上；为负时，$D$ 在反向延长线上。若 $e<c^2/a$，$D$ 仍朝向 $A$，于是 $\\angle BMD=2\\angle BCD$；若 $e>c^2/a$，$D$ 越过 $C$，此时 $\\angle BCD$ 为钝角，通常的（不超过 $180^\\circ$ 的）圆心角为 $360^\\circ-2\\angle BCD$。若恰好 $e=c^2/a$，则 $D=C$，$\\angle BCD$ 不定义，长度关系仍成立。画两种图可取 $a=3,c=4$，分别取 $e=2,e=8$。\n编校说明：第（3）问只指定 $E$ 在延长线上，未限制 $D$ 与 $C$ 的先后，故列出两种图形和临界情形。",
       "tier": "L2",
       "origin_tag": "练习册原题",
       "model_tags": [
@@ -936,7 +936,7 @@
       "answer": "$180^\\circ$（交点唯一时）。",
       "level1_hint": "同时用上角平分线与垂直平分线。",
       "level2_hint": "以 $CA,CB$ 为正坐标轴，令 $P$ 两坐标相同，并用 $PA=PB$ 求它。",
-      "level3_solution": "以 $C$ 为原点，设 $A=(0,a),B=(b,0),P=(t,t)$。因 $PE$ 是 $AB$ 的垂直平分线，有 $PA^2=PB^2$，化简为 $(b-a)(2t-a-b)=0$。按图 $a\\ne b$，故 $t=(a+b)/2$。此时 $\\overrightarrow{PA}$ 与 $\\overrightarrow{PB}$ 的数量积为 $0$，所以 $\\angle APB=90^\\circ$。四边形 $APBC$ 的内角和减去 $P,C$ 两个直角，所求为 $180^\\circ$。\n编校说明：若 $a=b$，两条构造线重合，交点 $P$ 不唯一，角度之和也不固定。按“交于 $P$”及原图理解为交点唯一。",
+      "level3_solution": "以 $C$ 为原点，设 $A=(0,a),B=(b,0),P=(t,t)$。因 $PE$ 是 $AB$ 的垂直平分线，有 $PA^2=PB^2$，展开为 $(b-a)(2t-a-b)=0$。按图 $a\\ne b$，故 $t=(a+b)/2$。由勾股定理计算 $AP^2+BP^2=2AP^2=2[t^2+(t-a)^2]=a^2+b^2=AB^2$，所以 $\\angle APB=90^\\circ$。四边形 $APBC$ 的内角和减去 $P,C$ 两个直角，所求为 $180^\\circ$。\n编校说明：若 $a=b$，两条构造线重合，交点 $P$ 不唯一，角度之和也不固定。按“交于 $P$”及原图理解为交点唯一。",
       "tier": "L2",
       "origin_tag": "练习册原题",
       "model_tags": [

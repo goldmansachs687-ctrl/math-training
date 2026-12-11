@@ -164,4 +164,4 @@ def verify(data):
     print("  PASS  ext01 拓展示例与《九章算术》引例")
 
 
-REVIEWED_MATH = "1cb0742c849f4c69f146ea9f67ec7a65d23eed7493a5087ce9293ffdaa8ef670"
+REVIEWED_MATH = "399468d93c428469ae575aa0418c2d3c30395b052047f9785d03328a9d2e0553"

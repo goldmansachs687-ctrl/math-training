@@ -1222,7 +1222,7 @@
       ],
       "level1_hint": "分母哪些项可分别看成 $\\sqrt3$ 与 $-\\sqrt2$ 乘上同一个括号？",
       "level2_hint": "先把 $3+\\sqrt{15}$ 写成 $\\sqrt3$ 乘以另一个整块，并把剩余两项合为一组。",
-      "level3_solution": "$3+\\sqrt{15}=\\sqrt3(\\sqrt3+\\sqrt5)$，$-\\sqrt6-\\sqrt{10}=-\\sqrt2(\\sqrt3+\\sqrt5)$。于是分母为 $(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt5)>0$。约去共同因式，再把 $1/(\\sqrt3-\\sqrt2)$ 有理化，得到 $\\sqrt3+\\sqrt2$。",
+      "level3_solution": "将分母按四项分组。$3+\\sqrt{15}=\\sqrt3(\\sqrt3+\\sqrt5)$，而 $-\\sqrt6-\\sqrt{10}=-\\sqrt2(\\sqrt3+\\sqrt5)$。故分母为 $(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt5)$，两个因式均非零。约去共同因式后是 $\\frac1{\\sqrt3-\\sqrt2}$，同乘 $\\sqrt3+\\sqrt2$，分母化为 $1$，得到 $\\sqrt3+\\sqrt2$。",
       "answer": "$\\sqrt3+\\sqrt2$。",
       "source_ref": "练习册 · 复习巩固 习题 2 · 印刷第 54 页（PDF 第 56 页）",
       "image_path": "./assets/images/vol2/lec07/w12.webp",
@@ -1484,7 +1484,7 @@
       ],
       "level1_hint": "此处共轭相乘后的常数分母是多少？",
       "level2_hint": "写下 $\\sqrt7-\\sqrt5$ 的共轭因式，确认它大于零再同乘。",
-      "level3_solution": "分子分母同乘正数 $\\sqrt7+\\sqrt5$。分母乘积为 $7-5=2$，所以结果为 $(\\sqrt7+\\sqrt5)/2$。",
+      "level3_solution": "原分母 $\\sqrt7-\\sqrt5$ 为正数。分子与分母一起乘以 $\\sqrt7+\\sqrt5$，不会改变分式的值。分母正好成为一对和、差的乘积，由平方差公式得 $7-5=2$，分子变为 $\\sqrt7+\\sqrt5$，所以得到 $(\\sqrt7+\\sqrt5)/2$。",
       "answer": "$\\frac{\\sqrt7+\\sqrt5}{2}$。",
       "related_ids": [
         "e23",
@@ -1545,7 +1545,7 @@
       ],
       "level1_hint": "三个被开方数能否都拆成一个平方和同一个剩余因子的积？",
       "level2_hint": "把 $50,8,18$ 写成一个完全平方数乘 $2$，保留前面的负系数。",
-      "level3_solution": "先得 $\\sqrt{50}=5\\sqrt2$、$\\sqrt8=2\\sqrt2$、$\\sqrt{18}=3\\sqrt2$。原式等于 $(5-2\\cdot2+3)\\sqrt2=4\\sqrt2$。",
+      "level3_solution": "分别将被开方数写成完全平方数与 $2$ 的乘积：$50=25\\cdot2$、$8=4\\cdot2$、$18=9\\cdot2$。开方后分别为 $5\\sqrt2,2\\sqrt2,3\\sqrt2$。代回并只合并系数，得到 $(5-4+3)\\sqrt2=4\\sqrt2$。",
       "answer": "$4\\sqrt2$。",
       "extension_id": "ext01",
       "related_ids": [
@@ -1587,7 +1587,7 @@
       ],
       "level1_hint": "用哪一个非零因式能让分母成为平方差？",
       "level2_hint": "把 $\\sqrt7+\\sqrt3$ 的共轭先写出，再将与原分母的乘积整理成整数。",
-      "level3_solution": "将分子分母同乘 $\\sqrt7-\\sqrt3>0$。分母为 $7-3=4$，分子为 $\\sqrt{21}-3$，所以结果为 $(\\sqrt{21}-3)/4$。",
+      "level3_solution": "先观察 $\\sqrt7-\\sqrt3>0$，故可将分子和分母同时乘这个数。分母用平方差得到 $7-3=4$，分子展开为 $\\sqrt3\\cdot\\sqrt7-\\sqrt3\\cdot\\sqrt3=\\sqrt{21}-3$，所以结果是 $(\\sqrt{21}-3)/4$。",
       "answer": "$\\frac{\\sqrt{21}-3}{4}$。",
       "extension_id": "ext02",
       "related_ids": [
@@ -1650,7 +1650,7 @@
       ],
       "level1_hint": "哪个最小正整数次幂能同时消掉三次根和二次根？",
       "level2_hint": "先确认两数为正，再把各自的六次方写成整数。",
-      "level3_solution": "两数为正。$\\sqrt[3]5$ 的六次方为 $5^2=25$，$\\sqrt3$ 的六次方为 $3^3=27$。正数上的六次方严格递增，故前者较小。",
+      "level3_solution": "两个待比较的数都为正，可以同取六次方。$6$ 同时被 $3,2$ 整除，因此两根式的六次方分别是 $5^2=25$ 和 $3^3=27$。比较得 $25<27$，正数取相同的正整数次幂保留大小顺序，故 $\\sqrt[3]5<\\sqrt3$。",
       "answer": "$\\sqrt[3]5<\\sqrt3$。",
       "extension_id": "ext03",
       "related_ids": [

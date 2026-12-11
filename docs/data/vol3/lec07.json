@@ -555,9 +555,9 @@
       ],
       "stem": "如图，已知 $A,B,C$ 在一直线上，$X,Y,Z$ 在一直线上，并且 $AY\\parallel BZ,BX\\parallel CY$。求证：$AX\\parallel CZ$。",
       "level1_hint": "先根据两条承载点列的直线是相交还是平行分类。",
-      "level2_hint": "在相交的情形，以两条直线为斜坐标轴，用两对方向向量的行列式为零建立乘积等式。",
+      "level2_hint": "相交时，用两次相似把对应截距的乘积连起来；平行时比较同一高度内的横向移动。",
       "answer": "$AX\\parallel CZ$（按图中连接线不同的位置）。",
-      "level3_solution": "先设两条承载线相交，以交点为原点，并取两个线性无关的向量 $u,v$ 沿两条线。记 $A=au,B=bu,C=cu$ 和 $X=xv,Y=yv,Z=zv$。在这组基下，$AY,BZ$ 的方向列向量分别为 $(-a,y),(-b,z)$。平行条件使行列式为零，即 $az=by$。同理由 $BX\\parallel CY$ 得 $by=cx$。于是 $az=cx$，即 $(-a,x),(-c,z)$ 行列式为零，故 $AX,CZ$ 同向或反向平行。若承载线平行，则设点在 $y=1$ 和 $y=0$，横坐标仍分别记 $a,b,c$ 和 $x,y_0,z$。两组平行条件给出 $y_0-a=z-b$、$x-b=y_0-c$，相加整理为 $x-a=z-c$，因此最后两条连接线平行。\n编校说明：连接线须由两个不同点确定。原图中 $AX$ 与 $CZ$ 是两条不同的直线；允许点重合时应先排除连线无定义的情形。",
+      "level3_solution": "若两底线相交于 $O$，沿两直线各规定一个正方向，分别把 $A,B,C$ 到 $O$ 的距离按所在侧记作 $a,b,c$，把 $X,Y,Z$ 的记作 $x,y,z$。$AY\\parallel BZ$ 时，看两底线与平行线围成的 $\\triangle OAY,\\triangle OBZ$：两角对应相等（在另一侧时可用对顶角或补角），带正负号的截距比例给 $az=by$。同样由 $BX\\parallel CY$ 得 $by=cx$，于是 $az=cx$。相似的判定反过来用在 $\\triangle OAX,\\triangle OCZ$，即得 $AX\\parallel CZ$。若一个截距为零，则乘积等式表示有关两线都与同一底线重合，或某条连线的两个端点重合；原图不含这些情形。\n若两底线平行，把它们放成水平且高差为 $1$，横坐标分别为 $a,b,c$ 和 $x,y,z$。同高的两线段平行恰好对应相同的横向位移，所以 $y-a=z-b$、$x-b=y-c$。相加得 $x-a=z-c$，同理推出所求平行。",
       "source_ref": "讲义 · 例题 · 例 5 · 印刷第 84 页（PDF 第 87 页）",
       "image_path": "./assets/images/vol3/lec07/h05.webp",
       "related_ids": [
@@ -623,9 +623,9 @@
       ],
       "stem": "如图，在平行四边形 $ABCD$ 中，过点 $A$ 任作一直线 $AM$，过点 $B,C,D$ 作 $AM$ 的垂线 $BE,CF,DG$，垂足分别是 $E,F,G$，求证：$BE=DG-CF$。",
       "level1_hint": "先从图上辨认哪些点在直线的同一侧。",
-      "level2_hint": "取 $AM$ 为横轴，把两侧距离分别记正、负，用平行四边形的对角顶点向量相加。",
+      "level2_hint": "以 $AM$ 为横轴，用平行四边形两条对角线中点相同，比较各点纵坐标。",
       "answer": "按原图位置，$BE=DG-CF$。取消点位限制时，应采用有向距离关系。",
-      "level3_solution": "取 $A$ 为原点、$AM$ 为横轴，令 $y_B,y_C,y_D$ 分别为三点的纵坐标。平行四边形给出 $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$，所以 $y_C=y_B+y_D$。原图中 $C,D$ 位于同侧，$B$ 位于另一侧。若选 $C,D$ 一侧为正，则 $CF=y_C,DG=y_D,BE=-y_B$，从而 $BE=DG-CF$。\n编校说明：原文“任作”若理解为任何方向都满足无向长度等式，则结论不成立。例如取 $A=(0,0),B=(1,1),D=(3,2),C=(4,3)$，$AM$ 为横轴，得 $BE=1,DG-CF=-1$。任意方向均成立的是有向距离等式 $y_C=y_B+y_D$。",
+      "level3_solution": "取 $A$ 为原点、$AM$ 为横轴，令 $y_B,y_C,y_D$ 分别为三点的纵坐标。平行四边形的 $AC$ 与 $BD$ 有同一个中点，其纵坐标分别是 $(0+y_C)/2$ 与 $(y_B+y_D)/2$，所以 $y_C=y_B+y_D$。原图中 $C,D$ 位于同侧，$B$ 位于另一侧。若选 $C,D$ 一侧为正，则 $CF=y_C,DG=y_D,BE=-y_B$，从而 $BE=DG-CF$。\n编校说明：原文“任作”若理解为任何方向都满足无向长度等式，则结论不成立。例如取 $A=(0,0),B=(1,1),D=(3,2),C=(4,3)$，$AM$ 为横轴，得 $BE=1,DG-CF=-1$。任意方向均成立的是有向距离等式 $y_C=y_B+y_D$。",
       "source_ref": "讲义 · 思维拓展 · 拓展 1 · 印刷第 86 页（PDF 第 89 页）",
       "image_path": "./assets/images/vol3/lec07/h08.webp",
       "related_ids": [
@@ -644,10 +644,10 @@
         "同高面积比与分割"
       ],
       "stem": "如下图，过平行四边形 $ABCD$ 内的一点 $P$ 作边的平行线 $EF,GH$，若 $\\triangle PBD$ 的面积为 $8$ 平方分米，求平行四边形 $PHCF$ 的面积比平行四边形 $PGAE$ 的面积大多少平方分米？（图中 $EF\\parallel AD$、$GH\\parallel AB$，$P$ 在对角线 $BD$ 靠 $A$ 的一侧。）",
-      "level1_hint": "以两条邻边为坐标轴，看作单位方格上的分割。",
-      "level2_hint": "设 $P$ 在斜坐标下是 $(u,v)$，把两块面积和对角线旁的三角形分别写成整体面积的倍数。",
+      "level1_hint": "用平行线截得的边长比例表示两块角区的面积。",
+      "level2_hint": "过 $P$ 作平行于 $BD$ 的线，借等高把 $\triangle PBD$ 化为顶点在 $AD$ 上的三角形。",
       "answer": "$16$ 平方分米。",
-      "level3_solution": "记 $[XYZ]$ 表示面积。令 $A$ 为坐标原点，以 $AD,AB$ 为两条单位方向，故 $D=(1,0),B=(0,1),C=(1,1)$。记 $P=(u,v)$，整图面积为 $T$。两个角块的面积分别为 $(1-u)(1-v)T$ 与 $uvT$，差为 $(1-u-v)T$。原图中 $u+v<1$，而向量 $\\overrightarrow{PB},\\overrightarrow{PD}$ 的行列式的绝对值为 $1-u-v$，故 $[PBD]=(1-u-v)T/2=8$。面积差等于它的两倍，为 $16$ 平方分米。若将 $P$ 移到 $BD$ 的另一侧，两角块的大小关系也随之对换。",
+      "level3_solution": "令 $T$ 为整个平行四边形的面积。过 $P$ 作两条边的平行线，把沿 $AD$ 方向截得的长度与 $AD$ 之比记为 $u$，沿 $AB$ 方向截得的长度与 $AB$ 之比记为 $v$。底乘高可知，两角块面积是 $(1-u)(1-v)T$ 和 $uvT$，差为 $(1-u-v)T$。\n过 $P$ 作 $BD$ 的平行线交 $AD$ 于 $L$，取沿 $AD$ 方向的分点 $J$，使 $PJ\\parallel AB$。由 $\\triangle JLP\\sim\\triangle ADB$ 得 $JL/AD=JP/AB=v$。又 $AJ/AD=u$，所以 $AL/AD=u+v$。$P,L$ 到 $BD$ 等距，所以 $\\triangle PBD$ 与 $\\triangle LBD$ 同面积。后者以 $LD$ 为底，与 $\\triangle ABD$ 同高，因而面积为 $\\frac12(1-u-v)T$。题给其为 $8$，两角块的面积差是它的两倍，即 $16$ 平方分米。",
       "source_ref": "讲义 · 思维拓展 · 拓展 2 · 印刷第 86 页（PDF 第 89 页）",
       "image_path": "./assets/images/vol3/lec07/h09.webp",
       "related_ids": [
@@ -688,10 +688,10 @@
         "同高面积比与分割"
       ],
       "stem": "四边形 $ABCD$ 的对边 $BA,CD$ 延长后交于 $G$ 点，$E,F$ 分别是 $BD$ 和 $AC$ 的中点。求证：$S_{\\triangle EFG}=\\frac14 S_{ABCD}$。",
-      "level1_hint": "以 $GB,GC$ 为两条坐标方向，分别写出两个中点。",
-      "level2_hint": "比较 $GE,GF$ 所张成的三角形与 $\\triangle GBC$、$\\triangle GAD$ 的面积。",
+      "level1_hint": "把 $GE,GF$ 各延长一倍，利用两组对角线互相平分。",
+      "level2_hint": "把放大后的三角形与 $\triangle GBC,\triangle GAD$ 放进同一个面积加减关系。",
       "answer": "$S_{\\triangle EFG}=\\frac14 S_{ABCD}$。",
-      "level3_solution": "记 $[XYZ]$ 表示面积。令 $G$ 为原点，以 $GB,GC$ 作为两条单位方向。按图有 $B=(1,0),C=(0,1),A=(a,0),D=(0,d)$，且 $0<a,d<1$。记 $S=[GBC]$，则 $[GAD]=adS$，故 $S_{ABCD}=(1-ad)S$。中点为 $E=(1/2,d/2)$、$F=(a/2,1/2)$。两位置向量的行列式是 $(1-ad)/4>0$，故 $[GEF]=(1-ad)S/4$。这正是四边形面积的四分之一。",
+      "level3_solution": "把 $GE,GF$ 延长到 $U,V$，使 $GU=2GE,GV=2GF$。$E$ 既是 $GU$ 中点也是 $BD$ 中点，所以 $GBUD$ 是平行四边形，$BU\\parallel GC$ 且 $BU=GD$；同理 $GAVC$ 是平行四边形，$CV\\parallel GB$ 且 $CV=GA$。\n记 $S=[GBC]$，$a=GA/GB,d=GD/GC$。由平行线及底高关系，$[GBV]=[GBC]=S$，而 $[GBU]=dS$。$V$ 到 $BU$ 的垂距占 $G$ 到 $BU$ 垂距的 $1-a$，因为 $CV$ 平行 $GB$ 且 $CV=GA$；所以 $[BUV]=(1-a)dS$。按图四边形 $GBUV$ 既可沿 $BV$ 切，也可沿 $GU$ 切，故 $[GUV]=[GBV]+[BUV]-[GBU]=(1-ad)S$。另有 $[GAD]=adS$，故 $[GUV]=[GBC]-[GAD]=S_{ABCD}$。$\\triangle GEF$ 与 $\\triangle GUV$ 相似，边长比 $1:2$，故面积比为 $1:4$。",
       "source_ref": "讲义 · 思维拓展 · 拓展 4 · 印刷第 87 页（PDF 第 90 页）",
       "image_path": "./assets/images/vol3/lec07/h11.webp",
       "related_ids": [
@@ -779,7 +779,7 @@
       "level1_hint": "取 $AB$ 和 $CE$ 为两条水平线，分别设定纵坐标为 0、1。",
       "level2_hint": "由两对平行先建立 $CE$ 的坐标长度与 $D$ 的高度之间的等式，再用第三对平行得到二次方程。",
       "answer": "$\\frac{5+\\sqrt5}{2}$。",
-      "level3_solution": "取仿射坐标 $A=(0,0),B=(1,0),C=(c,1),E=(e,1),D=(d,t)$。按凸五边形点序，$c>e,t>1$。由 $AD\\parallel BC$ 得 $d=t(c-1)$，由 $BD\\parallel AE$ 得 $d=1+te$，相减得到 $t(c-e-1)=1$。由 $AC\\parallel DE$ 又有 $d=e+(t-1)c$，与第一式比较得 $c-e=t$。所以 $t(t-1)=1$，且 $t>1$，得 $t=(1+\\sqrt5)/2$。令 $e=(1-t)/2,c=(1+t)/2,d=1/2$，可验证图形为凸，三式均成立，且 $d-c=(t-1)(e-1)$，即 $BE\\parallel CD$。\n记 $[XYZ]$ 为图形面积。梯形 $ABCE$ 与三角形 $ABC$ 共用高，故 $[ABCE]/[ABC]=1+(c-e)=1+t$；$[CDE]/[ABC]=(c-e)(t-1)=1$。仿射面积倍率在比例中约去。已知 $[ABC]=1$，总面积 $2+t=(5+\\sqrt5)/2$。",
+      "level3_solution": "取 $AB$ 为横轴，以 $AB$ 的长度作为横坐标单位，以两平行线 $AB,CE$ 的间距作为高度单位。记 $A=(0,0),B=(1,0),C=(c,1),E=(e,1),D=(d,t)$。以下用到的平行条件，只是在直角三角形的对应边上比较横向距离与高度之比。按凸五边形点序，$c>e,t>1$。由 $AD\\parallel BC$ 得 $d=t(c-1)$，由 $BD\\parallel AE$ 得 $d=1+te$，相减得到 $t(c-e-1)=1$。由 $AC\\parallel DE$ 又有 $d=e+(t-1)c$，与第一式比较得 $c-e=t$。所以 $t(t-1)=1$，且 $t>1$，得 $t=(1+\\sqrt5)/2$。令 $e=(1-t)/2,c=(1+t)/2,d=1/2$，可验证图形为凸，三式均成立，且 $d-c=(t-1)(e-1)$，即 $BE\\parallel CD$。\n记 $[XYZ]$ 为图形面积。梯形 $ABCE$ 与三角形 $ABC$ 共用高，故 $[ABCE]/[ABC]=1+(c-e)=1+t$；$[CDE]/[ABC]=(c-e)(t-1)=1$。以上均以同一个已知三角形的面积作为比较标准。已知 $[ABC]=1$，总面积 $2+t=(5+\\sqrt5)/2$。",
       "source_ref": "练习册 · 复习巩固 · 习题 3 · 印刷第 66 页（PDF 第 68 页）",
       "image_path": "./assets/images/vol3/lec07/w03.webp",
       "related_ids": [
@@ -798,10 +798,10 @@
         "坐标与行列式面积"
       ],
       "stem": "如图，已知 $\\triangle ABC$，$D,E$ 分别为 $AC,AB$ 上一点，且 $BE=CD$。过 $B,C$ 分别作 $CE,BD$ 的平行线，相交于点 $F$，连接 $AF$。求证：$AF$ 平分 $\\angle BAC$。",
-      "level1_hint": "沿角的两边各取一个单位方向，角平分线上的点有什么坐标关系？",
-      "level2_hint": "把两个平行条件写成坐标等式并相减，利用两条截去的线段等长。",
+      "level1_hint": "过 $F$ 作两腰的平行线，求所得平行四边形的两边。",
+      "level2_hint": "两组平行分别给出相似比例，交叉相乘后相减。",
       "answer": "$AF$ 平分 $\\angle BAC$。",
-      "level3_solution": "沿 $AB,AC$ 各取一个单位方向，以 $A$ 为原点。记 $AB=c,AC=b,BE=CD=d$，则 $B=(c,0),C=(0,b),E=(c-d,0),D=(0,b-d)$。设 $F=(p,q)$。由 $BF\\parallel CE$，两方向向量的行列式为零，即 $bp+(c-d)q=bc$；由 $CF\\parallel BD$ 得 $(b-d)p+cq=bc$。相减得 $d(p-q)=0$。若 $d=0$，两条作出的直线都是 $BC$，无法唯一交于 $F$，故有效构型 $d>0$。于是 $p=q=bc/(b+c-d)>0$。在两个单位方向上取相同正系数得到的方向平分夹角，所以 $AF$ 平分 $\\angle BAC$。",
+      "level3_solution": "记 $AB=c,AC=b,BE=CD=d$。过 $F$ 作两边的平行线，在 $AB,AC$ 上截出长度 $p,q$（分别从 $A$ 起沿两条边量），这两段与 $F$ 围成平行四边形。由 $BF\\parallel CE$，沿与两边平行的方向比较小、大三角形的对应边，得 $(c-p)/q=AE/AC=(c-d)/b$。同理由 $CF\\parallel BD$ 得 $(b-q)/p=AD/AB=(b-d)/c$。也可先用交叉相乘写这两式，适用于投影落在延长线上的情形。\n整理成 $bp+(c-d)q=bc$ 与 $(b-d)p+cq=bc$，相减得 $d(p-q)=0$。若 $d=0$，两条作出的直线重合于 $BC$，不能唯一确定 $F$，所以本图 $d>0$。由此 $p=q=bc/(b+c-d)>0$，故该平行四边形是菱形，$AF$ 是它的对角线，平分 $\\angle BAC$。",
       "source_ref": "练习册 · 复习巩固 · 习题 4 · 印刷第 66 页（PDF 第 68 页）",
       "image_path": "./assets/images/vol3/lec07/w04.webp",
       "related_ids": [
@@ -912,7 +912,7 @@
       "level1_hint": "左图可把阴影看作扇形加一块、再减一块。右图可用坐标表示三条平行边上的顶点。",
       "level2_hint": "（1）先求 $AB$ 上的交点 $O$。（2）分别用两段斜率表示 $D,G,K$ 共线。",
       "answer": "（1）$\\frac{75}4\\,\\mathrm{cm}^2$。（2）$100\\,\\mathrm{cm}^2$。",
-      "level3_solution": "（1）记 $[XYZ]$ 为面积。取 $B=(0,0)$，则 $A=(0,5),C=(5,0),F=(-3,3)$。直线 $FC$ 的纵截距为 $15/8$，即 $BO=15/8$，故 $AO=25/8$。阴影等于以 $B$ 为圆心的四分之一圆加上 $[FAO]$ 再减 $[BOC]$。而 $[FAO]=3\\cdot(25/8)/2=75/16$，$[BOC]=5\\cdot(15/8)/2=75/16$，两块相消。按题意用 $\\pi=3$，余下 $25\\pi/4=75/4\\,\\mathrm{cm}^2$。\n（2）设左右两个正方形的边长为 $a,c>0$，取 $A=(0,0)$，则 $D=(0,a),G=(a,10),E=(a+10,0),K=(a+10+c,10-c)$。两段斜率相等给出 $(10-a)/a=-c/(10+c)$，所以 $c=a-10$。于是 $K=(2a,20-a)$。向量 $\\overrightarrow{DE}=(a+10,-a)$ 和 $\\overrightarrow{DK}=(2a,20-2a)$ 的行列式为 $(a+10)(20-2a)+2a^2=200$，故阴影面积为 $200/2=100\\,\\mathrm{cm}^2$。右图位置允许 $0<c<10$，即 $10<a<20$。",
+      "level3_solution": "（1）记 $[XYZ]$ 为面积。取 $B=(0,0)$，则 $A=(0,5),C=(5,0),F=(-3,3)$。直线 $FC$ 的纵截距为 $15/8$，即 $BO=15/8$，故 $AO=25/8$。阴影等于以 $B$ 为圆心的四分之一圆加上 $[FAO]$ 再减 $[BOC]$。而 $[FAO]=3\\cdot(25/8)/2=75/16$，$[BOC]=5\\cdot(15/8)/2=75/16$，两块相消。按题意用 $\\pi=3$，余下 $25\\pi/4=75/4\\,\\mathrm{cm}^2$。\n（2）设左右两个正方形的边长为 $a,c>0$，取 $A=(0,0)$，则 $D=(0,a),G=(a,10),E=(a+10,0),K=(a+10+c,10-c)$。两段斜率相等给出 $(10-a)/a=-c/(10+c)$，所以 $c=a-10$。于是 $K=(2a,20-a)$。过 $K$ 作竖线，交 $DE$ 的延长线于 $K'$。由相似，$DE$ 从横坐标 $0$ 到 $a+10$ 下降 $a$，所以 $K'$ 的高度为 $a-2a^2/(a+10)$。由此 $KK'=20-2a+2a^2/(a+10)=200/(a+10)$。以 $KK'$ 为底，从 $\\triangle DKK'$ 扣去 $\\triangle EKK'$，两个高之差就是 $D,E$ 的横向距离 $a+10$，故阴影面积为 $(a+10)KK'/2=100\\,\\mathrm{cm}^2$。右图位置允许 $0<c<10$，即 $10<a<20$。",
       "source_ref": "练习册 · 补充练习 · 练习 3 · 印刷第 69 页（PDF 第 71 页）",
       "image_path": "./assets/images/vol3/lec07/w09.webp",
       "related_ids": [
@@ -931,10 +931,10 @@
         "平行线下的等积变形"
       ],
       "stem": "如图，在梯形 $ABCD$ 中，$AD\\parallel BC$，点 $E,F$ 分别在边 $AB,CD$ 上，且 $DE\\parallel BF$，求证：$AF\\parallel CE$。",
-      "level1_hint": "把一条横向轴沿底边取，另一条轴沿 $BA$ 取。",
-      "level2_hint": "设 $F=(t,f)$，由它在 $CD$ 上和 $DE\\parallel BF$ 分别写出 $t$ 的关系。",
+      "level1_hint": "分别记录各点的高度和沿底边方向到 $AB$ 的距离。",
+      "level2_hint": "比较平行线的横向距离与高度的比，联立即可。",
       "answer": "$AF\\parallel CE$。",
-      "level3_solution": "取仿射坐标 $B=(0,0),A=(0,1),C=(b,0),D=(a,1)$，其中 $a,b>0$。记 $E=(0,e),F=(t,f)$。由于 $F$ 在 $CD$ 上，$t=b(1-f)+af$。又 $\\overrightarrow{DE}=(-a,e-1)$ 与 $\\overrightarrow{BF}=(t,f)$ 平行，故 $(1-e)t=af$。两式合并得 $et=b(1-f)$，即 $\\overrightarrow{AF}=(t,f-1)$ 与 $\\overrightarrow{CE}=(-b,e)$ 的行列式为零。两向量均非零，原图两连接线各自确定，故 $AF\\parallel CE$。",
+      "level3_solution": "沿与两底平行的方向量离直线 $AB$ 有多远，把从 $BC$ 到 $AD$ 的总高度当作 $1$。记 $AD=a,BC=b$，点 $E,F$ 的高度比例为 $e,f$，并记在 $F$ 的水平线上，从 $AB$ 到 $F$ 的距离为 $t$。由梯形边 $CD$ 的直线关系和相似，横向距离随高度在 $b,a$ 之间按比例变化，故 $t=b(1-f)+af$。\n$DE\\parallel BF$，比较这两条平行线在高度差 $1-e$ 与 $f$ 中的横向距离，得 $(1-e)t=af$。代入前式得 $et=b(1-f)$。而 $AF$ 的横向与高度变化量的大小为 $t,1-f$，$CE$ 的相应大小为 $b,e$，并且二者都是向右下降（换行进方向时同时反号）。$et=b(1-f)$ 正说明比较它们的直角三角形对应边成比例，于是两线平行。若其中一个点在底边，直接由同一等式看两线同为水平或同一方向；无定义的重合端点按题图排除。",
       "source_ref": "练习册 · 补充练习 · 练习 4 · 印刷第 69 页（PDF 第 71 页）",
       "image_path": "./assets/images/vol3/lec07/w10.webp",
       "related_ids": [
@@ -957,7 +957,7 @@
       "level1_hint": "第一空可用全图面积。第二空观察阴影所用的三条底边沿同一个环向取起点。",
       "level2_hint": "分别设到 $BC,CA,AB$ 的距离占总高的比例为 $u,v,w$，用面积比说明它们之和及垂足在边上的投影位置。",
       "answer": "第 1 空 $\\sqrt3$。第 2 空 $\\frac{\\sqrt3}{2}$。",
-      "level3_solution": "第 1 空：总高 $h=\\sqrt{2^2-1^2}=\\sqrt3$。连接 $PA,PB,PC$ 后，三块分别以长度为 2 的边作底，各块面积等于相应距离 $PD,PE,PF$，它们之和等于全图面积 $h$。\n第 2 空：令 $u=PD/h,v=PE/h,w=PF/h$，于是 $u+v+w=1$。这三个数分别等于 $\\triangle PBC,\\triangle PCA,\\triangle PAB$ 的面积占比，因此按仿射坐标有 $P=uA+vB+wC$。例如从 $A$ 沿 $AB$ 方向投影时，$A,B,C$ 的投影坐标为 $0,2,1$；$P$ 的投影为 $F$，故 $AF=2v+w$。循环得到 $BD=2w+u,CE=2u+v$。于是阴影面积等于 $\\frac h2[w(2v+w)+u(2w+u)+v(2u+v)]=\\frac h2(u+v+w)^2=\\frac{\\sqrt3}{2}$。$P$ 到边界时，相应权重可以取零，退化三角形的面积也为零。",
+      "level3_solution": "第 1 空：总高 $h=\\sqrt{2^2-1^2}=\\sqrt3$。连接 $PA,PB,PC$ 后，三块分别以长度为 2 的边作底，各块面积等于相应距离 $PD,PE,PF$，它们之和等于全图面积 $h$。\n第 2 空：令 $u=PD/h,v=PE/h,w=PF/h$，于是 $u+v+w=1$。过 $P$ 作 $CA$ 的平行线，交 $AB$ 于 $X$。$X$ 到 $CA$ 的距离也为 $PE$，故按 $30^\\circ,60^\\circ$ 直角三角形的边比，$AX=2PE/\\sqrt3=2v$。再看直角三角形 $PFX$，$\\angle PXF=60^\\circ$，所以 $XF=PF/\\sqrt3=w$。按图 $A,X,F$ 依次在 $AB$ 上，得 $AF=2v+w$。循环得到 $BD=2w+u,CE=2u+v$。于是阴影面积等于 $\\frac h2[w(2v+w)+u(2w+u)+v(2u+v)]=\\frac h2(u+v+w)^2=\\frac{\\sqrt3}{2}$。$P$ 到边界时，相应权重可以取零，退化三角形的面积也为零。",
       "source_ref": "练习册 · 补充练习 · 练习 5 · 印刷第 70 页（PDF 第 72 页）",
       "image_path": "./assets/images/vol3/lec07/w11.webp",
       "related_ids": [
@@ -1226,10 +1226,10 @@
         "面积构造与位置分类"
       ],
       "stem": "设 $ABC$ 为锐角三角形。对每个内点 $P$，分别向 $BC,CA,AB$ 引垂线，垂足为 $D,E,F$。求证：$S_{BDP}+S_{CEP}+S_{AFP}$ 对所有内点 $P$ 都等于 $S_{ABC}/2$，当且仅当 $ABC$ 为等边三角形。",
-      "level1_hint": "如果一个关系对每个内点成立，试让内点逐渐靠近各个顶点。",
-      "level2_hint": "先把 $P$ 逼近 $A,B$，再用等边情形的面积比例与投影给出充分性。",
+      "level1_hint": "固定一个内点，考察从顶点连到它的线段上三处内点。",
+      "level2_hint": "垂距和沿边的投影都随位置参数作一次变化，因此面积和是至多二次的式子。",
       "answer": "等式成立的充要条件是 $AB=BC=CA$。",
-      "level3_solution": "记全图面积为 $S$。三角形为锐角，任一顶点投影到对边都在边内，所以内点到各边的垂足也都在边内。投影随 $P$ 连续，故若等式对全部内点成立，可以令 $P$ 沿内部趋于顶点 $A$。这时只剩 $\\triangle BDA$ 的面积，且它与全图以同一直线为底并有同一高，所以对边垂足 $D$ 必须使 $BD/BC=1/2$。由直角三角形的勾股定理得 $AB=AC$。再令 $P$ 趋于 $B$，同理从 $CE/CA=1/2$ 得 $BC=BA$。\n反过来设边长为 $s$，高为 $h$。设 $u=PD/h,v=PE/h,w=PF/h$，三者是面积权重，和为 1。由于顶点在对边上的投影都是中点，$AF=s(v+w/2),BD=s(w+u/2),CE=s(u+v/2)$。所求阴影和除以 $S=sh/2$，等于 $w(v+w/2)+u(w+u/2)+v(u+v/2)=(u+v+w)^2/2=1/2$。",
+      "level3_solution": "记全图面积为 $S$。要检验题设关系在顶点处所强制的条件，可以用一条线段上的三个内点。固定一个内点 $P_0$，令 $P$ 在 $AP_0$ 上，$AP=t\\,AP_0$，其中 $0<t<1$。垂足在边上的位置和垂距都按相同比例 $t$ 从 $A$ 的对应值变到 $P_0$ 的对应值：把 $AP_0$ 分成平行、垂直于该边的两段，这就是两次相似关系。故每块阴影面积是两个一次式的积的一半，三块之和减去 $S/2$ 是至多二次的式子。它在 $t=1/4,1/2,3/4$ 都为零，有三个不同的根，所以这个式子恒为零，在 $t=0$ 也为零。\n当 $t=0$ 时用 $P=A$ 代入，只有 $\\triangle BDA$ 仍有面积，因此 $BD/BC=1/2$。由勾股定理 $AB=AC$。从顶点 $B$ 重复同样的三点比较，得到 $CE/CA=1/2$，故 $BA=BC$，三边相等。\n反过来设三边长为 $s$、高为 $h$，记 $u=PD/h,v=PE/h,w=PF/h$。按三边作底分割全图得 $u+v+w=1$。过 $P$ 作 $CA$ 的平行线交 $AB$ 于 $X$。由两个 $30^\\circ,60^\\circ$ 直角三角形，$AX=sv$、$XF=sw/2$，故 $AF=s(v+w/2)$。同理 $BD=s(w+u/2)$、$CE=s(u+v/2)$。以相应底乘高求面积，三块之和除以 $S=sh/2$ 为 $w(v+w/2)+u(w+u/2)+v(u+v/2)=(u+v+w)^2/2=1/2$，结论成立。",
       "source_ref": "本讲原创 · 二试附加挑战",
       "image_path": "",
       "related_ids": [

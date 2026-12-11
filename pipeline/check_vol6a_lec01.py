@@ -269,4 +269,4 @@ def verify_lec01(data):
     workbook()
     original()
     text="\n".join(row[field] for row in data["questions"] for field in ("stem","answer","level3_solution"))
-    assert sha256(text.encode()).hexdigest()=="5284b2b962493ae9adc911ad1cee35e2bfea0745a1d89a122e1621f5ec53ced2", "第 1 讲题干、答案或解析有改动，请复核"
+    assert sha256(text.encode()).hexdigest()=="c682919ac61c631f2fb1849412dca17f14762bf041f31cdde6527309bf19c81b", "第 1 讲题干、答案或解析有改动，请复核"

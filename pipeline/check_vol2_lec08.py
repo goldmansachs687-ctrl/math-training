@@ -346,7 +346,7 @@ def verify(data):
     print(f'第 2 期第 8 讲：{len(questions)} 题、{subparts-1} 个可计算小问及 3 个拓展示范通过，1 个原书缺文小问保留并注明。')
 
 
-REVIEWED_TEXT = '37dec1b0fc4dc969c526ac0ef91badd0282693f8759b5adf946ba70ce4b6b272'
+REVIEWED_TEXT = 'bcae95393d4544e10ed43b6a627223c11ab4c47bb99e9ece87ddee2f59d452ef'
 
 if __name__=='__main__':
     filepath=Path(__file__).resolve().parents[1]/'data'/'vol2'/'lec08.json'

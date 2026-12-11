@@ -1121,7 +1121,7 @@
       ],
       "level1_hint": "怎样找两个平方数，使平方和是 $9$、交叉项是 $4\\sqrt5$？",
       "level2_hint": "先列出 $(\\sqrt5+2)^2$ 和 $(\\sqrt5-2)^2$ 的展开式，再核对正负。",
-      "level3_solution": "$9\\pm4\\sqrt5=(\\sqrt5\\pm2)^2$。因 $\\sqrt5>2$，两个括号均为正，两个主平方根可分别写成 $\\sqrt5+2,\\sqrt5-2$，相加为 $2\\sqrt5$。",
+      "level3_solution": "由完全平方公式知 $9+4\\sqrt5=(\\sqrt5+2)^2$，$9-4\\sqrt5=(\\sqrt5-2)^2$。因为 $\\sqrt5>2$，两个括号都是正数，开算术平方根时不需变号。将两项相加，$2$ 和 $-2$ 抵消，得到 $2\\sqrt5$。",
       "answer": "$2\\sqrt5$。",
       "related_ids": [
         "w02",
@@ -1181,7 +1181,7 @@
       ],
       "level1_hint": "哪两个非负数的平方和是 $7$，两数乘积的两倍是 $4\\sqrt3$？",
       "level2_hint": "把根号内的 $7$ 拆成 $4+3$，同一个二项式的交叉项进行比较。",
-      "level3_solution": "由于 $7=4+3$ 且 $4\\sqrt3=2\\cdot2\\cdot\\sqrt3$，被开方数为 $(2+\\sqrt3)^2$。括号为正，故主平方根就是 $2+\\sqrt3$。",
+      "level3_solution": "为了凑完全平方，将 $7$ 拆成 $4+3$，这两项分别是 $2^2,(\\sqrt3)^2$。另有 $4\\sqrt3=2\\cdot2\\cdot\\sqrt3$，正是中间项，所以被开方数等于 $(2+\\sqrt3)^2$。括号内为正，算术平方根即 $2+\\sqrt3$。",
       "answer": "$2+\\sqrt3$。",
       "extension_id": "ext01",
       "related_ids": [
@@ -1202,7 +1202,7 @@
       ],
       "level1_hint": "把系数 $4$ 拆入两个带根号的因子以后，应该寻找怎样的和与积？",
       "level2_hint": "先把 $4\\sqrt5$ 写成 $2\\sqrt{20}$，找两个和为 $12$、积为 $20$ 的数。",
-      "level3_solution": "由 $10+2=12$、$2\\sqrt{10\\cdot2}=4\\sqrt5$，得 $12-4\\sqrt5=(\\sqrt{10}-\\sqrt2)^2$。因为 $10>2$，两根式的差为正，所以主平方根等于 $\\sqrt{10}-\\sqrt2$。",
+      "level3_solution": "利用 $10+2=12$、$2\\sqrt{10\\cdot2}=4\\sqrt5$，将被开方数配为 $(\\sqrt{10}-\\sqrt2)^2$。开平方要取非负值，而 $\\sqrt{10}>\\sqrt2$，所以括号已为正，结果为 $\\sqrt{10}-\\sqrt2$。",
       "answer": "$\\sqrt{10}-\\sqrt2$。",
       "extension_id": "ext01",
       "related_ids": [
@@ -1246,7 +1246,7 @@
       ],
       "level1_hint": "根式的和乘什么可以消掉交叉项？",
       "level2_hint": "先写出分母两个根式的差，再计算和与差的积。",
-      "level3_solution": "分母为正。分子分母同乘 $\\sqrt7-\\sqrt6$，分母为 $7-6=1$，故结果为 $\\sqrt7-\\sqrt6$。",
+      "level3_solution": "由于 $\\sqrt7>\\sqrt6>0$，可以将分子、分母同时乘以正数 $\\sqrt7-\\sqrt6$，分式大小不变。分母化成 $(\\sqrt7+\\sqrt6)(\\sqrt7-\\sqrt6)=7-6=1$。因此有理化的结果为 $\\sqrt7-\\sqrt6$。",
       "answer": "$\\sqrt7-\\sqrt6$。",
       "extension_id": "ext02",
       "related_ids": [
@@ -1267,7 +1267,7 @@
       ],
       "level1_hint": "首项和末项的根号中分别是什么数？",
       "level2_hint": "先尝试将一般项拆为 $j$ 与 $j+1$ 对应的两个倒数根式的差。",
-      "level3_solution": "一般项分母为 $\\sqrt j\\sqrt{j+1}(\\sqrt j+\\sqrt{j+1})$。因为平方差为 $1$，该项等于 $1/\\sqrt j-1/\\sqrt{j+1}$。从 $j=1$ 加到 $15$，只保留 $1-1/\\sqrt{16}=3/4$。",
+      "level3_solution": "对 $j\\ge1$，公共部分 $\\sqrt j\\sqrt{j+1}$ 可从分母提出，剩下 $\\sqrt j+\\sqrt{j+1}$。分子分母同乘 $\\sqrt{j+1}-\\sqrt j$，平方差为 $1$，一般项化为 $\\frac1{\\sqrt j}-\\frac1{\\sqrt{j+1}}$。逐项相加，中间项两两抵消，只留下 $1-\\frac1{\\sqrt{16}}=3/4$。",
       "answer": "$\\frac34$。",
       "extension_id": "ext02",
       "related_ids": [
@@ -1310,7 +1310,7 @@
       ],
       "level1_hint": "左边的二次项和常数项可以是哪两个量的平方？",
       "level2_hint": "先令 $p=\\sqrt u$，将等式写成关于 $p$ 的二次式。",
-      "level3_solution": "原等式为 $(\\sqrt u-3)^2=0$，所以 $\\sqrt u=3$，得 $u=9$。$9$ 非负且代入原式得 $9-18+9=0$。",
+      "level3_solution": "因为 $u\\ge0$，令 $t=\\sqrt u$，则 $t\\ge0$ 且 $u=t^2$。方程变成 $t^2-6t+9=(t-3)^2=0$，所以 $t=3$，从而 $u=9$。回到原式计算得 $9-6\\cdot3+9=0$，确认成立。",
       "answer": "$u=9$。",
       "extension_id": "ext03",
       "related_ids": [
@@ -1331,7 +1331,7 @@
       ],
       "level1_hint": "能否将常数 $5$ 分给两个完全平方？",
       "level2_hint": "先把各自含 $u$、含 $v$ 的两项分开，再给每组配方。",
-      "level3_solution": "移项并配方得 $(\\sqrt u-2)^2+(\\sqrt v-1)^2=0$。两个实平方均不小于零，所以 $\\sqrt u=2,\\sqrt v=1$，得 $u=4,v=1$。代回左右均为 $5$。",
+      "level3_solution": "将各项移到左边，在 $u-4\\sqrt u$ 后加 $4$，在 $v-2\\sqrt v$ 后加 $1$，得到 $(\\sqrt u-2)^2+(\\sqrt v-1)^2=0$。两个平方必须同时为零，得 $\\sqrt u=2,\\sqrt v=1$，即 $u=4,v=1$。代回等式两边均为 $5$。",
       "answer": "$u=4$，$v=1$。",
       "extension_id": "ext03",
       "related_ids": [

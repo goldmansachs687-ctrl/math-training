@@ -551,9 +551,9 @@
       "model_tags": [
         "isosceles"
       ],
-      "level1_hint": "从 $D$ 处画出 $\\angle BDC$ 的内角平分线。",
-      "level2_hint": "图中 $DA$ 与该角平分线垂直，两个 $D$ 角互补。",
-      "level3_solution": "记 $\\angle BDC=2t$。按图从 $DA$ 经 $DB$ 到 $DC$，角度为 $(90^\\circ-t)+2t=90^\\circ+t$，故 $\\angle ADC=90^\\circ+t$。这两个三角形分别在 $B,C$ 处各有 $60^\\circ$，共用 $AD$。用正弦定理得 $AB/AD=\\sin(90^\\circ-t)/\\sin60^\\circ$，$AC/AD=\\sin(90^\\circ+t)/\\sin60^\\circ$。两分子同为 $\\cos t$，所以 $AB=AC$。",
+      "level1_hint": "先证明 $\\angle ADB$ 与 $\\angle ADC$ 互补。",
+      "level2_hint": "从 $A$ 分别向 $DB,DC$ 所在直线作垂线，比较 $B,C$ 处两个 $60^\\circ$ 的直角三角形。",
+      "level3_solution": "设 $\\angle BDC=2t$。按图从 $DA$ 经 $DB$ 到 $DC$，角度为 $(90^\\circ-t)+2t=90^\\circ+t$，故 $\\angle ADB$ 与 $\\angle ADC$ 互补。若 $B,D,C$ 尚未重合在一直线上，则分别向 $DB,DC$ 所在直线作垂线；两垂线以 $AD$ 为公共斜边，且与 $AD$ 夹的锐角相等，所以垂线段等长。若 $B,D,C$ 共线，则两条垂线本来相同。两段高由 $B,C$ 处的 $60^\\circ$ 又分别等于 $\\sqrt3 AB/2$、$\\sqrt3 AC/2$，所以 $AB=AC$。",
       "answer": "$AB=AC$，所以 $\\triangle ABC$ 为等腰三角形。",
       "related_ids": [
         "v02",
@@ -571,9 +571,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "以底边为横轴，$A$ 的横坐标是底边中点。",
-      "level2_hint": "要证明从 $P$ 到 $A$ 的方向是 $120^\\circ$，可用正弦和差公式精确化简。",
-      "level3_solution": "取 $B=(0,0),C=(1,0)$，两个底角均为 $50^\\circ$。令 $P=(x,y)$。因 $CP$ 向左上方且与 $CB$ 夹 $30^\\circ$，$x=1-\\sqrt3y$。由 $\\triangle BPC$ 的正弦定理，$BP=\\sin30^\\circ/\\sin140^\\circ$，故 $y=\\sin10^\\circ/(2\\sin40^\\circ)$。而 $A=(1/2,\\cos40^\\circ/(2\\sin40^\\circ))$。记 $A$ 的纵坐标为 $h$，则 $h+2y=\\sqrt3/2$，因为 $\\sqrt3\\sin40^\\circ-\\cos40^\\circ=2\\sin10^\\circ$。所以 $h-y=\\sqrt3(x-1/2)$。又 $h>y$（$\\cos40^\\circ>\\sin10^\\circ$），故 $PA$ 方向角为 $120^\\circ$。$PB$ 方向角为 $190^\\circ$，二者相差 $70^\\circ$。",
+      "level1_hint": "取 $BC$ 为一个单位，$A$ 在底边的中垂线上。用垂距求 $P$ 的位置。",
+      "level2_hint": "作 $30^\\circ$ 或 $60^\\circ$ 的辅助直线。把一条线段沿横、竖两方向拆开，可用特殊直角三角形求它在辅助线方向的长度。",
+      "level3_solution": "取 $B=(0,0),C=(1,0)$，记 $P=(x,y)$、$A=(1/2,h)$。在 $CP$ 下作垂线，由 $\\angle PCB=30^\\circ$ 得 $x=1-\\sqrt3 y$；又由 $\\angle CBP=10^\\circ$ 得 $x=BP\\cos10^\\circ$、$y=BP\\sin10^\\circ$。以与横轴夹 $60^\\circ$ 的直线为底方向，单位长的 $10^\\circ$ 射线在此方向的长度是 $\\cos50^\\circ=\\sin40^\\circ$。把同一单位线段拆成横竖两段，再分别作垂足，这个长度也等于 $(\\cos10^\\circ+\\sqrt3\\sin10^\\circ)/2$。因此前两个等式给 $y=\\sin10^\\circ/(2\\sin40^\\circ)$。\n又 $\\angle ABC=50^\\circ$，由 $A$ 到 $BC$ 的高得 $h=\\cos40^\\circ/(2\\sin40^\\circ)$。把与横轴夹 $40^\\circ$ 的单位线段比较到与 $30^\\circ$ 射线垂直的方向：它的竖直部分贡献 $\\sqrt3\\sin40^\\circ/2$，水平部分反向贡献 $\\cos40^\\circ/2$，两者的差等于 $\\sin10^\\circ$。故 $h+2y=\\sqrt3/2$。结合 $x=1-\\sqrt3 y$，得 $h-y=\\sqrt3(x-1/2)>0$。所以从 $P$ 到 $A$ 是向左上方，和水平线成 $60^\\circ$。从 $P$ 到 $B$ 向左下方，和水平线成 $10^\\circ$，二角相加得 $70^\\circ$。",
       "answer": "$70^\\circ$。",
       "related_ids": [
         "v03",
@@ -672,8 +672,8 @@
         "angle"
       ],
       "level1_hint": "先求等腰三角形 $ABD$ 的两个底角。",
-      "level2_hint": "以 $AB=1$ 计算 $BD$，在 $BCD$ 中用两边及其夹角确定角度。",
-      "level3_solution": "以 $AB=AD=BC=1$ 为单位。$\\angle ADB=\\angle ABD=55^\\circ$，所以 $\\angle DBC=170^\\circ-55^\\circ=115^\\circ$。等腰三角形 $ABD$ 对底边作高得 $BD=2\\sin35^\\circ$。另作一三角形，三个角按 $B,D,C$ 依次为 $115^\\circ,30^\\circ,35^\\circ$，取 $BC=1$。正弦定理得其中 $BD=\\sin35^\\circ/\\sin30^\\circ=2\\sin35^\\circ$。该三角形与原 $BCD$ 由两边夹角全等，所以 $\\angle BDC=30^\\circ$。因此 $\\angle ADC=55^\\circ+30^\\circ=85^\\circ$。",
+      "level2_hint": "构造三个角为 $115^\\circ,30^\\circ,35^\\circ$ 的候选三角形。从 $B$ 作到底边的垂线，比较其长度。",
+      "level3_solution": "以 $AB=AD=BC=1$ 为单位。$\\angle ADB=\\angle ABD=55^\\circ$，所以 $\\angle DBC=115^\\circ$。$A$ 向 $BD$ 作高，平分角 $A$ 和底边，得 $BD=2\\sin35^\\circ$。另作三个角按 $B,D,C$ 依次为 $115^\\circ,30^\\circ,35^\\circ$ 且 $BC=1$ 的三角形。从 $B$ 到 $CD$ 的垂距既是 $BC\\sin35^\\circ$，也等于 $BD/2$，所以它的 $BD$ 与原图相等。两三角形由两边及夹角全等，故所求角为 $55^\\circ+30^\\circ=85^\\circ$。",
       "answer": "$85^\\circ$。",
       "related_ids": [
         "v03",
@@ -691,9 +691,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "按图设 $AD=h$，分别写出 $\\angle BAD,\\angle DAC$ 的正切。",
-      "level2_hint": "若 $D$ 在延长线上，使用正切差角公式。",
-      "level3_solution": "按图令 $h=AD>0$，则 $\\tan\\angle BAD=2/h$，$\\tan\\angle DAC=3/h$。两角相加为 $45^\\circ$，所以 $(5/h)/(1-6/h^2)=1$。整理得 $h^2-5h-6=0$，正根为 6，回代角和为 $45^\\circ$。若 $D$ 在延长线上（$B$ 在 $D,C$ 之间），此时顶角是两锐角之差，正切为 $(1/h)/(1+6/h^2)=h/(h^2+6)$。它不能等于 1，因为 $h^2-h+6>0$。故延长线情形无解。",
+      "level1_hint": "以 $A$ 为原点，让 $AD$ 竖直。根据 $D$ 在线段上或延长线上，分别画出两条射线。",
+      "level2_hint": "把一条射线向另一条转 $45^\\circ$。旋转前后各作水平方向、竖直方向的直角边，再用比例。",
+      "level3_solution": "设 $AD=h>0$，以 $A$ 为原点，规定向右为横坐标正向、向下为纵坐标正向。若 $D$ 在 $BC$ 之间，可令 $B=(2,h),C=(-3,h)$。将 $AB$ 朝 $AC$ 转 $45^\\circ$。原来向右的 $2$ 段贡献向右、向下各 $2/\\sqrt2$，原来向下的 $h$ 段贡献向左、向下各 $h/\\sqrt2$。所以转后射线与 $AC$ 重合恰在 $h(h-2)=3(h+2)$ 时。解得 $h^2-5h-6=0$，正根 $h=6$。此时转后射线确向左下，与 $AC$ 同向。\n若 $D$ 在延长线上，画成 $B=(2,h),C=(3,h)$，另一侧由反射给出。把 $AB$ 朝 $AC$ 转 $45^\\circ$ 时，转后的水平、竖直增量为 $(h+2)/\\sqrt2,(h-2)/\\sqrt2$。若与 $AC$ 重合，须有 $3(h-2)=h(h+2)$，即 $h^2-h+6=0$，但左侧为 $(h-1/2)^2+23/4>0$，故无解。",
       "answer": "$AD=6$，延长线情形无解。",
       "related_ids": [
         "v03",
@@ -711,9 +711,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "分别在 $\\triangle ABC,\\triangle BCD,\\triangle BPC$ 使用正弦定理。",
-      "level2_hint": "三角函数化简时，用 $2\\cos40^\\circ\\cos20^\\circ=\\cos60^\\circ+\\cos20^\\circ$。",
-      "level3_solution": "令 $BC=1$。由角和可得 $\\angle ABC=80^\\circ,\\angle BAC=70^\\circ,\\angle BCD=50^\\circ,\\angle BDC=80^\\circ,\\angle BPC=100^\\circ$。用正弦定理得 $AC=\\sin80^\\circ/\\sin70^\\circ$，$BD=\\sin50^\\circ/\\sin80^\\circ$，$CP=\\sin50^\\circ/\\sin100^\\circ=BD$，$BP=\\sin30^\\circ/\\sin100^\\circ$。又 $\\sin^280^\\circ/\\sin70^\\circ=\\cos^210^\\circ/\\cos20^\\circ=2\\cos40^\\circ-1/2$，最后一步用 $2\\cos40^\\circ\\cos20^\\circ=\\cos60^\\circ+\\cos20^\\circ$ 与倍角公式。故 $AC+BP=2BD$，再用 $P$ 在线段 $AC,BD$ 内，得 $PA=AC-CP=BD-BP=PD$。",
+      "level1_hint": "将 $BC$ 取为单位。向 $AB,CD,BD,AC$ 作垂线比较各线段。",
+      "level2_hint": "要比较两个余弦的乘积，可把两条关于 $40^\\circ$ 射线对称的单位线段比较到同一条水平线上。",
+      "level3_solution": "取 $BC=1$。角和给出 $\\angle ABC=80^\\circ,\\angle BAC=70^\\circ,\\angle BCD=50^\\circ,\\angle BDC=80^\\circ,\\angle BPC=100^\\circ$。$C$ 到 $AB$ 的高给出 $\\sin80^\\circ=AC\\sin70^\\circ$，$B$ 到 $CD$ 的高给出 $\\sin50^\\circ=BD\\sin80^\\circ$，$C$ 到 $BD$ 的高给出 $\\sin50^\\circ=CP\\sin80^\\circ$，$B$ 到 $AC$ 的高给出 $1/2=BP\\sin80^\\circ$。这里钝角一侧的垂足在延长线上，取其补角计算。\n将与水平线成 $20^\\circ,60^\\circ$ 的两条单位线段从同一点画出。两终点的中点在 $40^\\circ$ 的射线上，距起点 $\\cos20^\\circ$，比较中点的横坐标得 $2\\cos40^\\circ\\cos20^\\circ=\\cos60^\\circ+\\cos20^\\circ$。同理把两条与水平线成 $0^\\circ,20^\\circ$ 的单位线段取终点的中点，得 $2\\cos^210^\\circ=1+\\cos20^\\circ$。因此 $\\sin^280^\\circ/\\sin70^\\circ=\\cos^210^\\circ/\\cos20^\\circ=2\\cos40^\\circ-1/2$。代回上述高度关系便有 $AC+BP=2BD$，且 $CP=BD$。因 $P$ 在两对角线内，$PA=AC-CP=BD-BP=PD$。",
       "answer": "$PA=PD$。",
       "related_ids": [
         "v03",
@@ -731,9 +731,9 @@
       "model_tags": [
         "ineq"
       ],
-      "level1_hint": "先把面积写成两条对角线乘积的一半再乘夹角正弦。",
-      "level2_hint": "用托勒密不等式限制对角线乘积，分别检查两步取等。",
-      "level3_solution": "设四点按边界依次为 $A,B,C,D$，两条对角线夹角为 $\\theta$。面积是 $\\tfrac12 AC\\cdot BD\\,\\lvert\\sin\\theta\\rvert$（把各边的有向三角形面积相加即可），从而不超过 $\\tfrac12 AC\\cdot BD$。托勒密不等式给出 $AC\\cdot BD\\le AB\\cdot CD+BC\\cdot AD=ac+bd$：以 $z_A,z_B,z_C,z_D$ 表示四点的复坐标，将 $(z_A-z_C)(z_B-z_D)$ 展开为 $(z_A-z_B)(z_C-z_D)+(z_A-z_D)(z_B-z_C)$，再取模用三角不等式。第一步等号要求对角线垂直。第二步等号要求两个复数项同向，等价于四边形的两对角之和为 $180^\\circ$（比较两个乘积的辐角），即四点按边界顺序共圆。反过来，圆内接且对角线垂直时两步均取等。",
+      "level1_hint": "沿 $AC$ 分割四边形，再比较 $BD$ 与它在垂直于 $AC$ 方向上的长度。",
+      "level2_hint": "在 $\\angle ABC$ 内构造点 $K$，让 $AK,KC$ 分别由两组三角形相似求出。",
+      "level3_solution": "设四边形的四点依次为 $A,B,C,D$。无论 $B,D$ 在 $AC$ 的同侧还是异侧，四边形面积都等于 $AC$ 乘 $B,D$ 在垂直于 $AC$ 的方向上的距离之差或之和，再除以 $2$。这个高差或高和至多是 $BD$，所以面积不超过 $AC\\cdot BD/2$，等号需要 $AC\\perp BD$。\n接下来证明 $AC\\cdot BD\\le AB\\cdot CD+BC\\cdot AD$。若四边形凹，循环换名使凹角在 $D$。在 $\\angle ABC$ 内取射线 $BK$，使 $\\angle ABK=\\angle DBC$，并在其上取 $BK=AB\\cdot BC/BD$。由两边及夹角相等的比例，$\\triangle ABK\\sim\\triangle DBC$，得 $AK=AB\\cdot DC/BD$。又 $\\angle CBK=\\angle DBA$，$BC/BK=BD/BA$，故 $\\triangle CBK\\sim\\triangle DBA$，得 $CK=BC\\cdot DA/BD$。三角不等式 $AC\\le AK+KC$ 给出所需上界。\n第二步等号恰在 $K$ 位于 $AC$ 上时成立。此时相似给出 $\\angle BAC=\\angle BDC$，且 $A,D$ 位于 $BC$ 同侧，所以四点共圆。反之四点共圆时两角相等，由刚才的相似，射线 $AK$ 与 $AC$ 重合；同理射线 $CK$ 与 $CA$ 重合，所以 $K$ 在线段 $AC$ 上。因此两步同时取等恰在四边形内接于圆且两对角线垂直时。",
       "answer": "面积 $\\le\\dfrac12(ac+bd)$，非退化时等号当且仅当四边形圆内接且对角线垂直。",
       "related_ids": [
         "w06",
@@ -771,9 +771,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "先求 $\\angle BAC$，再把 $AI,CI$ 当作角平分线。",
-      "level2_hint": "在 $\\triangle AIC$ 和 $\\triangle ABC$ 中都以 $AC$ 作比较边。",
-      "level3_solution": "由内角和 $\\angle BAC=80^\\circ$。因 $I$ 是内心，$\\angle IAC=40^\\circ,\\angle ACI=20^\\circ$，所以 $\\angle AIC=120^\\circ$。正弦定理给出 $IC/AC=\\sin40^\\circ/\\sin120^\\circ$；原三角形中 $AB/AC=\\sin40^\\circ/\\sin60^\\circ$。两个分母相等且非零，故 $AB=IC$。",
+      "level1_hint": "先用内角和与角平分线求 $\\angle AIC$。",
+      "level2_hint": "分别从 $C$ 到 $AI$、从 $A$ 到 $BC$ 作垂线。每一条高都能用两个直角三角形表示。",
+      "level3_solution": "由题意 $\\angle BAC=80^\\circ$，所以 $\\angle IAC=40^\\circ,\\angle ACI=20^\\circ,\\angle AIC=120^\\circ$。从 $C$ 到 $AI$ 所在直线作垂线，垂距由 $AC$ 表示为 $AC\\sin40^\\circ$，由 $IC$ 表示为 $IC\\sin60^\\circ$，因为垂足在 $AI$ 过 $I$ 的延长线上。再从 $A$ 到 $BC$ 作垂线，垂距同样可写成 $AC\\sin40^\\circ$ 和 $AB\\sin60^\\circ$。比较两个等式，并用 $\\sin60^\\circ=\\sqrt3/2\\ne0$，得 $IC=AB$。",
       "answer": "$AB=IC$。",
       "related_ids": [
         "v03",
@@ -791,9 +791,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "先用 $AC$ 作中介，分别在 $\\triangle ACM$、$\\triangle ACB$ 中比较 $CM,BC$。",
-      "level2_hint": "用 $\\sin92^\\circ=2\\sin46^\\circ\\cos46^\\circ$ 化简，再构造一个同夹角、同两边的小三角形。",
-      "level3_solution": "$\\angle AMC=134^\\circ,\\angle ABC=92^\\circ,\\angle BCM=14^\\circ$。两次正弦定理给 $\\frac{CM}{BC}=\\frac{\\sin16^\\circ\\sin92^\\circ}{\\sin134^\\circ\\sin44^\\circ}=2\\sin16^\\circ$，其中 $\\sin134^\\circ=\\sin46^\\circ$ 且 $\\sin44^\\circ=\\cos46^\\circ$。取一个三个角为 $16^\\circ,14^\\circ,150^\\circ$ 的三角形，令 $150^\\circ$ 所对边等于 $BC$；正弦定理给出 $16^\\circ$ 所对边正是 $2BC\\sin16^\\circ=CM$。这两边所夹的角是 $14^\\circ$，与 $\\angle BCM$ 相等。由边角边全等，$\\angle BMC=150^\\circ$。",
+      "level1_hint": "从 $C$ 向 $AM$ 作垂线，用两个直角三角形比较 $CM,AC$。",
+      "level2_hint": "等腰三角形 $ACB$ 的中线把底边减半。由此计算 $CM/BC$，再构造同两边、同夹角的小三角形。",
+      "level3_solution": "由角和得 $\\angle AMC=134^\\circ,\\angle ABC=92^\\circ,\\angle BCM=14^\\circ$。$C$ 向 $AM$ 作高，由两个直角三角形得 $AC\\sin16^\\circ=CM\\sin46^\\circ$。$B$ 向底边 $AC$ 作高平分底边，在直角三角形内得 $AC=2BC\\cos44^\\circ=2BC\\sin46^\\circ$。因此 $CM=2BC\\sin16^\\circ$。\n另作三角形 $BCN$，在 $B,C,N$ 处的角分别是 $16^\\circ,14^\\circ,150^\\circ$。从 $C$ 向 $BN$ 作垂线，垂距既是 $BC\\sin16^\\circ$，也是 $CN/2$（延长线上的锐角为 $30^\\circ$）。于是 $CN=CM$，又 $BC$ 共用，夹角 $14^\\circ$ 相等，两三角形全等，$\\angle BMC=150^\\circ$。",
       "answer": "$150^\\circ$。",
       "related_ids": [
         "v03",
@@ -831,9 +831,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "连接在图中的 $BD$ 将四边形分开。先求 $\\angle ABD$ 和 $BD$。",
-      "level2_hint": "在第二个三角形中，正弦定理可能给出互补角，要用 $\\angle CBD=75^\\circ$ 排除不合题意的分支。",
-      "level3_solution": "凸四边形中，对角线 $BD$ 位于角 $ABC$ 内，故 $\\angle ABD=105^\\circ-75^\\circ=30^\\circ$，且 $\\angle BAD=45^\\circ$。正弦定理给 $BD=15\\sin45^\\circ/\\sin105^\\circ=15(\\sqrt3-1)$。在 $\\triangle BCD$ 中，$\\sin\\angle BCD=BD\\sin75^\\circ/15=\\sin45^\\circ$。$135^\\circ$ 与 $75^\\circ$ 相加已超过 $180^\\circ$，所以 $\\angle BCD=45^\\circ,\\angle BDC=60^\\circ$。两三角形分居 $BD$ 两侧，面积和为 $\\tfrac{15\\,BD}{2}(\\sin30^\\circ+\\sin60^\\circ)=\\tfrac{225}{2}$。",
+      "level1_hint": "对角线 $BD$ 将四边形分成两个三角形。先求 $\\angle ABD$，再从 $A$ 向 $BD$ 作垂线。",
+      "level2_hint": "从 $D$ 向 $BC$ 作垂线，算出高以后，用边 $CD$ 判定 $C$ 处的角。",
+      "level3_solution": "$\\angle ABD=105^\\circ-75^\\circ=30^\\circ$，$\\angle BAD=45^\\circ$。$A$ 到 $BD$ 的垂足 $T$ 在 $D$ 外，$BT=15\\sqrt3/2,AT=15/2$，且 $\\angle DAT=15^\\circ$。在直角边为 $1,\\sqrt3$、斜边为 $2$ 的直角三角形中，将 $30^\\circ$ 平分，用角平分线定理得 $\\tan15^\\circ=1/(2+\\sqrt3)=2-\\sqrt3$。因此 $DT=AT(2-\\sqrt3)$，$BD=BT-DT=15(\\sqrt3-1)$。\n从 $D$ 到 $BC$ 的高是 $BD\\cos15^\\circ$。由勾股定理，$\\cos15^\\circ=1/\\sqrt{1+(2-\\sqrt3)^2}$，代入得高为 $15/\\sqrt2$。又 $CD=15$，所以在 $C$ 处的角为 $45^\\circ$ 或 $135^\\circ$。后者与 $75^\\circ$ 相加已超过 $180^\\circ$，只能取 $45^\\circ$，于是 $\\angle BDC=60^\\circ$。两块三角形都取 $BD$ 为底，两条高为 $15/2,15\\sqrt3/2$，故面积和为 $225/2$ 平方厘米。",
       "answer": "$\\tfrac{225}{2}$ 平方厘米。",
       "related_ids": [
         "v03",
@@ -911,9 +911,9 @@
       "model_tags": [
         "double"
       ],
-      "level1_hint": "把 $BB'$ 取作单位线段，$O$ 在它的垂直平分线上。",
-      "level2_hint": "设 $\\theta=\\angle AB'B$。由正弦定理和三倍角公式，$AB=1/(1+2\\cos2\\theta)$。再求 $AO$ 的方向。",
-      "level3_solution": "设 $B'=(0,0),B=(1,0)$，$A$ 在横轴上方，$\\theta=\\angle AB'B$。于是 $0<\\theta<60^\\circ$，$\\angle B'AB=180^\\circ-3\\theta$。用正弦定理得 $r=AB=\\sin\\theta/\\sin3\\theta=1/(1+2\\cos2\\theta)$。由 $B$ 点出发的 $BA$ 方向角为 $180^\\circ-2\\theta$，所以 $A$ 的横坐标为 $1-r\\cos2\\theta=\\tfrac12+\\tfrac r2$。$O$ 为轴上的公共点，其横坐标为 $1/2$。又 $AO=r$，故 $\\overrightarrow{AO}=(-r/2,\\pm\\sqrt3\\,r/2)$。$AB'$ 从 $A$ 发出的方向角是 $180^\\circ+\\theta$。按图 $O$ 位于 $A$ 下方，$AO$ 向 $240^\\circ$，于是 $\\angle B'AO=60^\\circ-\\theta=\\angle B'AB/3$。若允许 $O$ 在 $A$ 上方，$AO$ 向 $120^\\circ$，则 $\\angle B'AO=60^\\circ+\\theta=120^\\circ-\\angle B'AB/3$。两支均可由相应点与垂直平分线相交构造。",
+      "level1_hint": "以 $BB\\prime$ 为水平线，作过 $A$ 的垂线，把 $B$ 反射到另一点。",
+      "level2_hint": "利用底角的倍数关系，在反射构造中找到另一条长度等于 $AB$ 的水平线段。",
+      "level3_solution": "将 $BB'$ 取为单位，令 $B'$ 在左、$B$ 在右，$A$ 在水平线上方（另一侧可将全图反射）。设 $\\theta=\\angle AB'B$，则 $0<\\theta<60^\\circ$ 且 $\\angle B'AB=180^\\circ-3\\theta$。在 $BB'A$ 中 $2\\theta>\\theta$，所以 $AB'>AB$，$A$ 位于 $BB'$ 中点的右方。过 $A$ 作垂直 $BB'$ 的直线，把 $B$ 反射到 $K$，于是 $K$ 在 $B'$ 的右方，$AK=AB$。从 $A$ 看，由于反射，从向左的水平射线经下方转至 $AK,AB'$ 分别转过 $2\\theta$ 和 $\\theta$，故 $\\angle KAB'=\\theta$。又 $\\angle AB'K=\\theta$，得 $B'K=AK=AB$。\n设 $AB=r$，则 $A$ 比 $BB'$ 的中点向右 $r/2$，而 $O$ 在中垂线上，$AO=r$。因此 $AO$ 与向左水平线的夹角为 $60^\\circ$。按图 $O$ 在 $A$ 下方，$\\angle B'AO=60^\\circ-\\theta=\\angle B'AB/3$。若 $O$ 在 $A$ 上方，则两角相加，$\\angle B'AO=60^\\circ+\\theta=120^\\circ-\\angle B'AB/3$。这两个 $O$ 都可由圆和中垂线的交点作出。",
       "answer": "按图 $\\angle B'AB=3\\angle B'AO$。若不限制 $O$ 的图示位置，还有 $\\angle B'AO=120^\\circ-\\tfrac13\\angle B'AB$ 的另一支。",
       "related_ids": [
         "v01",
@@ -951,9 +951,9 @@
       "model_tags": [
         "isosceles"
       ],
-      "level1_hint": "令 $BE=t$，将 $F$ 写为点 $D$ 到 $AE$ 的正投影。",
-      "level2_hint": "分别列 $DF=CD,CF=CD,DF=CF$ 的方程，并核对 $0\\le t\\le2$。",
-      "level3_solution": "取 $B=(0,0),C=(2,0),A=(0,\\sqrt2),D=(2,\\sqrt2),E=(t,0)$，其中 $0\\le t\\le2$。$AE$ 方向向量为 $(t,-\\sqrt2)$，所以 $F=A+\\frac{2t}{t^2+2}(t,-\\sqrt2)$。由坐标求得 $DF^2=\\frac8{t^2+2}$、$CF^2=\\frac{2t^2-8t+12}{t^2+2}$，且 $CD^2=2$。若 $DF=CD$ 得 $t=\\sqrt2$；若 $CF=CD$ 得 $t=1$；若 $DF=CF$ 则 $t^2-4t+2=0$，只取区间内的根 $2-\\sqrt2$。三个值都在 $(0,2)$ 内，且 $F$ 的横坐标 $2t^2/(t^2+2)<2$，故 $C,D,F$ 不共线。这三种情况穷尽等腰的条件。",
+      "level1_hint": "设 $BE=t$。利用 $ADF$ 与 $EBA$ 两个直角三角形相似，先求 $AF$。",
+      "level2_hint": "用 $AF/AE$ 求 $F$ 的位置。分别检查等腰的三种等边条件。",
+      "level3_solution": "设 $BE=t$，$0\\le t\\le2$。取 $B=(0,0),C=(2,0),A=(0,\\sqrt2),D=(2,\\sqrt2),E=(t,0)$。当 $t>0$ 时，$AD\\parallel BE$，故 $\\angle DAF=\\angle BEA$，从直角三角形 $ADF$ 与 $EBA$ 相似得 $AF/AD=BE/AE$。勾股定理给 $AE=\\sqrt{t^2+2}$，于是 $AF/AE=2t/(t^2+2)$。沿 $AE$ 从 $A$ 到 $F$ 走过这个比例，横坐标从 $0$ 增到 $2t^2/(t^2+2)$，纵坐标从 $\\sqrt2$ 降到 $\\sqrt2(1-2t/(t^2+2))$。$t=0$ 时 $F=A$，上述式子也成立。\n用勾股定理得 $DF^2=8/(t^2+2)$、$CF^2=(2t^2-8t+12)/(t^2+2)$，且 $CD^2=2$。若 $DF=CD$，解得 $t=\\sqrt2$；若 $CF=CD$，解得 $t=1$；若 $DF=CF$，得 $t^2-4t+2=0$，只取范围内的 $t=2-\\sqrt2$。三个值均在 $(0,2)$ 内，且 $F$ 的横坐标小于 $2$，故 $C,D,F$ 不共线。",
       "answer": "$2-\\sqrt2$、$1$ 或 $\\sqrt2$。",
       "related_ids": [
         "v02",
@@ -971,9 +971,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "先在 $\\triangle ABD$ 中得到固定的 $AD/AB$，以及 $\\angle BAD$。",
-      "level2_hint": "在给定 $AC=AB$ 的圆上尝试 $\\angle BAC=28^\\circ$ 的候选点，再用正弦定理校验 $\\angle BDC$。",
-      "level3_solution": "$\\angle BAD=44^\\circ$，且 $AD/AB=\\sin60^\\circ/\\sin76^\\circ<1$。在 $AD$ 与 $AB$ 之间取射线 $AC_0$，使 $\\angle BAC_0=28^\\circ$ 且 $AC_0=AB$。构造三个角依次为 $16^\\circ,104^\\circ,60^\\circ$ 的三角形，将 $104^\\circ$ 所对边取为 $AC_0$。其 $60^\\circ$ 所对边与 $AC_0$ 之比为 $\\sin60^\\circ/\\sin104^\\circ=AD/AB$，两边夹角又为 $\\angle DAC_0=16^\\circ$，由边角边全等得 $\\angle ADC_0=104^\\circ$。在 $B$ 点，$\\angle ABC_0=(180^\\circ-28^\\circ)/2=76^\\circ>\\angle ABD$，故 $A,C_0$ 分居 $BD$ 两侧，于是 $\\angle BDC_0=104^\\circ-76^\\circ=28^\\circ$。又 $D$ 在以 $A$ 为圆心、$AB$ 为半径的圆内部，从 $D$ 发出的给定侧射线与这个圆只有一个交点。因此 $C=C_0$，$\\angle DBC=76^\\circ-60^\\circ=16^\\circ$。",
+      "level1_hint": "在 $ABD$ 中从 $A$ 向 $BD$ 作高，写出 $AD/AB$。",
+      "level2_hint": "沿与 $AB$ 夹 $28^\\circ$ 的射线取等长的候选边，再用垂距检验候选角。",
+      "level3_solution": "$\\angle BAD=44^\\circ$。从 $A$ 向 $BD$ 作垂线，在两个直角三角形内得到 $AB\\sin60^\\circ=AD\\sin76^\\circ$，因此 $AD<AB$。在 $AD,AB$ 之间作 $AC_0$，使 $\\angle BAC_0=28^\\circ$ 且 $AC_0=AB$。另作三个角按 $A,D',C_0$ 依次为 $16^\\circ,104^\\circ,60^\\circ$ 的三角形，以 $AC_0$ 为给定边。从 $A$ 向 $D'C_0$ 所在直线作垂线，得到 $AC_0\\sin60^\\circ=AD'\\sin76^\\circ$，故 $AD'=AD$。加上共同的 $AC_0$ 和夹角 $16^\\circ$，两三角形全等，所以 $\\angle ADC_0=104^\\circ$。$\\angle ABC_0=(180^\\circ-28^\\circ)/2=76^\\circ$，大于 $\\angle ABD=60^\\circ$，因此 $C_0$ 和 $A$ 在 $BD$ 两侧，$\\angle BDC_0=104^\\circ-76^\\circ=28^\\circ$。因为 $D$ 位于以 $A$ 为圆心、$AB$ 为半径的圆内，从 $D$ 向图示这一侧的给定射线只能和圆交于一点。故 $C=C_0$，$\\angle DBC=76^\\circ-60^\\circ=16^\\circ$。",
       "answer": "按图示凸四边形构型为 $16^\\circ$。",
       "related_ids": [
         "v03",
@@ -991,9 +991,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "先用内角和求 $\\angle C$，再判断 $\\triangle CDE$ 的两条等边。",
-      "level2_hint": "令 $AC=t$，写出 $CD/t$。两个面积都用夹角 $20^\\circ$ 计算。",
-      "level3_solution": "$\\angle C=20^\\circ$。因为 $E$ 在 $AC$ 上、$D$ 在 $BC$ 上，$\\angle DCE=20^\\circ$，所以 $\\angle CED=80^\\circ$，得到 $CE=CD$。设 $AC=t>0$，由正弦定理和 $D$ 为中点，$CD=kt$，其中 $k=\\sin60^\\circ/(2\\sin100^\\circ)=\\sqrt3/(4\\cos10^\\circ)$。用三角形两边夹角面积公式，$S_{\\triangle ABC}+2S_{\\triangle CDE}=kt^2(1+k)\\sin20^\\circ$。因 $\\cos10^\\circ-\\sqrt3\\sin10^\\circ=2\\cos70^\\circ=2\\sin20^\\circ$，得 $4\\sin10^\\circ+\\sqrt3\\tan10^\\circ=1$。再用 $\\sin20^\\circ=2\\sin10^\\circ\\cos10^\\circ$ 可得 $k(1+k)\\sin20^\\circ=\\sqrt3/8$。于是 $t^2=16$，只取正根 $t=4$，且 $0<k<1$，所得 $E$ 确在 $AC$ 上。",
+      "level1_hint": "先求 $\\angle C$，由等角判断 $CE=CD$。再从 $C$ 向 $AB$ 作垂线。",
+      "level2_hint": "把两个三角形的面积都用与 $AC$ 垂直的高表示。",
+      "level3_solution": "$\\angle C=20^\\circ$，所以 $\\angle CED=80^\\circ=\\angle EDC$，得 $CD=CE$。令 $AC=t>0$。$C$ 到 $AB$ 的垂距等于 $t\\sin60^\\circ$，也等于 $BC\\cos10^\\circ$（在 $B$ 处取补角 $80^\\circ$）。记 $CD=kt$，由于 $D$ 为中点，$k=\\sqrt3/(4\\cos10^\\circ)$。以 $AC,CE$ 为底，$B,D$ 到底边的高分别是 $2kt\\sin20^\\circ,kt\\sin20^\\circ$，故面积和为 $k(1+k)t^2\\sin20^\\circ$。\n为化简这个系数，取向右下方与水平线成 $10^\\circ$ 的单位线段。它在 $60^\\circ$ 斜线上的长度是 $\\cos70^\\circ=\\sin20^\\circ$。把这一长度由水平、竖直两段分别向斜线作垂足，利用 $30^\\circ,60^\\circ$ 的直角三角形，得到 $2\\sin20^\\circ=\\cos10^\\circ-\\sqrt3\\sin10^\\circ$。另外，夹角 $20^\\circ$、腰为 $1$ 的等腰三角形底为 $2\\sin10^\\circ$；看底边在与一条腰垂直方向的高度，得 $\\sin20^\\circ=2\\sin10^\\circ\\cos10^\\circ$。两式合用，有 $4\\sin10^\\circ+\\sqrt3\\sin10^\\circ/\\cos10^\\circ=1$，从而 $k(1+k)\\sin20^\\circ=\\sqrt3/8$。题给面积和为 $2\\sqrt3$，故 $t^2=16$，取正根 $t=4$，且 $0<k<1$，$E$ 确在 $AC$ 上。",
       "answer": "$4$。",
       "related_ids": [
         "v03",
@@ -1051,9 +1051,9 @@
       "model_tags": [
         "angle"
       ],
-      "level1_hint": "设高为 $h$，把两个小角的正切分别写出。",
-      "level2_hint": "用正切和公式，并按正根筛选。",
-      "level3_solution": "令 $h=AD>0$。两个小角的正切分别是 $1/h,2/h$，和角为 $45^\\circ$。故 $\\dfrac{3/h}{1-2/h^2}=1$，得到 $h^2-3h-2=0$。只有 $h=(3+\\sqrt{17})/2$ 为正；该根使 $1-2/h^2>0$，两锐角之和小于直角且正切为 1，故确为 $45^\\circ$。",
+      "level1_hint": "以 $A$ 为原点，取向右和向下两个方向，写出 $B,C$ 的位置。",
+      "level2_hint": "把 $AB$ 朝 $AC$ 旋转 $45^\\circ$ 后比较水平和竖直直角边。",
+      "level3_solution": "设 $AD=h>0$。以 $A$ 为原点、向右和向下为正方向，取 $B=(1,h),C=(-2,h)$。将 $AB$ 朝 $AC$ 旋转 $45^\\circ$ 后，水平单位段变为向右、向下各 $1/\\sqrt2$，竖直 $h$ 段变为向左、向下各 $h/\\sqrt2$。二者合起来，水平增量为 $(1-h)/\\sqrt2$，竖直增量为 $(h+1)/\\sqrt2$。与 $AC$ 同向恰在 $h(h-1)=2(h+1)$ 时，得到 $h^2-3h-2=0$。唯一正根 $h=(3+\\sqrt{17})/2>1$，转后的射线确向左下，与 $AC$ 同向，故符合题意。",
       "answer": "$\\dfrac{3+\\sqrt{17}}{2}$。",
       "related_ids": [
         "h06",

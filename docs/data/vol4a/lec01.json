@@ -752,8 +752,8 @@
         "等边等角"
       ],
       "level1_hint": "将大等腰三角形沿顶角平分成两半。",
-      "level2_hint": "在小三角形 $ACP$ 中，先求出 $\\angle APC$，再用正弦定理。",
-      "level3_solution": "设 $M$ 为 $BC$ 中点。由等腰三角形三线合一，$AM\\perp BC$ 且 $\\angle CAM=20^\\circ$，所以 $BC=2CM=2AC\\sin20^\\circ$。在 $\\triangle ACP$ 中，$\\angle APC=180^\\circ-40^\\circ-20^\\circ=120^\\circ$，正弦定理给 $AP=AC\\sin20^\\circ/\\sin120^\\circ$。相除得到比值 $2\\sin120^\\circ=\\sqrt3$。",
+      "level2_hint": "从 $A$ 向 $CP$ 所在直线作垂线，将得到的直角三角形与底边被平分后的直角三角形比较。",
+      "level3_solution": "设 $M$ 为 $BC$ 中点。等腰三角形中 $AM\\perp BC$，且 $\\angle CAM=20^\\circ$。从 $A$ 向 $CP$ 所在直线作垂线，垂足为 $H$。因 $\\angle ACH=20^\\circ$，直角三角形 $ACH,CAM$ 有公共斜边 $AC$ 和一对相等的锐角，故 $AH=CM$。又 $\\angle APC=180^\\circ-40^\\circ-20^\\circ=120^\\circ$，所以 $H$ 在 $CP$ 过 $P$ 的延长线上，$\\angle APH=60^\\circ$。由 $30^\\circ$–$60^\\circ$ 直角三角形的边长比，$AH=\\sqrt3\\,AP/2$。于是 $BC/AP=2CM/AP=2AH/AP=\\sqrt3$。",
       "answer": "$\\sqrt3$。",
       "related_ids": [
         "v01",
@@ -833,7 +833,7 @@
       ],
       "level1_hint": "先把旋转前后关于 $C,D,O$ 的角写出来。",
       "level2_hint": "将 $AOD$ 的三个角写成关于 $\\alpha$ 的式子，再两两比较。",
-      "level3_solution": "（1）旋转保持距离，给出 $CO=CD$ 与 $\\angle OCD=60^\\circ$，从而等边。\n（2）由（1）及图中射线相对顺序，$\\angle AOD=360^\\circ-110^\\circ-\\alpha-60^\\circ=190^\\circ-\\alpha$，$\\angle ADO=\\angle ADC-60^\\circ=\\alpha-60^\\circ$。因此 $\\angle DAO=50^\\circ$。当 $\\alpha=150^\\circ$，$\\angle ADO=90^\\circ$。\n（3）令两个变量角分别等于 $50^\\circ$，给 $\\alpha=140^\\circ$ 或 $110^\\circ$；令两个变量角互相相等，得 $\\alpha=125^\\circ$。这些值在图示位置可达到：令 $O$ 沿三角形内部的 $\\angle AOB=110^\\circ$ 的连续圆弧从 $AC$ 向 $BC$ 移动，$\\angle BOC$ 在边界分别趋于 $70^\\circ$ 和 $180^\\circ$，中间值均能取到。",
+      "level3_solution": "（1）旋转给出 $CO=CD$ 和 $\\angle OCD=60^\\circ$，所以 $\\triangle COD$ 为等边三角形。\n（2）按图中射线顺序，$\\angle AOD=360^\\circ-110^\\circ-\\alpha-60^\\circ=190^\\circ-\\alpha$，$\\angle ADO=\\angle ADC-\\angle ODC=\\alpha-60^\\circ$，故 $\\angle DAO=50^\\circ$。当 $\\alpha=150^\\circ$ 时，$\\angle ADO=90^\\circ$。\n（3）两个变化的角各与 $50^\\circ$ 比较，得 $\\alpha=140^\\circ$ 或 $110^\\circ$。两个变化的角彼此相等，得 $\\alpha=125^\\circ$。验证这些角都能作出：先作等边三角形 $OCD$，使绕 $C$ 顺时针转 $60^\\circ$ 把 $O$ 送到 $D$。在 $OD$ 的另一侧作 $\\angle AOD=190^\\circ-\\alpha$、$\\angle ADO=\\alpha-60^\\circ$，两角和为 $130^\\circ$，射线相交于 $A$。将 $A$ 绕 $C$ 逆时针转 $60^\\circ$ 得 $B$，则 $\\triangle ABC$ 等边。绕 $C$ 逆时针的旋转把 $DC,DA$ 送到 $OC,OB$，故从 $OC$ 顺时针转 $\\alpha$ 到 $OB$。从 $OC$ 逆时针经 $OD$ 到 $OA$ 则转了 $60^\\circ+190^\\circ-\\alpha$，剩下的角 $\\angle AOB$ 为 $110^\\circ$。$OA,OB,OC$ 相邻的三个夹角均小于 $180^\\circ$，所以 $O$ 在 $\\triangle ABC$ 内。等边三角形整体放大或缩小即可与题图同边长。",
       "answer": "（1）$\\triangle COD$ 是等边三角形。\n（2）在 $D$ 处为直角的三角形。\n（3）$\\alpha=110^\\circ,125^\\circ$ 或 $140^\\circ$。",
       "related_ids": [
         "v03",
@@ -872,8 +872,8 @@
         "旋转等边"
       ],
       "level1_hint": "在水平底边的上方和下方统一建立点坐标。",
-      "level2_hint": "外作等边顶点可用沿已知向量旋转 $60^\\circ$ 得到。",
-      "level3_solution": "取 $B=(0,0),C=(2,0),A=(1,\\sqrt3)$。设 $AD/AB=t$，则 $D=(1-t,\\sqrt3(1-t))$，$E=(1+t,\\sqrt3(1-t))$。依图将相应边绕端点转 $60^\\circ$，得到 $R=(-1,\\sqrt3),Q=(1+2t,\\sqrt3)$；将向量 $CD$ 逆时针转 $60^\\circ$ 后加到 $C$ 得 $P=(t,-\\sqrt3 t)$。$RQ$ 的中点在 $x=t$，线段长为 $2(1+t)$，从 $P$ 到该线的高为 $\\sqrt3(1+t)$，因此 $PR=PQ=2(1+t)=RQ$。",
+      "level2_hint": "绕 $C$ 转 $60^\\circ$ 把 $A,D$ 分别送到哪里？再用直角三角形边长比确定 $P$ 的位置。",
+      "level3_solution": "取 $B=(0,0),C=(2,0),A=(1,\\sqrt3)$，设 $AD/AB=AE/AC=t$。依图 $R,A,Q$ 共线且外侧的 $R$ 在 $A$ 左边。由等边三角形边长相等，$RA=AB=2$、$AQ=AE=2t$，所以 $R=(-1,\\sqrt3),Q=(1+2t,\\sqrt3)$。\n将整个线段 $AD$ 绕 $C$ 逆时针旋转 $60^\\circ$。在等边三角形 $ABC$ 中 $A$ 转到 $B$，在等边三角形 $PCD$ 中 $D$ 转到 $P$。所以 $BP=AD=2t$，而从 $B$ 到 $P$ 的方向与水平向右夹 $60^\\circ$，斜向下方。由 $30^\\circ$–$60^\\circ$ 直角三角形的边长比，$P=(t,-\\sqrt3t)$。$RQ$ 的中点横坐标正是 $t$，$RQ=2(1+t)$，点 $P$ 到 $RQ$ 的高为 $\\sqrt3(1+t)$。由勾股定理 $PR=PQ=2(1+t)$，所以 $PR=PQ=RQ$。",
       "answer": "$\\triangle PQR$ 为等边三角形。",
       "related_ids": [
         "v03",
@@ -1279,8 +1279,8 @@
         "旋转等边"
       ],
       "level1_hint": "第一问把三个小三角形的面积相加。",
-      "level2_hint": "第二问把每段分别看成沿 $AC,BA,CB$ 的有向投影。",
-      "level3_solution": "（1）$\\triangle APC,\\triangle ABP,\\triangle BCP$ 恰好铺满原三角形。由公共底边长 $a$ 得 $\\frac a2(PD+PE+PF)=\\frac a2\\cdot\\frac{\\sqrt3}2a$，除以 $a/2$ 得结论。\n（2）记 $AC,BA,CB$ 方向的单位向量为 $u,v,w$。它们首尾接成等边三角形，故 $u+v+w=0$。三段的长度分别为 $(P-A)\\cdot u,(P-B)\\cdot v,(P-C)\\cdot w$，总和与 $P$ 无关，因为含 $P$ 的部分点乘 $u+v+w=0$。可把这个代数式代入 $P=A$ 核算，三项依次为 $0,a,a/2$，所以总和为 $3a/2$。",
+      "level2_hint": "把 $AB$ 放在横轴上，分别算水平、竖直移动经过垂直投影后，在另外两条边上走了多长。",
+      "level3_solution": "（1）$\\triangle APC,\\triangle ABP,\\triangle BCP$ 恰好铺满原三角形。三个三角形的底都是 $a$，高分别为 $PD,PE,PF$；原三角形的高为 $\\sqrt3 a/2$。因此 $\\frac a2(PD+PE+PF)=\\frac a2\\cdot\\frac{\\sqrt3}2a$，约去 $a/2$ 即得结论。\n（2）设 $A=(0,0),B=(a,0),C=(a/2,\\sqrt3a/2),P=(x,y)$，于是 $BE=a-x$。从 $A$ 向右走 $x$，再向上走 $y$，垂足在 $AC$ 上的两段移动量可分别求出。因 $AC$ 与水平、竖直方向分别成 $60^\\circ,30^\\circ$，由特殊直角三角形的边长比，两段沿 $AC$ 的增加量分别为 $x/2,\\sqrt3y/2$，故 $AD=x/2+\\sqrt3y/2$。从 $C$ 先水平再竖直到 $P$，沿 $CB$ 的移动量同理为 $(x-a/2)/2+\\sqrt3(\\sqrt3a/2-y)/2$；当 $x<a/2$ 时，第一段沿 $CB$ 的反向，故仍用带符号的 $x-a/2$。所以 $CF=x/2+a/2-\\sqrt3y/2$。将三式相加，$x,y$ 的项恰好相消，得到 $AD+BE+CF=3a/2$。",
       "answer": "（1）$PD+PE+PF=\\frac{\\sqrt3}{2}a$。\n（2）$AD+BE+CF=\\frac32a$。",
       "related_ids": [
         "v03",
@@ -1538,7 +1538,7 @@
       "model_tags": [
         "旋转等边"
       ],
-      "level1_hint": "用 $AC,BC$ 做坐标或向量的两个长度参数。",
+      "level1_hint": "把 $C$ 放在原点、$AC$ 放在横轴上，记 $AC=a,BC=b$。",
       "level2_hint": "第一、二问可用同一组平方距离做 SSS。第三问用 $60^\\circ$ 夹角计算面积。",
       "level3_solution": "取 $C=(0,0),A=(a,0),B=(b/2,\\sqrt3 b/2)$，其中 $a>b>0$。由 $CD=b$ 得 $D=(b,0)$。外作等边从相应端点旋转 $60^\\circ$，得到 $B'=(a/2,-\\sqrt3 a/2)$、$C'=(a/2+b,\\sqrt3 a/2)$。\n（1）坐标距离给 $C'D=a=B'C$、$BD=b=DC$（$\\triangle BCD$ 本身等边），且 $C'B^2=AB^2=a^2+b^2-ab=B'D^2$，故边边边全等。\n（2）$AC'=AB=DB'$，$C'D=B'A=a$，$AD=DA$，同样由边边边全等。\n（3）原三角形面积为 $ab\\sin60^\\circ/2=\\sqrt3 ab/4$。三个外作等边三角形面积按边长平方分别为 $\\frac{\\sqrt3}{4}(a^2+b^2-ab),\\frac{\\sqrt3}{4}b^2,\\frac{\\sqrt3}{4}a^2$，代入可见等式成立。\n编校说明：图左下的外作等边顶点补作 $B'$，原图左下重复标成 $B$；本题文字已明确外三角形顶点。",
       "answer": "（1）$\\triangle C'BD\\cong\\triangle B'DC$。\n（2）$\\triangle AC'D\\cong\\triangle DB'A$。\n（3）$S_{ABC}+S_{ABC'}=S_{BCA'}+S_{CAB'}$。",

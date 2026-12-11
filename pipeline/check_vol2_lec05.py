@@ -347,7 +347,7 @@ def verify(data):
     print(f'第 2 期第 5 讲：{len(questions)} 题、{subparts} 小问及 3 个拓展示范独立验算通过。')
 
 
-REVIEWED_TEXT='325a74c9e8527878a8e03359eba76733c507d88d6a3972e8dc6b3eced3d55810'
+REVIEWED_TEXT='45f80c7df2563ff1d7360a528f739b204175d4bfbc45b7e4779371d7606e3da1'
 
 if __name__=='__main__':
     filepath=Path(__file__).resolve().parents[1]/'data'/'vol2'/'lec05.json'

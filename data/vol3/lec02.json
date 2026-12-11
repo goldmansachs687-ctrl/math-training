@@ -883,7 +883,7 @@
       ],
       "level1_hint": "给折前 $\\triangle ADE$ 的两个底角命名。",
       "level2_hint": "翻折把每条原边和对应折后边相对于折痕反射，角可能需要用补角来表示。",
-      "level3_solution": "（1）设折前 $\\angle ADE=u,\\angle AED=v$。折前的 $DA$ 与 $DB$ 反向，$EA$ 与 $EC$ 反向，反射使折后 $DA,EA$ 分别转过 $2u,2v$ 的有向角。因此较小夹角 $\\angle BDA=|180^\\circ-2u|$，$\\angle CEA=|180^\\circ-2v|$。图 2 中 $u,v$ 都不超过 $90^\\circ$，所以两角之和为 $360^\\circ-2(u+v)=2\\angle A$。\n（2）图 3 中折前 $u<90^\\circ,v>90^\\circ$，故 $\\angle BDA=180^\\circ-2u$、$\\angle CEA=2v-180^\\circ$，相减为 $360^\\circ-2(u+v)=2\\angle A$。\n（3）图 4 中折前 $u>90^\\circ,v<90^\\circ$，所以应反过来用 $\\angle CEA-\\angle BDA=2\\angle A$。",
+      "level3_solution": "（1）设折前 $\\angle ADE=u,\\angle AED=v$。折前的 $DA$ 与 $DB$ 反向，$EA$ 与 $EC$ 反向，折痕两侧的对应小角相等。以 $D$ 为例，若 $u\\le90^\\circ$，折前与折后两条 $DA$ 射线夹 $2u$，故 $DB$ 与折后 $DA$ 夹 $180^\\circ-2u$；若 $u>90^\\circ$，两条 $DA$ 射线在折痕反向延长线两侧各夹 $180^\\circ-u$，故 $DB$ 与折后 $DA$ 夹 $2u-180^\\circ$。$E$ 点同理。因此 $\\angle BDA=|180^\\circ-2u|$，$\\angle CEA=|180^\\circ-2v|$。图 2 中 $u,v$ 都不超过 $90^\\circ$，所以两角之和为 $360^\\circ-2(u+v)=2\\angle A$。\n（2）图 3 中折前 $u<90^\\circ,v>90^\\circ$，故 $\\angle BDA=180^\\circ-2u$、$\\angle CEA=2v-180^\\circ$，相减为 $360^\\circ-2(u+v)=2\\angle A$。\n（3）图 4 中折前 $u>90^\\circ,v<90^\\circ$，所以应反过来用 $\\angle CEA-\\angle BDA=2\\angle A$。",
       "answer": "（1）$\\angle BDA+\\angle CEA=2\\angle A$。\n（2）$\\angle BDA-\\angle CEA=2\\angle A$。\n（3）$\\angle CEA-\\angle BDA=2\\angle A$。",
       "related_ids": [
         "v03",
@@ -1791,8 +1791,8 @@
         "三角边长"
       ],
       "level1_hint": "比较三个顶点处的距离和。",
-      "level2_hint": "先将内部点表示为顶点与对边上一点的凸组合，再对每段长使用三角不等式。",
-      "level3_solution": "令射线 $AP$ 与 $BC$ 交于 $D$。记 $t=AP/AD$ 和 $s=BD/BC$，两者都在 $(0,1)$。对固定点 $X$，因为 $\\overrightarrow{XP}=(1-t)\\overrightarrow{XA}+t\\overrightarrow{XD}$，三角不等式给 $XP\\le(1-t)XA+tXD$；同理 $XD\\le(1-s)XB+sXC$。将三式对 $X=A,B,C$ 相加，所得上界是三个顶点处距离和的加权平均，不超过 $AB+AC$。取 $X=B$ 时，$\\overrightarrow{BA},\\overrightarrow{BD}$ 不共线且 $0<t<1$，所以第一个估计严格，任何内部点都取不到。让 $P$ 沿一条内部射线趋近 $A$，三段长连续，和趋近 $AB+AC$，故该上界正是上确界。",
+      "level2_hint": "延长 $AP$ 交 $BC$ 于 $D$，作一段平行于 $XA$ 的线段，从三角不等式比较 $XP$ 与 $XA,XD$。",
+      "level3_solution": "对任意固定点 $X$，有如下线段估计。若 $P$ 在 $AD$ 上且 $AP=t\\,AD$，在 $XD$ 上取 $Y$ 满足 $DY=(1-t)DX$，则 $\\triangle DYP\\sim\\triangle DXA$，所以 $PY=(1-t)XA$、$XY=t\\,XD$。由三角不等式，$XP\\le(1-t)XA+t\\,XD$；当 $X,A,D$ 不共线时不等号严格。若三者共线，按同一直线上的距离加减也有该估计。\n现在把 $AP$ 延长交 $BC$ 于 $D$，令 $s=BD/BC$。先对 $P$ 使用上式，再对 $D$ 用同一估计，得 $XP\\le(1-t)XA+t(1-s)XB+ts\\,XC$。对 $X=A,B,C$ 相加，右边是三个顶点到其余两顶点的距离和按三个非负比例相乘后相加，比例和为 $1$，故不超过 $AB+AC$。取 $X=B$ 时，$B,A,D$ 不共线，因而内部总距离严格小于上界。\n在三角形内部取 $AP<\\varepsilon/3$。三角不等式给 $PB\\ge AB-AP$、$PC\\ge AC-AP$，故总距离大于 $AB+AC-\\varepsilon$。任意小的正数 $\\varepsilon$ 都能如此选择，所以没有更小的上界。",
       "answer": "上确界为 $AB+AC$，任何内部点都不能取到。",
       "related_ids": [
         "h03",

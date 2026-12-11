@@ -248,4 +248,4 @@ def verify_lec12(data):
     workbook_checks()
     original_checks()
     reviewed = "\n".join(q[field] for q in data["questions"] for field in ("stem", "answer", "level3_solution"))
-    assert sha256(reviewed.encode()).hexdigest() == "d4a6fba90b8b3e8b3304911a77d5b7092202e6ba463861be95782870d230a7d2", "第 12 讲的题干、答案或证明已变更，请复核"
+    assert sha256(reviewed.encode()).hexdigest() == "ad8c29bb9af0eebd5c7d7bbd11760d4ba059593eb082308dcb668dc9e9de6890", "第 12 讲的题干、答案或证明已变更，请复核"

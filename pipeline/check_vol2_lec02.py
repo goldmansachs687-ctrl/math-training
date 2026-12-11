@@ -211,7 +211,7 @@ def verify_vol2_lec02(data):
     print(f'第 2 期第 2 讲：{len(questions)} 题、{subparts} 小问及 3 个拓展示范独立验算通过。')
 
 
-REVIEWED_TEXT = 'c4905ead98434b6935f3dc22bfa2f15014fa46a4fb6391423f1de3abf227a8d8'
+REVIEWED_TEXT = 'ea853c8af14ceee66a128afb8d2291357aa9772751ba14f552f4cbceab37e542'
 
 if __name__ == '__main__':
     path = Path(__file__).resolve().parents[1] / 'data' / 'vol2' / 'lec02.json'

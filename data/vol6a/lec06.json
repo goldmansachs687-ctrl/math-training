@@ -632,7 +632,7 @@
       "answer": "$a=b\\cos C+c\\cos B$，$b=a\\cos C+c\\cos A$，$c=a\\cos B+b\\cos A$。",
       "level1_hint": "先将待求的边摆在一条水平线上。",
       "level2_hint": "若出现钝角，投影可以是负数。",
-      "level3_solution": "记 $a=BC,b=CA,c=AB$。以 $BC$ 的正向为横轴，设 $B=(0,0),C=(a,0),A=(u,v)$。向量 $\\overrightarrow{BA}$ 在 $BC$ 正方向的投影为 $u=c\\cos B$；从 $C$ 沿 $CB$ 正方向看，$\\overrightarrow{CA}$ 的投影为 $a-u=b\\cos C$。两式相加得到 $a=b\\cos C+c\\cos B$，即使某个垂足落在线段外也成立，因为相应投影可为负。轮换 $A,B,C$ 得后两式。",
+      "level3_solution": "设 $H$ 为 $A$ 到直线 $BC$ 的垂足，记 $a=BC,b=CA,c=AB$。若 $H$ 在线段 $BC$ 上，从两个直角三角形得 $BH=c\\cos B,CH=b\\cos C$，两段相加就是 $BC$。若 $H$ 在 $B$ 外侧，则 $B$ 为钝角，$c\\cos B=-BH$，而 $b\\cos C=CH$，所以两项之和为 $CH-BH=BC$。若 $H$ 在 $C$ 外侧，两点交换，同理。垂足恰在端点时，对应的一项为零，结论仍成立。轮换三个顶点，得到其余两式。",
       "tier": "L2",
       "origin_tag": "讲义原题",
       "model_tags": [

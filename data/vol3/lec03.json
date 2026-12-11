@@ -743,8 +743,8 @@
       "stem": "在 $\\triangle ABC$ 中，$D$ 为 $AB$ 的中点，分别延长 $CA,CB$ 到点 $E,F$，使 $DE=DF$；过 $E,F$ 分别作 $CA,CB$ 的垂线，相交于 $P$。设线段 $PA,PB$ 的中点分别为 $M,N$。求证：\n（1）$\\triangle DEM\\cong\\triangle FDN$。\n（2）$\\angle PAE=\\angle PBF$。",
       "answer": "（1）$\\triangle DEM\\cong\\triangle FDN$。（2）$\\angle PAE=\\angle PBF$。",
       "level1_hint": "两个直角三角形的斜边中点是哪两个点？",
-      "level2_hint": "第（1）问用中位线和斜边中线。第（2）问把垂足条件写成两个方向上的等式。",
-      "level3_solution": "（1）$M,N$ 分别是直角三角形 $AEP,BFP$ 的斜边中点，故 $EM=PA/2$、$FN=PB/2$。在 $\\triangle PAB$ 中，由中位线得到 $DN=PA/2$、$DM=PB/2$，再加 $DE=FD$，由 SSS 得 $\\triangle DEM\\cong\\triangle FDN$。\n（2）以 $C$ 为原点，令 $u,v$ 为沿 $CA,CB$ 的单位向量，记 $A=a u$、$B=b v$、$E=e u$、$F=f v$，并设 $s=e-a>0$、$t=f-b>0$、$c=u\\cdot v$。这里 $|c|<1$。由 $D=(au+bv)/2$ 和 $DE^2=DF^2$ 展开得 $es-ft=c(eb-fa)$。又 $sf-te=eb-fa$，所以 $t(f-ce)=s(e-cf)$。\n因 $P$ 在两条垂线上，有 $P\\cdot u=e,P\\cdot v=f$。由 $v-cu$ 垂直于 $u$ 且其长度为 $\\sqrt{1-c^2}$，得 $PE=|f-ce|/\\sqrt{1-c^2}$；同理 $PF=|e-cf|/\\sqrt{1-c^2}$。故 $PE/AE=PF/BF$。这两个比是两锐角的正切，两角相等。若 $PE$ 或 $PF$ 为零，则等式迫使两者都零，$P$ 同为两条相交射线的交点 $C$，与 $e,f>0$ 矛盾。",
+      "level2_hint": "第（1）问用中位线和斜边中线。第（2）问用勾股定理由 $DE=DF$ 写出等式，再把所需长度换成垂足间的距离。",
+      "level3_solution": "（1）$M,N$ 分别是直角三角形 $AEP,BFP$ 的斜边中点，故 $EM=PA/2$、$FN=PB/2$。在 $\\triangle PAB$ 中，由中位线得到 $DN=PA/2$、$DM=PB/2$，再加 $DE=FD$，由 SSS 得 $\\triangle DEM\\cong\\triangle FDN$。\n（2）以 $C$ 为原点，$CA$ 为横轴正向，取 $B$ 在横轴上方。记 $CA=a,CB=b,CE=e,CF=f,AE=s=e-a,BF=t=f-b$。在射线 $CF$ 上取距 $C$ 为 $1$ 的点 $(k,r)$，其中 $r>0,k^2+r^2=1$。沿该射线的点由相似得到 $B=(bk,br),F=(fk,fr)$，所以 $D=((a+bk)/2,br/2)$。由勾股定理将 $DE^2=DF^2$ 两边展开，得 $e^2-e(a+bk)=f^2-f(ak+b)$，即 $es-ft=k(eb-fa)$。而 $eb-fa=sf-te$，整理得 $s(e-kf)=t(f-ke)$。\n垂直投影到 $CF$ 时，$P$ 的垂足为 $F$，$E$ 的垂足横向沿 $CF$ 的位置为 $ke$。这是因为从 $E$ 沿 $CA$ 投影到 $CF$ 所得到的直角三角形，与单位点所得的直角三角形有相同的锐角。若 $k<0$，该垂足在 $CF$ 的反向延长线上，位置仍为 $ke$。因为 $EP\\perp CA$，从 $E,P$ 向 $CF$ 投影所得的两垂足的距离为 $r\\,EP$，也就是 $|f-ke|$。同理，从 $P,F$ 向 $CA$ 投影，得到 $r\\,FP=|e-kf|$。若 $k=0$，这两个投影中的长度比例都是 $1$，关系同样成立。代入上面的等式，便有 $EP/s=FP/t$。两个直角三角形 $AEP$ 与 $BFP$ 的对应直角边成比例，故相似，得 $\\angle PAE=\\angle PBF$。若 $EP$ 或 $FP$ 为零，上式迫使两者都为零，即 $E=F=P$，与 $E,F$ 位于不同射线且都不等于 $C$ 矛盾。",
       "tier": "L3",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -1110,7 +1110,7 @@
       "answer": "$BC\\perp BD$，且 $BC=BD$。",
       "level1_hint": "以直角顶点为原点，怎样写出 $E,F$ 的坐标？",
       "level2_hint": "$EF$ 的垂直方向可写成把 $PC$ 的两坐标互换，再选背离 $G$ 的方向。",
-      "level3_solution": "在 $P$ 是斜边内点时，取 $C=(0,0)$、$A=(a,0)$、$B=(0,a)$（$a>0$），设 $P=(s,t)$，则 $s,t>0$ 且 $s+t=a$。$E=(s,0),F=(0,t)$，故 $EF$ 的方向为 $(-s,t)$，与 $(t,s)$ 垂直。直线 $EF$ 的方程为 $tx+sy=st$，点 $P$ 左端为 $2st>st$，所以从垂足 $G$ 朝 $P$ 的方向是 $(t,s)$。它的长度等于 $PC=\\sqrt{s^2+t^2}$，故唯一所求 $D=P+(t,s)=(a,a)$。因此 $BC$ 竖直、$BD$ 水平，且两者长度均为 $a$。\n编校说明：原文写“斜边上任意一点”。若 $P=A$ 或 $P=B$，会有 $G=P$，无法按原题定义“延长 $GP$”。构造按斜边内点理解；极限时的 $D$ 仍为 $(a,a)$。",
+      "level3_solution": "在 $P$ 是斜边内点时，取 $C=(0,0)$、$A=(a,0)$、$B=(0,a)$（$a>0$），设 $P=(s,t)$，则 $s,t>0$ 且 $s+t=a$。$E=(s,0),F=(0,t)$，故 $EF$ 的方向为 $(-s,t)$，与 $(t,s)$ 垂直。直线 $EF$ 的方程为 $tx+sy=st$，点 $P$ 左端为 $2st>st$，所以从垂足 $G$ 朝 $P$ 的方向是 $(t,s)$。它的长度等于 $PC=\\sqrt{s^2+t^2}$，故唯一所求 $D=P+(t,s)=(a,a)$。因此 $BC$ 竖直、$BD$ 水平，且两者长度均为 $a$。\n编校说明：原文写“斜边上任意一点”。若 $P=A$ 或 $P=B$，会有 $G=P$，无法按原题定义“延长 $GP$”。构造按斜边内点理解；中点公式给出的 $D$ 始终为 $(a,a)$，与所取内部点的位置无关。",
       "tier": "L3",
       "origin_tag": "练习册原题",
       "model_tags": [

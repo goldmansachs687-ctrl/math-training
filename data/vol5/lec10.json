@@ -437,9 +437,9 @@
         "圆周角、切弦角与相似",
         "圆幂、托勒密与反演"
       ],
-      "level1_hint": "（1）先化二次式为完全平方。（2）对圆内接四边形用托勒密。",
-      "level2_hint": "（1）$CE=CD$ 使 $\\triangle CDE$ 与 $\\triangle CAB$ 相似。（2）托勒密给 $AD+BD=(AB/AC)CD$。",
-      "level3_solution": "（1）原式为 $[x/2-(2m-3)]^2=0$，二次项系数固定非零，有等根 $4m-6$。实际几何中 $CD,CE>0$，因而 $m>3/2$ 且 $CE=CD$。图中 $D$ 在不含 $C$ 的弧 $AB$ 上，所以 $\\angle CDE=\\angle CDA=\\angle CBA$，又 $CE=CD$、$CA=CB$，得 $\\triangle CDE\\sim\\triangle CAB$。由托勒密定理 $AB\\cdot CD=AC\\cdot BD+BC\\cdot AD$，于是 $DE=\\frac{AB}{AC}CD=BD+AD$。因 $A$ 在线段 $DE$ 内，$AE=DE-AD=BD$。\n（2）上式已经得到 $AD+BD=(AB/AC)CD$。若 $AC\\perp BC$，由等腰直角三角形的勾股定理 $AB=\\sqrt2AC$，代入即得。",
+      "level1_hint": "先化二次式为完全平方，再找以 $C$ 为公共顶点的两对三角形。",
+      "level2_hint": "由 $CE=CD$ 先确定 $\\angle ECD$，再减去两边共用的 $\\angle ACD$。",
+      "level3_solution": "（1）原方程为 $[x/2-(2m-3)]^2=0$，两根都为 $4m-6$。因为 $CE,CD$ 是正长度，所以 $m>3/2$，且 $CE=CD$。图中 $A$ 在 $DE$ 上，同弧 $CA$ 所对的圆周角给出 $\\angle CDE=\\angle CBA$。两个等腰三角形 $CDE,CAB$ 的底角相等，故 $\\angle ECD=\\angle ACB$，且 $DE/CD=AB/AC$。从这两个顶角分别减去 $\\angle ACD$，得 $\\angle ECA=\\angle DCB$。配合 $CE=CD,CA=CB$，由两边及夹角全等，得 $AE=BD$。\n（2）由（1）及 $A$ 在线段 $DE$ 上，$AD+BD=DE=(AB/AC)CD$。若 $AC\\perp BC$，由勾股定理 $AB=\\sqrt2AC$，所以 $AD+BD=\\sqrt2CD$。",
       "answer": "（1）$AE=BD$。（2）$AD+BD=\\sqrt2CD$。",
       "related_ids": [
         "c02",
@@ -481,9 +481,9 @@
         "弧、弦与全等",
         "圆幂、托勒密与反演"
       ],
-      "level1_hint": "取 $B=(0,0),A=(0,1)$，两圆方程只差横坐标的系数。",
-      "level2_hint": "在过 $B$ 的任意射线上，两圆的另外两个交点相距等于系数差乘方向余弦的绝对值。",
-      "level3_solution": "将 $AB$ 归一为 $1$。两圆方程分别为 $x^2+y^2+u x-y=0$ 与 $x^2+y^2+v x-y=0$，其中 $u\\ne v$。第二圆在 $A$ 的切线是 $y=1-vx$，代入第一圆得到另一交点 $M=((v-u)/(1+v^2),(1+uv)/(1+v^2))$。交换 $u,v$ 同理得到 $N$。因此 $BM,BN$ 的方向向量可取 $(v-u,1+uv)$、$(u-v,1+uv)$，归一后的横向分量的绝对值相等。任取经过 $B$ 的直线，令其单位方向为 $(\\alpha,\\beta)$，以点 $(t\\alpha,t\\beta)$ 代入两圆，除去公共根 $t=0$，另两个参数分别为 $\\beta-u\\alpha,\\beta-v\\alpha$。两点距离是 $|u-v||\\alpha|$，故两条割线上的相应距离 $MP,NQ$ 相等。",
+      "level1_hint": "沿公共弦 $AB$ 建立坐标，比较 $BM,BN$ 相对 $AB$ 的位置。",
+      "level2_hint": "用经过 $B$ 的直线上两点的参数差比较长度，再利用左右对称。",
+      "level3_solution": "以 $B=(0,0),A=(0,1)$ 定单位长度。两圆方程可写成 $x^2+y^2+ux-y=0$ 与 $x^2+y^2+vx-y=0$，其中 $u\\ne v$。第二圆圆心为 $(-v/2,1/2)$，故在 $A$ 的切线方程为 $y=1-vx$。代入第一圆，非零横坐标为 $(v-u)/(1+v^2)$，对应 $y=(1+uv)/(1+v^2)$，这就是 $M$。交换两圆可得 $N=((u-v)/(1+u^2),(1+uv)/(1+u^2))$。所以 $BM,BN$ 关于直线 $AB$ 对称。取任意过 $B$ 的直线，在上面取距 $B$ 为 $1$ 的点 $(a,b)$，则 $a^2+b^2=1$，同一线上各点可写为 $(ta,tb)$。分别代入两圆方程、除去公共交点 $t=0$，得其余两点的 $t$ 值为 $b-ua,b-va$。两点相距 $|u-v||a|$。两条对称直线所取的 $|a|$ 相同，因此 $MP=NQ$。",
       "answer": "$MP=NQ$。",
       "related_ids": [
         "v03",
@@ -503,8 +503,8 @@
         "弧、弦与全等"
       ],
       "level1_hint": "两圆的公共弦 $BM$ 垂直平分圆心连线。",
-      "level2_hint": "取以 $B$ 为原点的位置向量，利用菱形和关于弦 $AM$ 的反射。",
-      "level3_solution": "记圆心为 $O_1,O_2$，以 $B$ 为原点，把对应点记为粗体位置向量。由于 $BO_1=O_1M=MO_2=O_2B=R$，四边形 $BO_1MO_2$ 是菱形，故 $\\mathbf m=\\mathbf o_1+\\mathbf o_2$。把 $O_1$ 关于 $AM$ 的中点作中心对称，得新点 $O'$，其位置向量为 $\\mathbf a+\\mathbf m-\\mathbf o_1=\\mathbf a+\\mathbf o_2$，到 $A,M$ 的距离都为 $R$。平行四边形给出 $\\mathbf d-\\mathbf a=\\mathbf c$，所以 $DO'=|\\mathbf c-\\mathbf o_2|=CO_2=R$。于是 $O'$ 是所求外接圆的圆心。",
+      "level2_hint": "先把一个圆心关于弦 $AM$ 的中点对称，再寻找平行四边形。",
+      "level3_solution": "记两圆圆心为 $O_1,O_2$，其中 $A,B$ 在第一圆，$C,D$ 在第二圆。两圆半径相等，故 $BO_1MO_2$ 是菱形。将 $O_1$ 关于 $AM$ 中点作中心对称，得到 $O'$。$AO'MO_1$ 的对角线互相平分，所以从 $A$ 到 $O'$ 的线段与从 $O_1$ 到 $M$ 的线段同向、等长，$AO'=MO'=R$。菱形中从 $O_1$ 到 $M$ 与从 $B$ 到 $O_2$ 同向、等长。因此把 $B$ 平移到 $A$ 时，也把 $O_2$ 平移到 $O'$。由原平行四边形，这个平移还把 $C$ 移到 $D$。因此 $DO'=CO_2=R$，点 $O'$ 同时到 $A,M,D$ 距离为 $R$。",
       "answer": "$\\triangle AMD$ 的外接圆半径为 $R$。",
       "related_ids": [
         "e21",
@@ -547,8 +547,8 @@
         "圆周角、切弦角与相似"
       ],
       "level1_hint": "先反射 $E$，构造一个与 $BC$ 平行的弦。",
-      "level2_hint": "在两圆中分别用有向圆周角，把反射像识别成 $F$。",
-      "level3_solution": "令 $F'$ 是 $E$ 关于 $\\odot O_2$ 过 $B$ 且垂直于 $BC$ 的直径的对称点，则 $F'$ 在 $\\odot O_2$ 上，$EF'\\parallel BC$。以下线间有向角按 $180^\\circ$ 取模。圆 $O_2$ 给出 $\\angle(BD,DF')=\\angle(BE,EF')=\\angle(AB,BC)$，其中以两条直线记角。圆 $O_1$ 给出 $\\angle(BD,DA)=\\angle(BC,CA)$。因 $AB=AC$，两腰对于 $BC$ 的互补倾斜给出 $\\angle(AB,BC)=\\angle(BC,CA)$，所以 $D,A,F'$ 共线，$F'=F$。在原图的点序中，$EF\\parallel BC$ 使 $\\angle AFE$ 与 $\\angle AGB$ 为同位角，故相等。",
+      "level2_hint": "用同弦圆周角和等腰三角形的底角证明反射点在直线 $AD$ 上。",
+      "level3_solution": "将 $E$ 关于圆 $O_2$ 过 $B$ 且垂直 $BC$ 的直径反射到 $F'$，则 $EF'\\parallel BC$，且 $F'$ 在圆 $O_2$ 上。在圆 $O_2$ 内，$\\angle BDF'$ 和 $\\angle BEF'$ 同对弦 $BF'$。利用 $BE$ 与 $AB$ 共线、$EF'\\parallel BC$，可把这一角换成 $\\angle ABC$ 或其补角。在圆 $O_1$ 内，$\\angle BDA$ 和 $\\angle BCA$ 同对弦 $BA$。由于 $AB=AC$，$\\angle ABC=\\angle BCA$。按图中射线所在一侧对照，这两次换角使 $DF'$ 与 $DA$ 落在同一直线上。点在另一侧或在边的延长线上时，使用相应的补角同理。由此 $F'=F$。最后 $EF\\parallel BC$，图中 $\\angle AFE$ 与 $\\angle AGB$ 为同位角，故相等。",
       "answer": "$\\angle G=\\angle AFE$。",
       "related_ids": [
         "e23",
@@ -656,9 +656,9 @@
         "圆幂、托勒密与反演",
         "圆周角、切弦角与相似"
       ],
-      "level1_hint": "对圆 $ADC$ 作以 $P$ 为中心、以 $PA$ 为半径的反演。",
-      "level2_hint": "反演把 $A,D,C$ 分别送到 $A,O,B$，可直接计算新圆的横截距。",
-      "level3_solution": "取 $P=(0,0),B=(b,0),C=(c,0)$，其中 $0<b<c$。令 $A=(a_x,a_y),O=(s,k),s=(b+c)/2$。由切割线定理 $PA^2=bc=\\lambda$，由切线垂半径得 $\\mathbf A\\cdot\\mathbf O=\\lambda$。$D$ 是 $A$ 在 $PO$ 上的射影，故 $PD\\cdot PO=\\lambda$。以 $P$ 为中心、以 $\\sqrt\\lambda$ 为半径反演，$A,D,C$ 分别变为 $A,O,B$。$\\triangle ADC$ 的外接圆不过 $P$：否则因 $AD\\perp DP$，它以 $AP$ 为直径，便有 $AC\\perp CP$，迫使 $a_x=c$；但 $a_x\\le PA=\\sqrt{bc}<c$。因此其反演像是圆 $AOB$。圆 $PAO$ 的方程是 $|\\mathbf X|^2-\\mathbf O\\cdot\\mathbf X=0$，圆 $AOB$ 的方程可以写为 $|\\mathbf X|^2-\\mathbf O\\cdot\\mathbf X+K(\\mathbf A\\cdot\\mathbf X-\\lambda)=0$。代入 $B$ 得 $K=(s-b)/(a_x-c)$，其中 $a_x\\le\\sqrt{bc}<c$，分母非零。圆 $AOB$ 的两横截距乘积是 $-K\\lambda$，除以 $b$ 得反演后的另一横截距为 $-Kc$，故反演前点 $E$ 的横坐标是 $e=-b/K=2b(c-a_x)/(c-b)>b$。最后 $AE^2=\\lambda+e^2-2ea_x$，代入 $e$ 化得 $AE^2=\\lambda(e-b)^2/b^2$，故 $AE/AP=(e-b)/b=BE/BP$。由角平分线逆定理，$AB$ 平分 $\\angle PAE$；再用切弦角定理 $\\angle PAB=\\angle ACB$ 即得。",
+      "level1_hint": "过 $A,D$ 先作一条容易写出方程的圆。",
+      "level2_hint": "用以 $AO$ 为直径的圆，再用 $AD$ 的一次方程确定过 $A,D,C$ 的圆。",
+      "level3_solution": "取 $P=(0,0),B=(b,0),C=(c,0)$，$0<b<c$。设 $A=(a,h),O=(s,k)$；圆心在弦 $BC$ 的中垂线上，故 $s=(b+c)/2$。切割线定理给出 $a^2+h^2=PA^2=bc=p$。又 $\\angle PAO=90^\\circ$，展开勾股关系 $PO^2=PA^2+AO^2$ 得 $sa+kh=p$。由于 $AD\\perp PO$，直线 $AD$ 的方程就是 $sX+kY=p$。\n以 $AO$ 为直径的圆经过 $A,D$。由圆心是 $AO$ 中点，展开圆方程得 $X^2+Y^2-(a+s)X-(h+k)Y+p=0$。在左边加 $t(sX+kY-p)$，得到的仍是圆方程，且仍经过 $A,D$。代入 $C=(c,0)$ 得 $c(s-a)+tc(s-b)=0$，故 $t=(a-s)/(s-b)$。新圆与横轴交点的横坐标为 $c,e$，由韦达定理 $ce=p(1-t)$，即 $e=2b(c-a)/(c-b)$。\n因为 $a\\le\\sqrt{bc}<(b+c)/2=s$，所以 $e-b=2b(s-a)/(c-b)>0$，即 $B$ 在 $P,E$ 之间。由 $AE^2=p+e^2-2ae$ 及 $e(1-c/b)=2(a-c)$，可得 $AE^2=p(e-b)^2/b^2$。取正根，得 $AE/AP=BE/BP$。角平分线定理的逆命题表明 $AB$ 平分 $\\angle PAE$。由切线与弦 $AB$ 所成的角等于它所对的圆周角，得 $\\angle BAE=\\angle PAB=\\angle ACB$。",
       "answer": "$\\angle BAE=\\angle ACB$。",
       "related_ids": [
         "c02",
@@ -678,9 +678,9 @@
         "圆幂、托勒密与反演",
         "坐标、三角函数与取值"
       ],
-      "level1_hint": "从 $P$ 作反演，$B$ 与 $C$ 互换。",
-      "level2_hint": "直角三角形射影定理给出 $PD\\cdot PO=PA^2$，从而 $D$ 的像是 $O$。",
-      "level3_solution": "记 $PA^2=\\lambda=PB\\cdot PC$，后一个等式来自切割线定理。在直角三角形 $PAO$ 中，$PD\\cdot PO=PA^2$。于是以 $P$ 为中心、半径 $\\sqrt\\lambda$ 的反演交换 $B,C$，并把 $D$ 送到 $O$。两点 $X,Y$ 的像的距离为 $\\lambda|XY|/(PX\\cdot PY)$，可由两共角三角形相似直接得出。设圆半径为 $R$，可得 $BD=R\\,PB\\cdot PD/\\lambda$ 与 $CD=R\\,PC\\cdot PD/\\lambda$，相乘得 $R^2 PD^2/\\lambda=R^2\\lambda/PO^2$。由直角三角形 $PAO$ 的面积公式 $AD\\cdot PO=PA\\cdot R$，所以后一个数就是 $AD^2$。",
+      "level1_hint": "先求出 $PB\\cdot PC$ 和 $PD\\cdot PO$ 共有的值。",
+      "level2_hint": "用一个公共角和两组边比，分别找出含 $BD,CD$ 的相似三角形。",
+      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。",
       "answer": "$AD^2=BD\\cdot CD$。",
       "related_ids": [
         "e13",
@@ -700,9 +700,9 @@
         "坐标、三角函数与取值",
         "圆周角、切弦角与相似"
       ],
-      "level1_hint": "将大圆半径取为 $1$，小圆直径就是 $OB$。",
-      "level2_hint": "以复数表示 $C$ 的单位方向，计算 $\\frac{E-B}{D-B}$ 的辐角。",
-      "level3_solution": "取 $O=0,B=1$，用复数 $z=e^{i\\theta}$ 表示 $C$，反射可令 $\\theta>0$。小圆直径是 $OB$，所以 $D$ 为 $B$ 到 $OC$ 的垂足，$D=z\\cos\\theta=(z^2+1)/2$。$OD>CD$ 给出 $\\cos\\theta>1/2$，非退化时 $0<\\theta<60^\\circ$。由于 $DE=DC=1-\\cos\\theta$，$E=z(2\\cos\\theta-1)=z^2+1-z$。于是 $\\frac{E-B}{D-B}=\\frac{2z}{z+1}$。又 $z+1=2\\cos(\\theta/2)e^{i\\theta/2}$，故 $\\angle DBF=\\angle DBE=\\theta/2$。小圆的弦 $DF$ 对应圆心角为 $\\theta$，与 $\\angle BOC$ 相等；两个三角形各以两条半径为腰，故相似。",
+      "level1_hint": "沿 $OC$ 作横轴，利用小圆直径确定 $D$。",
+      "level2_hint": "用等腰三角形的顶角平分线比较 $\\angle DBE$ 与 $\\angle BOC$ 的一半。",
+      "level3_solution": "把大圆半径作为单位长度。小圆的直径是 $OB$，所以 $\\angle ODB=90^\\circ$，$D$ 是 $B$ 到 $OC$ 的垂足。以 $O$ 为原点、$OC$ 为正横轴，令 $B=(d,b)$，可选 $B$ 在横轴上方；则 $C=(1,0),D=(d,0)$，$d^2+b^2=1$，且由 $OD>CD$ 得 $1/2<d<1$。因 $DE=DC=1-d$，$E=(2d-1,0)$，故在直角三角形 $BDE$ 中 $\\tan\\angle DBE=(1-d)/b$。另一方面，设 $M$ 为 $BC$ 的中点。$OB=OC$，所以 $OM$ 平分 $\\angle BOC$。从 $M=((1+d)/2,b/2)$ 向横轴作垂线，得 $\\tan\\angle COM=b/(1+d)=(1-d)/b$。这两个角都是锐角，故 $\\angle DBE=\\angle COM=\\angle BOC/2$。$B,E,F$ 同射线，小圆上弦 $DF$ 的圆心角等于圆周角 $\\angle DBF$ 的两倍，恰为 $\\angle BOC$。两个三角形各以两条半径为腰，顶角相等，故相似。",
       "answer": "$\\triangle BOC\\sim\\triangle DO_1F$。",
       "related_ids": [
         "w04",
@@ -764,9 +764,9 @@
         "弧、弦与全等",
         "圆幂、托勒密与反演"
       ],
-      "level1_hint": "在圆内接四边形 $PABC$ 中找托勒密定理的两条对角线。",
+      "level1_hint": "在圆内接四边形 $PABC$ 的对角线上添一点，找两对相似三角形。",
       "level2_hint": "对角线 $AC$ 是正方形边长的 $\\sqrt2$ 倍。",
-      "level3_solution": "设正方形边长为 $s>0$。圆内接四边形 $PABC$ 的对角线是 $PB,AC$。由托勒密定理，$PB\\cdot AC=PA\\cdot BC+PC\\cdot AB$。代入 $AC=\\sqrt2s,AB=BC=s$，约去 $s$ 得 $PC=\\sqrt2 PB-PA=4-1=3$。",
+      "level3_solution": "在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 取 $(U,V,W,X)=(A,B,C,P)$ 并令正方形边长为 $s$。得 $AC\\cdot BP=AB\\cdot PC+AP\\cdot BC$。代入 $AB=BC=s,AC=\\sqrt2s$，约去 $s>0$，得 $PC=\\sqrt2\\,PB-PA=4-1=3$。",
       "answer": "$PC=3$。",
       "related_ids": [
         "v03",
@@ -787,8 +787,8 @@
         "坐标、三角函数与取值"
       ],
       "level1_hint": "分别记 $\\angle BAF=\\alpha,\\angle FAD=\\beta,\\angle DFC=\\theta$。",
-      "level2_hint": "用外角和正弦定理，由 $AF$ 的两种表示消去边长。",
-      "level3_solution": "令 $\\alpha=\\angle BAF,\\beta=\\angle FAD,\\theta=\\angle DFC$。由外角定理与题意 $\\alpha+\\beta=2\\theta,\\angle ABF=\\beta,\\angle ADF=\\theta-\\beta$。在 $\\triangle ABF$ 与 $\\triangle ADF$ 用正弦定理，并用 $AB=AD$，得 $\\sin\\beta/\\sin2\\theta=\\sin(\\theta-\\beta)/\\sin\\theta$。由 $0<\\beta<\\theta<90^\\circ$ 可化为 $\\sin2\\theta\\cot\\beta=1+2\\cos^2\\theta$。最后，$\\triangle ABE$ 与 $\\triangle ADE$ 以 $BE,DE$ 为底时高相等，以 $AE$ 为一边时面积比又是 $AB\\sin\\alpha/(AD\\sin\\beta)$，所以 $BE/DE=\\sin(2\\theta-\\beta)/\\sin\\beta=\\sin2\\theta\\cot\\beta-\\cos2\\theta=2$。",
+      "level2_hint": "分别从 $A$ 向 $BF,DF$ 作垂线，利用同一条高的两种表示。",
+      "level3_solution": "令 $\\alpha=\\angle BAF,\\beta=\\angle FAD,\\theta=\\angle DFC$。由外角定理，$\\alpha+\\beta=2\\theta$、$\\angle ABF=2\\theta-\\alpha=\\beta$、$\\angle ADF=\\theta-\\beta$，故 $0<\\beta<\\theta<90^\\circ$。从 $A$ 向直线 $BF$ 作垂线，同一条高由 $AB,AF$ 分别得到 $AB\\sin\\beta$ 与 $AF\\sin2\\theta$，其中 $\\angle AFB$ 与 $2\\theta$ 互补。同样，从 $A$ 向 $DF$ 的高为 $AD\\sin(\\theta-\\beta)=AF\\sin\\theta$。因为 $AB=AD$，两式相除给 $\\sin\\beta/\\sin2\\theta=\\sin(\\theta-\\beta)/\\sin\\theta$。\n于是 $\\sin(\\theta-\\beta)/\\sin\\beta=1/(2\\cos\\theta)$。用直角三角形的高作投影，把 $\\sin(\\theta-\\beta)$ 展开为 $\\sin\\theta\\cos\\beta-\\cos\\theta\\sin\\beta$，等式两边乘 $2\\cos\\theta$，得 $\\sin2\\theta\\cos\\beta/\\sin\\beta=1+2\\cos^2\\theta$。$\\triangle ABE$ 与 $\\triangle ADE$ 以 $BE,DE$ 为底时高相等；以 $AE$ 为共同底时，面积比是 $AB\\sin\\alpha/(AD\\sin\\beta)$。因此 $BE/DE=\\sin(2\\theta-\\beta)/\\sin\\beta=\\sin2\\theta\\cos\\beta/\\sin\\beta-\\cos2\\theta=2$。",
       "answer": "$\\frac{BE}{DE}=2$。",
       "related_ids": [
         "h15",
@@ -918,9 +918,9 @@
         "圆幂、托勒密与反演",
         "圆周角、切弦角与相似"
       ],
-      "level1_hint": "（1）先用托勒密定理求和，再用余弦定理。（2）由相同圆周角知 $PD$ 平分 $\\angle BPC$。",
+      "level1_hint": "第（1）问用两次相似求 $PB+PC$，再作垂线。第（2）问用同弧圆周角。",
       "level2_hint": "（1）$\\angle BPC=120^\\circ$。（2）将 $\\triangle BPC$ 面积拆给 $\\triangle BPD,\\triangle DPC$。",
-      "level3_solution": "（1）记 $PB=u,PC=v,BC=s$。托勒密给 $PA\\cdot s=u\\cdot s+v\\cdot s$，所以 $PA=u+v$。由于 $\\angle BAC=60^\\circ$，$\\angle BPC=120^\\circ$。余弦定理给 $s^2=u^2+v^2+uv$，故 $PA^2=s^2+uv$。\n（2）圆周角给 $\\angle BPD=\\angle DPC=60^\\circ$，因此把 $S_{BPC}$ 按 $PD$ 分开，得到 $uv\\sin120^\\circ=PD(u+v)\\sin60^\\circ$，即 $uv=PD\\cdot PA$。所以 $x^2-PA\\,x+PA\\cdot PD=(x-u)(x-v)$。两段为正实数，$u=v$ 当且仅当 $P$ 是劣弧中点，此时两个实根相等。",
+      "level3_solution": "（1）设 $u=PB,v=PC,s=BC$。在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 将 $(U,V,W,X)$ 取为 $(A,B,P,C)$，便得 $PA\\cdot BC=AB\\cdot PC+AC\\cdot BP$。因三条等边都是 $s>0$，所以 $PA=PB+PC$。 又 $\\angle BPC=120^\\circ$。向 $PB$ 的延长线作 $C$ 的垂线，沿直线算得横段 $u+v/2$，垂直段长 $\\sqrt3v/2$。勾股得 $s^2=u^2+v^2+uv$，所以 $PA^2=s^2+uv$。\n（2）同弧圆周角给 $\\angle BPD=\\angle DPC=60^\\circ$。从 $B,C$ 分别向 $PD$ 作垂线，垂线长为 $\\sqrt3u/2,\\sqrt3v/2$。从 $C$ 到 $PB$ 的垂线长为 $\\sqrt3v/2$，比较 $\\triangle BPC$ 的两种面积算法得 $uv=PD(u+v)=PD\\cdot PA$。所以原二次式是 $(x-u)(x-v)$；当 $P$ 是劣弧中点时两根相等。",
       "answer": "（1）$PA^2=BC^2+PB\\cdot PC$。（2）两根为 $PB,PC$，弧中点时为等根。",
       "related_ids": [
         "e22",
@@ -1028,7 +1028,7 @@
       ],
       "level1_hint": "取圆内接四边形 $PABC$。",
       "level2_hint": "对角线 $AC$ 长为边长的 $\\sqrt2$ 倍，消去边长。",
-      "level3_solution": "设正方形边长 $s>0$。由 $PABC$ 的托勒密定理，$PB\\cdot AC=PA\\cdot BC+PC\\cdot AB$。代入正方形的边长 $s$ 与对角线长 $\\sqrt2s$，得 $PA+PC=\\sqrt2PB=10$。再减去 $PA=3$ 得 $PC=7$。",
+      "level3_solution": "在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 取 $(U,V,W,X)=(A,B,C,P)$，得 $AC\\cdot BP=AB\\cdot PC+AP\\cdot BC$。由 $AB=BC=s,AC=\\sqrt2s$，消去 $s$ 得 $PA+PC=\\sqrt2PB=10$。因此 $PC=7$。",
       "answer": "$PC=7$。",
       "related_ids": [
         "w12",
@@ -1071,8 +1071,8 @@
         "坐标、三角函数与取值"
       ],
       "level1_hint": "先在直角三角形 $PAO$ 中求 $OA,AD$。",
-      "level2_hint": "用本讲的反演恒等式，$BD\\cdot CD=AD^2$。",
-      "level3_solution": "$OA$ 垂直 $PA$，所以 $OA=\\sqrt{10^2-8^2}=6$。用两种底高计算 $\\triangle PAO$ 的面积，得 $AD\\cdot PO=PA\\cdot OA=48$，故 $AD=24/5$。由以 $P$ 为反演中心时 $B,C$ 互换、$D$ 映到 $O$ 所得恒等式 $BD\\cdot CD=AD^2$，故乘积为 $576/25$。",
+      "level2_hint": "用两对含公共角 $P$ 的相似三角形，将两段距离化成同一个高的平方。",
+      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。 本题 $OA=\\sqrt{10^2-8^2}=6$，因此 $AD=8\\cdot6/10=24/5$，所求为 $576/25$。",
       "answer": "$\\frac{576}{25}$。",
       "related_ids": [
         "w09",
@@ -1139,9 +1139,9 @@
         "圆幂、托勒密与反演",
         "圆周角、切弦角与相似"
       ],
-      "level1_hint": "分别用托勒密、余弦定理和面积拆分。",
+      "level1_hint": "用两个相似三角形求 $PA$，再从 $C$ 向 $PB$ 作高。",
       "level2_hint": "$\\angle BPC=120^\\circ$，$PD$ 平分它。",
-      "level3_solution": "托勒密定理给 $PA=PB+PC=8$。由 $\\angle BPC=120^\\circ$，余弦定理得 $BC^2=3^2+5^2+3\\cdot5=49$，因此 $BC=7$。又 $\\angle BPD=\\angle DPC=60^\\circ$，故由 $PBC$ 的面积拆分得到 $3\\cdot5\\sin120^\\circ=(3+5)PD\\sin60^\\circ$，于是 $PD=15/8$。",
+      "level3_solution": "在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 将 $(U,V,W,X)$ 取为 $(A,B,P,C)$，便得 $PA\\cdot BC=AB\\cdot PC+AC\\cdot BP$。因三条等边都是 $s>0$，所以 $PA=PB+PC$。 于是 $PA=3+5=8$。因 $\\angle BPC=120^\\circ$，从 $C$ 向 $PB$ 的延长线作垂线，水平距离为 $3+5/2$，垂线长为 $5\\sqrt3/2$。由勾股，$BC=7$。同弧圆周角给 $\\angle BPD=\\angle DPC=60^\\circ$，以 $PD$ 为底计算两小三角形面积，所用高分别为 $3\\sqrt3/2,5\\sqrt3/2$。面积和等于 $\\triangle BPC$ 的面积，故 $PD(3+5)=3\\cdot5$，即 $PD=15/8$。",
       "answer": "$PA=8,BC=7,PD=\\frac{15}{8}$。",
       "related_ids": [
         "h07",
@@ -1185,9 +1185,9 @@
         "圆幂、托勒密与反演",
         "坐标、三角函数与取值"
       ],
-      "level1_hint": "先由本讲的反演恒等式确定 $AD$。",
+      "level1_hint": "先用两对相似三角形把 $BD\\cdot CD$ 与 $AD$ 联系起来。",
       "level2_hint": "直角三角形中 $AD=PA\\cdot OA/PO$，配合勾股定理反解。",
-      "level3_solution": "设 $R=OA,L=PO$。反演法给 $AD^2=BD\\cdot CD=36$，故 $AD=6$。直角三角形的面积又给 $6L=10R$，因此 $R=3L/5$。勾股定理 $L^2=100+R^2$ 联立得到 $L=25/2$ 与 $R=15/2$，只取长度正根。射影定理给 $PD=PA^2/PO=8$。反过来取半径 $15/2$，在离圆心 $25/2$ 处取 $P$，它在圆外。由勾股定理对应切线长为 $10$，沿 $PO$ 作割线即有两交点，所求乘积确为 $AD^2=36$。",
+      "level3_solution": "由切割线定理及直角三角形 $PAO$ 中的相似关系，有 $PB\\cdot PC=PA^2=PD\\cdot PO$。因此 $PB/PO=PD/PC$，而 $\\angle BPD=\\angle OPC$，所以 $\\triangle PBD\\sim\\triangle POC$，得 $BD=OC\\cdot PB/PO$。同理，$PC/PO=PD/PB$，$\\triangle PCD\\sim\\triangle POB$，得 $CD=OB\\cdot PC/PO$。相乘，并用 $OB=OC=OA$，得 $BD\\cdot CD=OA^2 PA^2/PO^2$。用两种方式计算 $\\triangle PAO$ 的面积还得 $AD\\cdot PO=PA\\cdot OA$，故 $BD\\cdot CD=AD^2$。 设 $R=OA,L=PO$，那么 $AD=\\sqrt{36}=6$。面积关系给 $6L=10R$，故 $R=3L/5$。勾股关系 $L^2=100+R^2$ 给 $L=25/2$，因长度取正，再得 $R=15/2$。由 $PD\\cdot PO=PA^2$ 得 $PD=8$。反过来以 $15/2$ 为半径，在离圆心 $25/2$ 处选 $P$，勾股得切线长为 $10$；沿 $PO$ 作割线就能得到两交点，乘积确为 $36$。",
       "answer": "$OA=\\frac{15}{2},PO=\\frac{25}{2},PD=8$。",
       "related_ids": [
         "e13",
@@ -1208,8 +1208,8 @@
         "圆幂、托勒密与反演"
       ],
       "level1_hint": "设 $u=PB,v=PC$，先将 $PD$ 化为 $uv$ 的函数。",
-      "level2_hint": "由 $(u-v)^2=s^2-3uv$ 限制 $uv$，并用弧上连续移动核对整个取值范围。",
-      "level3_solution": "令 $u=PB,v=PC$。托勒密给 $PA=u+v$，余弦定理给 $s^2=u^2+v^2+uv$。$\\angle BPD=\\angle DPC=60^\\circ$，按 $PD$ 分割 $\\triangle BPC$ 的面积得到 $PD=uv/(u+v)=uv/\\sqrt{s^2+uv}$。设 $w=uv$，则 $(u-v)^2=s^2-3w\\ge0$，故 $0<w\\le s^2/3$。函数 $w/\\sqrt{s^2+w}$ 的导数为 $(s^2+w/2)/(s^2+w)^{3/2}>0$。当 $P$ 为劣弧中点时，$u=v$，$w=s^2/3$ 可达；当 $P$ 趋向任一端点时，$w$ 连续趋向 $0$。由连续性，中间每个 $w$ 都能取得，但 $0$ 不取。代入最大值可得上界 $s/(2\\sqrt3)$。",
+      "level2_hint": "用构造验证每一组满足长度关系的 $PB,PC$ 都能在所给劣弧上实现。",
+      "level3_solution": "在圆内接四边形 $UVWX$ 中，在对角线 $UW$ 上取 $T$，使 $\\angle UVT=\\angle XVW$。因 $\\angle VUT=\\angle VXW$，所以 $\\triangle UVT\\sim\\triangle XVW$，得 $UT\\cdot VX=UV\\cdot XW$。又 $\\angle TVW=\\angle UVX$，$\\angle VWT=\\angle VXU$，所以 $\\triangle TVW\\sim\\triangle UVX$，得 $TW\\cdot VX=UX\\cdot VW$。两式相加，得 $UW\\cdot VX=UV\\cdot XW+UX\\cdot VW$。 将 $(U,V,W,X)$ 取为 $(A,B,P,C)$，便得 $PA\\cdot BC=AB\\cdot PC+AC\\cdot BP$。因三条等边都是 $s>0$，所以 $PA=PB+PC$。 写 $u=PB,v=PC$。在 $\\angle BPC=120^\\circ$ 的三角形中，从 $C$ 向 $PB$ 的延长线作垂线，横段长 $u+v/2$，竖段长 $\\sqrt3v/2$，故 $s^2=u^2+uv+v^2$。同弧圆周角给出 $\\angle BPD=\\angle DPC=60^\\circ$，按 $PD$ 分面积得 $PD(u+v)=uv$。令 $p=uv$，则 $(u+v)^2=s^2+p$，而 $(u-v)^2=s^2-3p$，所以 $0<p\\le s^2/3$，并有 $PD^2=p^2/(s^2+p)$。若 $0<p<q$，则 $q^2(s^2+p)-p^2(s^2+q)=(q-p)[s^2(q+p)+pq]>0$。所以 $PD^2$ 随 $p$ 增大，最大值在 $p=s^2/3$ 取得，即 $PD=s/(2\\sqrt3)$，且此时 $u=v$，$P$ 为弧中点。\n任给 $0<t\\le s/(2\\sqrt3)$，取 $p=(t^2+\\sqrt{t^4+4s^2t^2})/2$，满足 $p^2=t^2(s^2+p)$。由刚证明的严格大小关系，$0<p\\le s^2/3$。取和为 $\\sqrt{s^2+p}$、差为 $\\sqrt{s^2-3p}$ 的两个正数 $u,v$，其积就是 $p$。用这两条边和 $120^\\circ$ 的夹角作三角形 $BPC$，上述勾股计算保证 $BC=s$。把它放到 $A$ 的另一侧，$\\angle BPC+\\angle BAC=180^\\circ$，故 $P$ 在原圆的劣弧上。由此构造了所有 $t$。",
       "answer": "$0<PD\\le \\frac{s}{2\\sqrt3}$，当且仅当 $P$ 为劣弧 $BC$ 中点时取最大值。",
       "related_ids": [
         "h03",

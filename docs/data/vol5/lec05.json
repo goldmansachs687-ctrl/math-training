@@ -492,9 +492,9 @@
         "梅涅劳斯与有向截比",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "（1）用 $\\triangle ABD$。（2）取两条直角边为坐标轴。（3）从 $B$ 沿两边取单位。",
-      "level2_hint": "（1）$F,E,C$ 是截点。（2）求 $AB$ 与过 $C$ 的垂线的交点。（3）$DE$ 上两个坐标的和固定。",
-      "level3_solution": "（1）在 $\\triangle ABD$ 中，$F,E,C$ 依次在 $AB,DA,BD$ 所在直线上并且共线，由梅涅劳斯定理，$\\frac{AF}{FB}\\frac{BC}{CD}\\frac{DE}{EA}=1$。因 $BC=2CD$，整理即得。\n（2）取 $C=(0,0),A=(2,0),B=(0,2)$，则 $M=(0,1)$。$AM$ 的斜率为 $-\\frac12$，所以 $CD$ 所在直线为 $y=2x$。与 $AB$ 的方程 $x+y=2$ 联立得 $E=(\\frac23,\\frac43)$，在线段 $AB$ 内。沿 $AB$ 的纵坐标差之比为 $\\frac{4/3}{2-4/3}=2$。\n（3）以 $B$ 为原点，以 $BA,BC$ 的单位向量作斜坐标轴，$A=(5,0),C=(0,8)$。由 $AF:FC=2:1$ 得 $F=(5/3,16/3)$。设 $BD=BE=t>0$，则 $D=(t,0),E=(0,t)$。$P$ 在 $BF$ 上，其两坐标成 $5:16$，而 $P=(1-s)D+sE=(t(1-s),ts)$，故 $s:(1-s)=16:5$，即 $DP:PE=16:5$。",
+      "level1_hint": "（1）选 $\\triangle ABD$。（2）取两条直角边为坐标轴。（3）比较 $D,E$ 到 $BF$ 的高。",
+      "level2_hint": "（3）用 $BF$ 分别作 $\\triangle ABF$、$\\triangle CBF$ 的底。",
+      "level3_solution": "（1）在 $\\triangle ABD$ 中对截线 $FEC$ 用梅涅劳斯定理，$\\frac{AF}{FB}\\frac{BC}{CD}\\frac{DE}{EA}=1$。因 $BC=2CD$，整理即得结论。\n（2）取 $C=(0,0),A=(2,0),B=(0,2)$，则 $M=(0,1)$。$AM$ 的斜率为 $-1/2$，故垂线 $CD$ 为 $y=2x$。与 $AB$ 的 $x+y=2$ 联立得 $E=(2/3,4/3)$，沿 $AB$ 比较纵坐标差，得 $AE/EB=2$。\n（3）依图 $D$ 在 $BA$ 上，$E$ 在 $BC$ 上。两三角形 $ABF,CBF$ 以 $AF,CF$ 作底时共高，面积比为 $2:1$。以 $BF$ 为底时，故 $A,C$ 到 $BF$ 的高之比为 $2:1$。因 $BD=BE$，$D,E$ 到 $BF$ 的高之比为 $(BD/AB)\\cdot2:(BE/BC)=16:5$。又 $DE$ 交 $BF$ 于 $P$，由直角三角形相似，这两条高之比就是 $DP:PE$。",
       "answer": "（1）$AE:ED=2AF:FB$。（2）$2$。（3）$16:5$。",
       "related_ids": [
         "w08",
@@ -536,9 +536,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "把 $A,B,C$ 的仿射权重分别记为三个坐标。",
-      "level2_hint": "依次由两条劈线的固定坐标比求 $P,Q,R$，各行归一后求行列式。",
-      "level3_solution": "设 $(x:y:z)$ 表示将三项除以 $x+y+z$ 后作为点 $A,B,C$ 的仿射权重。三边上的点为 $D=(0:1:p),E=(q:0:1),F=(1:r:0)$，所以 $AD$ 上 $z=py$，$BE$ 上 $x=qz$，$CF$ 上 $y=rx$。联立得 $P=(q:qr:1),Q=(1:r:pr),R=(pq:1:p)$。三角形面积比等于归一化后坐标行列式的绝对值，这是有向面积对每个顶点分别仿射线性的结果。未归一化行列式沿第一行展开为 $q(rp-pr)-qr(p-pr\\cdot pq)+(1-rpq)=(pqr-1)^2$。再除以三行的坐标和即得。$p,q,r>0$ 保证分母正，$pqr=1$ 时三线共点，面积为零。",
+      "level1_hint": "分开比较两条线上的分段比与三角形的高。",
+      "level2_hint": "先算 $P,Q$ 离 $AB$ 的高，再沿平行于 $AB$ 的方向计算 $R$ 到 $CF$ 的间隔。",
+      "level3_solution": "记 $S=S_{ABC}$。对内点 $T$，记 $X_T=S_{TBC}/S,\\ Y_T=S_{TCA}/S,\\ Z_T=S_{TAB}/S$，三数相加为 $1$。若 $T$ 在 $AD$ 上，三角形 $TBD,TCD$ 的面积比为 $BD:DC$，三角形 $ABD,ACD$ 也是同一比例。两组面积作差，得到 $Z_T/Y_T=p$。同理，$T$ 在 $BE$ 上时 $X_T=qZ_T$，在 $CF$ 上时 $Y_T=rX_T$。\n因此按 $X_T,Y_T,Z_T$ 的顺序，$P,Q,R$ 的三数之比分别为 $q:qr:1,\\ 1:r:pr,\\ pq:1:p$。设 $U=1+q+qr,\\ V=1+r+pr,\\ W=1+p+pq$。$P,Q$ 在 $CF$ 上，相对于 $AB$ 的高分别是 $C$ 的 $Z_P,Z_Q$ 倍，由平行线截比得\n$\\frac{PQ}{CF}=|Z_P-Z_Q|=\\frac{(1+r)|1-pqr|}{UV}$。\n过 $R$ 作 $AB$ 的平行线交 $CF$ 于 $T$。$T,R$ 到 $AC$ 的高之差的绝对值等于 $|Y_T-Y_R|$ 乘以 $B$ 到 $AC$ 的高，所以由相似直角三角形可得 $RT/AB=|Y_T-Y_R|$。$Z_T=Z_R$，又 $Y_T=rX_T$，于是 $Y_T=\\frac{r(1-Z_R)}{1+r}$，所以 $RT/AB=\\frac{|1-pqr|}{(1+r)W}$。把 $RT$ 作为底，有 $S_{CTR}/S=(RT/AB)(CT/CF)$，而 $S_{CFR}/S_{CTR}=CF/CT$。故 $S_{CFR}/S=RT/AB$，进而 $S_{PQR}/S=(PQ/CF)(RT/AB)=\\frac{(1-pqr)^2}{UVW}$。当 $pqr=1$ 时三条线共点，面积为零。",
       "answer": "$\\frac{(pqr-1)^2}{(1+q+qr)(1+r+pr)(1+p+pq)}$。",
       "related_ids": [
         "c01",
@@ -580,9 +580,9 @@
         "梅涅劳斯与有向截比",
         "Desargues 与完全四边形"
       ],
-      "level1_hint": "先找三角形 $OAB,OBC,OCA$ 的截线。",
-      "level2_hint": "使用有向比，相乘后消去带撇顶点产生的比。",
-      "level3_solution": "若 $O$ 恰为一个顶点，例如 $A$，则 $P=C',Q=B'$，结论直接成立。其余情形，利用三条对应边有唯一交点，三个三角形 $OAB,OBC,OCA$ 均非退化。以 $\\overline{UV}$ 表示同一直线固定方向下的有向长度。对 $OAB$ 用截线 $A'B'Q$，有 $\\frac{\\overline{OA'}}{\\overline{A'A}}\\frac{\\overline{AQ}}{\\overline{QB}}\\frac{\\overline{BB'}}{\\overline{B'O}}=-1$。对 $OBC$ 用 $B'C'R$，对 $OCA$ 用 $C'A'P$，得到循环的另外两式。相乘后对应的六个含 $O$ 或带撇顶点的因子两两抵消，余下 $\\frac{\\overline{AQ}}{\\overline{QB}}\\frac{\\overline{BR}}{\\overline{RC}}\\frac{\\overline{CP}}{\\overline{PA}}=-1$，即所需的梅涅劳斯逆定理。若有交点恰在原三角形顶点而使某分母为零，改用不除以长度的交叉乘积形式：在以 $A,B,C$ 为基的齐次坐标中，$A',B',C'$ 各可写成 $aA+uO,bB+vO,cC+wO$，其中 $A,B,C,O$ 同时表示对应齐次列向量，系数可取零。$Q,P,R$ 则分别对应 $vaA-ubB,waA-ucC,wbB-vcC$，三列行列式为零。若两消去系数同时为零，对应边重合，与题设唯一交点不符。",
+      "level1_hint": "找出 $\\triangle OAB,\\triangle OBC,\\triangle OCA$ 的三条截线。",
+      "level2_hint": "把三次梅涅劳斯等式相乘，约去含 $O$ 或带撇顶点的因子，再用逆定理。",
+      "level3_solution": "若 $O$ 正好是顶点 $A$，则 $P=C',Q=B'$，而 $R$ 在 $B'C'$ 上，结论直接成立。若 $O=A'$，则 $P=C,Q=B$，而 $R$ 在 $BC$ 上。其他顶点同样处理。下设 $O$ 不等于任何顶点。每对对应边都有唯一交点，故 $O,A,B$、$O,B,C$、$O,C,A$ 无一组三点共线。如果截线交点是原三角形顶点或带撇顶点，例如 $Q=A$，则 $A,A',B'$ 在一条直线上，且这条线经过 $O$。再由 $O,B',B$ 共线，得到两条对应边重合，与唯一交点矛盾。因此以下分母非零。\n对 $\\triangle OAB$ 的截线 $A'QB'$，用梅涅劳斯定理得 $\\frac{\\overline{OA'}}{\\overline{A'A}}\\frac{\\overline{AQ}}{\\overline{QB}}\\frac{\\overline{BB'}}{\\overline{B'O}}=-1$。这里同一直线上的长度按选定方向带正负号。对 $\\triangle OBC$ 的截线 $B'RC'$、$\\triangle OCA$ 的截线 $C'PA'$ 分别写出同类等式。相乘时，含 $O$ 或带撇点的因子成对抵消，余下 $\\frac{\\overline{AQ}}{\\overline{QB}}\\frac{\\overline{BR}}{\\overline{RC}}\\frac{\\overline{CP}}{\\overline{PA}}=-1$。对 $\\triangle ABC$ 用梅涅劳斯逆定理，得到 $P,Q,R$ 共线。",
       "answer": "$P,Q,R$ 共线。",
       "related_ids": [
         "e13",
@@ -624,9 +624,9 @@
         "坐标、相似与旋转",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "作 $AB$ 的中点 $Q$，用 $HQ$ 作为仿射对称轴。",
-      "level2_hint": "平行于底边的截线被 $HQ$ 平分，利用对应点互换。",
-      "level3_solution": "以 $AB$ 中点为坐标原点，横轴沿 $AB$，纵轴沿出发到 $H$ 的方向，归一后 $A=(-1,0),B=(1,0),H=(0,1)$。因为 $CD$ 与横轴平行，且 $C,D$ 各在两条腰上，反射 $x\\mapsto-x$ 交换 $A,B$ 与 $D,C$，进而交换两条对角线，所以其唯一交点 $E$ 在 $x=0$ 上。同理，$F,G$ 也在同一水平线上并互换。$FG$ 位于两底之间，两底在 $H$ 同侧，故 $G$ 与 $B$ 同在纵轴右侧，$F$ 与 $A$ 同在纵轴左侧。$AG$ 和 $BF$ 的斜率有限并互为相反数，$E$ 不在 $AB$ 上保证两斜率非零。两线有唯一交点，被反射固定，故在 $EH$ 上。",
+      "level1_hint": "连结两底的中点，比较两条对角线的分段比。",
+      "level2_hint": "在 $\\triangle HAB$ 中，所有平行于 $AB$ 的截线的中点都在同一条中线上。",
+      "level3_solution": "设 $I,J$ 分别为 $AB,CD$ 的中点。因 $AB\\parallel CD$，$\\triangle HAB\\sim\\triangle HDC$，相似所对应的两底中点与顶点 $H$ 共线，故 $H,I,J$ 共线。又 $\\triangle EAB\\sim\\triangle ECD$，对应的底边中点同样在过 $E$ 的一条直线上，所以 $E\\in IJ$。\n在 $\\triangle HAB$ 内，$FG\\parallel AB$，故 $HI$ 平分 $FG$，设其中点为 $K$。设 $AG,BF$ 交于 $T$。两底 $AB,FG$ 平行，$\\triangle TAB\\sim\\triangle TGF$，对应中线在同一条直线上，得到 $T,I,K$ 共线。于是 $T$ 在 $HE$ 上，三线共点。",
       "answer": "$AG,BF,EH$ 三线共点。",
       "related_ids": [
         "w11",
@@ -646,9 +646,9 @@
         "塞瓦与三条劈线",
         "面积坐标和分点"
       ],
-      "level1_hint": "令 $P$ 的三个仿射权重为正数 $a,b,c$。",
-      "level2_hint": "把 $G$ 写成线段 $ED$ 的分点，比较它的后两个权重。",
-      "level3_solution": "相对于 $A,B,C$，设 $P=(a:b:c)$，其中 $a,b,c>0$。因 $F,E,D$ 分别在 $AP,CP,BP$ 上，故它们的齐次权重为 $(0:b:c),(a:b:0),(a:0:c)$。因 $G$ 在 $AP$ 上，后两个权重之比为 $b:c$。若写 $G=(1-t)E+tD$，$0<t<1$，把 $E,D$ 的权重各除以各自的和可得 $\\frac{(1-t)b}{a+b}:\\frac{tc}{a+c}=b:c$。因此 $\\frac{EG}{DG}=\\frac t{1-t}=\\frac{a+c}{a+b}$，该比至少为 $1$ 当且仅当 $c\\ge b$。同时 $\\frac{BF}{CF}=\\frac cb$，故结论成立。",
+      "level1_hint": "先由塞瓦定理把 $BF/CF$ 写成两条边的分段比。",
+      "level2_hint": "利用 $S_{AEG}/S_{ADG}=EG/DG$，再比较点 $G$ 到 $AB,AC$ 的高。",
+      "level3_solution": "令 $m=AE/EB,\\ n=AD/DC$。由 $AF,BD,CE$ 共点，塞瓦定理给出 $m\\cdot(BF/CF)\\cdot(1/n)=1$，所以 $BF/CF=n/m$。点 $G,F$ 都在从 $A$ 出发的同一条直线上，故 $G$ 到 $AB,AC$ 的两条高之比等于 $F$ 到这两边的高之比。由于 $F$ 在 $BC$ 上，向 $AB$ 作高所得的比为 $BF/BC$，向 $AC$ 作高所得的比为 $CF/BC$，对应的整高分别是 $C,B$ 到 $AB,AC$ 的距离。而这两条整高之比为 $AC/AB$，因为算的是同一个三角形面积。\n用 $AE,AD$ 作底，得 $S_{AEG}/S_{ADG}=(AE/AB)(AC/AD)(BF/CF)$。用 $EG,DG$ 作底，面积比又等于 $EG/DG$，所以 $EG/DG=\\frac{m/(1+m)}{n/(1+n)}\\cdot n/m=\\frac{1+n}{1+m}$。两式不小于 $1$ 的条件都是 $n\\ge m$，结论成立。",
       "answer": "$BF\\ge CF$ 当且仅当 $EG\\ge DG$。",
       "related_ids": [
         "e21",
@@ -668,9 +668,9 @@
         "坐标、相似与旋转",
         "面积坐标和分点"
       ],
-      "level1_hint": "先证明 $GFDN$ 四个点给出平行四边形。",
-      "level2_hint": "以 $GA$ 与 $GC$ 所在直线作斜轴求分点，再用 $60^\\circ$ 旋转。",
-      "level3_solution": "先用斜坐标取 $G=(0,0),A=(-a,0),C=(0,-c),D=(d,0),F=(0,f)$，其中四个参数正。$E=(-a/2,-c/2)$，故 $BG$ 的方程为 $y=(c/a)x$。写 $B=(u,cu/a)$，由 $B$ 在 $AF,CD$ 上，得 $f(1+u/a)=cu/a$、$c(u/d-1)=cu/a$，即 $f=cu/(a+u)$、$d=au/(a+u)$。于是 $N=(d,cd/a)=(d,f)$，故向量 $\\vec{GN}=\\vec{GD}+\\vec{GF}$。接着改用以 $G$ 为原点的复平面，以 $d_0,f_0$ 记 $D,F$ 的复坐标。按图选方向，使从 $d_0$ 到 $f_0$ 的内角旋转为正，记同向旋转 $60^\\circ$ 的因子为 $\\omega$。则 $l=\\bar\\omega d_0,m=\\omega f_0,n=d_0+f_0$。由 $\\omega+\\bar\\omega=1$，有 $l-n=-\\omega d_0-f_0=\\omega(m-n)$。若 $m=n$，将得到 $f_0=-\\omega d_0$，与从 $d_0$ 到 $f_0$ 的正向角小于 $180^\\circ$ 矛盾，故该等式表示两条非零边等长且夹角 $60^\\circ$。",
+      "level1_hint": "先用平行线截比证明 $GFDN$ 为平行四边形。",
+      "level2_hint": "把折线 $NFM$ 绕 $N$ 转 $60^\\circ$，与折线 $NDL$ 的两段比较。",
+      "level3_solution": "设 $GA=a,GC=c,GD=d,GF=f$。过 $B$ 分别作 $GF,GD$ 的平行线与 $GD,GF$ 所在射线相交，截得从 $G$ 出发的长度 $u,v$。因 $E$ 是 $AC$ 中点，过 $E$ 作同样两条平行线分别截得 $a/2,c/2$；又 $B,G,E$ 共线，所以由相似有 $v/u=c/a$。由 $A,F,B$ 共线，对两平行方向的截线用相似得 $v/f=(a+u)/a$，故 $f=cu/(a+u)$。由 $C,D,B$ 共线，同理得 $(c+v)/c=u/d$，所以 $d=au/(a+u)$。于是 $f/d=c/a=v/u$。由 $DN\\parallel GF,GN$ 与 $GB$ 共线，$DN=d(v/u)=f=GF$，故 $GFDN$ 为平行四边形。\n按图，将 $NFM$ 绕 $N$ 作和 $GF$ 转到 $GM$ 同一方向的 $60^\\circ$ 旋转。第一段 $NF$ 本来与 $GD$ 反向且等长，旋转后方向、长度和 $DL$ 相同，这是等边 $\\triangle GDL$ 的转角关系。第二段 $FM$ 与 $GF$ 成按该方向转过的 $120^\\circ$，再转 $60^\\circ$ 就和 $GF$ 反向，且长度仍为 $GF$，与 $ND$ 一样。将两段按相反次序首尾相接，终点不变（两种接法是同一平行四边形的两条折线），而先走 $ND$、再走 $DL$，恰到 $L$。所以 $M$ 的像为 $L$。若 $M=N$，则 $FM=FN=GD$ 且 $FM$ 与 $GD$ 同向，按旋转方向这会使 $GF$ 与 $GD$ 的图示内角跨过半周，矛盾。由此 $NM=NL>0$、$\\angle MNL=60^\\circ$，故 $\\triangle LMN$ 等边。",
       "answer": "$\\triangle LMN$ 为正三角形。",
       "related_ids": [
         "c02",
@@ -690,9 +690,9 @@
         "Desargues 与完全四边形",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "以 $A$ 为原点，$AB$ 和 $AC$ 为轴。",
-      "level2_hint": "设 $D=(g(1-t),t)$，把 $EF$ 的横截距化简。",
-      "level3_solution": "取 $A=(0,0),B=(1,0),C=(0,1)$，$G=(g,0)$，则 $0<g<1,g\\ne\\frac12$。设 $D=(u,t)$，其中 $u=g(1-t),t\\ne0,1$。联立 $AD$ 与 $x+y=1$ 得 $E=(\\frac{u}{u+t},\\frac t{u+t})$。联立 $BD$ 与 $x=0$ 得 $F=(0,\\frac t{1-u})$。存在条件排除 $u+t=0$ 与 $u=1$。线性插值得到 $EF$ 的横截距 $\\frac{u}{2u+t-1}=\\frac{g(1-t)}{(2g-1)(1-t)}=\\frac{g}{2g-1}$。这里 $E,F$ 不重合且分母不为零，所以 $H$ 唯一，且只依赖 $g$。原书的直角条件便于选轴，任何非共线的 $A,B,C$ 都可用斜坐标得同一结论。",
+      "level1_hint": "在 $AB$ 上选定单位，比较从 $A$ 起的横向分段。",
+      "level2_hint": "用平行线和相似把 $E,F$ 的高度与 $D$ 联系起来。",
+      "level3_solution": "把 $AB$ 的长度取为横向单位，并将过 $C$ 的平行线到 $AB$ 的距离取为高度单位。给任意点作平行于 $AC$ 的线，读它在 $AB$ 上交点从 $A$ 起的带符号位置，记为 $x$。与过 $A$ 的底线的带符号高度记为 $y$。这些比例沿一条直线变化时可用平行线截比。这样 $A$ 的两数为 $(0,0)$，$B$ 为 $(1,0)$，$C$ 为 $(0,1)$。设 $G$ 的横向位置为 $g$，$D$ 的高度为 $t$，从 $CG$ 截得 $D$ 的横向位置为 $u=g(1-t)$。由 $E$ 同在 $AD,BC$ 上，利用高度比分别得 $x/y=u/t$ 和 $x+y=1$，故 $E$ 的两数是 $\\left(\\frac{u}{u+t},\\frac t{u+t}\\right)$。同法 $F$ 的高度为 $\\frac{t}{1-u}$ 且横向位置为 $0$。最后 $E,F,H$ 共线，平行线截比给 $H$ 的位置为 $\\frac{u}{2u+t-1}=\\frac{g}{2g-1}$。题设保证各交点存在，$g\\ne1/2$，且 $t\\ne0,1$，上述分母非零。所得只由 $g$ 决定。这个平行线比较即使 $AC$ 不垂直 $AB$ 仍能使用。",
       "answer": "归一化 $A=(0,0),B=(1,0),G=(g,0)$ 后，$H=(\\frac{g}{2g-1},0)$。",
       "related_ids": [
         "e12",
@@ -712,9 +712,9 @@
         "Desargues 与完全四边形",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "以 $K,L,A$ 作为固定三角形，沿 $AC$ 取动点 $C$。",
-      "level2_hint": "上一题横截距关系适用于斜坐标，先找另外两个截点 $B,D$。",
-      "level3_solution": "取仿射坐标 $K=(0,0),L=(1,0),A=(0,1)$，记 $G=(g,0)$，用 $C$ 作 $AG$ 上的点。由于 $KC\\cap LA=B$ 且 $LC\\cap KA=D$，故依例 10 的横截距计算（其中原来的 $A,B,C,D$ 对应现在的 $K,L,A,C$），$F=(f,0)$ 满足 $f=\\frac g{2g-1}$。题设交点有限且各直线不同，保证 $g\\ne0,1,\\frac12$。由此 $f-1=\\frac{1-g}{2g-1}$，取绝对值得 $\\left|\\frac{f}{f-1}\\right|=\\left|\\frac{g}{g-1}\\right|$，即两组普通长度之比相等。",
+      "level1_hint": "在 $\\triangle KLA$ 中，$B$、$D$ 分别在 $LA$、$KA$ 上。",
+      "level2_hint": "利用例 10 的横截距关系，计算 $KL$ 上两个分点到端点的距离比。",
+      "level3_solution": "考虑 $\\triangle KLA$。点 $C$ 在 $AG$ 上，$KC$ 与 $LA$ 交于 $B$，$LC$ 与 $KA$ 交于 $D$，$BD$ 与 $KL$ 交于 $F$。这正是例 10 中横截线的构形，其中原来的 $A,B,C,D$ 对应这里的 $K,L,A,C$。以 $KL$ 的长度为单位，沿从 $K$ 到 $L$ 的方向给直线上的点标数，使 $K$ 对应 $0$，$L$ 对应 $1$。记 $G,F$ 的数分别为 $g,f$，则依例 10 用平行线截比得到 $f=\\frac{g}{2g-1}$。有限且不同的交点保证 $g\\ne0,1,\\frac12$。由此 $f-1=\\frac{1-g}{2g-1}$，故 $\\frac{KF}{LF}=\\left|\\frac f{f-1}\\right|=\\left|\\frac g{g-1}\\right|=\\frac{KG}{LG}$。",
       "answer": "$\\frac{KF}{LF}=\\frac{KG}{LG}$。",
       "related_ids": [
         "e12",
@@ -734,9 +734,9 @@
         "面积坐标和分点",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "由重心的两个归一仿射坐标都是 $\\frac13$。",
-      "level2_hint": "用横、纵截距写 $EF$ 的方程。",
-      "level3_solution": "取以 $A$ 为原点、$\\vec{AB},\\vec{AC}$ 为基的斜坐标，设 $E=(e,0),F=(0,f)$。图示两点在边内，因此 $0<e,f\\le1$。重心为 $(1/3,1/3)$，代入直线 $\\frac xe+\\frac yf=1$ 得 $\\frac1e+\\frac1f=3$。因 $\\frac{BE}{EA}=\\frac1e-1$ 且 $\\frac{CF}{FA}=\\frac1f-1$，相加等于 $1$，结论与 $D$ 的具体位置无关。",
+      "level1_hint": "利用重心在中线上，把 $G$ 到 $AB,AC$ 的高和原三角形的高作比较。",
+      "level2_hint": "沿 $AG$ 把 $\\triangle AEF$ 分成两个三角形。",
+      "level3_solution": "设 $e=AE/AB,\\ f=AF/AC$，并记 $S=S_{ABC}$。设 $M$ 是 $AB$ 中点，重心 $G$ 在 $CM$ 上，且 $MG/MC=1/3$，所以 $G$ 到 $AB$ 的垂直距离是 $C$ 到 $AB$ 距离的三分之一。同理，$G$ 到 $AC$ 的距离是 $B$ 到 $AC$ 距离的三分之一。因此 $S_{AEG}/S=e/3,\\ S_{AFG}/S=f/3$。另一方面，逐次换底边和高得到 $S_{AEF}/S=ef$。由 $G$ 在线段 $EF$ 上，$ef=(e+f)/3$，即 $1/e+1/f=3$，从而 $\\frac{BE}{EA}+\\frac{CF}{FA}=(1/e-1)+(1/f-1)=1$。",
       "answer": "$\\frac{BE}{EA}+\\frac{CF}{FA}=1$。",
       "related_ids": [
         "w10",
@@ -756,9 +756,9 @@
         "面积坐标和分点",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "两种三角剖分推出 $\\triangle ACD$ 的面积。",
-      "level2_hint": "以 $AC$ 为横轴，令 $B$ 的纵坐标为 $1$，根据面积确定 $D$ 的纵坐标。",
-      "level3_solution": "设 $t=AM/AC=CN/CD$，则 $0\\le t\\le1$。取 $A=(0,0),C=(1,0),B=(b,1)$。由两条对角线各自对面积的拆分，$S_{\\triangle ACD}=3+4-1=6$，因 $B,D$ 位于 $AC$ 的异侧，故 $D=(d,-6)$。四边形凸，三角形 $ABC,ABD$ 的顶点顺序方向相同，因此按 $S_{\\triangle ABD}=3$，有 $\\det(B,D)=-3$，即 $6b+d=3$。所以 $N=(1+t(d-1),-6t)$，连 $BN$ 与横轴相交的横坐标为 $\\frac{6tb+1+t(d-1)}{1+6t}=\\frac{1+2t}{1+6t}$。该坐标又等于 $t$，得 $6t^2-t-1=(2t-1)(3t+1)=0$。范围排除 $-\\frac13$，只剩 $\\frac12$。",
+      "level1_hint": "用两条对角线分别剖分四边形，求出 $S_{ACD}$。",
+      "level2_hint": "将 $\\triangle BCN$ 以 $CM$ 分成两块，分别用同底或同高计算。",
+      "level3_solution": "令 $t=AM/AC=CN/CD$，则 $0\\le t\\le1$。沿对角线比较两次面积和，$S_{ACD}=S_{ABD}+S_{BCD}-S_{ABC}=6$。由于 $CN/CD=t$，用共高得到 $S_{BCN}=tS_{BCD}=4t$。沿 $CM$ 把 $\\triangle BCN$ 分为 $\\triangle BCM,\\triangle CMN$。前者面积等于 $(CM/AC)S_{ABC}=1-t$，后者面积等于 $(CM/AC)(CN/CD)S_{ACD}=6t(1-t)$。所以 $4t=(1-t)+6t(1-t)$，即 $(2t-1)(3t+1)=0$。范围排除 $-1/3$，故 $t=1/2$，两点分别为各边中点。",
       "answer": "$M,N$ 分别为 $AC,CD$ 的中点。",
       "related_ids": [
         "c02",
@@ -844,9 +844,9 @@
         "坐标、相似与旋转",
         "面积坐标和分点"
       ],
-      "level1_hint": "在两边的单位向量上写 $M,E,F$。",
-      "level2_hint": "通过 $P$ 的两条截距方程相减，再用点积判断垂直。",
-      "level3_solution": "设 $b=AB,c=AC,k=\\cos\\angle BAC$，取从 $A$ 出发沿两边的单位向量为斜坐标基。角平分线上 $M$ 的两坐标相等，又在 $BC$ 上，故都是 $bc/(b+c)$。投影得 $AE=AF=t=\\frac{bc(1+k)}{b+c}$。锐角三角形有 $b>ck,c>bk$，故 $0<t<\\min(b,c)$，两条截线在边内部相交。设 $P=(x,y)$，则 $P$ 同时满足 $\\frac xb+\\frac yt=1$ 和 $\\frac xt+\\frac yc=1$。相减得 $\\frac{b-t}{b}x=\\frac{c-t}{c}y$。代入 $b-t=\\frac{b(b-ck)}{b+c}$、$c-t=\\frac{c(c-bk)}{b+c}$，得 $(b-ck)x=(c-bk)y$。以 $\\vec u,\\vec v$ 记两基向量，$\\vec{AP}=x\\vec u+y\\vec v$，$\\vec{BC}=c\\vec v-b\\vec u$，点积正等于 $(ck-b)x+(c-bk)y=0$。所以 $AP\\perp BC$。",
+      "level1_hint": "自 $A$ 向 $BC$ 作高，设垂足为 $K$。",
+      "level2_hint": "用勾股定理把 $BK:KC$ 化成 $BE:CF$，最后用塞瓦逆定理。",
+      "level3_solution": "记 $AB=b,AC=c$，从 $C$ 向 $AB$ 作垂线，垂足为 $U$，从 $B$ 向 $AC$ 作垂线，垂足为 $V$。直角三角形 $ACU,ABV$ 共享锐角 $A$，故 $AU/c=AV/b$，即 $b\\cdot AU=c\\cdot AV$。由平行线截比，$\\frac{BE}{BU}=\\frac{BM}{BC}$、$\\frac{CF}{CV}=\\frac{CM}{BC}$；角平分线定理给 $BM:MC=b:c$，故 $BE:CF=b\\cdot BU:c\\cdot CV$。\n又设 $A$ 到 $BC$ 的高足为 $K$。勾股定理给 $BK^2-CK^2=b^2-c^2$，从而 $2BC\\cdot BK=BC^2+b^2-c^2$。在 $\\triangle BCU,\\triangle ACU$ 中分别用勾股定理，得 $BC^2=b^2+c^2-2b\\cdot AU$，所以 $BC\\cdot BK=b(b-AU)=b\\cdot BU$。交换 $B,C$ 同理可得 $BC\\cdot CK=c\\cdot CV$。故 $BK/KC=BE/CF$。又 $AE=AF$（两个直角三角形 $AEM,AFM$ 全等），于是 $(AE/EB)(BK/KC)(CF/FA)=1$。由塞瓦逆定理，$CE,BF,AK$ 相交于 $P$，即 $AP\\perp BC$。",
       "answer": "$AP\\perp BC$。",
       "related_ids": [
         "c02",
@@ -887,9 +887,9 @@
         "坐标、相似与旋转",
         "面积坐标和分点"
       ],
-      "level1_hint": "方便起见设 $B=(0,0),C=(3,0),A=(0,1)$。",
-      "level2_hint": "在线段 $BD$ 上通过横坐标比较长度。",
-      "level3_solution": "取斜坐标 $B=(0,0),C=(3,0),A=(0,1)$，则 $D=(3/2,1/2),E=(1,0),F=(2,0)$。$BD$ 为 $y=x/3$，$AE$ 为 $x+y=1$，$AF$ 为 $x/2+y=1$。联立得 $M,N$ 的横坐标为 $3/4,6/5$，都是线段 $BD$ 内点。横坐标差之比 $(3/4):(6/5-3/4):(3/2-6/5)=5:3:2$。",
+      "level1_hint": "沿 $AC$ 比较面积，再沿 $BC$ 比较面积。",
+      "level2_hint": "将 $\\triangle ABC$ 用 $M$ 或 $N$ 分成三块，先求靠 $AC$ 一块面积的分率。",
+      "level3_solution": "因为 $D$ 是 $AC$ 中点，$A,C$ 到 $BD$ 的距离相等，故 $S_{ABM}=S_{CBM}$。又 $BE:EC=1:2$，利用共高分别得 $S_{ABE}:S_{ACE}=S_{MBE}:S_{MCE}=1:2$，作差得 $S_{ABM}:S_{ACM}=1:2$。于是 $S_{ACM}/S_{ABC}=1/2$，即 $M$ 到 $AC$ 的高是 $B$ 对应高的一半，所以 $BM/BD=1/2$。将 $E,M$ 换成 $F,N$ 后，第一组等式不变，另一面积比成 $2:1$，得 $S_{ACN}/S_{ABC}=1/5$，即 $BN/BD=4/5$。相邻的三段占整线段的 $\\frac12,\\frac45-\\frac12,1-\\frac45$，比为 $5:3:2$。",
       "answer": "$BM:MN:ND=5:3:2$。",
       "related_ids": [
         "h12",
@@ -909,9 +909,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "把四边形沿 $AF$ 分成两个三角形。",
-      "level2_hint": "求点 $F$ 关于 $A,B,C$ 的仿射权重。",
-      "level3_solution": "在以 $A,B,C$ 为顶点的齐次仿射坐标中，$E=(1:1:0),D=(3:0:2)$。因 $F$ 在 $BD,CE$ 上，其三项分别满足第一项与第三项之比 $3:2$、第一项与第二项相等，得 $F=(3:3:2)$。沿 $AF$ 切开，$S_{AEF}/S_{ABC}=(1/2)(2/8)=1/8$，$S_{AFD}/S_{ABC}=(3/8)(2/5)=3/20$，分别由同底高比和底边比得到。合计 $40(1/8+3/20)=11$。",
+      "level1_hint": "设 $S_{FBC},S_{FCA},S_{FAB}$ 分别为 $x,y,z$。",
+      "level2_hint": "沿两条已知截线比较共高的三角形，用 $AE=EB$ 和 $AD:DC=2:3$ 确定三块面积。",
+      "level3_solution": "记 $x=S_{FBC},y=S_{FCA},z=S_{FAB}$。由于 $E$ 是 $AB$ 中点且 $C,F,E$ 共线，$S_{ACE}=S_{BCE}$，$S_{AFE}=S_{BFE}$。对应作差得 $y=x$。由于 $AD:DC=2:3$ 且 $B,F,D$ 共线，$S_{ABD}:S_{CBD}=2:3$，$S_{AFD}:S_{CFD}=2:3$，对应作差得 $z:x=2:3$。故 $x:y:z=3:3:2$，三数之和是 $40$，得 $x=y=15,z=10$。沿 $AF$ 分割四边形，有 $S_{AEF}=z/2=5$，$S_{AFD}=(2/5)y=6$，所以所求面积为 $11$。",
       "answer": "$11$。",
       "related_ids": [
         "e21",
@@ -995,9 +995,9 @@
         "Desargues 与完全四边形",
         "梅涅劳斯与有向截比"
       ],
-      "level1_hint": "取三角形 $EAH$ 和 $FCG$，对应顶点为 $E$ 对 $F$、$A$ 对 $C$、$H$ 对 $G$。",
-      "level2_hint": "三组对应边交点为 $B,D,M$。需要 Desargues 定理逆向及平行情况。",
-      "level3_solution": "三角形 $EAH$ 与 $FCG$ 的对应边 $EA,FC$ 交于 $B$，$AH,CG$ 交于 $D$，$EH,FG$ 交于 $M$。三点在 $BD$ 上。为说明逆向定理，使用齐次平面：点和直线都由非零三元数组表示，点在线上当且仅当两者点积为零，故可交换“点”与“线”、“共线”与“共点”。例 5 的行列式证明只用齐次的关联关系，同样适用于无穷远点。交换点线后其结论即为：两三角形对应边的三个交点共线，则对应顶点连线共点。因而 $EF,AC,HG$ 在齐次平面有公共点。若最后一项齐次坐标非零，则它是普通平面中的交点。若最后一项为零，三条直线方向相同，故平行。",
+      "level1_hint": "改看 $\\triangle BEF$ 和 $\\triangle DHG$，三组顶点连线已知经过 $M$。",
+      "level2_hint": "若 $EF$ 与 $HG$ 相交，直接用例 5。若平行，过 $D$ 作方向相同的分段比较。",
+      "level3_solution": "对应取 $\\triangle BEF$ 与 $\\triangle DHG$，顶点连线 $BD,EH,FG$ 共点。对应边 $BE,DH$ 交于 $A$，$BF,DG$ 交于 $C$。如 $EF,HG$ 相交于 $X$，用例 5 得 $A,C,X$ 共线。\n若 $EF\\parallel HG$，由 $\\triangle MEF\\sim\\triangle MHG$，从 $M$ 沿三条射线按同一倍数伸缩可把 $E,F$ 分别移到 $H,G$。记 $B$ 移到 $B'$，则 $B'\\in BD,\\ B'H\\parallel BE,\\ B'G\\parallel BF$。当 $B'=D$ 时两组对应边重合，与题图中它们分别交于 $A,C$ 相矛盾。因此在 $\\triangle DB'H,\\triangle DB'G$ 中，分别由 $BA\\parallel B'H,\\ BC\\parallel B'G$ 得从 $D$ 到 $A$、到 $C$ 的分段比例相同，均为从 $D$ 到 $B$ 与到 $B'$ 的长度比，点在延长线上时两组取同样的延长方向。故 $AC\\parallel HG$，此时三线平行。",
       "answer": "$EF,AC,HG$ 三线共点或平行。",
       "related_ids": [
         "e13",
@@ -1039,9 +1039,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "先按两条劈线表示 $F$ 的三个权重。",
-      "level2_hint": "同底 $AB$，只需取 $F$ 对 $C$ 的归一化权重。",
-      "level3_solution": "以 $A,B,C$ 作仿射坐标，$D=(0:1:m),E=(n:0:1)$，故 $AD$ 满足 $z=my$，$BE$ 满足 $x=nz$。联立得 $F=(mn:1:m)$。线段条件及给定的有限比使 $m,n\\ge0$、$D\\ne C,E\\ne A$，两条劈线有唯一交点且权重和为正。两个三角形共用底 $AB$，其面积比等于 $F,C$ 到 $AB$ 的距离比，为 $m/(1+m+mn)$。若 $m=0$，$F=B$ 且面积为零，公式仍成立。",
+      "level1_hint": "设 $F$ 将大三角形分成三块面积 $x=S_{FBC},y=S_{FCA},z=S_{FAB}$。",
+      "level2_hint": "沿 $AD,BE$ 分别对共高的两组三角形作差。",
+      "level3_solution": "令 $x=S_{FBC},y=S_{FCA},z=S_{FAB}$。因为 $AD$ 经过 $F$，从共高得 $S_{ABD}=m S_{ACD}$，也有 $S_{FBD}=m S_{FCD}$，两式相减得到 $z=my$。因为 $BE$ 经过 $F$，相同的比较给 $S_{BCE}=n S_{BAE}$、$S_{FCE}=n S_{FAE}$，两式相减得到 $x=nz$。所以 $x+y+z=(mn+1+m)y$，从而 $z/(x+y+z)=m/(1+m+mn)$。若 $m=0$，则 $F=B$，面积比为零，公式仍成立。",
       "answer": "$\\frac{m}{1+m+mn}$。",
       "related_ids": [
         "e21",
@@ -1061,9 +1061,9 @@
         "面积坐标和分点",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "识别阴影是 $PGFQ$，其中 $P=AG\\cap BE,Q=AF\\cap BE$。",
-      "level2_hint": "仿射归一化后用坐标面积公式，再缩回原面积。",
-      "level3_solution": "取斜坐标 $B=(0,0),C=(3,0),A=(0,3)$，则 $G=(1,0),F=(2,0),E=(2,1)$。$BE$ 为 $y=x/2$，$AG$ 为 $y=3-3x$，$AF$ 为 $y=3-\\frac32x$。联立得 $P=(6/7,3/7),Q=(3/2,3/4)$。由坐标面积公式，按 $P,G,F,Q$ 的顺序得面积 $\\frac12|0+0+3/2+9/14-(3/7+0+0+9/14)|=\\frac{15}{28}$，而同坐标下大三角形面积为 $9/2$。仿射变换将所有面积乘同一因子，所以原阴影为 $\\frac{15/28}{9/2}\\cdot1=\\frac5{42}\\ \\mathrm{cm}^2$。",
+      "level1_hint": "阴影等于 $\\triangle AGF$ 减去 $\\triangle APQ$。",
+      "level2_hint": "用梅涅劳斯定理分别求 $AP/AG$ 和 $AQ/AF$。",
+      "level3_solution": "如图设 $P=AG\\cap BE,\\ Q=AF\\cap BE$，阴影为 $PGFQ$。在 $\\triangle ACG$ 中，$E,P,B$ 共线，$AE/EC=2$，$CB/BG=3$，由梅涅劳斯得 $GP/PA=1/6$，故 $AP/AG=6/7$。在 $\\triangle ACF$ 中，$E,Q,B$ 共线，$AE/EC=2$，$CB/BF=3/2$，得到 $FQ/QA=1/3$，即 $AQ/AF=3/4$。因此 $S_{APQ}/S_{AGF}=(AP/AG)(AQ/AF)=9/14$。又 $GF=BC/3$，所以 $S_{AGF}=1/3$。阴影面积为 $(1-9/14)/3=5/42$ 平方厘米。",
       "answer": "$\\frac5{42}\\ \\mathrm{cm}^2$。",
       "related_ids": [
         "h12",
@@ -1105,9 +1105,9 @@
         "塞瓦与三条劈线",
         "Desargues 与完全四边形"
       ],
-      "level1_hint": "将三对长度关系改读为各边中点的反射。",
-      "level2_hint": "用乘积等式的交叉相乘形式，避免分点在端点时出现除以零。",
-      "level3_solution": "固定任一边的两个端点，直线上一点到两端点的距离唯一确定该点，所以题中每对分点关于相应边的中点对称。写 $X=(0:x_B:x_C)$，$Y=(y_A:0:y_C)$，$Z=(z_A:z_B:0)$。三条劈线的方程可写为 $x_B z=x_C y$、$y_C x=y_A z$、$z_A y=z_B x$。它们有公共齐次点等价于系数行列式为零，即 $x_C y_A z_B=x_B y_C z_A$。反射把三对系数各自交换，使等式左右互换，故新三条线同样有一个非零公共齐次点。若坐标和非零，归一后得到有限交点；若公共点仅在坐标和为零的直线上，三条线具有同一方向，因而平行。交叉相乘形式也覆盖分点恰在端点的情形。",
+      "level1_hint": "先把成对的长度关系改读为关于各边中点对称。",
+      "level2_hint": "沿边规定正方向，反射会把塞瓦乘积里的三个长度比各换成倒数。",
+      "level3_solution": "点在一条直线上时，到两个不同端点的距离足以确定位置，因此 $X,X'$ 关于 $BC$ 中点对称，另两对同理。若没有分点是端点，用带正负号长度的塞瓦等式，原来 $\\frac{\\overline{BX}}{\\overline{XC}}\\frac{\\overline{CY}}{\\overline{YA}}\\frac{\\overline{AZ}}{\\overline{ZB}}=1$，反射使每个比变成倒数，故新乘积仍为 $1$。\n若 $AX',BY'$ 交于 $T$ 且 $CT$ 能与 $AB$ 相交，由塞瓦定理，这个交点在 $AB$ 上给出的长度比与 $Z'$ 相同，所以就是 $Z'$。若 $CT\\parallel AB$，取沿 $AB$ 的垂直方向作投影。通过 $T$ 的两条截线分割 $\\triangle ABC$ 时，可用同底的三块带符号面积 $S_{TBC},S_{TCA},S_{TAB}$ 来读比：前两项之和为零（因为 $T,C$ 到 $AB$ 的高相同）。此时前两个带符号的分段比乘积为 $-1$，第三个比也必须是 $-1$，但 $AB$ 上有限点不可能满足 $\\overline{AZ'}/\\overline{Z'B}=-1$。故这一情形不会发生。\n若 $AX'\\parallel BY'$，过 $C$ 作平行线交 $AB$ 于 $W$，此交点存在，因为 $AX'$ 不会是 $AB$。沿三条平行线的垂直方向投影，若 $A,B,C$ 的投影数为 $a,b,c$，三段比依次是 $(a-b)/(c-a),(b-c)/(a-b),(c-a)/(b-c)$，乘积也是 $1$。故 $W=Z'$，三线平行。\n若有端点，例如 $X=B$，原公共点在 $AB$ 上，于是 $Y=A$ 或 $Z=B$。第一种反射后 $X'=Y'=C$，三线经过 $C$；第二种反射后 $X'=C,Z'=A$，两线重合于 $AC$，第三线在 $Y'$ 与其相交。其余端点交换字母即可。",
       "answer": "$AX',BY',CZ'$ 三线共点或平行。",
       "related_ids": [
         "e12",
@@ -1169,9 +1169,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "因为共底 $AC$，需要的权重来自顶点 $B$。",
-      "level2_hint": "按 $z=3y,x=2z$ 联立。",
-      "level3_solution": "以 $A,B,C$ 的归一化仿射权重描述点。由于 $D=(0:1:3)$、$E=(2:0:1)$，$P$ 满足 $z=3y,x=2z$，所以其齐次权重为 $(6:1:3)$。$P$ 对顶点 $B$ 的归一化权重是 $1/10$。从同底 $AC$ 的高比可知 $S_{ACP}:S_{ABC}=1:10$。",
+      "level1_hint": "设 $x=S_{PBC},y=S_{PCA},z=S_{PAB}$。",
+      "level2_hint": "在 $AD,BE$ 两边，先用相同的分段比分割大三角形，再减掉靠边的小三角形。",
+      "level3_solution": "沿 $AD$，有 $S_{ABD}:S_{ACD}=3:1$、$S_{PBD}:S_{PCD}=3:1$，两组面积对应相减，得到 $z=3y$。沿 $BE$，有 $S_{BCE}:S_{BAE}=2:1$、$S_{PCE}:S_{PAE}=2:1$，对应相减，得到 $x=2z$。因此 $x:y:z=6:1:3$，三块面积和占十份，$S_{ACP}:S_{ABC}=y:(x+y+z)=1:10$。",
       "answer": "$1:10$。",
       "related_ids": [
         "e21",
@@ -1213,9 +1213,9 @@
         "Desargues 与完全四边形",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "选取斜坐标 $C=(0,1)$ 后不改变该直线上的标尺。",
-      "level2_hint": "写 $D=(g(1-t),t)$，求 $E,F$ 后算横截距。",
-      "level3_solution": "取 $C=(0,1)$、$A=(0,0),B=(1,0)$，令 $D=(u,t)$，其中 $u=\\frac25(1-t),0<t<1$。联立两组直线得 $E=(u/(u+t),t/(u+t))$、$F=(0,t/(1-u))$。这两个分母均为正。横截距为 $u/(2u+t-1)=\\frac{\\frac25(1-t)}{-\\frac15(1-t)}=-2$。分母非零保证交点存在且唯一。",
+      "level1_hint": "利用本讲例 10 中关于 $G$ 与 $H$ 的分点关系。",
+      "level2_hint": "用 $g=2/5$ 代入关系式 $h=g/(2g-1)$ 并检查延长线方向。",
+      "level3_solution": "依例 10，$A,B$ 的坐标分别为 $0,1$ 时，交点 $H$ 的坐标满足 $h=g/(2g-1)$，其中 $g$ 为 $G$ 的坐标。这个关系来自两条截线在平行方向的分段比例，故仍适用于本题的线外点 $C$。代入 $g=2/5$，分母 $2g-1=-1/5$ 非零，得 $h=-2$。它是负数，与 $H$ 落在 $A$ 的外侧相符。",
       "answer": "$-2$。",
       "related_ids": [
         "h10",
@@ -1282,9 +1282,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "三块面积的比就是三个仿射权重的比。",
-      "level2_hint": "每条劈线在对边处保留对边两个非零坐标的比例。",
-      "level3_solution": "由面积坐标的定义，$P$ 关于 $A,B,C$ 的齐次权重为 $(2:3:5)$，归一化后分别是大三角形三块面积的比例。沿 $AP$ 到对边，只需忽略第一项，故 $D=(0:3:5)$。同理 $E=(2:0:5),F=(2:3:0)$。边的分点比等于相对端点的权重比，得到 $BD:DC=5:3,CE:EA=2:5,AF:FB=3:2$。",
+      "level1_hint": "利用同高三角形的面积比等于底边比。",
+      "level2_hint": "从 $S_{ABD}:S_{ACD}$ 和 $S_{PBD}:S_{PCD}$ 分别读出 $BD:DC$，再对应相减。",
+      "level3_solution": "因为 $ABD$ 与 $ACD$ 的高相同，$S_{ABD}:S_{ACD}=BD:DC$。点 $P$ 到 $BC$ 的两块小三角形同高，故 $S_{PBD}:S_{PCD}=BD:DC$。两组面积对应作差得 $S_{PAB}:S_{PAC}=BD:DC=5:3$。分别沿 $BE$ 和 $CF$ 重复同样的分割，得 $CE:EA=S_{PBC}:S_{PBA}=2:5$、$AF:FB=S_{PCA}:S_{PCB}=3:2$。",
       "answer": "$5:3,\\ 2:5,\\ 3:2$。",
       "related_ids": [
         "h08",
@@ -1328,9 +1328,9 @@
         "面积坐标和分点",
         "塞瓦与三条劈线"
       ],
-      "level1_hint": "按循环关系求三个交点的仿射权重，归一化求面积。",
-      "level2_hint": "将 $k^3-1$ 分解，约去始终正的 $1+k+k^2$。",
-      "level3_solution": "以 $A,B,C$ 为仿射基，三条线依次为 $z=ky,x=kz,y=kx$。取两式联立得三个交点的齐次坐标 $(k:k^2:1),(1:k:k^2),(k^2:1:k)$。每组坐标和为 $1+k+k^2>0$，各行归一化的行列式给出面积比 $\\frac{(k^3-1)^2}{(1+k+k^2)^3}=\\frac{(k-1)^2}{1+k+k^2}$。等于 $1/7$ 等价于 $6k^2-15k+6=3(2k-1)(k-2)=0$。两根都正且都异于 $1$，故相应边上内点存在、三线不共点，代入均得所需面积。",
+      "level1_hint": "使用本讲例 3 由面积比和相似算出的三线围成面积公式。",
+      "level2_hint": "三个分段比都等于 $k$，用 $k^3-1=(k-1)(1+k+k^2)$ 简化。",
+      "level3_solution": "依例 3，把三个分段比都代为 $k$，由同底面积比、平行线截比得到小三角形的面积占原三角形的 $\\frac{(1-k^3)^2}{(1+k+k^2)^3}$。其中 $1+k+k^2>0$。分解 $1-k^3=(1-k)(1+k+k^2)$，比例化为 $\\frac{(k-1)^2}{1+k+k^2}$。等于 $1/7$，即 $7(k-1)^2=1+k+k^2$。整理得 $6k^2-15k+6=3(2k-1)(k-2)=0$，所以 $k=\\frac12$ 或 $k=2$。两值均为正数，沿三边都能取所需内分点，且均有 $k^3\\ne1$，三条线不共点。代入上式，面积比皆为 $1/7$。",
       "answer": "$k=2$ 或 $k=1/2$。",
       "related_ids": [
         "h03",
@@ -1350,9 +1350,9 @@
         "面积坐标和分点",
         "坐标、相似与旋转"
       ],
-      "level1_hint": "令 $B=(1,0),C=(0,1)$，用 $D=(1+t,-t)$ 表示外分。",
-      "level2_hint": "设 $EF$ 方程为 $a x+b y=1$，比较 $a+b$ 与积 $ab$。",
-      "level3_solution": "取 $A=(0,0),B=(1,0),C=(0,1)$，则 $G=(1/3,1/3)$，$D=(1+t,-t)$ 且 $t>0$。设截线方程 $a x+b y=1$。代入 $G,D$ 得 $a+b=3$、$(1+t)a-tb=1$，从而 $a=(1+3t)/(1+2t)$、$b=3-a$，有 $1<a<3/2<b<2$。反过来，任给 $1<a<3/2$，令 $t=(a-1)/(3-2a)>0$，所得直线满足全部交点条件，因 $1/a,1/b$ 均介于 $0,1$。面积比为 $(AE/AB)(AF/AC)=1/[a(3-a)]$。$a$ 从 $1$ 增至 $3/2$ 时，$a(3-a)=9/4-(a-3/2)^2$ 连续严格递增并取遍 $(2,9/4)$。取倒数即得开区间，两端分别对应 $D=B$ 与 $EF\\parallel BC$，都不满足题意。",
+      "level1_hint": "依本讲过重心的截线性质，写出 $AB/AE+AC/AF$。",
+      "level2_hint": "用梅涅劳斯定理考虑截线交 $BC$ 的 $B$ 外侧，再将分母配方。",
+      "level3_solution": "设 $a=AB/AE,\\ b=AC/AF$。利用重心到两边的高分别为相应整高的三分之一，将 $\\triangle AEF$ 沿 $AG$ 分开，得到 $a+b=3$（见本讲拓展 1）。两点是边内点，故 $a,b>1$。在 $\\triangle ABC$ 中对截线 $EFD$ 用梅涅劳斯定理，令 $t=BD/BC>0$，得 $\\frac1{a-1}\\cdot\\frac{t}{1+t}\\cdot(b-1)=1$。因此 $a-1=t(b-a)$，得到 $b>a$，即 $1<a<3/2$。\n反过来，任取 $1<a<3/2$，令 $b=3-a$，在两边取 $AE=AB/a,\\ AF=AC/b$。重心 $G$ 与 $A$ 分别为底 $EF$ 两侧或同侧的位置由三块面积决定：$S_{AEG}+S_{AFG}=S_{AEF}$，且 $G$ 在由两边围成的角内，所以 $G$ 在 $EF$ 上。取 $B$ 外侧一点 $D$ 使 $BD/BC=(a-1)/(b-a)>0$，由梅涅劳斯逆定理，$D$ 在 $EF$ 上。面积比为 $1/[a(3-a)]$。因 $a(3-a)=9/4-(3/2-a)^2$，当 $1<a<3/2$ 时，正数 $3/2-a$ 可取 $0$ 与 $1/2$ 之间任意值，平方可取 $0$ 与 $1/4$ 之间任意值。故所求为 $(4/9,1/2)$，两端均不取。",
       "answer": "$\\left(\\frac49,\\frac12\\right)$。",
       "related_ids": [
         "h09",

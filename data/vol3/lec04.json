@@ -636,7 +636,7 @@
       "answer": "$AD^2=\\frac14(AB^2+AC^2)$（图示内点条件）。",
       "level1_hint": "把 $D$ 放在原点后，平方长度之差能否约掉纵坐标？",
       "level2_hint": "先由平方和求两点横坐标之差，再用垂直条件比较 $BM$ 与 $CN$ 的方向。",
-      "level3_solution": "设 $D=(0,0)$、$B=(-d,0)$、$C=(d,0)$，其中 $d>0$，设 $M=(x,y),N=(u,v)$。展开 $BM^2+CN^2-DM^2-DN^2=2d(x-u+d)=0$，得到 $u=x+d$。而 $DM\\perp DN$ 给出 $x(x+d)+yv=0$。\n因此 $\\overrightarrow{BM}=(x+d,y)$ 与 $\\overrightarrow{CN}=(x,v)$ 的数量积也是 $0$。两向量在图示内点条件下均非零，所以 $AB\\perp AC$。直角三角形的斜边中线满足 $AD=BC/2$，再由 $BC^2=AB^2+AC^2$ 即得结论。\n编校说明：按图取 $M,N$ 为相应边的内点。若允许端点，取 $B=(-1,0),C=(1,0),A=(-1,2),D=(0,0),M=B,N=(0,1)$，垂直和题设平方和仍成立，但 $AD^2=5$，而 $(AB^2+AC^2)/4=3$，因此内点限制不能省略。",
+      "level3_solution": "设 $D=(0,0)$、$B=(-d,0)$、$C=(d,0)$，其中 $d>0$，设 $M=(x,y),N=(u,v)$。展开 $BM^2+CN^2-DM^2-DN^2=2d(x-u+d)=0$，得到 $u=x+d$。比较四条直线：直线的横、纵坐标变化若分别为 $a,b$ 与 $c,e$，把第一条线旋转 $90^\\circ$ 后横、纵变化变为 $-b,a$，故垂直等价于 $ac+be=0$（由两组横纵变化之比相等，竖直情形也成立）。$DM,DN$ 给出 $x(x+d)+yv=0$，而 $BM,CN$ 的横纵变化是 $(x+d,y),(x,v)$，仍满足同一等式，故 $AB\\perp AC$。直角三角形的斜边中线满足 $AD=BC/2$，再由 $BC^2=AB^2+AC^2$ 即得结论。\n编校说明：按图取 $M,N$ 为相应边的内点。若允许端点，取 $B=(-1,0),C=(1,0),A=(-1,2),D=(0,0),M=B,N=(0,1)$，垂直和题设平方和仍成立，但 $AD^2=5$，而 $(AB^2+AC^2)/4=3$，因此内点限制不能省略。",
       "tier": "L3",
       "origin_tag": "讲义原题",
       "model_tags": [
@@ -932,9 +932,9 @@
       "title": "变式 3 · 旋转也给出长度倍数",
       "stem": "如例 7，在 $AB,AC$ 外侧作正方形 $ABDE,ACFG$，取 $BC$ 中点 $M$。若 $AM=5$，求 $EG$。",
       "answer": "$10$。",
-      "level1_hint": "图中的 $90^\\circ$ 旋转会改变长度吗？",
-      "level2_hint": "把 $\\overrightarrow{EG}$ 化成中线向量的旋转。",
-      "level3_solution": "设 $J$ 为把 $AC$ 的方向转到 $AG$ 的四分之一周旋转。两正方形在外侧，故 $\\overrightarrow{AG}=J\\overrightarrow{AC}$，$\\overrightarrow{AE}=-J\\overrightarrow{AB}$。由中点关系得 $\\overrightarrow{EG}=2J\\overrightarrow{AM}$。旋转保长度，因此 $EG=2\\cdot5=10$。",
+      "level1_hint": "把 $B$ 关于 $A$ 作中心对称，两个原本转向相反的旋转可化成同向旋转。",
+      "level2_hint": "在 $\\triangle B'BC$ 中，观察中位线 $AM$。",
+      "level3_solution": "把 $B$ 关于 $A$ 的中心对称点记为 $B'$，把 $A,M$ 的位置关系放进同一个三角形来比较。在 $\\triangle B'BC$ 中，$A,M$ 分别为 $B'B,BC$ 的中点，所以 $AM\\parallel B'C$，且 $B'C=2AM$。两个外作正方形的转向相反，故把 $AB'$ 和 $AC$ 绕 $A$ 同向旋转 $90^\\circ$，恰好把 $B',C$ 分别变到 $E,G$。旋转保持线段长度，因而 $EG=B'C=2AM$。代入 $AM=5$ 得 $EG=10$。",
       "tier": "L2",
       "origin_tag": "AI变式补充",
       "model_tags": [
@@ -1005,7 +1005,7 @@
       "answer": "$1<AD<\\frac{\\sqrt{74}}2$。",
       "level1_hint": "钝角给对边 $BC$ 增加了什么严格限制？",
       "level2_hint": "先写 $BC$ 的范围，再借助中线平方恒等式转换成 $AD$ 的范围。",
-      "level3_solution": "由余弦定理，$\\angle BAC$ 为钝角恰当 $BC^2>5^2+7^2=74$。三角不等式还要求 $BC<12$，所以 $74<BC^2<144$。利用 $4AD^2=148-BC^2$，得到 $4<4AD^2<74$，即 $1<AD<\\sqrt{74}/2$。反过来任取这个区间的中线长，算得 $\\sqrt{74}<BC<12$，三边确实构成三角形且该角为钝角，两端均不能取。",
+      "level3_solution": "固定 $A$ 和 $B$，作过 $A$ 且垂直于 $AB$ 的直线。以 $A$ 为原点、$AB$ 为横轴，设 $C=(x,y)$；勾股定理给 $BC^2=AC^2+AB^2-2AB\\cdot x$。所以 $\\angle BAC$ 为钝角恰好是 $x<0$，即 $BC^2>5^2+7^2=74$。三角不等式还要求 $BC<12$，所以 $74<BC^2<144$。利用 $4AD^2=148-BC^2$，得到 $4<4AD^2<74$，即 $1<AD<\\sqrt{74}/2$。反过来任取这个区间的中线长，算得 $\\sqrt{74}<BC<12$，三边确实构成三角形且该角为钝角，两端均不能取。",
       "tier": "L3",
       "origin_tag": "拓展专项练",
       "model_tags": [
@@ -1051,9 +1051,9 @@
       "title": "专项进阶 · 逆向读取中线",
       "stem": "在 $AB,AC$ 外作正方形 $ABDE,ACFG$，$M$ 为 $BC$ 中点。已知 $EG=12$，求 $AM$。",
       "answer": "$6$。",
-      "level1_hint": "先判断相减的是同向还是相反转向的向量。",
-      "level2_hint": "对一边使用 $J$，另一边使用 $-J$，再代入中点等式。",
-      "level3_solution": "取使 $\\overrightarrow{AC}$ 旋到 $\\overrightarrow{AG}$ 的 $90^\\circ$ 旋转 $J$。另一外侧正方形给 $\\overrightarrow{AE}=-J\\overrightarrow{AB}$。因此 $\\overrightarrow{EG}=J(\\overrightarrow{AB}+\\overrightarrow{AC})=2J\\overrightarrow{AM}$，取长度得 $AM=EG/2=6$。",
+      "level1_hint": "把 $B$ 关于 $A$ 作中心对称，两个原本转向相反的旋转可化成同向旋转。",
+      "level2_hint": "在 $\\triangle B'BC$ 中，观察中位线 $AM$。",
+      "level3_solution": "把 $B$ 关于 $A$ 的中心对称点记为 $B'$，把 $A,M$ 的位置关系放进同一个三角形来比较。在 $\\triangle B'BC$ 中，$A,M$ 分别为 $B'B,BC$ 的中点，所以 $AM\\parallel B'C$，且 $B'C=2AM$。两个外作正方形的转向相反，故把 $AB'$ 和 $AC$ 绕 $A$ 同向旋转 $90^\\circ$，恰好把 $B',C$ 分别变到 $E,G$。旋转保持线段长度，因而 $EG=B'C=2AM$。代入 $EG=12$ 得 $AM=6$。",
       "tier": "L2",
       "origin_tag": "拓展专项练",
       "model_tags": [
@@ -1077,7 +1077,7 @@
       "answer": "$EG=BC$ 且 $EG\\perp BC$。",
       "level1_hint": "与两个外作正方形相比，这次有什么不同？",
       "level2_hint": "把 $E,G$ 看作一次整体旋转的像，而不是两次独立构造。",
-      "level3_solution": "两点是同一个以 $A$ 为中心的 $90^\\circ$ 旋转的像。记该旋转的线性部分为 $J$，则 $\\overrightarrow{EG}=J\\overrightarrow{AC}-J\\overrightarrow{AB}=J\\overrightarrow{BC}$。故此处取的是两向量的差，对应底边 $BC$；旋转保长且将方向改变一个直角，因此 $EG=BC$ 且 $EG\\perp BC$。",
+      "level3_solution": "把整幅 $\\triangle ABC$ 绕 $A$ 同向旋转 $90^\\circ$，它的像就是 $\\triangle AEG$。旋转保持长度，故 $EG=BC$；射线 $BC$ 所在方向随旋转改变 $90^\\circ$，所以 $EG\\perp BC$。",
       "tier": "L3",
       "origin_tag": "拓展专项练",
       "model_tags": [
@@ -1170,8 +1170,8 @@
       "stem": "三角形满足 $AB=5,AC=7$，且 $BC$ 上的中线 $AD=4$。求 $BC$、$\\angle BAC$ 的锐钝性及 $\\triangle ABC$ 的面积。",
       "answer": "$BC=2\\sqrt{21}$，$\\angle BAC$ 为钝角，面积 $10\\sqrt3$。",
       "level1_hint": "先用中线长度锁定第三边，再由三边反推角。",
-      "level2_hint": "用中线恒等式求 $BC^2$，并用余弦定理保留正确符号。",
-      "level3_solution": "由中线平方恒等式，$BC^2=2(25+49)-4\\cdot16=84$，所以 $BC=2\\sqrt{21}$。因为 $2<2\\sqrt{21}<12$，三边确能组成三角形。余弦定理给出 $\\cos\\angle BAC=(25+49-84)/(2\\cdot5\\cdot7)=-1/7$，故该角为钝角。其正弦为 $\\sqrt{1-1/49}=4\\sqrt3/7$，面积为 $\\tfrac12\\cdot5\\cdot7\\cdot4\\sqrt3/7=10\\sqrt3$。",
+      "level2_hint": "用中线恒等式求 $BC^2$，再把 $C$ 到 $AB$ 的垂足位置作为未知量。",
+      "level3_solution": "由中线平方恒等式，$BC^2=2(25+49)-4\\cdot16=84$，所以 $BC=2\\sqrt{21}$。因为 $2<2\\sqrt{21}<12$，三边确能组成三角形。以 $A$ 为原点、$AB$ 为横轴，令 $C=(x,y)$ 且 $y>0$。勾股定理给 $x^2+y^2=49$、$(x-5)^2+y^2=84$，相减得 $25-10x=35$，故 $x=-1$。因此 $C$ 在过 $A$ 的竖线左侧，$\\angle BAC$ 是钝角；高为 $y=\\sqrt{49-1}=4\\sqrt3$，面积为 $5y/2=10\\sqrt3$。",
       "tier": "L4",
       "origin_tag": "二试附加挑战",
       "model_tags": [

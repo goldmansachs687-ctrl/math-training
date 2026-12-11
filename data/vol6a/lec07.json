@@ -554,8 +554,8 @@
         "变换、相似与坐标"
       ],
       "level1_hint": "不要预设 $P$ 在线段上，需检查整条直线。",
-      "level2_hint": "以 $AB$ 为横轴，用向量点积与行列式的比值表示 $\\tan\\angle CPD$。",
-      "level3_solution": "将正三角形相似放缩，设 $B=(0,0),A=(2,0),C=(1,\\sqrt3),D=(\\frac32,\\frac{\\sqrt3}2),P=(t,0)$。两向量 $PC,PD$ 的点积为 $t^2-\\frac52t+3=(t-\\frac54)^2+\\frac{23}{16}>0$，故夹角是锐角或零角。两向量行列式的绝对值是 $\\frac{\\sqrt3}2|t-2|$，除以点积即夹角正切。令此比值等于 $1/\\sqrt3$，得 $t^2-\\frac52t+3=\\frac32|t-2|$。若 $t\\le2$，得到 $t(t-1)=0$。$t=0$ 对应被排除的 $B$，$t=1$ 合条件。若 $t\\ge2$，得到 $(t-2)^2+2=0$，无解。只有 $AB$ 的中点满足题意。",
+      "level2_hint": "先取 $AB$ 的中点，再想两侧各自对应哪一个直径圆。",
+      "level3_solution": "设 $AB$ 的中点为 $M$。因为正三角形的中线也是高，所以 $BD\\perp AC$、$CM\\perp AB$，故 $B,C,D,M$ 在以 $BC$ 为直径的圆上。又 $BD$ 平分 $\\angle ABC$，所以 $\\angle CBD=30^\\circ$。在 $CD$ 与 $B$ 同侧，凡看到线段 $CD$ 的夹角为 $30^\\circ$ 的点，都在这一条圆弧上。因此与直线 $AB$ 的交点只可能是 $B,M$。\n在 $CD$ 另一侧，相应圆弧是这一条圆弧关于 $AC$ 的对称图形。设 $B'$ 是 $B$ 的对称点。因 $ABC,AB'C$ 都是正三角形，$AB$ 与 $CB'$ 所成的内错角均为 $60^\\circ$，故两直线平行，间距为 $CM=\\sqrt3\\,BC/2$。对称圆以 $CB'$ 为直径，半径只有 $BC/2$，所以到不了直线 $AB$。排除题设禁止的 $B$，只剩中点 $M$，选 B。",
       "answer": "B，点 $P$ 是线段 $AB$ 的中点。",
       "related_ids": [
         "w08",
@@ -598,7 +598,7 @@
       ],
       "level1_hint": "（1）找 $PQ,PR$ 各自平行的弦。（2）把 $B$ 关于 $AD$ 对称。",
       "level2_hint": "（1）比较从 $S,T$ 所看到的弦 $RQ$。（2）证明 $DM\\parallel AC$，再用 $A,C,K,H$ 所在的圆。",
-      "level3_solution": "（1）由中位线定理，$PQ\\parallel AC$、$PR\\parallel BD$。以下有向角均按模 $180^\\circ$ 计算。因为 $S,R$ 在 $AD$ 上而 $S,Q$ 在 $PQ$ 上，$\\angle RSQ$ 等于直线 $AD$ 到 $AC$ 的有向角，即 $\\angle DAC$。同理 $\\angle RTQ=\\angle DBC$，因为 $TR$ 在 $PR$ 上，$TQ$ 在 $BC$ 上。又 $A,B,C,D$ 在同一圆上，$\\angle DAC=\\angle DBC$，故 $S,T,Q,R$ 共圆。\n（2）由 $AB$ 是直径可得 $BD\\perp AD$、$AH\\perp BC$。令 $U$ 为 $B$ 关于 $AD$ 的对称点，则 $U$ 在射线 $AC$ 上且 $D$ 为 $BU$ 中点。$M$ 为 $BC$ 中点，所以 $DM\\parallel UC$，即 $DM\\parallel AC$。此外 $AH\\perp HC$、$AK\\perp KC$，使 $A,C,K,H$ 同在以 $AC$ 为直径的圆上。因此 $\\angle KHM\\equiv\\angle KHC\\equiv\\angle KAC\\equiv\\angle KDM\\pmod{180^\\circ}$，第一处用了 $H,M,C$ 共线，末处用了 $A,K,D$ 共线和 $DM\\parallel AC$。所以 $D,M,K,H$ 共圆。 若 $AB=AC$，则角平分线也是底边 $BC$ 的中垂线，此时 $D=K$ 为 $B,C$ 在 $AD$ 上的共同垂足，$H=M$ 为 $A$ 在 $BC$ 上的垂足，且这两个垂足同为 $AD$ 与 $BC$ 的交点。",
+      "level3_solution": "（1）由中位线定理，$PQ\\parallel AC$、$PR\\parallel BD$。按图的点序，同位角给出 $\\angle RSQ=\\angle DAC$、$\\angle RTQ=\\angle DBC$。圆 $ABCD$ 中这两个圆周角都对弦 $DC$，所以相等。点 $S,T$ 在 $RQ$ 的同一侧，因而 $S,T,Q,R$ 共圆。\n（2）由 $AB$ 是直径可得 $BD\\perp AD$、$AH\\perp BC$。令 $U$ 为 $B$ 关于 $AD$ 的对称点，则 $U$ 在射线 $AC$ 上，且 $D$ 为 $BU$ 中点。$M$ 为 $BC$ 中点，所以 $DM\\parallel UC$，即 $DM\\parallel AC$。又 $AH\\perp HC$、$AK\\perp KC$，使 $A,C,K,H$ 同在以 $AC$ 为直径的圆上。图中 $A,H$ 在弦 $KC$ 的两侧，故 $\\angle KHC+\\angle KAC=180^\\circ$。而 $HM,HC$ 反向，所以 $\\angle KHM=\\angle KAC$。由 $DM\\parallel AC$，又有 $\\angle KDM=\\angle KAC$，于是 $D,M,K,H$ 共圆。点在另一侧或边延长线上时同理，须把对应的角换成补角。若 $AB=AC$，则角平分线是 $BC$ 的中垂线，$D,M,K,H$ 都是 $AD$ 与 $BC$ 的交点。",
       "answer": "（1）$S,T,Q,R$ 四点共圆。\n（2）$D,M,K,H$ 四点共圆。",
       "related_ids": [
         "e11",
@@ -618,9 +618,9 @@
         "圆幂与带方向的乘积",
         "同弦角、切弦角与对角互补"
       ],
-      "level1_hint": "（1）从两条相交直线的交点 $C$ 比较有向距离乘积。（2）将 $\\angle DPF$ 沿 $PE$ 拆开。",
-      "level2_hint": "（1）用 $AB\\perp EG$ 写出 $G$ 的纵坐标。（2）结合 $\\angle DPE=\\angle DCE$ 与 $\\angle EPF=\\angle EAF$ 的有向角关系。",
-      "level3_solution": "（1）取 $A=(0,0)$，令 $AE$ 为横轴，定 $C=(c,0)$、$H=(2c,0)$、$E=(e,0)$，其中 $c>0$。由 $BC\\perp AE$ 可设 $B=(c,b)$，其中 $b\\ne0$。直线 $EG\\perp AB$，所以其方程为 $y=-\\frac cb(x-e)$。取 $x=c$ 得 $G$ 的纵坐标为 $c(e-c)/b$。因此沿 $BC$ 取纵向，$\\overline{CB}\\cdot\\overline{CG}=b\\cdot c(e-c)/b=c(e-c)$。沿 $AE$ 取横向，$\\overline{CE}\\cdot\\overline{CH}=(e-c)c$。两乘积相等，由圆幂判定的逆命题，$B,G,E,H$ 共圆，且这一步对 $e-c$ 的正负均成立。\n（2）用模 $180^\\circ$ 的有向角。由 $P,D,C,E$ 共圆得 $\\angle DPE=\\angle DCE=\\angle(BC,CA)$。由 $P,E,A,F$ 共圆得 $\\angle EPF=\\angle EAF=\\angle(CA,AB)$。相加得到 $\\angle DPF=\\angle(BC,AB)=\\angle DBF$，这里用到 $B,D,C$ 共线及 $B,F,A$ 共线。两角同对 $DF$，故 $B,D,P,F$ 共圆。 例如若 $F=B$，待证集合只有 $B,D,P$ 三个不同点。",
+      "level1_hint": "（1）利用两对垂直找相似，再比较两直线上的距离乘积。（2）沿 $PE$ 拆开 $\\angle DPF$。",
+      "level2_hint": "（1）比较 $CA/CG$ 与 $CB/CE$。（2）借两个小圆的对角互补关系，把 $P$ 处的两个角换回三角形 $ABC$。",
+      "level3_solution": "（1）按图，$\\angle BAC=\\angle CGE$，因为构成两角的边两两垂直；两个三角形在 $C$ 处都为直角，所以 $\\triangle ACB\\sim\\triangle GCE$。因此 $CA/CG=CB/CE$，即 $CB\\cdot CG=CA\\cdot CE=CH\\cdot CE$。两条相交直线上的乘积相等，由相交弦或割线定理的逆命题，四点共圆。若 $E$ 在 $A,C$ 之间，$G$ 也到 $BC$ 的另一侧，此时 $C$ 同时在两组点之间，同理用相交弦关系。\n（2）图中 $P,D,C,E$ 共圆，所以 $\\angle DPE=180^\\circ-\\angle DCE$；$P,E,A,F$ 共圆，所以 $\\angle EPF=180^\\circ-\\angle EAF$。射线 $PE$ 在 $\\angle DPF$ 外，从周角减去这两个角便得 $\\angle DPF=\\angle DCE+\\angle EAF=\\angle BCA+\\angle CAB$。三角形内角和给出 $\\angle DPF+\\angle DBF=180^\\circ$，所以 $B,D,P,F$ 共圆。若点落在另一侧，按同弦角和补角同理。若边上的点取到顶点，应先核对是否重合，例如 $F=B$ 时只剩三个不同点。",
       "answer": "（1）$B,G,E,H$ 四点共圆。\n（2）$B,D,P,F$ 四点共圆。",
       "related_ids": [
         "e21",
@@ -641,8 +641,8 @@
         "等距、垂足与直径圆"
       ],
       "level1_hint": "$OP$ 与 $O'P$ 分别垂直于哪条公共弦？",
-      "level2_hint": "找原来两个圆过 $A$ 的两条切线，将它们的夹角转为弦间夹角。",
-      "level3_solution": "用有向角按模 $180^\\circ$ 比较。因为 $O,P$ 分别是经过 $A,C$ 的两圆圆心，所以 $OP\\perp AC$。同理 $O'P\\perp AD$。从而 $\\angle OPO'=\\angle(AC,AD)$。设圆 $O,O'$ 在 $A$ 点的切线为 $t,t'$。由切线与弦所成角等于相应圆周角，$\\angle(t,AC)=\\angle ABC$，$\\angle(t',AD)=\\angle ABD$。又 $B,C,D$ 共线，右边两角相等，于是 $\\angle(t,t')=\\angle(AC,AD)$。由于 $AO\\perp t$、$AO'\\perp t'$，可得 $\\angle OAO'=\\angle(t,t')=\\angle OPO'$。两角同对 $OO'$，故四点共圆。",
+      "level2_hint": "用两圆中同一弦所对的圆周角，比较两条半径与弦的夹角。",
+      "level3_solution": "$O,P$ 都是经过 $A,C$ 的圆的圆心，所以 $OP\\perp AC$；同理 $O'P\\perp AD$。按图，在 $AC,AD$ 上取这两条垂线的垂足，它们和 $A,P$ 组成一个四边形，其中两个相对的角为直角，故 $\\angle OPO'=180^\\circ-\\angle CAD$。再看 $A$：$OAC$、$O'AD$ 都是等腰三角形，各自的底角等于 $90^\\circ$ 与相应弦所对圆周角之差的绝对值。这里的两个圆周角为 $\\angle ABC,\\angle ABD$，它们互补，所以 $\\angle OAC=\\angle O'AD$。图中从 $\\angle CAD$ 的一侧减去前一角，在另一侧添上后一角，便得 $\\angle OAO'=\\angle CAD$。所以 $\\angle OAO'+\\angle OPO'=180^\\circ$，四点共圆。点在另一侧或延长线上时同理，用同弦角相等或互补判断。",
       "answer": "$A,O,P,O'$ 四点共圆。",
       "related_ids": [
         "e11",
@@ -664,8 +664,8 @@
         "变换、相似与坐标"
       ],
       "level1_hint": "（1）比较两个等腰边长对应的角，核查 $P$ 在圆心哪一侧。（2）以 $A$ 为中心构造两次旋转与伸缩，寻找两条确定 $C$ 的射线。（3）找出两组共同直径。",
-      "level2_hint": "（1）两三角形的 $OC,OD$ 相同，$OP$ 共用。（2）把 $D$ 旋转伸缩到 $B$ 并变换 $E$，等价于先把 $D$ 变换到 $E$ 再变换 $B$。（3）分别找以 $ED$、$BC$ 为直径的圆。",
-      "level3_solution": "（1）记半径为 $R$，两三角形 $OCP,ODP$ 的正弦定理给出 $\\sin\\angle OPC=\\sin\\angle OPD=R\\sin10^\\circ/OP$。当 $P$ 在 $OB$ 内，$\\angle COP=140^\\circ$，故 $\\angle OPC=30^\\circ$。$\\angle OPD$ 应为 $30^\\circ$ 或 $150^\\circ$，前者使 $D=C$，后者使 $\\angle DOP=20^\\circ$，即 $\\angle BOD=20^\\circ$。当 $P$ 在 $OA$ 内，$\\angle COP=40^\\circ$，故 $\\angle OPC=130^\\circ$。此时 $\\angle OPD$ 可以是 $50^\\circ$ 或 $130^\\circ$，其中只有 $50^\\circ$ 给出异于 $C$ 的点，得 $\\angle DOP=120^\\circ$，所以 $\\angle BOD=60^\\circ$。两构型给出的 $OP/R=2\\sin10^\\circ$ 或 $\\sin10^\\circ/\\sin50^\\circ$ 都在 $(0,1)$ 内，且顶点不能取 $O$。\n（2）取以 $A$ 为中心的两次直接相似变换 $S,T$：$S$ 将 $D$ 变到 $B$，$T$ 将 $D$ 变到 $E$。每种变换都由绕 $A$ 旋转和按正比例伸缩组成。二者复合时，转过的角度相加，伸缩倍数相乘，交换先后顺序结果相同。令 $C'=S(E)$，于是 $C'=S(T(D))=T(S(D))=T(B)$。由 $S$ 保持有向角，$\\angle ABC'=\\angle ADE$ 且转向相同。由 $T$ 同理得 $\\angle AEC'=\\angle ADB$ 且转向相同。原图的凸顶点顺序保证 $\\angle ABC$ 和 $\\angle ADE$ 的转向一致，也保证 $\\angle AEC$ 和 $\\angle ADB$ 的转向一致。因此 $C'$ 分别落在射线 $BC,EC$ 上，只能是 $C$。第一项变换保角并固定 $A$，所以 $\\angle BAC=\\angle DAE$。在编校说明的凹五边形反例中，按普通角计算，$\\angle ABC=\\angle ADE=45^\\circ$，$\\angle AEC,\\angle ADB$ 都是锐角且正切同为 $1/3$。但 $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-1<0$，故 $\\angle BAC$ 是钝角，而 $\\angle DAE=45^\\circ$。上述证明 中的转向条件在凹五边形中可能失效。\n（3）由 $EF\\perp BD$、$DG\\perp CE$，得 $E,F,G,D$ 同在以 $ED$ 为直径的圆上。由 $BD\\perp DC$、$CE\\perp BE$，得 $B,D,E,C$ 同在以 $BC$ 为直径的圆上。比较有向角，$\\angle FGE=\\angle FDE=\\angle BDE=\\angle BCE$，用到 $F,D,B$ 共线。又 $G,E,C$ 共线，两角相等推出 $FG\\parallel BC$。",
+      "level2_hint": "（1）从 $O$ 向 $PC,PD$ 作垂线，比较垂直距离。（2）搭建与 $\triangle ADE$ 相似的 $\triangle ABC'$。（3）找以 $ED,BC$ 为直径的圆。",
+      "level3_solution": "（1）从 $O$ 向直线 $PC,PD$ 作垂线。因为 $OC=OD$ 且 $\\angle OCP=\\angle ODP=10^\\circ$，由两个直角三角形全等可知 $O$ 到这两条直线的距离相等。因此射线 $PC,PD$ 与 $PO$ 所成的角相等或互补。当 $P$ 在 $OB$ 内，$\\angle COP=140^\\circ$，所以 $\\angle OPC=30^\\circ$。若 $\\angle OPD=30^\\circ$，同一半圆中给出的射线和交点就是 $C$；另一可能是 $\\angle OPD=150^\\circ$，由三角形内角和得 $\\angle DOP=20^\\circ$，即 $\\angle BOD=20^\\circ$。当 $P$ 在 $OA$ 内，$\\angle COP=40^\\circ$，得 $\\angle OPC=130^\\circ$。另一个交点对应 $\\angle OPD=50^\\circ$，所以 $\\angle DOP=120^\\circ$、$\\angle BOD=60^\\circ$。这两种情形均可由过 $C$ 作与 $CO$ 成 $10^\\circ$ 角并交直径的射线，再以等距条件确定 $D$。\n（2）以 $A$ 为中心，把射线 $AD$ 旋转到 $AB$，再把长度按 $AB/AD$ 的比例放缩。设 $E$ 的对应点为 $C'$，则 $\\triangle ABC'\\sim\\triangle ADE$。凸图中 $C'$ 和 $C$ 在 $AB$ 的同一侧，且 $\\angle ABC'=\\angle ADE=\\angle ABC$，所以 $C'$ 在 $BC$ 上。这个旋转也给出 $\\angle EAC'=\\angle DAB$，且 $AC'/AE=AB/AD$，所以由两边成比例及夹角相等，$\\triangle EAC'\\sim\\triangle DAB$。于是 $\\angle AEC'=\\angle ADB=\\angle AEC$，$C',C$ 在 $AE$ 的同一侧，故 $C'$ 也在 $EC$ 上。因此 $C'=C$，第一组相似给 $\\angle BAC=\\angle DAE$。在题干给出的凹五边形反例中，$\\angle ABC=\\angle ADE=45^\\circ$，$\\angle AEC$ 与 $\\angle ADB$ 的正切同为 $1/3$，而 $AB$ 指向右方、$AC$ 指向左下方，所以 $\\angle BAC$ 为钝角，$\\angle DAE$ 却为 $45^\\circ$。\n（3）$EF\\perp BD$、$DG\\perp CE$，所以 $E,F,G,D$ 在以 $ED$ 为直径的圆上。又 $BD\\perp DC$、$CE\\perp BE$，所以 $B,D,E,C$ 在以 $BC$ 为直径的圆上。按图，同弦圆周角给出 $\\angle FGE=\\angle FDE=\\angle BDE=\\angle BCE$，其中 $F,D,B$ 共线。$GE,CE$ 沿同一方向，故对应角相等推出 $FG\\parallel BC$。垂足在另一侧时可用补角同理。",
       "answer": "（1）按图为 $20^\\circ$；若允许 $P$ 在 $OA$ 内，另有 $60^\\circ$。\n（2）原图的凸五边形中，$\\angle BAC=\\angle DAE$。若允许凹五边形，则结论一般不成立。\n（3）$FG\\parallel BC$。",
       "related_ids": [
         "w08",
@@ -687,8 +687,8 @@
         "同弦角、切弦角与对角互补"
       ],
       "level1_hint": "以 $G$ 为原点和 $EF$ 为横轴，比较原圆与过 $E,F,C$ 的圆。",
-      "level2_hint": "找出原圆方程的常数项，再用有向角证明过 $E,F,C$ 的圆包含 $A$ 关于 $EF$ 的对称点。",
-      "level3_solution": "取 $G=(0,0),E=(-1,0),F=(1,0)$，设 $A=(u,v)$。原圆坐标方程记为 $x^2+y^2+\\alpha x+\\beta y+w=0$。为简洁处理直线交点，用三元组 $(X,Y,Z)$ 表示平面点 $(X/Z,Y/Z)$，同乘非零常数表示同一点。取 $\\mathbf E=(-1,0,1),\\mathbf F=(1,0,1),\\mathbf A=(u,v,1)$。因 $B$ 在 $EA$、$D$ 在 $FA$，可分别写成 $\\mathbf A+s\\mathbf E,\\ \\mathbf A+t\\mathbf F$，其中 $s,t$ 都非零。$C$ 同时位于 $BF,DE$ 上，故由 $\\mathbf A+s\\mathbf E+t\\mathbf F$ 表示。把它们代入原圆的三元二次式 $Q(X,Y,Z)=X^2+Y^2+\\alpha XZ+\\beta YZ+wZ^2$。有 $Q(\\mathbf A+s\\mathbf E+t\\mathbf F)-Q(\\mathbf A+s\\mathbf E)-Q(\\mathbf A+t\\mathbf F)+Q(\\mathbf A)=2st(w-1)$，左边四项均为零，所以 $w=1$。将点 $(\\lambda u,\\lambda v)$ 代入原圆，关于 $\\lambda$ 的两根乘积为 $1/(u^2+v^2)$。一根是 $1$，故 $K=(u,v)/(u^2+v^2)$。再以模 $180^\\circ$ 的有向角比较，$\\angle ECF=\\angle DCB=\\angle DAB=\\angle FAE$，所以 $E,F,C$ 与 $A$ 关于 $EF$ 的对称点 $A'=(u,-v)$ 共圆。这个圆因经过 $E,F$，方程可写作 $x^2+y^2+ky=1$。代入 $A'$ 得 $u^2+v^2-kv=1$，所以在 $K$ 处左端为 $(1+kv)/(u^2+v^2)=1$，结论成立。 若 $K=C$，结论是三个不同点共圆。例如取 $A=(0,2),B=(-\\frac35,\\frac15),C=(0,0),D=(\\frac35,\\frac15)$，都在圆 $x^2+(y-1)^2=1$ 上。边的延长线相交于 $E=(-\\frac34,-\\frac14),F=(\\frac34,-\\frac14)$，故 $AG$ 就是 $AC$ 所在直线，$K=C$。",
+      "level2_hint": "用从 $E,F$ 向同一点所作两条直线的斜率关系，确定原圆方程的常数项。",
+      "level3_solution": "以 $G$ 为原点，令 $E=(-1,0),F=(1,0)$，原圆方程写成 $x^2+y^2+\\alpha x+\\beta y+w=0$。对不在 $EF$ 上的任一点 $(x,y)$，记 $p=(x-1)/y,\\ q=(x+1)/y$，它们分别是从 $F,E$ 出发的两条直线的横向变化与纵向变化之比。同一直线上的值相同。若 $A$ 的两比为 $(p_1,q_1)$，则由图中的四组共线关系，$B,D,C$ 的两比依次为 $(p_2,q_1),(p_1,q_2),(p_2,q_2)$，其中 $p_1\\ne p_2,q_1\\ne q_2$。解这两个一次关系得 $x=(p+q)/(q-p),y=2/(q-p)$。代入圆方程并去分母，得到\n$(p+q)^2+4+\\alpha(q^2-p^2)+2\\beta(q-p)+w(q-p)^2=0$。\n将这四组值分别代入，将 $A,C$ 的两式相加后减去 $B,D$ 的两式，只剩 $2(1-w)(p_2-p_1)(q_2-q_1)=0$，故 $w=1$。\n设 $A=(u,v)$。在 $AG$ 上以 $(tu,tv)$ 代入原圆方程，二次式两根之积为 $1/(u^2+v^2)$。其中一根为 $1$，故 $K=(u,v)/(u^2+v^2)$。另设 $A'$ 是 $A$ 关于 $EF$ 的对称点。按图，$\\angle ECF=\\angle DCB$，$\\angle EA'F=\\angle EAF=\\angle DAB$。原圆中的对角互补，所以 $E,F,C,A'$ 共圆。这个圆可写为 $x^2+y^2+ky=1$，将 $A'=(u,-v)$ 代入得 $u^2+v^2-kv=1$。因此将 $K$ 代入，左边恰为 $(1+kv)/(u^2+v^2)=1$，所以 $K$ 在该圆上。若 $K=C$，待证的就是三个不同点同在这一圆上。",
       "answer": "当 $K\\ne C$ 时，$C,E,F,K$ 四点共圆。若 $K=C$，则只有三个不同点 $C,E,F$，仍同在外接圆上。",
       "related_ids": [
         "c01",
@@ -753,9 +753,9 @@
         "变换、相似与坐标",
         "等距、垂足与直径圆"
       ],
-      "level1_hint": "从共同顶点出发，比较对应边向量的九十度旋转。",
+      "level1_hint": "从共同顶点出发，观察把各正方形的一条边转过直角发生的变化。",
       "level2_hint": "坐标轴沿 $BB_1$ 和其旋转方向建立。",
-      "level3_solution": "以 $A$ 为原点，横轴方向平行于 $BB_1$，纵轴方向取为正方形中 $\\overrightarrow{AB}$ 转到 $\\overrightarrow{AD}$ 的旋转方向。设 $B=(u,v),B_1=(u+d,v)$，其中 $d\\ne0$。因为两正方形同向编号，这个旋转在坐标中把 $(x,y)$ 变为 $(-y,x)$，故 $D=(-v,u),D_1=(-v,u+d)$。平行四边形法则给 $C=(u-v,u+v)$，$C_1=(u+d-v,u+d+v)$。直线 $BB_1,DD_1$ 分别为 $y=v$ 与 $x=-v$，交于 $T=(-v,v)$。$\\overrightarrow{TC}=(u,u)$，$\\overrightarrow{CC_1}=(d,d)$，两者平行或 $T=C$，所以 $T$ 也在 $CC_1$ 上。",
+      "level3_solution": "以 $A$ 为原点，横轴平行 $BB_1$，纵轴取同向旋转 $90^\\circ$ 后的方向。设 $B=(u,v),B_1=(u+d,v)$，其中 $d\\ne0$。将一个点绕 $A$ 转过直角，原来的横、纵坐标互换且新横坐标变号，所以 $D=(-v,u),D_1=(-v,u+d)$。用正方形对边平行且等长，可得 $C=(u-v,u+v),C_1=(u+d-v,u+v+d)$。于是 $BB_1$ 是 $y=v$，$DD_1$ 是 $x=-v$，交于 $T=(-v,v)$。从 $T$ 到 $C$ 的横、纵坐标各增加 $u$，从 $C$ 到 $C_1$ 的横、纵坐标各增加 $d$。三点的纵坐标减横坐标都等于 $2v$，所以 $T$ 在 $CC_1$ 上。",
       "answer": "$BB_1,CC_1,DD_1$ 交于同一点。",
       "related_ids": [
         "w07",
@@ -820,8 +820,8 @@
         "圆幂与带方向的乘积"
       ],
       "level1_hint": "从原圆找 $\\angle AEF$ 与 $\\angle ABF$ 的关系。",
-      "level2_hint": "有向角可以统一 $E,F$ 在梯形边内或边外的图形。",
-      "level3_solution": "用模 $180^\\circ$ 的有向角同时处理两图。因 $A,B,E,F$ 共圆，$\\angle AEF=\\angle ABF$。直线 $DE$ 和 $AE$ 为同一直线，故 $\\angle DEF=\\angle AEF$。又 $CD\\parallel AB$ 且 $CF$ 与 $BF$ 共线，故 $\\angle DCF=\\angle ABF$。于是 $\\angle DEF=\\angle DCF$，这两个角都对 $DF$，所以 $C,D,E,F$ 共圆。",
+      "level2_hint": "分别检查图（a）和图（b）中，$E,F$ 处在边内还是延长线上。",
+      "level3_solution": "在原圆内接四边形 $ABFE$ 中，$\\angle AEF+\\angle ABF=180^\\circ$。图（a）中 $E$ 在 $AD$ 上、$F$ 在 $BC$ 上，所以 $\\angle DEF=180^\\circ-\\angle AEF$。因 $AB\\parallel CD$，又有 $\\angle DCF=180^\\circ-\\angle ABF$。这两式相加得 $\\angle DEF+\\angle DCF=180^\\circ$。图（b）中 $E,F$ 分别在 $AD,BC$ 的延长线上，故 $\\angle DEF=\\angle AEF$，且平行线给 $\\angle DCF=\\angle ABF$，两角同样互补。因此两图中的 $C,D,E,F$ 都共圆。",
       "answer": "$C,D,E,F$ 四点共圆。",
       "related_ids": [
         "e21",
@@ -842,8 +842,8 @@
         "等距、垂足与直径圆"
       ],
       "level1_hint": "中点 $M$ 与圆心 $O$ 的连线垂直于哪两条弦？",
-      "level2_hint": "用圆在 $C$ 处的切线转写 $\\angle DEC$，再比较 $\\angle MOC$。",
-      "level3_solution": "设圆在 $C$ 处的切线为 $t$。$M$ 为弦 $AB$ 中点，所以 $OM\\perp AB$。两弦平行，故 $OM\\perp CD$，且 $OC\\perp t$。用模 $180^\\circ$ 的有向角，因 $D,M,E$ 共线，由切弦定理得 $\\angle MEC=\\angle DEC=\\angle(CD,t)$。两边分别转 $90^\\circ$，得 $\\angle(CD,t)=\\angle(OM,OC)=\\angle MOC$。两角同对 $MC$，所以 $O,M,E,C$ 共圆。",
+      "level2_hint": "把 $OM$ 作为纵轴，用两圆的方程检验 $E$。",
+      "level3_solution": "取 $O=(0,0)$，$OM$ 为纵轴，记 $M=(0,m)$。因两弦平行，垂径定理给出 $C=(-a,d),D=(a,d)$，其中 $a>0$，原圆半径满足 $R^2=a^2+d^2$。设 $E=(ta,m+t(d-m))$。将直线 $DM$ 上的点代入原圆，所得关于 $t$ 的二次式首项系数是 $R^2-2dm+m^2$，常数项是 $m^2-R^2$。一根 $t=1$ 对应 $D$，故 $E$ 对应的根满足 $t(R^2-2dm+m^2)=m^2-R^2$。过 $O,M,C$ 的圆方程为 $x^2+y^2+(R^2-md)x/a-my=0$，可将三点代入核对。把 $E$ 代入，因 $E$ 在原圆上，左边化为 $R^2-m^2+t(R^2-2dm+m^2)=0$，故四点共圆。",
       "answer": "$O,M,E,C$ 四点共圆。",
       "related_ids": [
         "h01",
@@ -864,7 +864,7 @@
       ],
       "level1_hint": "按相邻两边给四个新交点命名。",
       "level2_hint": "各借两个原来小圆的圆周角，将待证的新圆上的两个角转回 $ABCD$。",
-      "level3_solution": "令 $P,Q,R,S$ 分别为沿 $AB,BC$，$BC,CD$，$CD,DA$，$DA,AB$ 作出的相邻圆的另一交点。用模 $180^\\circ$ 的有向角，$\\angle SPQ=\\angle SPB+\\angle BPQ=\\angle SAB+\\angle BCQ$。同理，$\\angle SRQ=\\angle SRD+\\angle DRQ=\\angle SAD+\\angle DCQ$。两式相差 $\\angle DAB+\\angle BCD$，它因 $ABCD$ 共圆而为 $0$（模 $180^\\circ$）。因此 $\\angle SPQ=\\angle SRQ$，两角同对 $SQ$，在非共线构型中，故 $P,Q,R,S$ 共圆。 这里两角相等还允许四点共线：若 $P,R$ 都在直线 $SQ$ 上，两角均为 $0$（模 $180^\\circ$）。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次选圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆另一交点依次为 $(2,0),(3,0),(-3,0),(-2,0)$，恰好共线。",
+      "level3_solution": "令 $P,Q,R,S$ 依次为相邻两圆在原顶点之外的交点。在图示位置，圆 $SABP$ 的对角互补，$\\angle SPB=180^\\circ-\\angle SAB$；圆 $PBCQ$ 同样给 $\\angle BPQ=180^\\circ-\\angle BCQ$。射线 $PB$ 在 $\\angle SPQ$ 外，所以从周角减去这两角，得 $\\angle SPQ=\\angle SAB+\\angle BCQ$。在另两个圆中同样计算，得 $\\angle SRQ=\\angle SAD+\\angle DCQ$。相加时，$AS$ 和 $CQ$ 分别位于相应顶角内，故 $\\angle SPQ+\\angle SRQ=\\angle BAD+\\angle BCD$。由圆内接四边形对角互补及其逆命题，图中的两个共圆条件等价。点在另一侧或边延长线上时同理：同弦的两个顶点移到异侧就换成补角，分角射线在外部就用角差或从周角中减去相邻两角。 若四个新交点恰好共线，应单独列为退化情形。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次作圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆的另一交点为 $(2,0),(3,0),(-3,0),(-2,0)$，四点都在横轴上。",
       "answer": "$P,Q,R,S$ 共圆或共线。按原题图示的非共线构型，四点共圆。",
       "related_ids": [
         "h01",
@@ -884,8 +884,8 @@
         "同弦角、切弦角与对角互补"
       ],
       "level1_hint": "给相邻的两对圆各找一个可用于分角的顶点。",
-      "level2_hint": "从 $P$ 点和 $R$ 点比较弦 $SQ$ 所张有向角。",
-      "level3_solution": "图中 $P$ 在过 $AB,BC$ 的两圆上，$Q$ 在过 $BC,CD$ 的两圆上，$R$ 在过 $CD,DA$ 的两圆上，$S$ 在过 $DA,AB$ 的两圆上。比较有向角：在 $S,A,B,P$ 的圆中 $\\angle SPB=\\angle SAB$，在 $P,B,C,Q$ 的圆中 $\\angle BPQ=\\angle BCQ$，所以 $\\angle SPQ=\\angle SAB+\\angle BCQ$。在另两圆中同理有 $\\angle SRQ=\\angle SAD+\\angle DCQ$。相减得到 $\\angle DAB+\\angle BCD\\equiv0\\pmod{180^\\circ}$，因为 $ABCD$ 内接。因此 $\\angle SPQ\\equiv\\angle SRQ\\pmod{180^\\circ}$，故图中的四点共圆。这里两角相等还允许四点共线：若 $P,R$ 都在直线 $SQ$ 上，两角均为 $0$（模 $180^\\circ$）。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次选圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆另一交点依次为 $(2,0),(3,0),(-3,0),(-2,0)$，恰好共线。",
+      "level2_hint": "分解从 $P$ 和 $R$ 看到弦 $SQ$ 的两个角，再用各小圆的对角互补关系。",
+      "level3_solution": "令 $P,Q,R,S$ 依次为相邻两圆在原顶点之外的交点。在图示位置，圆 $SABP$ 的对角互补，$\\angle SPB=180^\\circ-\\angle SAB$；圆 $PBCQ$ 同样给 $\\angle BPQ=180^\\circ-\\angle BCQ$。射线 $PB$ 在 $\\angle SPQ$ 外，所以从周角减去这两角，得 $\\angle SPQ=\\angle SAB+\\angle BCQ$。在另两个圆中同样计算，得 $\\angle SRQ=\\angle SAD+\\angle DCQ$。相加时，$AS$ 和 $CQ$ 分别位于相应顶角内，故 $\\angle SPQ+\\angle SRQ=\\angle BAD+\\angle BCD$。由圆内接四边形对角互补及其逆命题，图中的两个共圆条件等价。点在另一侧或边延长线上时同理：同弦的两个顶点移到异侧就换成补角，分角射线在外部就用角差或从周角中减去相邻两角。 若四个新交点恰好共线，应单独列为退化情形。例如取矩形 $A=(-1,1),B=(1,1),C=(1,2),D=(-1,2)$，依次作圆 $x^2+y^2+2y-4=0$、$x^2+y^2-5x-3y+6=0$、$x^2+y^2+2y-9=0$、$x^2+y^2+5x-3y+6=0$，相邻圆的另一交点为 $(2,0),(3,0),(-3,0),(-2,0)$，四点都在横轴上。",
       "answer": "$P,Q,R,S$ 共圆或共线。按原题图示的非共线构型，四点共圆。",
       "related_ids": [
         "h01",
@@ -907,8 +907,8 @@
         "等距、垂足与直径圆"
       ],
       "level1_hint": "以角平分线为横轴，$O$ 的横坐标可直接由 $P,Q$ 得出。",
-      "level2_hint": "以 $M$ 为平移后的原点，分别计算两圆沿直线 $AC$ 的第二个交点参数。",
-      "level3_solution": "以 $B$ 为坐标原点、$BD$ 为横轴。设 $AB=a,BC=b$，半角的余弦、正弦为 $c,s$，取 $A=(ac,as),C=(bc,-bs)$。令 $d=b-a>0,\\ k=a+b$。把原点平移到 $M=((a+b)c/2,-ds/2)$ 后，$P,Q$ 等高且横坐标相反，故圆心 $O=(0,\\ell)$。此时 $Q=(-dc/2,ds/2)$，由 $OQ=OM$ 得 $d^2/4=ds\\ell$，即 $\\ell=d/(4s)$。用 $\\mathbf v=(dc,-ks)$ 表示直线 $AC$ 的方向，原圆在新坐标 $\\mathbf u=(x,y)$ 下为 $|\\mathbf u|^2-2\\ell y=0$。沿 $\\mathbf u=t\\mathbf v$ 代入，除去 $t=0$ 的 $M$，另一根为 $t_H=-2\\ell ks/|\\mathbf v|^2=-dk/(2|\\mathbf v|^2)$。再看过 $M,O,E$ 的圆，写成 $x^2+y^2-Lx-\\ell y=0$。相对 $M$，$E=(-ac/2,-as/2)$，代入得 $Lc=-a/2-\\ell s$。这一圆在 $\\mathbf u=t\\mathbf v$ 上除 $t=0$ 外的根为 $(dLc-\\ell ks)/|\\mathbf v|^2$。利用 $\\ell s=d/4$ 和 $d+k=2b$，分子为 $-ad/2-(d+k)d/4=-dk/2$。因此另一交点恰为 $H$，命题成立。",
+      "level2_hint": "把 $M$ 移到原点后，用坐标表示 $AC$ 上任一点，分别代入两个圆的方程。",
+      "level3_solution": "以 $B$ 为原点、$BD$ 为横轴。设 $AB=a,BC=b$，角平分线两侧的锐角为 $\\theta$，并记 $c=\\cos\\theta,s=\\sin\\theta$。由直角三角形得 $A=(ac,as),C=(bc,-bs)$。令 $d=b-a>0,k=a+b$。现把原点移到中点 $M=(kc/2,-ds/2)$，新坐标下 $P,Q$ 等高且横坐标分别为 $dc/2,-dc/2$，故圆心可设 $O=(0,\\ell)$。因为 $Q=(-dc/2,ds/2)$ 且 $OQ=OM$，勾股定理给 $d^2c^2/4+(ds/2-\\ell)^2=\\ell^2$，即 $\\ell=d/(4s)$。\n从 $A$ 到 $C$，横坐标增加 $dc$，纵坐标减少 $ks$。因 $M$ 在这条线上，所以 $AC$ 上的点可写作 $(tdc,-tks)$，其中 $M$ 对应 $t=0$。令 $J=d^2c^2+k^2s^2>0$。由 $\\odot O$ 的半径是 $OM$，其方程为 $x^2+y^2-2\\ell y=0$；代入得 $t(Jt+2\\ell ks)=0$，故 $H$ 对应 $t=-2\\ell ks/J=-dk/(2J)$。\n点 $E$ 的新坐标为 $(-ac/2,-as/2)$。三个点 $M,O,E$ 不共线，过它们的圆写作 $x^2+y^2-Lx-\\ell y=0$，其中 $L$ 为待定系数。代入 $E$ 并除以 $a/2$，得 $Lc=-a/2-\\ell s$。代入 $AC$ 上的点得 $t(Jt-dLc+\\ell ks)=0$。利用 $\\ell s=d/4$ 和 $d+k=2b$，有 $dLc-\\ell ks=-ad/2-d(d+k)/4=-dk/2$。所以第二个交点恰是 $H$，它也在过 $M,O,E$ 的圆上。",
       "answer": "$O,H,E,M$ 四点共圆。",
       "related_ids": [
         "e22",
@@ -1040,7 +1040,7 @@
       ],
       "level1_hint": "比较 $\\angle BCR$ 和 $\\angle BDR$。",
       "level2_hint": "传递到点 $A$，利用 $P,A,Q$ 共线。",
-      "level3_solution": "以下用模 $180^\\circ$ 的有向角。由于 $R,C,P$ 共线且 $A,B,C,P$ 在第一圆上，$\\angle BCR=\\angle BCP=\\angle BAP$。由于 $R,D,Q$ 共线且 $A,B,D,Q$ 在第二圆上，$\\angle BDR=\\angle BDQ=\\angle BAQ$。直线 $AP$、$AQ$ 重合，所以 $\\angle BAP=\\angle BAQ$，从而 $\\angle BCR=\\angle BDR$。两角都对弦 $BR$，即得结论。",
+      "level3_solution": "在圆 $ABCP$ 上，$\\angle BCP$ 与 $\\angle BAP$ 同对 $BP$。图中 $R,C,P$ 依次共线，且 $C,A$ 在弦 $BP$ 的同一侧，所以 $\\angle BCR=180^\\circ-\\angle BAP$。在圆 $ABDQ$ 上，$\\angle BDR=\\angle BDQ$，而 $D,A$ 在弦 $BQ$ 同侧，故 $\\angle BDR=\\angle BAQ$。又 $P,A,Q$ 共线且 $A$ 在 $P,Q$ 之间，故 $\\angle BAQ=180^\\circ-\\angle BAP$。于是 $\\angle BCR=\\angle BDR$，图中 $C,D$ 在 $BR$ 同侧，因而 $B,C,R,D$ 共圆。点序改变时用对应的补角同理。",
       "answer": "$B,C,R,D$ 四点共圆。",
       "related_ids": [
         "e11",
@@ -1060,9 +1060,9 @@
         "同弦角、切弦角与对角互补",
         "变换、相似与坐标"
       ],
-      "level1_hint": "用第一圆的同弦角表达 $AE$ 和 $FB$ 的方向关系。",
-      "level2_hint": "两圆共享相同的两条射线，角度等式的右侧可消去射线方向。",
-      "level3_solution": "按图 $K=FB\\cap CG,\\ L=AE\\cap CG,\\ M=AE\\cap DH,\\ N=FB\\cap DH$。以下比较模 $180^\\circ$ 的有向角。第一圆中 $\\angle EAB=\\angle EFB$，即 $\\angle(AE,OX)=\\angle(OY,FB)$。第二圆中 $\\angle GCD=\\angle GHD$，即 $\\angle(CG,OX)=\\angle(OY,DH)$。把等式按直线方向角写开，两者都说明两条弦所在直线的方向角之和等于 $OX,OY$ 的方向角之和。所以 $\\angle(CG,AE)=\\angle(FB,DH)$，也就是 $\\angle KLM=\\angle KNM$。两角同对 $KM$，因此四点共圆。",
+      "level1_hint": "用割线定理，把两组弦与 $\\angle XOY$ 的角平分线联系起来。",
+      "level2_hint": "关于角平分线反射，看看两条已知弦的方向分别变为哪两条直线的方向。",
+      "level3_solution": "对第一圆用割线定理，$OA\\cdot OB=OE\\cdot OF$，所以 $OA/OF=OE/OB$。又夹角相同，故 $\\triangle OAE\\sim\\triangle OFB$。把第一三角形关于 $\\angle XOY$ 的平分线反射后，其两边各落到第二三角形对应边的射线上，因而 $AE$ 的反射线平行于 $FB$。同理 $CG$ 的反射线平行于 $DH$。按图 $L$ 处两边 $LK,LM$ 分别沿 $CG,AE$，而 $N$ 处两边 $NM,NK$ 分别沿 $DH,FB$。反射保持角度，考虑相应射线的正反，图中 $\\angle KLM+\\angle KNM=180^\\circ$。由对角互补知 $K,L,M,N$ 共圆。点在另一侧或边延长线上时，同理用同弦角相等或互补判断。",
       "answer": "$K,L,M,N$ 四点共圆。",
       "related_ids": [
         "h03",
@@ -1308,9 +1308,9 @@
         "同弦角、切弦角与对角互补",
         "变换、相似与坐标"
       ],
-      "level1_hint": "把 $\\angle SPQ$、$\\angle SRQ$ 拆开，并分别在对应的圆中换角。",
-      "level2_hint": "求这两角的差，将它写为原四边形的一组对角和。",
-      "level3_solution": "用模 $180^\\circ$ 的有向角。由过 $AB$ 的圆，$\\angle SPB=\\angle SAB$；由过 $BC$ 的圆，$\\angle BPQ=\\angle BCQ$，所以 $\\angle SPQ=\\angle SAB+\\angle BCQ$。由过 $DA,CD$ 的两圆，同理得 $\\angle SRQ=\\angle SAD+\\angle DCQ$。两式相减得到 $\\angle SPQ-\\angle SRQ=\\angle DAB+\\angle BCD$。左边为零，当且仅当 $P,R$ 看同一线段 $SQ$ 的有向角相等，即 $P,Q,R,S$ 共圆。右边为零，当且仅当 $ABCD$ 的一组对角互补，即 $A,B,C,D$ 共圆。故正逆两向都成立。",
+      "level1_hint": "把 $P,R$ 两处的角拆开，再分别用对应圆的对角互补关系。",
+      "level2_hint": "在图示位置，将两个新角相加，整理成原四边形的一组对角和。",
+      "level3_solution": "令 $P,Q,R,S$ 依次为相邻两圆在原顶点之外的交点。先画出 $P,Q,R,S$ 都在四边形内部的情形，圆 $SABP$ 的对角互补，$\\angle SPB=180^\\circ-\\angle SAB$；圆 $PBCQ$ 同样给 $\\angle BPQ=180^\\circ-\\angle BCQ$。射线 $PB$ 在 $\\angle SPQ$ 外，所以从周角减去这两角，得 $\\angle SPQ=\\angle SAB+\\angle BCQ$。在另两个圆中同样计算，得 $\\angle SRQ=\\angle SAD+\\angle DCQ$。相加时，$AS$ 和 $CQ$ 分别位于相应顶角内，故 $\\angle SPQ+\\angle SRQ=\\angle BAD+\\angle BCD$。由圆内接四边形对角互补及其逆命题，两个共圆条件等价。点在另一侧或边延长线上时同理：同弦的两个顶点移到异侧就换成补角，分角射线在外部就用角差或从周角中减去相邻两角。",
       "answer": "两种共圆条件等价。",
       "related_ids": [
         "h08",
@@ -1330,9 +1330,9 @@
         "等距、垂足与直径圆",
         "同弦角、切弦角与对角互补"
       ],
-      "level1_hint": "两个直角圆共享线段 $PE$。",
-      "level2_hint": "把有向角 $\\angle DEF$ 拆成 $\\angle DEP+\\angle PEF$，分别换到顶点 $C,A$。",
-      "level3_solution": "因为 $\\angle PDC=\\angle PEC=90^\\circ$，$C,D,P,E$ 在以 $PC$ 为直径的圆上。同理 $A,E,P,F$ 在以 $PA$ 为直径的圆上。用模 $180^\\circ$ 的有向角，$\\angle DEF=\\angle DEP+\\angle PEF=\\angle DCP+\\angle PAF$。其中 $CD$ 与 $BC$ 共线，$AF$ 与 $AB$ 共线，所以右边等于 $\\angle(BC,CP)+\\angle(AP,AB)=\\angle APC-\\angle ABC$。因而三垂足共线等价于 $\\angle APC=\\angle ABC$，而后者恰是 $A,B,C,P$ 共圆的同弦角判定。全程使用有向角，故垂足在边的延长线上时也适用。",
+      "level1_hint": "先找出以 $PC$ 和 $PA$ 为直径的两个圆；垂足在延长线上时可用坐标统一处理。",
+      "level2_hint": "把 $AB$ 的长度定为 $1$，用斜率互为负倒数或勾股定理求垂足坐标。",
+      "level3_solution": "$\\angle PDC=\\angle PEC=90^\\circ$，故 $C,D,P,E$ 在以 $PC$ 为直径的圆上；同理 $A,E,P,F$ 在以 $PA$ 为直径的圆上。为了同时处理垂足在边上和延长线上的情形，下面直接用这两个直角条件。\n取 $A=(0,0),B=(1,0),C=(a,b),P=(p,q)$，其中 $b,q$ 均非零。记 $U=a^2+b^2$、$V=(a-1)^2+b^2$。设 $E=(ta,tb)$、$D=(1+s(a-1),sb)$，而 $F=(p,0)$。由勾股定理 $PA^2=PE^2+EA^2$，展开后为 $2t[Ut-(ap+bq)]=0$。因为 $E\\ne A$，得 $t=(ap+bq)/U$。同理 $PB^2=PD^2+DB^2$，且 $D\\ne B$，给出 $s=((a-1)(p-1)+bq)/V$。\n直线 $FE,FD$ 的纵坐标差分别为 $tb,sb$。交换相乘比较两条线的横、纵坐标差，共线恰等价于 $(ta-p)sb=[1+s(a-1)-p]tb$，即 $st-sp-t(1-p)=0$。令 $N=ap+bq,M=(a-1)(p-1)+bq$，乘 $UV$ 后得 $NM-pMU-(1-p)NV=0$。把 $N,M,U,V$ 代入，按 $q$ 的次数合并，左边为 $b^2q^2+b(a-a^2-b^2)q+b^2(p^2-p)$。除去非零的 $b^2$，得到 $p^2+q^2-p+(a-a^2-b^2)q/b=0$。\n过 $A,B$ 的圆只能写成 $x^2+y^2-x+vy=0$。代入 $C$ 得 $v=(a-a^2-b^2)/b$，所以上一式恰好说 $P$ 在这个圆上。每一步均为等价变形，充分性和必要性都成立。",
       "answer": "$D,E,F$ 共线与 $A,B,C,P$ 共圆等价。",
       "related_ids": [
         "e13",
